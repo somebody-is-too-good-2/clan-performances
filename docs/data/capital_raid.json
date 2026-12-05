@@ -858,6 +858,19 @@
   "avgLoot": 1250.2
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Flóki",
+  "tag": "#8C9R9YLUR",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24955,
+  "avgLoot": 4159.2
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1038,6 +1051,32 @@
   "missed": 2,
   "loot": 18873,
   "avgLoot": 4718.2
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Prazy",
+  "tag": "#RPPY92V0P",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 12657,
+  "avgLoot": 4219.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Nurbek",
+  "tag": "#G99JUCYRJ",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 9416,
+  "avgLoot": 4708.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1581,19 +1620,6 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
-  "missed": null,
-  "loot": 0,
-  "avgLoot": null
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Prazy",
-  "tag": "#RPPY92V0P",
-  "attacks": 0,
-  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
