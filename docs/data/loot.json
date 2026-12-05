@@ -35277,7 +35277,7 @@
  {
   "tag": "#9VJP2Q89J",
   "name": "Het",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -39433,6 +39433,28 @@
     "elixir": 2633472,
     "darkElixir": 7771,
     "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T18:37:19Z",
+    "gold": 2212007,
+    "elixir": 1203502,
+    "darkElixir": 15327,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T18:39:49Z",
+    "gold": 1853576,
+    "elixir": 2021683,
+    "darkElixir": 12425,
+    "battleTime": 113,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -181310,7 +181332,7 @@
  {
   "tag": "#GQJUY0U9C",
   "name": "عمو ترامپ",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 16,
   "entries": [
    {
