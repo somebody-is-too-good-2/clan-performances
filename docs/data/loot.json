@@ -147430,7 +147430,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "سلطان",
+  "clan": "白堊紀花園",
   "th": 17,
   "entries": [
    {
@@ -196378,6 +196378,39 @@
     "elixir": 1052690,
     "darkElixir": 6778,
     "battleTime": 122,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T06:22:11Z",
+    "gold": 902727,
+    "elixir": 902665,
+    "darkElixir": 6801,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-05T06:23:59Z",
+    "gold": 839293,
+    "elixir": 744887,
+    "darkElixir": 10021,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T06:25:47Z",
+    "gold": 724541,
+    "elixir": 772935,
+    "darkElixir": 6605,
+    "battleTime": 70,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
