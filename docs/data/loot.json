@@ -18242,6 +18242,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T16:41:35Z",
+    "gold": 923316,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -43697,6 +43708,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-05T16:42:13Z",
+    "gold": 1054604,
+    "elixir": 798692,
+    "darkElixir": 9078,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-05T16:42:51Z",
+    "gold": 1052036,
+    "elixir": 1466125,
+    "darkElixir": 6289,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
    }
   ]
  },
@@ -141176,7 +141209,7 @@
  {
   "tag": "#GCRVLQ80U",
   "name": "Allen",
-  "clan": "Band of Reapers",
+  "clan": "Legacy 1.0",
   "th": 17,
   "entries": [
    {
@@ -143277,6 +143310,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-05T16:45:59Z",
+    "gold": 1024000,
+    "elixir": 977676,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -160588,7 +160632,7 @@
  {
   "tag": "#QR280PR2C",
   "name": "Ahmad 1",
-  "clan": "",
+  "clan": "osmanlı birligi",
   "th": 16,
   "entries": [
    {
