@@ -52318,6 +52318,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:34:45Z",
+    "gold": 722305,
+    "elixir": 715253,
+    "darkElixir": 10388,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:36:04Z",
+    "gold": 2027100,
+    "elixir": 2049545,
+    "darkElixir": 16822,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -173929,7 +173951,7 @@
  {
   "tag": "#2JCJ2R0P0",
   "name": "Reza king",
-  "clan": "",
+  "clan": "persian boys",
   "th": 16,
   "entries": [
    {
