@@ -719,6 +719,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Praz",
+  "tag": "#2Q0QYYGGL",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 29584,
+  "avgLoot": 7396.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Osmir",
   "tag": "#JYR9UQUU",
   "attacks": 6,
@@ -1012,19 +1025,6 @@
   "missed": 0,
   "loot": 22425,
   "avgLoot": 3737.5
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Praz",
-  "tag": "#2Q0QYYGGL",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22109,
-  "avgLoot": 7369.7
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
