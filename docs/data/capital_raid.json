@@ -1066,6 +1066,19 @@
   "avgLoot": 3820.7
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Sacred",
+  "tag": "#LQU9Q8P0U",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22763,
+  "avgLoot": 4552.6
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1116,19 +1129,6 @@
   "missed": null,
   "loot": 18301,
   "avgLoot": 3050.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Sacred",
-  "tag": "#LQU9Q8P0U",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10926,
-  "avgLoot": 3642.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
