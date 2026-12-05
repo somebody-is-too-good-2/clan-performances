@@ -4825,6 +4825,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T03:48:25Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -149863,7 +149874,7 @@
  {
   "tag": "#GQUL8P0LR",
   "name": "Toast3r",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 17,
   "entries": [
    {
@@ -162408,7 +162419,7 @@
  {
   "tag": "#GY9UYUUYQ",
   "name": "Blinne 3.0",
-  "clan": "Syndicate",
+  "clan": "Brazilian Storm",
   "th": 16,
   "entries": [
    {
@@ -180276,6 +180287,28 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T03:47:58Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T03:49:42Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 76,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
