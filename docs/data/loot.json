@@ -4836,6 +4836,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-05T03:52:02Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-05T03:55:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -78835,6 +78857,17 @@
     "elixir": 1555519,
     "darkElixir": 9156,
     "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T03:54:49Z",
+    "gold": 1384606,
+    "elixir": 1369769,
+    "darkElixir": 10496,
+    "battleTime": 106,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -162419,7 +162452,7 @@
  {
   "tag": "#GY9UYUUYQ",
   "name": "Blinne 3.0",
-  "clan": "Brazilian Storm",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -180309,6 +180342,17 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 76,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T03:52:09Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 78,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
