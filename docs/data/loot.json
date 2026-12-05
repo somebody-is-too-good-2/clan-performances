@@ -93683,6 +93683,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-05T20:59:38Z",
+    "gold": 1299848,
+    "elixir": 909142,
+    "darkElixir": 7598,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -102701,13 +102712,6 @@
   "clan": "Syndicate",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-03T21:01:30Z",
-    "gold": 804328,
-    "elixir": 47097,
-    "darkElixir": 1636,
-    "battleTime": 30
-   },
    {
     "time": "2026-11-07T17:19:45Z",
     "gold": 915267,
@@ -157732,7 +157736,7 @@
  {
   "tag": "#GL2JQP000",
   "name": "×͜× ᴅ ʀ ᴀ ᴄ ᴏ 亗",
-  "clan": "Limitless™️",
+  "clan": "Aurum furtum",
   "th": 17,
   "entries": [
    {
@@ -180971,7 +180975,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "Req n leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
