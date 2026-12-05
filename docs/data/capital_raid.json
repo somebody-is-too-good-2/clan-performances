@@ -1649,5 +1649,18 @@
   "missed": null,
   "loot": 0,
   "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Sacred",
+  "tag": "#LQU9Q8P0U",
+  "attacks": 0,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
  }
 ]
