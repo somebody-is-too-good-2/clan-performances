@@ -897,6 +897,19 @@
   "avgLoot": 4551.3
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Muhfli Pakoda",
+  "tag": "#LVU2UGCVR",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 26944,
+  "avgLoot": 4490.7
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1129,19 +1142,6 @@
   "missed": 0,
   "loot": 22425,
   "avgLoot": 3737.5
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Muhfli Pakoda",
-  "tag": "#LVU2UGCVR",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 19539,
-  "avgLoot": 3907.8
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
