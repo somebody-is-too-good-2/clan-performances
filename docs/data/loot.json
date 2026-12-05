@@ -65183,7 +65183,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reapore Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -202381,6 +202381,36 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 27
+   }
+  ]
+ },
+ {
+  "tag": "#929VYPQ2U",
+  "name": "super king",
+  "clan": "Syndicate",
+  "th": 14,
+  "entries": [
+   {
+    "time": "2026-11-06T02:39:26Z",
+    "gold": 783072,
+    "elixir": 747991,
+    "darkElixir": 14326,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T01:12:55Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 4435,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
