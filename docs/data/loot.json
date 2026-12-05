@@ -163902,7 +163902,7 @@
  {
   "tag": "#GYCJJG0UR",
   "name": "charvik",
-  "clan": "*_*WORRIOR'S*_1",
+  "clan": "*CLAN*_*WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -176500,7 +176500,7 @@
  {
   "tag": "#QRP8YULQ2",
   "name": "❤wizard❤",
-  "clan": "برادران وار",
+  "clan": "Persian Gulf",
   "th": 16,
   "entries": [
    {
@@ -186348,6 +186348,17 @@
     "battleTime": 146,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T09:04:21Z",
+    "gold": 1133986,
+    "elixir": 503628,
+    "darkElixir": 3715,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
