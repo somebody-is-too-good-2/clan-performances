@@ -1005,6 +1005,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "AMIT",
+  "tag": "#LQ0C29JLY",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 15397,
+  "avgLoot": 5132.3
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Praz",
   "tag": "#2Q0QYYGGL",
   "attacks": 2,
@@ -1077,19 +1090,6 @@
   "missed": 5,
   "loot": 3748,
   "avgLoot": 3748.0
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "AMIT",
-  "tag": "#LQ0C29JLY",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 3442,
-  "avgLoot": 3442.0
  },
  {
   "seasonId": "2025-12-05T07:00:00Z",
