@@ -99854,7 +99854,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "WarHurricanes",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -139291,6 +139291,39 @@
     "elixir": 144577,
     "darkElixir": 835,
     "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T08:22:35Z",
+    "gold": 849418,
+    "elixir": 500498,
+    "darkElixir": 8778,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-05T08:23:53Z",
+    "gold": 2133702,
+    "elixir": 504515,
+    "darkElixir": 10850,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T08:25:53Z",
+    "gold": 1021049,
+    "elixir": 1653826,
+    "darkElixir": 7724,
+    "battleTime": 88,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
