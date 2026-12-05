@@ -15327,7 +15327,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Band of Reapers",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -138849,7 +138849,7 @@
  {
   "tag": "#GJU88CG9G",
   "name": "アディティア",
-  "clan": "⚡RAJPUT⚡",
+  "clan": "⚡RAJPUT⚡2.0",
   "th": 18,
   "entries": [
    {
@@ -181711,7 +181711,7 @@
  {
   "tag": "#R2JJ0JP9G",
   "name": "Iskimaka Dorara",
-  "clan": "Payitaht Unt 3",
+  "clan": "Reapore Crew",
   "th": 15,
   "entries": [
    {
@@ -196290,6 +196290,28 @@
     "elixir": 260760,
     "darkElixir": 4025,
     "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T05:57:17Z",
+    "gold": 907035,
+    "elixir": 830059,
+    "darkElixir": 8815,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T05:59:02Z",
+    "gold": 1040175,
+    "elixir": 1205640,
+    "darkElixir": 10206,
+    "battleTime": 75,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
