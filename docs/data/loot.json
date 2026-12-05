@@ -52252,6 +52252,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:13:00Z",
+    "gold": 734333,
+    "elixir": 826940,
+    "darkElixir": 16191,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:14:24Z",
+    "gold": 1881075,
+    "elixir": 1871715,
+    "darkElixir": 10569,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:16:37Z",
+    "gold": 1671303,
+    "elixir": 1732199,
+    "darkElixir": 10617,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -197934,7 +197967,7 @@
  {
   "tag": "#R9R98RJU0",
   "name": "@Legend⁷⁵²⁵",
-  "clan": "Reaper Two",
+  "clan": "Test base",
   "th": 7,
   "entries": []
  },
@@ -197948,7 +197981,7 @@
  {
   "tag": "#GCGVPVJ9V",
   "name": "Legend⚡ABIR 4.0",
-  "clan": "Syndicate",
+  "clan": "Test base",
   "th": 7,
   "entries": [
    {
