@@ -1173,6 +1173,19 @@
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "VorReel",
+  "tag": "#9U8Y92RJ",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 16822,
+  "avgLoot": 4205.5
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2R0R982RC",
   "name": "Fiha",
   "tag": "#R8GPG0CCU",
@@ -1194,19 +1207,6 @@
   "missed": null,
   "loot": 6449,
   "avgLoot": 1074.8
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "VorReel",
-  "tag": "#9U8Y92RJ",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 6380,
-  "avgLoot": 3190.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
