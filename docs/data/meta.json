@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T02:57:44Z",
+ "updatedAt": "2026-12-05T03:01:45Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -40,7 +40,7 @@
   {
    "tag": "#22VU0GV8L",
    "name": "Syndicate",
-   "members": 48,
+   "members": 49,
    "level": 19,
    "warLeague": "Master League I",
    "warWins": 218,
@@ -49,7 +49,7 @@
   {
    "tag": "#2J900Y9V0",
    "name": "Freaker Crew",
-   "members": 4,
+   "members": 3,
    "level": 6,
    "warLeague": "Crystal League III",
    "warWins": 0,
@@ -66,14 +66,6 @@
   "500 unknownException on /leaguegroup/%238GQPC2C/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "500 unknownException on /leaguegroup/%23980GPV2/1795410000",
-  "500 unknownException on /leaguegroup/%23982CVCP/1795410000",
-  "520  on /players/%23PJQQGUCCY",
-  "520  on /players/%23PPJ80L0UU",
-  "525  on /players/%23PGUPCP00U",
-  "525  on /players/%23PJ202YRPG",
-  "525  on /players/%23PJQGUCGC2",
-  "525  on /players/%23PLU2JPVVJ",
-  "525  on /players/%23PP2VYGUY0"
+  "500 unknownException on /leaguegroup/%23982CVCP/1795410000"
  ]
 }
