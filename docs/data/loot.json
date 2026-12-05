@@ -4886,7 +4886,7 @@
  {
   "tag": "#U0J88QLL",
   "name": "asianmaster8",
-  "clan": "Band of Reapers",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -18216,6 +18216,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T16:04:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 111,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -140677,7 +140688,7 @@
  {
   "tag": "#GJU88CG9G",
   "name": "アディティア",
-  "clan": "⚡RAJPUT⚡",
+  "clan": "THE LEGACY",
   "th": 18,
   "entries": [
    {
