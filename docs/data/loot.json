@@ -2,7 +2,7 @@
  {
   "tag": "#8CUCYG9",
   "name": "/Sam\\",
-  "clan": "Kingsbane",
+  "clan": "family friends",
   "th": 19,
   "entries": [
    {
@@ -69961,7 +69961,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "Space City",
+  "clan": "Pars Group",
   "th": 19,
   "entries": [
    {
@@ -175520,6 +175520,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T14:54:46Z",
+    "gold": 561574,
+    "elixir": 211051,
+    "darkElixir": 6092,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
