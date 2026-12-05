@@ -68151,7 +68151,7 @@
  {
   "tag": "#CLG88L0C",
   "name": "RohanVirus",
-  "clan": "TermyNation",
+  "clan": "Juicer Esports",
   "th": 19,
   "entries": [
    {
@@ -129519,7 +129519,7 @@
  {
   "tag": "#YGR89L22L",
   "name": "RohanVIRU5",
-  "clan": "CODE: TERMY",
+  "clan": "Juicer Esports",
   "th": 18,
   "entries": [
    {
@@ -147487,7 +147487,7 @@
  {
   "tag": "#PPQLV29P0",
   "name": "RohanV1RUS",
-  "clan": "TermyNation",
+  "clan": "Juicer Esports",
   "th": 17,
   "entries": [
    {
@@ -196415,6 +196415,17 @@
     "elixir": 757606,
     "darkElixir": 3971,
     "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T06:44:44Z",
+    "gold": 1028301,
+    "elixir": 990626,
+    "darkElixir": 8764,
+    "battleTime": 128,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
