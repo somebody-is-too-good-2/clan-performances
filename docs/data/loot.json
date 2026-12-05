@@ -138849,7 +138849,7 @@
  {
   "tag": "#GJU88CG9G",
   "name": "アディティア",
-  "clan": "⚡RAJPUT⚡2.0",
+  "clan": "⚡RAJPUT⚡",
   "th": 18,
   "entries": [
    {
@@ -196312,6 +196312,17 @@
     "elixir": 1205640,
     "darkElixir": 10206,
     "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T06:03:37Z",
+    "gold": 532036,
+    "elixir": 422731,
+    "darkElixir": 6290,
+    "battleTime": 133,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
