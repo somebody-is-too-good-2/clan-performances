@@ -1109,6 +1109,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "MIRAJ",
+  "tag": "#GCVY89CGY",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 17584,
+  "avgLoot": 4396.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Sacred",
   "tag": "#LQU9Q8P0U",
   "attacks": 3,
@@ -1116,19 +1129,6 @@
   "missed": null,
   "loot": 10926,
   "avgLoot": 3642.0
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "MIRAJ",
-  "tag": "#GCVY89CGY",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 9993,
-  "avgLoot": 4996.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
