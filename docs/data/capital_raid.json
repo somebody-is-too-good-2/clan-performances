@@ -745,6 +745,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Het",
+  "tag": "#9VJP2Q89J",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 29438,
+  "avgLoot": 4906.3
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Osmir",
   "tag": "#JYR9UQUU",
   "attacks": 6,
@@ -960,19 +973,6 @@
   "missed": 0,
   "loot": 24827,
   "avgLoot": 4137.8
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Het",
-  "tag": "#9VJP2Q89J",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 24793,
-  "avgLoot": 4958.6
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
