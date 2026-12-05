@@ -1131,6 +1131,19 @@
   "avgLoot": 3737.5
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Muhfli Pakoda",
+  "tag": "#LVU2UGCVR",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 19539,
+  "avgLoot": 3907.8
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1155,19 +1168,6 @@
   "missed": null,
   "loot": 18301,
   "avgLoot": 3050.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Muhfli Pakoda",
-  "tag": "#LVU2UGCVR",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 16294,
-  "avgLoot": 4073.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1207,6 +1207,19 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "VorReel",
+  "tag": "#9U8Y92RJ",
+  "attacks": 1,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 4853,
+  "avgLoot": 4853.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
