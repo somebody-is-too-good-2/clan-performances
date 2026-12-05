@@ -966,6 +966,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Het",
+  "tag": "#9VJP2Q89J",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24793,
+  "avgLoot": 4958.6
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Prazy",
   "tag": "#RPPY92V0P",
   "attacks": 6,
@@ -1142,19 +1155,6 @@
   "missed": null,
   "loot": 18301,
   "avgLoot": 3050.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Het",
-  "tag": "#9VJP2Q89J",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14585,
-  "avgLoot": 4861.7
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
