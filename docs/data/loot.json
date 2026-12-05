@@ -18572,6 +18572,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-05T22:25:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -83922,7 +83933,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Reaper Two",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -111077,6 +111088,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-05T22:22:10Z",
+    "gold": 1898071,
+    "elixir": 1898076,
+    "darkElixir": 13821,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
