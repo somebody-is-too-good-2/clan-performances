@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:06:44Z",
+ "updatedAt": "2026-12-05T13:11:29Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -22,7 +22,7 @@
   {
    "tag": "#QQR8892U",
    "name": "THE WARRIOR",
-   "members": 32,
+   "members": 33,
    "level": 29,
    "warLeague": "Champion League III",
    "warWins": 643,
@@ -40,7 +40,7 @@
   {
    "tag": "#22VU0GV8L",
    "name": "Syndicate",
-   "members": 35,
+   "members": 34,
    "level": 19,
    "warLeague": "Master League I",
    "warWins": 218,
@@ -65,9 +65,6 @@
   "500 unknownException on /leaguegroup/%238CVCJV2/1795410000",
   "500 unknownException on /leaguegroup/%238GQPC2C/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
-  "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "520  on /players/%23G2RY2YP0/battlelog",
-  "525  on /players/%23G0UGCQGQU/battlelog",
-  "525  on /players/%23G28UQV8RU/battlelog"
+  "500 unknownException on /leaguegroup/%238UG00UC/1795410000"
  ]
 }

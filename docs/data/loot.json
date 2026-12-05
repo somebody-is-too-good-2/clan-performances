@@ -18143,6 +18143,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T13:07:51Z",
+    "gold": 1931311,
+    "elixir": 1891304,
+    "darkElixir": 12864,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T13:09:46Z",
+    "gold": 515761,
+    "elixir": 497399,
+    "darkElixir": 7183,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -64651,7 +64673,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -159710,7 +159732,7 @@
  {
   "tag": "#QR280PR2C",
   "name": "Ahmad 1",
-  "clan": "osmanlı birligi",
+  "clan": "الحاكم المدمر",
   "th": 16,
   "entries": [
    {
@@ -177218,7 +177240,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Alpha Lupus",
+  "clan": "COMMANDOS",
   "th": 16,
   "entries": [
    {
@@ -192834,7 +192856,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 15,
   "entries": [
    {
