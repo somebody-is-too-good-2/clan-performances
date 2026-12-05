@@ -9496,7 +9496,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "THE WARRIOR",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -126437,7 +126437,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -155933,7 +155933,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Beef Wellington",
+  "clan": "req n leave",
   "th": 17,
   "entries": [
    {
@@ -177516,7 +177516,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "وحوش اليمن",
+  "clan": "YE :ابطال العرب",
   "th": 16,
   "entries": [
    {
@@ -194859,6 +194859,80 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   }
+  ]
+ },
+ {
+  "tag": "#Q0LRGLCR0",
+  "name": "亗CRAZY〆ᴰᴬᴰᴬ",
+  "clan": "Syndicate",
+  "th": 15,
+  "entries": [
+   {
+    "time": "2026-11-23T19:14:37Z",
+    "gold": 132599,
+    "elixir": 202799,
+    "darkElixir": 3016,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2026-12-02T15:54:41Z",
+    "gold": 1322009,
+    "elixir": 1307754,
+    "darkElixir": 12209,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-04T17:39:00Z",
+    "gold": 1330112,
+    "elixir": 335305,
+    "darkElixir": 1950,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-04T17:43:56Z",
+    "gold": 1422784,
+    "elixir": 1165892,
+    "darkElixir": 10696,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:28:26Z",
+    "gold": 1971698,
+    "elixir": 1209441,
+    "darkElixir": 8725,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:32:50Z",
+    "gold": 2173401,
+    "elixir": 2214409,
+    "darkElixir": 14721,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
