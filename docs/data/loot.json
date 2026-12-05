@@ -143855,7 +143855,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "أسياد العرب",
   "th": 17,
   "entries": [
    {
@@ -202059,6 +202059,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-05T15:24:22Z",
+    "gold": 309280,
+    "elixir": 337849,
+    "darkElixir": 968,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-05T15:26:10Z",
+    "gold": 429216,
+    "elixir": 1017157,
+    "darkElixir": 7334,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
