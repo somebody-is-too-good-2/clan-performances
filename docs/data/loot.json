@@ -18264,6 +18264,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-05T17:01:21Z",
+    "gold": 1035000,
+    "elixir": 970974,
+    "darkElixir": 4657,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
    }
   ]
  },
@@ -131927,7 +131938,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Band of Reapers",
+  "clan": "STRAW-HATS☠️",
   "th": 18,
   "entries": [
    {
@@ -143372,6 +143383,28 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T17:02:05Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T17:04:58Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 123,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
