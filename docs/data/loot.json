@@ -152107,7 +152107,7 @@
  {
   "tag": "#2R9JLPL9Y",
   "name": "TEGH THE GREAT",
-  "clan": "Reaper Two",
+  "clan": "Syndicate",
   "th": 17,
   "entries": [
    {
@@ -181332,7 +181332,7 @@
  {
   "tag": "#GQJUY0U9C",
   "name": "عمو ترامپ",
-  "clan": "",
+  "clan": "قشقایی",
   "th": 16,
   "entries": [
    {
@@ -181613,6 +181613,69 @@
     "elixir": 1813335,
     "darkElixir": 11266,
     "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
+  "tag": "#GJ8GVYRYV",
+  "name": "نسہر الہجہارح",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-11-30T20:54:12Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T21:57:37Z",
+    "gold": 781625,
+    "elixir": 649480,
+    "darkElixir": 9953,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T21:59:49Z",
+    "gold": 1067137,
+    "elixir": 1177194,
+    "darkElixir": 12651,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-02T20:46:12Z",
+    "gold": 487441,
+    "elixir": 926057,
+    "darkElixir": 10535,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-04T10:59:57Z",
+    "gold": 1405752,
+    "elixir": 1658875,
+    "darkElixir": 4714,
+    "battleTime": 99,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -189655,7 +189718,7 @@
  {
   "tag": "#G0UGCQGQU",
   "name": "Hithem V2",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
@@ -202387,7 +202450,7 @@
  {
   "tag": "#929VYPQ2U",
   "name": "super king",
-  "clan": "Syndicate",
+  "clan": "STRIKING SWORD",
   "th": 14,
   "entries": [
    {
