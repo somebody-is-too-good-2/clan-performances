@@ -2786,7 +2786,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -15338,7 +15338,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Two",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -18128,6 +18128,17 @@
     "elixir": 2056804,
     "darkElixir": 16457,
     "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T10:37:25Z",
+    "gold": 1552592,
+    "elixir": 1552599,
+    "darkElixir": 9149,
+    "battleTime": 111,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -34245,7 +34256,7 @@
  {
   "tag": "#8JR9YVJ0Y",
   "name": "G3 Pranav",
-  "clan": "THE WARRIOR",
+  "clan": "G3’s Clan",
   "th": 19,
   "entries": [
    {
@@ -99964,7 +99975,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "TH19 KOTH",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -109139,6 +109150,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T10:36:30Z",
+    "gold": 1062507,
+    "elixir": 1296760,
+    "darkElixir": 9284,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 87
    }
   ]
  },
@@ -174597,7 +174619,7 @@
  {
   "tag": "#92L0RRR90",
   "name": "sebbefz",
-  "clan": "Syndicate",
+  "clan": "united we stand",
   "th": 16,
   "entries": [
    {
