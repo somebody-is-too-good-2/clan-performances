@@ -125027,7 +125027,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -156039,6 +156039,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T05:37:49Z",
+    "gold": 77367,
+    "elixir": 65402,
+    "darkElixir": 1373,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 18
+   },
+   {
+    "time": "2026-12-05T05:38:36Z",
+    "gold": 173447,
+    "elixir": 52438,
+    "darkElixir": 1283,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
    }
   ]
  },
