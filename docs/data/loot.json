@@ -181939,7 +181939,7 @@
  {
   "tag": "#G0UGCQGQU",
   "name": "Hithem V2",
-  "clan": "Syndicate",
+  "clan": "Reaper Two",
   "th": 15,
   "entries": [
    {
@@ -197545,6 +197545,39 @@
     "elixir": 952519,
     "darkElixir": 9737,
     "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:47:08Z",
+    "gold": 299448,
+    "elixir": 512325,
+    "darkElixir": 6952,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:48:26Z",
+    "gold": 420256,
+    "elixir": 355264,
+    "darkElixir": 3314,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T07:49:37Z",
+    "gold": 1140094,
+    "elixir": 1101014,
+    "darkElixir": 7053,
+    "battleTime": 51,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
