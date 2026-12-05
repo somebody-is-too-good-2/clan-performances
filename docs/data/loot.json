@@ -2786,7 +2786,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "test",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -24133,6 +24133,39 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-05T15:42:11Z",
+    "gold": 346407,
+    "elixir": 1449835,
+    "darkElixir": 8108,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-05T15:43:08Z",
+    "gold": 1949563,
+    "elixir": 1949563,
+    "darkElixir": 7405,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-05T15:45:00Z",
+    "gold": 1564340,
+    "elixir": 1002018,
+    "darkElixir": 12757,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -96852,7 +96885,7 @@
  {
   "tag": "#9VLYJG8VQ",
   "name": "Неизвестный",
-  "clan": "THE WARRIOR",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -159890,7 +159923,7 @@
  {
   "tag": "#QR280PR2C",
   "name": "Ahmad 1",
-  "clan": "الحاكم المدمر",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -177994,7 +178027,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "COMMANDOS",
+  "clan": "Alpha Lupus",
   "th": 16,
   "entries": [
    {
@@ -179403,7 +179436,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "ميدان الرجال",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
