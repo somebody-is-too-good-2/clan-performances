@@ -150879,7 +150879,7 @@
  {
   "tag": "#QJRGRLJPY",
   "name": "ThatOneGuy",
-  "clan": "FC Dojo",
+  "clan": "Syndicate",
   "th": 17,
   "entries": [
    {
@@ -169723,6 +169723,28 @@
     "elixir": 1019706,
     "darkElixir": 7344,
     "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T11:08:46Z",
+    "gold": 589914,
+    "elixir": 1162874,
+    "darkElixir": 5843,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T11:10:22Z",
+    "gold": 657737,
+    "elixir": 595797,
+    "darkElixir": 4478,
+    "battleTime": 64,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
