@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clan Tracker</title>
+<style>
+  :root { --bg:#fff; --fg:#1a1d21; --muted:#6b7280; --line:#e8eaed; --head:#f5f6f8; --accent:#2563eb; --good:#15803d; --bad:#b91c1c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14161a; --fg:#e6e8eb; --muted:#8b929c; --line:#262a31; --head:#1b1e24; --accent:#6ea0ff; --good:#4ade80; --bad:#f87171; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:13px/1.35 system-ui,-apple-system,Segoe UI,sans-serif; }
+  header { padding:12px 14px 0; }
+  h1 { font-size:17px; margin:0 0 2px; }
+  .sub { color:var(--muted); font-size:12px; }
+  .tabs { display:flex; gap:2px; overflow-x:auto; padding:8px 14px 0; border-bottom:1px solid var(--line); }
+  .tab { border:0; background:none; color:var(--muted); padding:7px 11px; cursor:pointer; font:inherit; border-bottom:2px solid transparent; white-space:nowrap; }
+  .tab[aria-selected=true] { color:var(--fg); border-bottom-color:var(--accent); font-weight:600; }
+  .bar { display:flex; flex-wrap:wrap; gap:6px; padding:8px 14px; align-items:center; }
+  .grp { display:flex; flex-wrap:wrap; gap:6px; align-items:center; padding-right:8px; margin-right:2px; border-right:1px solid var(--line); }
+  .bar input, .bar select, .bar button { font:inherit; padding:4px 7px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); }
+  .bar input[type=number] { width:64px; }
+  .bar label { color:var(--muted); display:flex; gap:5px; align-items:center; }
+  .count { margin-left:auto; color:var(--muted); }
+  .wrap { overflow:auto; max-height:calc(100vh - 160px); border-top:1px solid var(--line); }
+  table { border-collapse:collapse; width:100%; }
+  th, td { padding:4px 9px; border-bottom:1px solid var(--line); white-space:nowrap; text-align:left; vertical-align:middle; }
+  th { position:sticky; top:0; background:var(--head); cursor:pointer; user-select:none; font-weight:600; font-size:12px; color:var(--muted); z-index:1; }
+  th.num, td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  th .arrow { color:var(--accent); margin-left:3px; }
+  td.hl { font-weight:700; }
+  tr:hover td { background:var(--head); }
+  .ico { display:inline-flex; align-items:center; gap:5px; }
+  .ico img { width:26px; height:26px; object-fit:contain; }
+  .ico b { font-weight:600; }
+  .nm { line-height:1.15; }
+  .nm small { display:block; color:var(--muted); font-size:11px; }
+  .win { color:var(--good); font-weight:600; } .loss { color:var(--bad); font-weight:600; } .muted { color:var(--muted); }
+  .dim { color:var(--muted); }
+  .note { padding:7px 14px; color:var(--muted); font-size:12px; }
+  .err { padding:6px 14px; color:var(--bad); font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Clan Tracker</h1>
+  <div class="sub" id="meta">Loading…</div>
+</header>
+<nav class="tabs" id="tabs" role="tablist"></nav>
+<div class="bar">
+  <span class="grp" id="lbCtl">
+    <label>Mode
+      <select id="mode">
+        <option value="all">All</option>
+        <option value="ranked">Ranked</option>
+        <option value="legend">Legend</option>
+        <option value="war">War</option>
+        <option value="cwl">CWL</option>
+      </select>
+    </label>
+    <label>Rank by
+      <select id="metric">
+        <option value="total">All stars</option>
+        <option value="avg">Avg ★ per attack</option>
+        <option value="stars">Total ★</option>
+        <option value="three">3★ rate</option>
+        <option value="destr">Avg destruction %</option>
+        <option value="n">Total attacks</option>
+      </select>
+    </label>
+    <label>Min attacks <input id="minAtt" type="number" min="0" step="1" value="10"></label>
+  </span>
+  <span class="grp" id="lootCtl" style="display:none">
+    <label>Period
+      <select id="lootWindow"><option value="3600000">1 hour</option><option value="86400000">1 day</option><option value="604800000">7 days</option><option value="2592000000">1 month</option></select>
+    </label>
+  </span>
+  <input id="q" type="search" placeholder="Search name or tag">
+  <select id="clan"><option value="">All clans</option></select>
+  <select id="th"><option value="">All TH</option></select>
+  <select id="season"></select>
+  <button id="csv">Download CSV</button>
+  <span class="count" id="count"></span>
+</div>
+<div id="errs" class="err"></div>
+<div class="wrap"><table id="table"></table></div>
+<div class="note" id="note"></div>
+
+<script>
+// ---- Image sources (change here if an icon 404s; a missing icon is hidden and the number/name still shows)
+const ASSETS = "https://assets.clashk.ing";
+const thIcon = lvl => `${ASSETS}/buildings/home-village/town_hall/level_${lvl}.webp`;
+const leagueIcon = (name, fallback) => {
+  const m = String(name || "").match(/legend(?:\s+league)?\s*(i{1,3}|[123])\b/i);
+  if (!m) return fallback;
+  const tier = ({ i: 1, ii: 2, iii: 3 })[m[1].toLowerCase()] || Number(m[1]);
+  return `${ASSETS}/leagues/league-tier/legend_league_${tier}.png`;
+};
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const img = (src, alt) => src ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" onerror="this.remove()">` : "";
+const dash = `<span class="dim">–</span>`;
+
+// ---- cell renderers: (value, row) -> html
+const R = {
+  th:   v => v ? `<span class="ico">${img(thIcon(v), "TH" + v)}<b>${v}</b></span>` : "",
+  name: (v, r) => `<div class="nm">${esc(v)}<small>${esc(r.tag)}</small></div>`,
+  league: (v, r) => v ? `<span class="ico">${img(leagueIcon(v, r.leagueIcon), v)}<span>${esc(v)}</span></span>` : dash,
+  date: v => esc(v ? v.slice(0, 10) : ""),
+  n2:   v => v == null ? dash : Number(v).toFixed(2),
+  n1:   v => v == null ? dash : Number(v).toFixed(1),
+  compact: v => {
+    if (v == null) return dash;
+    const n = Number(v), abs = Math.abs(n);
+    const units = [[1e12, "t"], [1e9, "b"], [1e6, "m"], [1e3, "k"]];
+    const unit = units.find(([size]) => abs >= size);
+    if (!unit) return new Intl.NumberFormat().format(n);
+    const scaled = n / unit[0], digits = Math.abs(scaled) >= 100 ? 0 : Math.abs(scaled) >= 10 ? 1 : 2;
+    return `${Number(scaled.toFixed(digits))}${unit[1]}`;
+  },
+  duration: v => {
+    let seconds = Math.max(0, Math.floor(Number(v) || 0));
+    const days = Math.floor(seconds / 86400); seconds %= 86400;
+    const hours = Math.floor(seconds / 3600); seconds %= 3600;
+    const minutes = Math.floor(seconds / 60); seconds %= 60;
+    if (days) return `${days}d ${hours}h`;
+    if (hours) return `${hours}h ${minutes}m`;
+    if (minutes) return `${minutes}m ${seconds}s`;
+    return `${seconds}s`;
+  },
+  pct:  v => v == null ? dash : Math.round(v) + "%",
+  result: v => v ? `<span class="${v === "win" ? "win" : v === "loss" ? "loss" : "muted"}">${v}</span>` : "",
+  rank: (v, r) => v == null ? dash : `${v}<span class="dim">/${r.groupSize ?? "?"}</span>`,
+  used: (v, r) => `${v}<span class="dim">/${r.attacksAvailable}</span>`,
+  pos:  v => v == null ? "" : v <= 3 ? ["🥇", "🥈", "🥉"][v - 1] : v,
+  status: v => `<span class="${v === "in clan" ? "" : "dim"}">${({ "in clan": "In clan", "other clan": "Other clan", "no clan": "No clan" })[v] || esc(v)}</span>`,
+};
+const col = (key, label, o = {}) => ({ key, label, ...o });
+const TH = col("th", "TH", { num: 1, html: R.th });
+const NAME = col("name", "Player", { html: R.name });
+const CLAN = col("clan", "Clan");
+const LEAGUE = col("league", "League", { html: R.league });
+
+// ---- leaderboard settings
+const MODES = { all: "All", ranked: "Ranked", legend: "Legend", war: "War", cwl: "CWL" };
+const MIN_DEFAULT = { all: 0, ranked: 10, legend: 0, war: 4, cwl: 3 };
+const METRIC_KEY = { total: "totalStars", avg: "avg", stars: "stars", three: "threePct", destr: "destr", n: "n" };
+const METRIC_LABEL = { total: "total stars across Ranked, Legend, War and CWL", avg: "average stars per attack", stars: "total stars", three: "3-star rate", destr: "average destruction", n: "total attacks" };
+
+const TABS = {
+  leaderboard: { label: "Leaderboard",
+    cols: () => [col("rank", "#", { num: 1, asc: 1, html: R.pos }), TH, NAME, CLAN, LEAGUE,
+      col("n", "Attacks", { num: 1 }), col("stars", "Total ★", { num: 1 }), col("avg", "Avg ★", { num: 1, html: R.n2 }),
+      col("threePct", "3★ rate", { num: 1, html: R.pct }), col("destr", "Destr %", { num: 1, html: R.n1 })]
+      .concat(["ranked", "legend"].includes($("mode").value) ? [] : [col("missed", "Missed", { num: 1 })]),
+    note: () => `${MODES[$("mode").value]} players ranked by ${METRIC_LABEL[$("metric").value]}. Averages use logged attacks; players under the minimum attacks are hidden. ` +
+      `Filter by Town Hall to compare like with like. Clan shown is the player's current clan.` +
+      ($("mode").value === "ranked" ? " Season: pick one week or all stored weeks." : $("mode").value === "legend" ? " Legend attacks come from recorded battlelog entries; history depends on when tracking began." : $("mode").value === "all" ? " All combines Ranked, Legend, War and CWL attacks. Only wars that have ended and been recorded count." : ` Shows recorded ${MODES[$("mode").value]} attacks.`) },
+  loot: { label: "Loot", file: "loot.json", player: true, currentTH: true,
+    note: () => `Attack loot in the last ${$("lootWindow").selectedOptions[0].text}, ranked by total loot. Only gold, elixir and dark elixir are counted. Data is collected every crawl; older history depends on when tracking began.`,
+    cols: [TH, NAME, CLAN, LEAGUE, col("gold", "Gold", { num: 1, html: R.compact }), col("elixir", "Elixir", { num: 1, html: R.compact }),
+      col("darkElixir", "Dark elixir", { num: 1, html: R.compact }), col("battleTime", "Battle time", { num: 1, html: R.duration }),
+      col("lootTotal", "Total loot", { num: 1, html: R.compact }), col("attacks", "Attacks", { num: 1 }),
+      col("avgLoot", "Avg loot/attack", { num: 1, html: R.compact }), col("avgBattleTime", "Avg time/attack", { num: 1, html: R.duration })] },
+  capital_raid: { label: "Capital Raid", file: "capital_raid.json", player: true, season: true,
+    note: "Capital Gold looted by each member in each raid weekend. Avg loot is loot per attack. Archived seasons without saved member snapshots still show clan totals; the API does not provide their member breakdown.",
+    cols: [NAME, col("seasonStart", "Season start"), col("state", "Status"),
+      col("attacks", "Attacks", { num: 1 }), col("loot", "Capital Gold", { num: 1, html: R.compact }),
+      col("avgLoot", "Avg loot/attack", { num: 1, html: R.compact })] },
+  capital_missed: { label: "Most missed attacks", file: "capital_missed.json", player: true,
+    note: "Members ranked by unused Capital Raid attacks across completed seasons with a saved member snapshot. Older archived seasons without member data cannot be attributed to individual players.",
+    cols: [NAME, col("seasons", "Seasons", { num: 1 }), col("attacks", "Used", { num: 1 }),
+      col("attacksAvailable", "Available", { num: 1 }), col("missed", "Missed attacks", { num: 1 })] },
+  members: { label: "Members", file: "members.json",
+    note: "Every player the tracker has ever stored, wherever they are now. Sorted by Town Hall, high to low.",
+    cols: [TH, NAME, col("clan", "Clan"), col("league", "League", { html: R.league }),
+           col("trophies", "Trophies", { num: 1 }), col("warStars", "War ★", { num: 1 }), col("status", "Status", { html: R.status })] },
+  ranked: { label: "Ranked", file: "ranked.json", season: true, player: true,
+    note: "Weekly ranked seasons. Completed seasons are final. Avg ★ is stars per logged attack. Defaults to the latest completed season.",
+    cols: [TH, NAME, CLAN, col("seasonStart", "Season"), col("league", "League", { html: R.league }),
+           col("rank", "Rank", { num: 1, html: R.rank }), col("leagueTrophies", "Trophies", { num: 1 }),
+           col("attacks", "Attacks", { num: 1 }), col("attackStars", "Total ★", { num: 1 }),
+           col("attackAvgStars", "Avg ★", { num: 1, html: R.n2 }), col("attackThreeStars", "3★", { num: 1 }),
+           col("attackAvgDestruction", "Destr %", { num: 1, html: R.n1 })] },
+  war_summary: { label: "War summary", file: "war_summary.json", player: true, currentTH: true,
+    note: "Totals across regular wars that have ended since tracking began.",
+    cols: [TH, NAME, CLAN, LEAGUE, col("wars", "Wars", { num: 1 }), col("attacksUsed", "Attacks", { num: 1 }),
+           col("missed", "Missed", { num: 1 }), col("stars", "Total ★", { num: 1 }),
+           col("avgStarsPerAttack", "Avg ★", { num: 1, html: R.n2 }), col("threeStars", "3★", { num: 1 }),
+           col("avgDestruction", "Destr %", { num: 1, html: R.n1 })] },
+  wars: { label: "Wars", file: "wars.json",
+    note: "One row per player per regular war. Sorted by Town Hall, then newest war.",
+    cols: [TH, NAME, CLAN, LEAGUE, col("date", "War", { html: R.date }), col("opponent", "Opponent"),
+           col("result", "Result", { html: R.result }), col("attacksUsed", "Atk", { num: 1, html: R.used }),
+           col("stars", "★", { num: 1 }), col("avgDestruction", "Destr %", { num: 1, html: R.n1 }), col("attackDetail", "Attacks")] },
+  cwl_summary: { label: "CWL summary", file: "cwl_summary.json", player: true, currentTH: true,
+    note: "Totals across Clan War League days that have ended since tracking began.",
+    cols: [TH, NAME, CLAN, LEAGUE, col("wars", "Days", { num: 1 }), col("attacksUsed", "Attacks", { num: 1 }),
+           col("missed", "Missed", { num: 1 }), col("stars", "Total ★", { num: 1 }),
+           col("avgStarsPerAttack", "Avg ★", { num: 1, html: R.n2 }), col("threeStars", "3★", { num: 1 }),
+           col("avgDestruction", "Destr %", { num: 1, html: R.n1 })] },
+  cwl: { label: "CWL", file: "cwl.json",
+    note: "One row per player per CWL day. Sorted by Town Hall, then newest war.",
+    cols: [TH, NAME, CLAN, LEAGUE, col("season", "Season"), col("date", "Day", { html: R.date }), col("opponent", "Opponent"),
+           col("result", "Result", { html: R.result }), col("attacksUsed", "Atk", { num: 1, html: R.used }),
+           col("stars", "★", { num: 1 }), col("avgDestruction", "Destr %", { num: 1, html: R.n1 }), col("attackDetail", "Attack")] },
+};
+for (const [id, t] of Object.entries(TABS)) if (t.cols && id !== "leaderboard") t.cols = [col("rowRank", "#", { num: 1, asc: 1 }), ...t.cols];
+const colsFor = t => typeof t.cols === "function" ? t.cols() : t.cols;
+
+const state = { tab: "leaderboard", data: {}, sortKey: "rank", sortDir: 1 };
+let dir = new Map();
+const $ = id => document.getElementById(id);
+
+async function getJSON(f, fallback) {
+  try {
+    const r = await fetch(`data/${f}?t=${Date.now()}`);
+    return r.ok ? await r.json() : fallback;
+  } catch (e) { return fallback; }
+}
+
+// Current identity of every player (members.json is the source of truth for name / TH / clan).
+function prep() {
+  dir = new Map((state.data.members || []).map(m => [m.tag, m]));
+  for (const [id, t] of Object.entries(TABS)) {
+    if (!t.file) continue;
+    (state.data[id] || []).forEach(x => {
+      const p = dir.get(x.tag);
+      x.inClan = p ? p.status === "in clan" : undefined;
+      if (!p || id === "members" || !t.player) return;
+      x.clan = p.clan; x.name = p.name; x.league = p.league; x.leagueIcon = p.leagueIcon;
+      if (t.currentTH) x.th = p.th;
+    });
+  }
+}
+
+async function init() {
+  const files = Object.entries(TABS).filter(([, t]) => t.file);
+  const [meta, ...datas] = await Promise.all([getJSON("meta.json", {}), ...files.map(([, t]) => getJSON(t.file, []))]);
+  files.forEach(([id], i) => state.data[id] = datas[i]);
+  prep();
+
+  const clans = meta.clans || [];
+  $("meta").textContent = meta.updatedAt
+    ? `Updated ${new Date(meta.updatedAt).toLocaleString()} · ${clans.length} clans · ${dir.size} players tracked`
+    : "No data yet. Run the crawl workflow once.";
+  clans.forEach(c => $("clan").append(new Option(`${c.name} (${c.tag})`, c.name)));
+  $("clan").append(new Option("Not in a tracked clan", "__none__"));
+  const ths = [...new Set([...dir.values()].map(m => m.th).filter(Boolean))].sort((a, b) => b - a);
+  ths.forEach(v => $("th").append(new Option("TH " + v, String(v))));
+  const errs = meta.errors || [];
+  $("errs").textContent = errs.length ? "Crawler warnings: " + errs.slice(0, 3).join(" | ") + (errs.length > 3 ? ` (+${errs.length - 3} more)` : "") : "";
+  fillSeasons();
+
+  Object.entries(TABS).forEach(([id, t]) => {
+    const b = document.createElement("button");
+    b.className = "tab"; b.role = "tab"; b.textContent = t.label; b.dataset.id = id;
+    b.onclick = () => selectTab(id);
+    $("tabs").append(b);
+  });
+  ["q", "clan", "th", "season", "minAtt", "lootWindow"].forEach(id => $(id).addEventListener("input", render));
+  $("mode").addEventListener("input", () => { $("minAtt").value = MIN_DEFAULT[$("mode").value]; resetSort(); updateControls(); render(); });
+  $("metric").addEventListener("input", () => { resetSort(); render(); });
+  $("csv").onclick = downloadCSV;
+  $("minAtt").value = MIN_DEFAULT[$("mode").value];
+  selectTab("leaderboard");
+}
+
+function resetSort() {
+  if (state.tab === "leaderboard") { state.sortKey = "rank"; state.sortDir = 1; }
+}
+
+function updateControls() {
+  const lb = state.tab === "leaderboard";
+  $("lbCtl").style.display = lb ? "" : "none";
+  $("lootCtl").style.display = state.tab === "loot" ? "" : "none";
+  const showSeason = state.tab === "ranked" || state.tab === "capital_raid" || (lb && $("mode").value === "ranked");
+  $("season").style.display = showSeason ? "" : "none";
+  const t = TABS[state.tab];
+  $("note").textContent = typeof t.note === "function" ? t.note() : t.note;
+}
+
+function selectTab(id) {
+  state.tab = id;
+  if (id === "leaderboard") { state.sortKey = "rank"; state.sortDir = 1; }
+  else if (id === "loot") { state.sortKey = "lootTotal"; state.sortDir = -1; }
+  else if (id === "capital_raid") { state.sortKey = "loot"; state.sortDir = -1; }
+  else if (id === "capital_missed") { state.sortKey = "missed"; state.sortDir = -1; }
+  else { state.sortKey = "th"; state.sortDir = -1; }
+  document.querySelectorAll(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.id === id));
+  if (id === "ranked" || id === "capital_raid") fillSeasons(id);
+  updateControls();
+  render();
+}
+
+function fillSeasons(tab = "ranked") {
+  const seen = new Map();
+  const source = tab === "capital_raid" ? state.data.capital_raid || [] : state.data.ranked || [];
+  source.forEach(r => seen.set(r.seasonId, { start: r.seasonStart, status: r.state || r.status }));
+  const list = [...seen.entries()].sort((a, b) => Date.parse(b[1].start) - Date.parse(a[1].start));
+  const sel = $("season");
+  sel.innerHTML = "";
+  sel.append(new Option("All seasons", ""));
+  list.forEach(([id, v]) => sel.append(new Option(`${v.start} (${v.status})`, id)));
+  const done = list.find(([, v]) => v.status === "ended" || v.status === "completed");
+  sel.value = done ? done[0] : "";
+}
+
+// Leaderboard rows: one per player, aggregated over the chosen mode (and season for ranked).
+function lbBase() {
+  const mode = $("mode").value, agg = new Map();
+  const add = (x, n, stars, three, destr, missed) => {
+    let s = agg.get(x.tag);
+    if (!s) agg.set(x.tag, s = { fb: x, n: 0, stars: 0, three: 0, dsum: 0, dn: 0, missed: 0 });
+    s.n += n; s.stars += stars; s.three += three; s.missed += missed;
+    if (destr != null && n) { s.dsum += destr * n; s.dn += n; }
+  };
+  if (mode === "ranked" || mode === "all") {
+    const sid = $("season").value;
+    (state.data.ranked || []).forEach(r => {
+      if (mode === "ranked" && sid && r.seasonId !== sid) return;
+      add(r, r.attacksLogged ?? r.attacks ?? 0, r.attackStars || 0, r.attackThreeStars || 0, r.attackAvgDestruction, 0);
+    });
+  }
+  if (mode === "war" || mode === "all") {
+    (state.data.war_summary || []).forEach(r =>
+      add(r, r.attacksUsed || 0, r.stars || 0, r.threeStars || 0, r.avgDestruction, r.missed || 0));
+  }
+  if (mode === "cwl" || mode === "all") (state.data.cwl_summary || []).forEach(r =>
+    add(r, r.attacksUsed || 0, r.stars || 0, r.threeStars || 0, r.avgDestruction, r.missed || 0));
+  if (mode === "legend" || mode === "all") {
+    const legends = new Map();
+    (state.data.loot || []).forEach(player => (player.entries || []).forEach(e => {
+      if (e.battleType !== "LEGEND" && !/legend/i.test(e.league || "")) return;
+      if (e.stars == null) return;
+      const s = legends.get(player.tag) || { fb: player, n: 0, stars: 0, three: 0, dsum: 0, dn: 0 };
+      s.n++; s.stars += Number(e.stars) || 0;
+      if (Number(e.stars) === 3) s.three++;
+      if (e.destruction != null) { s.dsum += Number(e.destruction); s.dn++; }
+      legends.set(player.tag, s);
+    }));
+    legends.forEach(s => add(s.fb, s.n, s.stars, s.three, s.dn ? s.dsum / s.dn : null, 0));
+  }
+  return [...agg.values()].map(s => {
+    const p = dir.get(s.fb.tag) || {};
+    return {
+      tag: s.fb.tag, name: p.name || s.fb.name, th: p.th ?? s.fb.th, clan: p.clan ?? s.fb.clan,
+      league: p.league, leagueIcon: p.leagueIcon,
+      inClan: p.status ? p.status === "in clan" : undefined,
+      n: s.n, stars: s.stars, avg: s.n ? s.stars / s.n : null,
+      totalStars: s.stars,
+      threePct: s.n ? 100 * s.three / s.n : null, destr: s.dn ? s.dsum / s.dn : null, missed: s.missed,
+    };
+  });
+}
+
+function lootBase() {
+  const minTime = Date.now() - Number($("lootWindow").value);
+  return (state.data.loot || []).map(r => {
+    const totals = { gold: 0, elixir: 0, darkElixir: 0, battleTime: 0, attacks: 0 };
+    (r.entries || []).forEach(e => {
+      if (Date.parse(e.time) < minTime) return;
+      totals.gold += e.gold || 0; totals.elixir += e.elixir || 0; totals.darkElixir += e.darkElixir || 0;
+      totals.battleTime += e.battleTime || 0;
+      totals.attacks++;
+    });
+    const lootTotal = totals.gold + totals.elixir + totals.darkElixir;
+    return { ...r, ...totals, lootTotal, avgLoot: totals.attacks ? lootTotal / totals.attacks : null,
+      avgBattleTime: totals.attacks ? totals.battleTime / totals.attacks : null };
+  });
+}
+
+const descNullLast = (a, b) => (a == null && b == null) ? 0 : a == null ? 1 : b == null ? -1 : b - a;
+
+function lbRank(r) {
+  const min = Number($("minAtt").value) || 0, key = METRIC_KEY[$("metric").value];
+  r = r.filter(x => x.n >= min);
+  [...r].sort((a, b) => descNullLast(a[key], b[key]) || b.n - a.n || (b.th || 0) - (a.th || 0))
+        .forEach((x, i) => x.rank = i + 1);
+  return r;
+}
+
+function rows() {
+  const id = state.tab, t = TABS[id];
+  const q = $("q").value.trim().toLowerCase(), clan = $("clan").value, th = $("th").value;
+  let r = id === "leaderboard" ? lbBase() : id === "loot" ? lootBase() : (state.data[id] || []);
+  if (t.season && $("season").value) r = r.filter(x => x.seasonId === $("season").value);
+  if (clan === "__none__") r = r.filter(x => x.inClan === false);
+  else if (clan) r = r.filter(x => x.clan === clan);
+  if (th) r = r.filter(x => String(x.th) === th);
+  if (q) r = r.filter(x => (x.name || "").toLowerCase().includes(q) || (x.tag || "").toLowerCase().includes(q));
+  if (id === "leaderboard") r = lbRank(r);
+  const k = state.sortKey, d = state.sortDir;
+  const sorted = [...r].sort((a, b) => {
+    const x = a[k], y = b[k];
+    if (x == null && y == null) return 0;
+    if (x == null) return 1;
+    if (y == null) return -1;
+    let c = typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y));
+    if (c === 0 && k !== "th") c = (a.th || 0) - (b.th || 0);
+    return c * d;
+  });
+  sorted.forEach((x, i) => { if (id !== "leaderboard") x.rowRank = i + 1; });
+  return sorted;
+}
+
+function render() {
+  const t = TABS[state.tab], r = rows(), cols = colsFor(t);
+  updateControls();
+  const hlKey = state.tab === "leaderboard" ? METRIC_KEY[$("metric").value] : null;
+  const head = cols.map(c => `<th class="${c.num ? "num" : ""}" data-k="${c.key}">${esc(c.label)}${state.sortKey === c.key ? `<span class="arrow">${state.sortDir < 0 ? "▼" : "▲"}</span>` : ""}</th>`).join("");
+  const body = r.map(x => `<tr>${cols.map(c => `<td class="${c.num ? "num" : ""}${c.key === hlKey ? " hl" : ""}">${c.html ? c.html(x[c.key], x) : esc(x[c.key])}</td>`).join("")}</tr>`).join("");
+  $("table").innerHTML = `<thead><tr>${head}</tr></thead><tbody>${body || `<tr><td colspan="${cols.length}" class="muted">No rows yet.</td></tr>`}</tbody>`;
+  $("count").textContent = `${r.length} rows`;
+  $("table").querySelectorAll("th").forEach(th => th.onclick = () => {
+    const k = th.dataset.k, c = cols.find(c => c.key === k);
+    if (state.sortKey === k) state.sortDir *= -1; else { state.sortKey = k; state.sortDir = c.asc ? 1 : c.num ? -1 : 1; }
+    render();
+  });
+}
+
+function downloadCSV() {
+  const t = TABS[state.tab], r = rows(), cols = colsFor(t);
+  const q = v => { v = String(v ?? ""); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
+  const lines = [cols.map(c => q(c.label)).concat(["Tag"]).join(",")]
+    .concat(r.map(x => cols.map(c => q(x[c.key])).concat([q(x.tag)]).join(",")));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" }));
+  a.download = `${state.tab}.csv`; a.click();
+}
+
+init();
+</script>
+</body>
+</html>
