@@ -2786,7 +2786,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -158030,7 +158030,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "Syndicate",
+  "clan": "Reaper Two",
   "th": 16,
   "entries": [
    {
@@ -172453,6 +172453,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T08:42:57Z",
+    "gold": 819200,
+    "elixir": 789003,
+    "darkElixir": 8248,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 92
    }
   ]
  },
