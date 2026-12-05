@@ -173756,6 +173756,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T05:12:54Z",
+    "gold": 732555,
+    "elixir": 785848,
+    "darkElixir": 5191,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T05:14:28Z",
+    "gold": 657795,
+    "elixir": 745861,
+    "darkElixir": 5386,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T05:16:06Z",
+    "gold": 308848,
+    "elixir": 1833427,
+    "darkElixir": 13099,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -197368,7 +197401,7 @@
  {
   "tag": "#GL9UC9LL2",
   "name": "Lil Prazy",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 6,
   "entries": []
  },
