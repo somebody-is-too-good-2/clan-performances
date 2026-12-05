@@ -2786,7 +2786,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "",
+  "clan": "test",
   "th": 19,
   "entries": [
    {
@@ -188053,52 +188053,7 @@
   "name": "Joao 3",
   "clan": "Reaper Two",
   "th": 15,
-  "entries": [
-   {
-    "time": "2026-11-03T15:36:17Z",
-    "gold": 112788,
-    "elixir": 112224,
-    "darkElixir": 9,
-    "battleTime": 68,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 48
-   },
-   {
-    "time": "2026-11-03T15:37:00Z",
-    "gold": 478244,
-    "elixir": 669643,
-    "darkElixir": 4926,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 58
-   },
-   {
-    "time": "2026-11-03T15:37:37Z",
-    "gold": 393628,
-    "elixir": 371873,
-    "darkElixir": 967,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 35
-   },
-   {
-    "time": "2026-11-03T15:38:47Z",
-    "gold": 933119,
-    "elixir": 869615,
-    "darkElixir": 10280,
-    "battleTime": 42,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 78
-   }
-  ]
+  "entries": []
  },
  {
   "tag": "#QGJP2L0CQ",
