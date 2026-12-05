@@ -24485,6 +24485,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-05T18:36:21Z",
+    "gold": 1352699,
+    "elixir": 1440718,
+    "darkElixir": 12712,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -35255,7 +35266,7 @@
  {
   "tag": "#9VJP2Q89J",
   "name": "Het",
-  "clan": "UNITED CLASHERS",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -133194,6 +133205,28 @@
     "elixir": 784940,
     "darkElixir": 5874,
     "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T18:32:52Z",
+    "gold": 604121,
+    "elixir": 586912,
+    "darkElixir": 8129,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T18:34:06Z",
+    "gold": 766760,
+    "elixir": 1536487,
+    "darkElixir": 11037,
+    "battleTime": 58,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
