@@ -18198,6 +18198,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-05T15:26:54Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-05T15:30:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -97996,7 +98018,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "Band of Reapers",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -143855,7 +143877,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "أسياد العرب",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -202081,6 +202103,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-05T15:28:20Z",
+    "gold": 678428,
+    "elixir": 501993,
+    "darkElixir": 8016,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-05T15:30:21Z",
+    "gold": 402857,
+    "elixir": 497846,
+    "darkElixir": 6816,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
