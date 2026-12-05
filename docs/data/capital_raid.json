@@ -819,6 +819,19 @@
   "avgLoot": 4408.0
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Blinne",
+  "tag": "#GLCR9LCU2",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 26018,
+  "avgLoot": 4336.3
+ },
+ {
   "seasonId": "2026-01-23T07:00:00Z",
   "seasonStart": "2026-01-23T07:00:00Z",
   "state": "ended",
@@ -1568,19 +1581,6 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
-  "missed": null,
-  "loot": 0,
-  "avgLoot": null
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Blinne",
-  "tag": "#GLCR9LCU2",
-  "attacks": 0,
-  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
