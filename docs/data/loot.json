@@ -45893,6 +45893,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-06T23:07:00Z",
+    "gold": 1035000,
+    "elixir": 901119,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-06T23:09:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 3176,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -175272,6 +175294,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-06T23:09:58Z",
+    "gold": 292447,
+    "elixir": 564855,
+    "darkElixir": 610,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T23:10:18Z",
+    "gold": 346393,
+    "elixir": 522153,
+    "darkElixir": 5194,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-06T23:11:08Z",
+    "gold": 1163192,
+    "elixir": 1672379,
+    "darkElixir": 10364,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-06T23:11:37Z",
+    "gold": 221024,
+    "elixir": 311444,
+    "darkElixir": 210,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
@@ -185974,7 +186040,7 @@
  {
   "tag": "#82CGYU22R",
   "name": "krkic",
-  "clan": "Syndicate",
+  "clan": "WaynRage",
   "th": 16,
   "entries": [
    {
