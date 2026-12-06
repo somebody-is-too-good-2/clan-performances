@@ -1,15 +1,6 @@
 {
- "updatedAt": "2026-12-05T23:56:32Z",
+ "updatedAt": "2026-12-06T00:03:21Z",
  "clans": [
-  {
-   "tag": "#2G9J22R0P",
-   "name": "Reaper Crew",
-   "members": 10,
-   "level": 25,
-   "warLeague": "Champion League I",
-   "warWins": 249,
-   "isWarLogPublic": true
-  },
   {
    "tag": "#2JR2Y8G0V",
    "name": "Reaper Two",
@@ -17,33 +8,6 @@
    "level": 8,
    "warLeague": "Unranked",
    "warWins": 49,
-   "isWarLogPublic": true
-  },
-  {
-   "tag": "#QQR8892U",
-   "name": "THE WARRIOR",
-   "members": 44,
-   "level": 29,
-   "warLeague": "Champion League III",
-   "warWins": 643,
-   "isWarLogPublic": true
-  },
-  {
-   "tag": "#2R0R982RC",
-   "name": "Band of Reapers",
-   "members": 20,
-   "level": 9,
-   "warLeague": "Master League I",
-   "warWins": 0,
-   "isWarLogPublic": true
-  },
-  {
-   "tag": "#22VU0GV8L",
-   "name": "Syndicate",
-   "members": 33,
-   "level": 19,
-   "warLeague": "Master League I",
-   "warWins": 218,
    "isWarLogPublic": true
   },
   {
@@ -66,6 +30,10 @@
   "500 unknownException on /leaguegroup/%238CVCJV2/1795410000",
   "500 unknownException on /leaguegroup/%238GQPC2C/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
-  "500 unknownException on /leaguegroup/%238UG00UC/1795410000"
+  "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
+  "520  on /clans/%2322VU0GV8L",
+  "520  on /clans/%232G9J22R0P",
+  "525  on /clans/%232R0R982RC",
+  "525  on /clans/%23QQR8892U"
  ]
 }
