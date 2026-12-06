@@ -605,20 +605,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-04T18:42:37Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 128
-   },
-   {
-    "time": "2026-11-04T18:45:12Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 142
-   },
-   {
     "time": "2026-11-06T12:22:21Z",
     "gold": 467656,
     "elixir": 948476,
@@ -68151,6 +68137,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T18:44:08Z",
+    "gold": 796709,
+    "elixir": 570453,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -89857,7 +89854,7 @@
  {
   "tag": "#98UU0GUY",
   "name": "TrueG",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -156352,7 +156349,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Band of Reapers",
+  "clan": "Dragon Taco",
   "th": 17,
   "entries": [
    {
@@ -177420,7 +177417,7 @@
  {
   "tag": "#P9JLV22UR",
   "name": "DON ROMAN",
-  "clan": "",
+  "clan": "AK",
   "th": 16,
   "entries": [
    {
@@ -200891,7 +200888,7 @@
  {
   "tag": "#LV2GYQJG0",
   "name": "꧁༒☬ᶜᴿᴬᶻᵞ®☬༒꧂",
-  "clan": "BOHTAR SITI",
+  "clan": "",
   "th": 16,
   "entries": [
    {
