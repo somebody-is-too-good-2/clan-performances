@@ -22535,7 +22535,7 @@
  {
   "tag": "#992CCVJPY",
   "name": "CHAPO GUZHMAN",
-  "clan": "Band of Reapers",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -62355,6 +62355,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-06T17:17:12Z",
+    "gold": 1337460,
+    "elixir": 462582,
+    "darkElixir": 7688,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-06T17:18:40Z",
+    "gold": 652843,
+    "elixir": 428403,
+    "darkElixir": 1445,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
