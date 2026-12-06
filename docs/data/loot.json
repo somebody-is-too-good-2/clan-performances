@@ -70438,6 +70438,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T00:47:30Z",
+    "gold": 2053679,
+    "elixir": 1973763,
+    "darkElixir": 11641,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-06T00:48:04Z",
+    "gold": 414544,
+    "elixir": 308296,
+    "darkElixir": 7977,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -135470,7 +135492,7 @@
  {
   "tag": "#9YULCURQ8",
   "name": "Utkarsh",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
    {
