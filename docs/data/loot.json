@@ -26802,6 +26802,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-06T07:53:03Z",
+    "gold": 1621813,
+    "elixir": 236514,
+    "darkElixir": 2608,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 51
    }
   ]
  },
@@ -88680,6 +88691,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T07:52:31Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -161383,7 +161405,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Everdraco™",
+  "clan": "NoobsTetsWar",
   "th": 17,
   "entries": [
    {
@@ -163368,6 +163390,28 @@
     "elixir": 1468036,
     "darkElixir": 12097,
     "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T07:52:29Z",
+    "gold": 1326536,
+    "elixir": 1710386,
+    "darkElixir": 16730,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T07:55:25Z",
+    "gold": 733087,
+    "elixir": 783350,
+    "darkElixir": 7639,
+    "battleTime": 145,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
