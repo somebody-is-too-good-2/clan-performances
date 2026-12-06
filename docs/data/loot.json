@@ -88504,6 +88504,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-06T07:30:13Z",
+    "gold": 1035000,
+    "elixir": 847977,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -107619,6 +107630,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T07:31:17Z",
+    "gold": 740292,
+    "elixir": 534214,
+    "darkElixir": 5225,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
@@ -170049,7 +170071,7 @@
  {
   "tag": "#Q990L0C0Y",
   "name": "bkeio",
-  "clan": "",
+  "clan": "Крепость",
   "th": 16,
   "entries": [
    {
@@ -187605,7 +187627,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "",
+  "clan": "وحوش اليمن",
   "th": 16,
   "entries": [
    {
