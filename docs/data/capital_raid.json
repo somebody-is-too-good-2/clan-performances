@@ -1199,6 +1199,19 @@
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Iskimaka Dorara",
+  "tag": "#R2JJ0JP9G",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 14576,
+  "avgLoot": 4858.7
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2R0R982RC",
   "name": "Fiha",
   "tag": "#R8GPG0CCU",
@@ -1220,19 +1233,6 @@
   "missed": null,
   "loot": 6449,
   "avgLoot": 1074.8
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Iskimaka Dorara",
-  "tag": "#R2JJ0JP9G",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 5740,
-  "avgLoot": 5740.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
