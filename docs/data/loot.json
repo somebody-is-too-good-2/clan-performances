@@ -113521,6 +113521,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-06T05:22:32Z",
+    "gold": 724500,
+    "elixir": 766333,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-06T05:25:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -191200,7 +191222,7 @@
  {
   "tag": "#GY2Y09UCP",
   "name": "她说给一次",
-  "clan": "Syndicate",
+  "clan": "群英荟萃",
   "th": 16,
   "entries": [
    {
