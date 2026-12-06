@@ -43491,6 +43491,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T11:20:23Z",
+    "gold": 277217,
+    "elixir": 312878,
+    "darkElixir": 4571,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-06T11:21:39Z",
+    "gold": 981638,
+    "elixir": 495340,
+    "darkElixir": 6399,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -114368,6 +114390,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-06T11:17:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T11:20:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -180078,6 +180122,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 48
+   },
+   {
+    "time": "2026-12-06T11:17:10Z",
+    "gold": 1098973,
+    "elixir": 1048948,
+    "darkElixir": 9512,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-06T11:18:23Z",
+    "gold": 609058,
+    "elixir": 571155,
+    "darkElixir": 6832,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 40
+   },
+   {
+    "time": "2026-12-06T11:20:49Z",
+    "gold": 400664,
+    "elixir": 494650,
+    "darkElixir": 11929,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
    }
   ]
  },
@@ -193286,7 +193363,7 @@
  {
   "tag": "#GRLL2YRPY",
   "name": "小能谁尼",
-  "clan": "Syndicate",
+  "clan": "剑客部落",
   "th": 16,
   "entries": [
    {
