@@ -112835,6 +112835,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T21:31:26Z",
+    "gold": 2372442,
+    "elixir": 2372444,
+    "darkElixir": 16003,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -115701,6 +115712,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T21:28:17Z",
+    "gold": 1845703,
+    "elixir": 1873792,
+    "darkElixir": 10245,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -127242,6 +127264,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T21:30:04Z",
+    "gold": 1035000,
+    "elixir": 759353,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -178599,7 +178632,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "",
+  "clan": "OQ_BO'RILAR",
   "th": 16,
   "entries": [
    {
