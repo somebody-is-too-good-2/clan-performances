@@ -144682,6 +144682,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-06T21:23:15Z",
+    "gold": 1884579,
+    "elixir": 1915147,
+    "darkElixir": 15880,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -178588,7 +178599,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Uzbekistan",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -196692,7 +196703,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "",
+  "clan": "وحوش اليمن",
   "th": 16,
   "entries": [
    {
@@ -211684,6 +211695,17 @@
     "elixir": 523343,
     "darkElixir": 7471,
     "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T21:23:55Z",
+    "gold": 724508,
+    "elixir": 763588,
+    "darkElixir": 6087,
+    "battleTime": 79,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
