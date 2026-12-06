@@ -13169,7 +13169,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "THE WARRIOR",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -70405,6 +70405,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T00:34:09Z",
+    "gold": 828000,
+    "elixir": 685889,
+    "darkElixir": 2070,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
