@@ -9608,7 +9608,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "THE WARRIOR",
+  "clan": "Payitaht",
   "th": 19,
   "entries": [
    {
@@ -43895,7 +43895,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "",
+  "clan": "DARK AVENGERS",
   "th": 19,
   "entries": [
    {
@@ -144649,6 +144649,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T21:00:03Z",
+    "gold": 1918331,
+    "elixir": 1958359,
+    "darkElixir": 2433,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -147622,6 +147633,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T20:57:43Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 0,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
