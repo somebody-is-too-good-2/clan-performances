@@ -2,7 +2,7 @@
  {
   "tag": "#8CUCYG9",
   "name": "/Sam\\",
-  "clan": "3☆ on the ⓜⓞⓞⓝ",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -105076,7 +105076,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "Lightborn",
+  "clan": "Ores",
   "th": 18,
   "entries": [
    {
@@ -166033,7 +166033,7 @@
  {
   "tag": "#QR280PR2C",
   "name": "Ahmad 1",
-  "clan": "osmanlı birligi",
+  "clan": "تــــاريــــخ",
   "th": 16,
   "entries": [
    {
@@ -181829,6 +181829,102 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   }
+  ]
+ },
+ {
+  "tag": "#88RGC2Q2V",
+  "name": "Makbul Aditya",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-12-05T13:51:49Z",
+    "gold": 1307166,
+    "elixir": 590653,
+    "darkElixir": 2410,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 22
+   },
+   {
+    "time": "2026-12-05T13:54:49Z",
+    "gold": 727448,
+    "elixir": 723512,
+    "darkElixir": 9098,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 44
+   },
+   {
+    "time": "2026-12-05T14:00:04Z",
+    "gold": 851504,
+    "elixir": 1290293,
+    "darkElixir": 5760,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-06T02:45:58Z",
+    "gold": 1207475,
+    "elixir": 1729343,
+    "darkElixir": 11470,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-06T02:49:31Z",
+    "gold": 1637029,
+    "elixir": 1958662,
+    "darkElixir": 13957,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-06T02:57:46Z",
+    "gold": 1219612,
+    "elixir": 1389047,
+    "darkElixir": 7451,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-06T03:09:49Z",
+    "gold": 1576500,
+    "elixir": 1594212,
+    "darkElixir": 9860,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T03:14:58Z",
+    "gold": 1690370,
+    "elixir": 1245847,
+    "darkElixir": 5484,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
    }
   ]
  },
