@@ -184404,6 +184404,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T16:09:17Z",
+    "gold": 1640950,
+    "elixir": 1644144,
+    "darkElixir": 5809,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 20
+   },
+   {
+    "time": "2026-12-06T16:10:22Z",
+    "gold": 0,
+    "elixir": 594225,
+    "darkElixir": 0,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
@@ -194663,7 +194685,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "COMMANDOS",
+  "clan": "عشاق رونالدو",
   "th": 16,
   "entries": [
    {
@@ -221569,6 +221591,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-06T16:08:20Z",
+    "gold": 523480,
+    "elixir": 540642,
+    "darkElixir": 4970,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-06T16:09:37Z",
+    "gold": 387673,
+    "elixir": 334258,
+    "darkElixir": 4108,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
