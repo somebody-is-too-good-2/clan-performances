@@ -1378,6 +1378,19 @@
   "avgLoot": 3654.2
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Waltuhh",
+  "tag": "#Q80Q20LP0",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21555,
+  "avgLoot": 4311.0
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1389,19 +1402,6 @@
   "missed": 2,
   "loot": 18873,
   "avgLoot": 4718.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Waltuhh",
-  "tag": "#Q80Q20LP0",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18780,
-  "avgLoot": 4695.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
