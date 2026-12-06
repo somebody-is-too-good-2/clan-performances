@@ -901,6 +901,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "TEGH THE GREAT",
+  "tag": "#2R9JLPL9Y",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28323,
+  "avgLoot": 4720.5
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "AMIT",
   "tag": "#LQ0C29JLY",
   "attacks": 6,
@@ -1337,6 +1350,19 @@
   "missed": null,
   "loot": 10091,
   "avgLoot": 5045.5
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "ANKARA MESSI",
+  "tag": "#2RGPY8PRQ",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 8597,
+  "avgLoot": 4298.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1867,19 +1893,6 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
-  "missed": null,
-  "loot": 0,
-  "avgLoot": null
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "TEGH THE GREAT",
-  "tag": "#2R9JLPL9Y",
-  "attacks": 0,
-  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
