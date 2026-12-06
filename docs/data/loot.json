@@ -63039,6 +63039,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-06T12:37:30Z",
+    "gold": 224077,
+    "elixir": 274673,
+    "darkElixir": 2592,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-06T12:40:26Z",
+    "gold": 366424,
+    "elixir": 363829,
+    "darkElixir": 4407,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -73704,7 +73726,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "Silent army",
+  "clan": "Pars Group",
   "th": 19,
   "entries": [
    {
@@ -97517,6 +97539,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T12:39:04Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
