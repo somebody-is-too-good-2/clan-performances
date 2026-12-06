@@ -1200,6 +1200,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Dora Dreiders",
+  "tag": "#R2QVQRULP",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18373,
+  "avgLoot": 3062.2
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "MD. NAHIDUL ❣️",
   "tag": "#99UL0J92Q",
   "attacks": 6,
@@ -1207,19 +1220,6 @@
   "missed": null,
   "loot": 18301,
   "avgLoot": 3050.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Dora Dreiders",
-  "tag": "#R2QVQRULP",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14593,
-  "avgLoot": 2918.6
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1763,6 +1763,19 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Dora Dreds 1",
+  "tag": "#R2G8LVV8R",
+  "attacks": 0,
+  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
