@@ -47628,7 +47628,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -138133,7 +138133,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "THE VENOMS",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
    {
@@ -139239,6 +139239,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 25
+   },
+   {
+    "time": "2026-12-06T20:02:30Z",
+    "gold": 983188,
+    "elixir": 2054789,
+    "darkElixir": 12660,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T20:05:45Z",
+    "gold": 1158699,
+    "elixir": 2295827,
+    "darkElixir": 14540,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -147336,6 +147358,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T20:05:54Z",
+    "gold": 621000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 93
    }
   ]
  },
@@ -193069,7 +193102,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "امدادگر",
+  "clan": "God War",
   "th": 16,
   "entries": [
    {
@@ -197642,7 +197675,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "اساطير الرحيبة",
+  "clan": "علي ولي اللّه❤️",
   "th": 16,
   "entries": [
    {
@@ -207695,7 +207728,7 @@
  {
   "tag": "#G0UGCQGQU",
   "name": "Hithem V2",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -214104,6 +214137,17 @@
     "elixir": 1703513,
     "darkElixir": 10154,
     "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T20:03:36Z",
+    "gold": 1693324,
+    "elixir": 1961767,
+    "darkElixir": 11271,
+    "battleTime": 96,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
