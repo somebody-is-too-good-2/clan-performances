@@ -2830,7 +2830,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "TH19 KoTH",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -22535,7 +22535,7 @@
  {
   "tag": "#992CCVJPY",
   "name": "CHAPO GUZHMAN",
-  "clan": "Reaper Two",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -151801,6 +151801,17 @@
     "elixir": 1372252,
     "darkElixir": 7859,
     "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T17:28:22Z",
+    "gold": 1462636,
+    "elixir": 730359,
+    "darkElixir": 14451,
+    "battleTime": 121,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
