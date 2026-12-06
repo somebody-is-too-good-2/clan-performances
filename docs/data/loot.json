@@ -45322,6 +45322,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-06T14:47:56Z",
+    "gold": 672657,
+    "elixir": 706961,
+    "darkElixir": 10171,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -47450,7 +47461,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -48382,7 +48393,7 @@
  {
   "tag": "#Y2RL98L20",
   "name": "Levi Hero!",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -181477,6 +181488,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 21
+   },
+   {
+    "time": "2026-12-06T14:49:25Z",
+    "gold": 312616,
+    "elixir": 533184,
+    "darkElixir": 0,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-06T14:51:05Z",
+    "gold": 344602,
+    "elixir": 401445,
+    "darkElixir": 732,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 35
    }
   ]
  },
@@ -194490,7 +194523,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "BALOOCH",
+  "clan": "PERSIAN._.CLASH",
   "th": 16,
   "entries": [
    {
