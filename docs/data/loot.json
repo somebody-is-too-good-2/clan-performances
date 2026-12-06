@@ -22414,7 +22414,7 @@
  {
   "tag": "#992CCVJPY",
   "name": "CHAPO GUZHMAN",
-  "clan": "Band of Reapers",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -61420,6 +61420,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T04:20:00Z",
+    "gold": 836086,
+    "elixir": 724500,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -136625,7 +136636,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "LEGEND'S CLUB",
+  "clan": "INDIA",
   "th": 18,
   "entries": [
    {
@@ -153818,6 +153829,17 @@
     "elixir": 2008947,
     "darkElixir": 9564,
     "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T04:19:10Z",
+    "gold": 1845503,
+    "elixir": 1885509,
+    "darkElixir": 10619,
+    "battleTime": 155,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -173749,7 +173771,7 @@
  {
   "tag": "#QQ8VCYRCL",
   "name": "E. RAMIREZ",
-  "clan": "NO MERCY",
+  "clan": "Magia-Peru",
   "th": 16,
   "entries": [
    {
@@ -184918,7 +184940,7 @@
  {
   "tag": "#GVGQUY2YC",
   "name": "Suyash",
-  "clan": "",
+  "clan": "Eternal Winner",
   "th": 16,
   "entries": [
    {
