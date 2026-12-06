@@ -43895,7 +43895,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "sdgh",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -133088,6 +133088,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-06T20:51:46Z",
+    "gold": 527309,
+    "elixir": 579241,
+    "darkElixir": 8096,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-06T20:52:04Z",
+    "gold": 612866,
+    "elixir": 1191510,
+    "darkElixir": 6799,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -147585,6 +147607,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T20:52:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 138,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -178478,7 +178511,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "UZBEK TIGERS",
+  "clan": "",
   "th": 16,
   "entries": [
    {
