@@ -562,6 +562,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-06T10:24:26Z",
+    "gold": 933774,
+    "elixir": 860084,
+    "darkElixir": 10350,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-06T10:26:07Z",
+    "gold": 931500,
+    "elixir": 931500,
+    "darkElixir": 10350,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 58
    }
   ]
  },
@@ -15756,7 +15778,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Band of Reapers",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -108261,7 +108283,7 @@
  {
   "tag": "#G808UVU92",
   "name": "Arc'Zen",
-  "clan": "THE WARRIOR",
+  "clan": "Band of Reapers",
   "th": 18,
   "entries": [
    {
@@ -137752,6 +137774,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T10:25:54Z",
+    "gold": 825093,
+    "elixir": 561947,
+    "darkElixir": 10649,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
    }
   ]
  },
@@ -187356,7 +187389,7 @@
  {
   "tag": "#LG9P28G9U",
   "name": "TN__ASUURAÑ",
-  "clan": "",
+  "clan": "TRUBUS ALAMI",
   "th": 16,
   "entries": [
    {
@@ -188658,7 +188691,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "وحوش اليمن",
+  "clan": "البصرة",
   "th": 16,
   "entries": [
    {
