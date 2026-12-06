@@ -70350,6 +70350,28 @@
     "battleType": "legend",
     "stars": 1,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-06T00:16:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T00:19:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -86541,6 +86563,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T00:18:32Z",
+    "gold": 0,
+    "elixir": 461891,
+    "darkElixir": 0,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2026-12-06T00:19:45Z",
+    "gold": 301515,
+    "elixir": 1339453,
+    "darkElixir": 1716,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 48
+   },
+   {
+    "time": "2026-12-06T00:20:31Z",
+    "gold": 882821,
+    "elixir": 1206520,
+    "darkElixir": 7200,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 42
    }
   ]
  },
@@ -112281,7 +112336,7 @@
  {
   "tag": "#LC9LLVCRJ",
   "name": "EK THA PRO",
-  "clan": "Reapore Crew",
+  "clan": "CHALLENGERS....",
   "th": 18,
   "entries": [
    {
@@ -181966,7 +182021,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "THE X FILE",
+  "clan": "امدادگر",
   "th": 16,
   "entries": [
    {
