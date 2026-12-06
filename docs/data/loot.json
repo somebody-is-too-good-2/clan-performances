@@ -26747,6 +26747,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-06T07:47:48Z",
+    "gold": 1754812,
+    "elixir": 241023,
+    "darkElixir": 1417,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-06T07:48:35Z",
+    "gold": 1449408,
+    "elixir": 821396,
+    "darkElixir": 8351,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-06T07:49:39Z",
+    "gold": 1472904,
+    "elixir": 1474860,
+    "darkElixir": 8116,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-06T07:50:29Z",
+    "gold": 997853,
+    "elixir": 928661,
+    "darkElixir": 9010,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-06T07:50:55Z",
+    "gold": 97464,
+    "elixir": 251822,
+    "darkElixir": 4130,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -88614,6 +88669,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T07:48:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -104320,7 +104386,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "KARNATAKA",
   "th": 19,
   "entries": [
    {
@@ -163293,6 +163359,17 @@
     "battleTime": 159,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T07:50:02Z",
+    "gold": 1257238,
+    "elixir": 1468036,
+    "darkElixir": 12097,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
