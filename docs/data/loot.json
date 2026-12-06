@@ -29506,7 +29506,7 @@
  {
   "tag": "#R0980PPU8",
   "name": "FanTong",
-  "clan": "AVENGERS",
+  "clan": "Phantom",
   "th": 19,
   "entries": [
    {
@@ -61398,6 +61398,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T04:12:23Z",
+    "gold": 1035000,
+    "elixir": 875513,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-06T04:16:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -71994,6 +72016,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 47
+   },
+   {
+    "time": "2026-12-06T04:11:42Z",
+    "gold": 402768,
+    "elixir": 1570767,
+    "darkElixir": 14373,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
    }
   ]
  },
