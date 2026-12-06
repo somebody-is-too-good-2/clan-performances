@@ -113598,6 +113598,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T05:43:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -177731,7 +177742,7 @@
  {
   "tag": "#9L9PGQ28",
   "name": "Kahluah",
-  "clan": "",
+  "clan": "renaissance",
   "th": 16,
   "entries": [
    {
@@ -214529,7 +214540,7 @@
  {
   "tag": "#R9PGGR9G8",
   "name": "مردعنکبوتی",
-  "clan": "وایکینگ ها",
+  "clan": "",
   "th": 11,
   "entries": [
    {
