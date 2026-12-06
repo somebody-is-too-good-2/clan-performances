@@ -98431,7 +98431,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "FC Dojo",
+  "clan": "WarGsusFarms",
   "th": 19,
   "entries": [
    {
@@ -127561,6 +127561,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-06T22:20:09Z",
+    "gold": 1035000,
+    "elixir": 910005,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
