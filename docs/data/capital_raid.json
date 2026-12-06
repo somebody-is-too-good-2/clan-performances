@@ -1239,6 +1239,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Toasty",
+  "tag": "#28GQU9V0",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 15071,
+  "avgLoot": 5023.7
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "ASL",
   "tag": "#28R82CJQ9",
   "attacks": 2,
@@ -1246,19 +1259,6 @@
   "missed": null,
   "loot": 14078,
   "avgLoot": 7039.0
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Toasty",
-  "tag": "#28GQU9V0",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10281,
-  "avgLoot": 5140.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
