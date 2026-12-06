@@ -184300,7 +184300,7 @@
  {
   "tag": "#99UL0J92Q",
   "name": "MD. NAHIDUL ❣️",
-  "clan": "DHASAL",
+  "clan": "Uchiha",
   "th": 16,
   "entries": [
    {
@@ -189096,7 +189096,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "Syndicate",
+  "clan": "بی مرام",
   "th": 16,
   "entries": [
    {
@@ -194490,7 +194490,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "سوري وافتخر",
   "th": 16,
   "entries": [
    {
@@ -210211,28 +210211,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-04T15:43:22Z",
-    "gold": 501367,
-    "elixir": 494870,
-    "darkElixir": 7658,
-    "battleTime": 103,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-04T15:45:59Z",
-    "gold": 738124,
-    "elixir": 127710,
-    "darkElixir": 6520,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 82
-   },
-   {
     "time": "2026-11-04T15:49:35Z",
     "gold": 2214537,
     "elixir": 2030237,
@@ -221393,6 +221371,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-06T15:43:29Z",
+    "gold": 367785,
+    "elixir": 433613,
+    "darkElixir": 2414,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
