@@ -1339,6 +1339,19 @@
   "avgLoot": 3654.2
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "asianmaster8",
+  "tag": "#U0J88QLL",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20968,
+  "avgLoot": 4193.6
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1376,19 +1389,6 @@
   "missed": null,
   "loot": 18301,
   "avgLoot": 3050.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "asianmaster8",
-  "tag": "#U0J88QLL",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 15348,
-  "avgLoot": 3837.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
