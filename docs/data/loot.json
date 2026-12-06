@@ -9597,7 +9597,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "THE WARRIOR",
+  "clan": "practice",
   "th": 19,
   "entries": [
    {
@@ -43829,7 +43829,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "DARK AVENGERS",
+  "clan": "sslsm",
   "th": 19,
   "entries": [
    {
@@ -73525,6 +73525,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-06T19:27:28Z",
+    "gold": 752895,
+    "elixir": 472764,
+    "darkElixir": 259,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
@@ -147094,6 +147105,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-11-29T20:36:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -155577,6 +155599,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T19:28:05Z",
+    "gold": 736421,
+    "elixir": 614400,
+    "darkElixir": 8248,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 83
    }
   ]
  },
@@ -195472,7 +195505,7 @@
  {
   "tag": "#YVJ02C2JP",
   "name": "الاسطورة",
-  "clan": "شباب ال بن نهيم",
+  "clan": "أسياد الشرق",
   "th": 16,
   "entries": [
    {
@@ -201193,7 +201226,7 @@
  {
   "tag": "#LV2GYQJG0",
   "name": "꧁༒☬ᶜᴿᴬᶻᵞ®☬༒꧂",
-  "clan": "TAJIK┇LEGA♛",
+  "clan": "Бродяга",
   "th": 16,
   "entries": [
    {
@@ -201396,7 +201429,7 @@
  {
   "tag": "#QRVJUURQ0",
   "name": "Ｓ Ｕ Ｄ Ｉ Ｐ",
-  "clan": "Syndicate",
+  "clan": "Eclipse",
   "th": 16,
   "entries": [
    {
@@ -223250,7 +223283,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "SchizoMaxxing",
+  "clan": "practice",
   "th": 12,
   "entries": [
    {
