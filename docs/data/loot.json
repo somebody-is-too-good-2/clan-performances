@@ -43656,6 +43656,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-06T11:38:47Z",
+    "gold": 253466,
+    "elixir": 1193102,
+    "darkElixir": 9195,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-06T11:39:27Z",
+    "gold": 121355,
+    "elixir": 104565,
+    "darkElixir": 1354,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-06T11:40:05Z",
+    "gold": 178872,
+    "elixir": 193998,
+    "darkElixir": 889,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
    }
   ]
  },
@@ -111744,6 +111777,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T11:36:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T11:39:43Z",
+    "gold": 724500,
+    "elixir": 1035000,
+    "darkElixir": 4657,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -156741,7 +156796,7 @@
  {
   "tag": "#2R9JLPL9Y",
   "name": "TEGH THE GREAT",
-  "clan": "Syndicate",
+  "clan": "Band of Reapers",
   "th": 17,
   "entries": [
    {
@@ -180386,6 +180441,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-06T11:36:52Z",
+    "gold": 291787,
+    "elixir": 362211,
+    "darkElixir": 10175,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T11:38:24Z",
+    "gold": 674512,
+    "elixir": 193656,
+    "darkElixir": 1971,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
    }
   ]
  },
@@ -210359,6 +210436,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-06T11:40:46Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
