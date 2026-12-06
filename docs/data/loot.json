@@ -29069,7 +29069,7 @@
  {
   "tag": "#R0980PPU8",
   "name": "FanTong",
-  "clan": "AMERICAN X",
+  "clan": "Phantom",
   "th": 19,
   "entries": [
    {
@@ -70372,6 +70372,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T00:23:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -86596,6 +86607,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 42
+   },
+   {
+    "time": "2026-12-06T00:21:56Z",
+    "gold": 894286,
+    "elixir": 675070,
+    "darkElixir": 6250,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-06T00:22:41Z",
+    "gold": 400005,
+    "elixir": 1116365,
+    "darkElixir": 674,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
+   },
+   {
+    "time": "2026-12-06T00:23:24Z",
+    "gold": 768924,
+    "elixir": 962448,
+    "darkElixir": 3096,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 21
    }
   ]
  },
@@ -94711,6 +94755,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T00:22:15Z",
+    "gold": 886247,
+    "elixir": 834354,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-06T00:25:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
