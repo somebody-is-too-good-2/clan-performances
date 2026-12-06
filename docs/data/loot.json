@@ -127594,6 +127594,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-06T22:32:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -162760,6 +162771,17 @@
     "elixir": 1054013,
     "darkElixir": 7002,
     "battleTime": 154,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T22:34:32Z",
+    "gold": 1968024,
+    "elixir": 1968024,
+    "darkElixir": 14583,
+    "battleTime": 172,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -212796,7 +212818,7 @@
  {
   "tag": "#2RY02LV8",
   "name": "Mini Kugo",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
