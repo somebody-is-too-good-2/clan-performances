@@ -110611,6 +110611,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T04:38:05Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -185569,7 +185580,7 @@
  {
   "tag": "#LG9P28G9U",
   "name": "TN__ASUURAÑ",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 16,
   "entries": [
    {
