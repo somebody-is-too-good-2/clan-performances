@@ -162362,7 +162362,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "EverWarLeague™",
+  "clan": "Everdraco™",
   "th": 17,
   "entries": [
    {
@@ -175710,7 +175710,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Ms.Army",
+  "clan": "UZB_GOLD",
   "th": 16,
   "entries": [
    {
@@ -179694,6 +179694,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T13:02:58Z",
+    "gold": 410588,
+    "elixir": 640675,
+    "darkElixir": 10948,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -181915,6 +181926,168 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   }
+  ]
+ },
+ {
+  "tag": "#R9LU8VU89",
+  "name": "KR DRAGON",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-11-26T11:38:02Z",
+    "gold": 598040,
+    "elixir": 390800,
+    "darkElixir": 0,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-01T09:50:35Z",
+    "gold": 586200,
+    "elixir": 956330,
+    "darkElixir": 7030,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-01T09:53:14Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-01T09:56:20Z",
+    "gold": 977000,
+    "elixir": 781600,
+    "darkElixir": 2008,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-01T09:58:44Z",
+    "gold": 781600,
+    "elixir": 586200,
+    "darkElixir": 7370,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-03T06:09:19Z",
+    "gold": 734819,
+    "elixir": 922940,
+    "darkElixir": 6832,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-03T06:10:12Z",
+    "gold": 928400,
+    "elixir": 144717,
+    "darkElixir": 627,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-03T14:26:02Z",
+    "gold": 182675,
+    "elixir": 419951,
+    "darkElixir": 8826,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-03T16:19:19Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 0,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 0,
+    "destruction": 0
+   },
+   {
+    "time": "2026-12-05T14:35:30Z",
+    "gold": 89959,
+    "elixir": 520320,
+    "darkElixir": 1818,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-05T14:36:38Z",
+    "gold": 583617,
+    "elixir": 561998,
+    "darkElixir": 3045,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T14:39:44Z",
+    "gold": 377495,
+    "elixir": 1165303,
+    "darkElixir": 2652,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-05T14:41:34Z",
+    "gold": 495061,
+    "elixir": 151934,
+    "darkElixir": 4112,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-05T14:42:36Z",
+    "gold": 314535,
+    "elixir": 467838,
+    "darkElixir": 4755,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
