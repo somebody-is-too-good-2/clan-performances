@@ -15778,7 +15778,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Two",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -25068,6 +25068,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-06T10:32:41Z",
+    "gold": 1035000,
+    "elixir": 1025372,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-06T10:36:04Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
