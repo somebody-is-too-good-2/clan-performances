@@ -4987,7 +4987,7 @@
  {
   "tag": "#U0J88QLL",
   "name": "asianmaster8",
-  "clan": "THE WARRIOR",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -40718,7 +40718,7 @@
  {
   "tag": "#QPJL98L9R",
   "name": "Hithem V1",
-  "clan": "Syndicate",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -147391,6 +147391,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T20:18:38Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -184801,6 +184812,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-06T20:17:57Z",
+    "gold": 1003387,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -193341,7 +193363,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "God War",
+  "clan": "Persian power",
   "th": 16,
   "entries": [
    {
@@ -196277,7 +196299,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "(!وحوش؟الظلام!)",
+  "clan": "Req",
   "th": 16,
   "entries": [
    {
@@ -227099,6 +227121,13 @@
   "entries": []
  },
  {
+  "tag": "#R2G8LVV8R",
+  "name": "Dora Dreds 1",
+  "clan": "Freaky Gооns",
+  "th": 8,
+  "entries": []
+ },
+ {
   "tag": "#R2QVQRULP",
   "name": "Dora Dreiders",
   "clan": "",
@@ -227227,13 +227256,6 @@
   "tag": "#R9R98RJU0",
   "name": "@Legend⁷⁵²⁵",
   "clan": "FC Dojo",
-  "th": 7,
-  "entries": []
- },
- {
-  "tag": "#R2G8LVV8R",
-  "name": "Dora Dreds 1",
-  "clan": "",
   "th": 7,
   "entries": []
  },
