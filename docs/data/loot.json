@@ -159429,7 +159429,7 @@
  {
   "tag": "#GQUL8P0LR",
   "name": "Toast3r",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 17,
   "entries": [
    {
@@ -177744,7 +177744,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Lemon Choy ссср",
+  "clan": "Uzbekistan",
   "th": 16,
   "entries": [
    {
@@ -211284,6 +211284,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-06T19:19:28Z",
+    "gold": 1013000,
+    "elixir": 614584,
+    "darkElixir": 10250,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
