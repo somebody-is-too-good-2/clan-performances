@@ -18935,6 +18935,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T18:03:07Z",
+    "gold": 1229199,
+    "elixir": 1926470,
+    "darkElixir": 4945,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -62487,6 +62498,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-06T18:02:19Z",
+    "gold": 1440794,
+    "elixir": 789072,
+    "darkElixir": 12519,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-06T18:03:28Z",
+    "gold": 1074355,
+    "elixir": 1037849,
+    "darkElixir": 8903,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-06T18:04:28Z",
+    "gold": 1406110,
+    "elixir": 1401616,
+    "darkElixir": 12899,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
    }
   ]
  },
@@ -150669,7 +150713,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "MASTER FORCE",
   "th": 17,
   "entries": []
  },
@@ -156171,7 +156215,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "INDIAN AVENGERS",
+  "clan": "Band of Reapers",
   "th": 17,
   "entries": [
    {
