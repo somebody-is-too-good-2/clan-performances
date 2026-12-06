@@ -1248,6 +1248,19 @@
   "avgLoot": 3748.0
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "EK THA PRO",
+  "tag": "#LC9LLVCRJ",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 3680,
+  "avgLoot": 3680.0
+ },
+ {
   "seasonId": "2025-12-05T07:00:00Z",
   "seasonStart": "2025-12-05T07:00:00Z",
   "state": "ended",
