@@ -156102,7 +156102,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "YatTitan",
+  "clan": "ANTITUM X",
   "th": 17,
   "entries": [
    {
@@ -172270,6 +172270,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-06T15:52:14Z",
+    "gold": 87172,
+    "elixir": 985698,
+    "darkElixir": 5543,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-06T15:53:12Z",
+    "gold": 942138,
+    "elixir": 1294140,
+    "darkElixir": 7084,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
@@ -200587,6 +200609,50 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 0
+   },
+   {
+    "time": "2026-12-06T15:52:07Z",
+    "gold": 1008586,
+    "elixir": 720258,
+    "darkElixir": 1723,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-06T15:52:27Z",
+    "gold": 170416,
+    "elixir": 203082,
+    "darkElixir": 547,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-06T15:52:45Z",
+    "gold": 135429,
+    "elixir": 538842,
+    "darkElixir": 2131,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-06T15:53:07Z",
+    "gold": 215109,
+    "elixir": 392428,
+    "darkElixir": 1529,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 31
    }
   ]
  },
