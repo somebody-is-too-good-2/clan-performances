@@ -61854,6 +61854,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-06T01:43:37Z",
+    "gold": 1952954,
+    "elixir": 511872,
+    "darkElixir": 9122,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T01:44:51Z",
+    "gold": 177753,
+    "elixir": 262393,
+    "darkElixir": 607,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -100803,7 +100825,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "Reapore Crew",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -133681,6 +133703,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T01:43:39Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T01:46:25Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 120,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -169009,6 +169053,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T01:41:46Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T01:45:22Z",
+    "gold": 1024000,
+    "elixir": 862064,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -181273,6 +181339,28 @@
     "elixir": 509449,
     "darkElixir": 10101,
     "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T01:42:55Z",
+    "gold": 1013055,
+    "elixir": 806756,
+    "darkElixir": 9645,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-06T01:45:08Z",
+    "gold": 455522,
+    "elixir": 464266,
+    "darkElixir": 11208,
+    "battleTime": 106,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -203047,7 +203135,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
@@ -203972,6 +204060,50 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-05T13:09:34Z",
+    "gold": 561171,
+    "elixir": 778844,
+    "darkElixir": 8240,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-05T14:28:54Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T15:20:47Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T18:10:10Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
