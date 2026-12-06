@@ -13163,6 +13163,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T03:44:37Z",
+    "gold": 467416,
+    "elixir": 588921,
+    "darkElixir": 4431,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
    }
   ]
  },
@@ -103437,6 +103448,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-06T03:42:52Z",
+    "gold": 1904833,
+    "elixir": 1972700,
+    "darkElixir": 10294,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -177214,7 +177236,7 @@
  {
   "tag": "#2Q08VLCL0",
   "name": "Kawasaki",
-  "clan": "Syndicate",
+  "clan": "Conquers",
   "th": 16,
   "entries": [
    {
@@ -184371,7 +184393,7 @@
  {
   "tag": "#GVGQUY2YC",
   "name": "Suyash",
-  "clan": "Kalashnikovs",
+  "clan": "MountainTop",
   "th": 16,
   "entries": [
    {
