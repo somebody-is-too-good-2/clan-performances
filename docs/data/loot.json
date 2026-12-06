@@ -605,13 +605,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-04T18:39:50Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173
-   },
-   {
     "time": "2026-11-04T18:42:37Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -68136,6 +68129,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-06T18:37:05Z",
+    "gold": 1035000,
+    "elixir": 854475,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-06T18:40:51Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -159002,7 +159017,7 @@
  {
   "tag": "#QJRGRLJPY",
   "name": "ThatOneGuy",
-  "clan": "Syndicate",
+  "clan": "ELITE SPEC OPS2",
   "th": 17,
   "entries": [
    {
@@ -177405,7 +177420,7 @@
  {
   "tag": "#P9JLV22UR",
   "name": "DON ROMAN",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -197061,7 +197076,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "اساطير الرحيبة",
+  "clan": "الرحيبة بلدنا",
   "th": 16,
   "entries": [
    {
