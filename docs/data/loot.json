@@ -4974,7 +4974,7 @@
  {
   "tag": "#U0J88QLL",
   "name": "asianmaster8",
-  "clan": "Band of Reapers",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -35621,7 +35621,7 @@
  {
   "tag": "#8JR9YVJ0Y",
   "name": "G3 Pranav",
-  "clan": "G3’s Clan",
+  "clan": "G3 wars",
   "th": 19,
   "entries": [
    {
@@ -180656,6 +180656,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T09:40:14Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
