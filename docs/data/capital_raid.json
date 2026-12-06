@@ -1300,6 +1300,19 @@
   "avgLoot": 3918.8
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Mini Kugo",
+  "tag": "#2RY02LV8",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23460,
+  "avgLoot": 3910.0
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1428,19 +1441,6 @@
   "missed": null,
   "loot": 18301,
   "avgLoot": 3050.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Mini Kugo",
-  "tag": "#2RY02LV8",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 11156,
-  "avgLoot": 3718.7
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
