@@ -1196,6 +1196,19 @@
   "avgLoot": 4098.2
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "asianmaster8",
+  "tag": "#U0J88QLL",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24511,
+  "avgLoot": 4085.2
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1330,6 +1343,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Hithem V1",
+  "tag": "#QPJL98L9R",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22025,
+  "avgLoot": 3670.8
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "EK THA PRO",
   "tag": "#LC9LLVCRJ",
   "attacks": 6,
@@ -1337,19 +1363,6 @@
   "missed": null,
   "loot": 21925,
   "avgLoot": 3654.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "asianmaster8",
-  "tag": "#U0J88QLL",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 20968,
-  "avgLoot": 4193.6
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
