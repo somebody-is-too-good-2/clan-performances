@@ -127275,6 +127275,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-06T21:33:31Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -174792,6 +174803,157 @@
   ]
  },
  {
+  "tag": "#8RJVQUURP",
+  "name": "BRUXA BRANCA ❄️",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-11-30T03:36:41Z",
+    "gold": 810400,
+    "elixir": 910449,
+    "darkElixir": 8427,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-11-30T03:40:11Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T03:42:59Z",
+    "gold": 1013000,
+    "elixir": 896021,
+    "darkElixir": 10250,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-11-30T03:45:05Z",
+    "gold": 920508,
+    "elixir": 815253,
+    "darkElixir": 5071,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-11-30T03:46:58Z",
+    "gold": 699440,
+    "elixir": 687897,
+    "darkElixir": 10250,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 62
+   },
+   {
+    "time": "2026-11-30T03:49:50Z",
+    "gold": 607800,
+    "elixir": 607800,
+    "darkElixir": 10250,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 61
+   },
+   {
+    "time": "2026-11-30T03:52:46Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T03:55:46Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T03:58:47Z",
+    "gold": 810400,
+    "elixir": 607800,
+    "darkElixir": 10250,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 67
+   },
+   {
+    "time": "2026-11-30T04:02:17Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T04:04:34Z",
+    "gold": 704276,
+    "elixir": 607800,
+    "darkElixir": 2050,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-05T02:17:15Z",
+    "gold": 1526837,
+    "elixir": 903990,
+    "darkElixir": 12753,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T19:31:57Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
   "tag": "#LJYCUQYVP",
   "name": "CC GANSTER",
   "clan": "challange clab",
@@ -178904,7 +179066,7 @@
  {
   "tag": "#QQ8VCYRCL",
   "name": "E. RAMIREZ",
-  "clan": "NO MERCY",
+  "clan": "lapurga",
   "th": 16,
   "entries": [
    {
@@ -183519,6 +183681,13 @@
     "destruction": 100
    }
   ]
+ },
+ {
+  "tag": "#GP9CQPGLU",
+  "name": "Karapuz",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": []
  },
  {
   "tag": "#2Q08VLCL0",
