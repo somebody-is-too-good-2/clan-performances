@@ -771,6 +771,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "ASL",
+  "tag": "#28R82CJQ9",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 30490,
+  "avgLoot": 6098.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Dora Dreds 1",
   "tag": "#R2G8LVV8R",
   "attacks": 6,
@@ -1181,19 +1194,6 @@
   "missed": 0,
   "loot": 23866,
   "avgLoot": 3977.7
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "ASL",
-  "tag": "#28R82CJQ9",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 23745,
-  "avgLoot": 5936.2
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
