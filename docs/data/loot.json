@@ -46955,7 +46955,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Syndicate",
+  "clan": "Req",
   "th": 19,
   "entries": [
    {
@@ -152126,6 +152126,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T06:55:34Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -208115,7 +208126,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "Syndicate",
+  "clan": "BANGLADESH KING",
   "th": 14,
   "entries": [
    {
