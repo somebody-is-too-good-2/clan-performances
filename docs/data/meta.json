@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T23:46:47Z",
+ "updatedAt": "2026-12-06T23:51:48Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -13,7 +13,7 @@
   {
    "tag": "#2JR2Y8G0V",
    "name": "Reaper Two",
-   "members": 14,
+   "members": 15,
    "level": 8,
    "warLeague": "Unranked",
    "warWins": 49,
@@ -31,7 +31,7 @@
   {
    "tag": "#2R0R982RC",
    "name": "Band of Reapers",
-   "members": 21,
+   "members": 20,
    "level": 9,
    "warLeague": "Master League I",
    "warWins": 0,
@@ -40,7 +40,7 @@
   {
    "tag": "#22VU0GV8L",
    "name": "Syndicate",
-   "members": 42,
+   "members": 41,
    "level": 19,
    "warLeague": "Master League I",
    "warWins": 218,
@@ -67,8 +67,6 @@
   "500 unknownException on /leaguegroup/%238GQPC2C/1795410000",
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
-  "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "525  on /leaguegroup/%2399CQYQ9/1796014800",
-  "525  on /leaguegroup/%2399VQY0R/1796014800"
+  "500 unknownException on /leaguegroup/%238UG00UC/1795410000"
  ]
 }
