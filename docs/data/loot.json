@@ -46900,7 +46900,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -61442,6 +61442,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-06T04:44:05Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -72071,6 +72082,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-06T04:43:28Z",
+    "gold": 566073,
+    "elixir": 256836,
+    "darkElixir": 10542,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-06T04:44:11Z",
+    "gold": 885192,
+    "elixir": 176757,
+    "darkElixir": 11381,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-06T04:45:20Z",
+    "gold": 1028789,
+    "elixir": 508493,
+    "darkElixir": 4371,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
@@ -104034,7 +104078,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "+HUNK+",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -110622,6 +110666,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T04:41:30Z",
+    "gold": 1035000,
+    "elixir": 870829,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-06T04:44:24Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 5904,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 92
    }
   ]
  },
@@ -170985,7 +171051,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
