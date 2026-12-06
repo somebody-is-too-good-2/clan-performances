@@ -72636,7 +72636,7 @@
  {
   "tag": "#CLG88L0C",
   "name": "RohanVirus",
-  "clan": "TermyNation",
+  "clan": "sub2termynater_",
   "th": 19,
   "entries": [
    {
@@ -135621,7 +135621,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "",
+  "clan": "TripinTriple",
   "th": 18,
   "entries": [
    {
@@ -174934,6 +174934,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-06T09:27:04Z",
+    "gold": 316637,
+    "elixir": 160754,
+    "darkElixir": 2520,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-06T09:27:42Z",
+    "gold": 1245253,
+    "elixir": 1832166,
+    "darkElixir": 9937,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-06T09:28:21Z",
+    "gold": 1147550,
+    "elixir": 1277902,
+    "darkElixir": 10184,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-06T09:29:26Z",
+    "gold": 575690,
+    "elixir": 729291,
+    "darkElixir": 2997,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-06T09:30:29Z",
+    "gold": 446501,
+    "elixir": 230556,
+    "darkElixir": 5259,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -180568,6 +180623,17 @@
     "battleType": "ranked",
     "stars": 0,
     "destruction": 11
+   },
+   {
+    "time": "2026-12-06T09:30:21Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
