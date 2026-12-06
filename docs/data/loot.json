@@ -605,13 +605,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-04T18:31:12Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 136
-   },
-   {
     "time": "2026-11-04T18:34:06Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -68124,6 +68117,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-06T18:27:09Z",
+    "gold": 886489,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-06T18:31:02Z",
+    "gold": 828000,
+    "elixir": 777453,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 98
    }
   ]
  },
@@ -144180,7 +144195,7 @@
  {
   "tag": "#QR8VY2LYJ",
   "name": "V E N O M",
-  "clan": "☁️The AKATSUKI☁",
+  "clan": "Strom",
   "th": 18,
   "entries": [
    {
@@ -159273,7 +159288,7 @@
  {
   "tag": "#GQUL8P0LR",
   "name": "Toast3r",
-  "clan": "Syndicate",
+  "clan": "Reapore Crew",
   "th": 17,
   "entries": [
    {
@@ -191348,6 +191363,234 @@
   ]
  },
  {
+  "tag": "#GGG0GRYPQ",
+  "name": "Sanjar_007",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-11-30T18:27:45Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T18:31:44Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T18:37:10Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-11-30T18:40:31Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T18:43:22Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T18:46:36Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-11-30T18:49:50Z",
+    "gold": 1013000,
+    "elixir": 830971,
+    "darkElixir": 10250,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-11-30T18:53:39Z",
+    "gold": 881074,
+    "elixir": 549914,
+    "darkElixir": 10250,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-11-30T18:59:09Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-11-30T19:02:44Z",
+    "gold": 303798,
+    "elixir": 504018,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-03T10:53:51Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 24
+   },
+   {
+    "time": "2026-12-03T10:57:53Z",
+    "gold": 1200376,
+    "elixir": 676548,
+    "darkElixir": 2884,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 30
+   },
+   {
+    "time": "2026-12-04T12:00:37Z",
+    "gold": 474431,
+    "elixir": 400428,
+    "darkElixir": 5135,
+    "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-04T12:03:26Z",
+    "gold": 1900985,
+    "elixir": 1945169,
+    "darkElixir": 12696,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-04T16:19:25Z",
+    "gold": 1420975,
+    "elixir": 1388968,
+    "darkElixir": 9813,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T08:05:16Z",
+    "gold": 137468,
+    "elixir": 366887,
+    "darkElixir": 2948,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 40
+   },
+   {
+    "time": "2026-12-05T13:56:20Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 25
+   },
+   {
+    "time": "2026-12-05T14:00:42Z",
+    "gold": 221255,
+    "elixir": 285465,
+    "darkElixir": 0,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-06T15:30:16Z",
+    "gold": 461735,
+    "elixir": 607800,
+    "darkElixir": 8200,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-06T15:33:05Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
   "tag": "#92L0RRR90",
   "name": "sebbefz",
   "clan": "united we stand",
@@ -196181,7 +196424,7 @@
  {
   "tag": "#2R9UYJ9UQ",
   "name": "مدريدي وافتخر",
-  "clan": "Syndicate",
+  "clan": "Eternal Abyss",
   "th": 16,
   "entries": [
    {
@@ -200441,7 +200684,7 @@
  {
   "tag": "#LV2GYQJG0",
   "name": "꧁༒☬ᶜᴿᴬᶻᵞ®☬༒꧂",
-  "clan": "Syndicate",
+  "clan": "BOHTAR SITI",
   "th": 16,
   "entries": [
    {
