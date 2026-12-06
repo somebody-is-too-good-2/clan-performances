@@ -195229,7 +195229,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "هدوء",
+  "clan": "Heroes of Iraq",
   "th": 16,
   "entries": [
    {
@@ -213129,7 +213129,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -222396,6 +222396,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T16:59:00Z",
+    "gold": 164942,
+    "elixir": 192442,
+    "darkElixir": 674,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-06T17:00:13Z",
+    "gold": 307657,
+    "elixir": 447531,
+    "darkElixir": 296,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
