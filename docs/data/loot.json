@@ -70900,6 +70900,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-06T01:29:06Z",
+    "gold": 254783,
+    "elixir": 275871,
+    "darkElixir": 1049,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-06T01:29:28Z",
+    "gold": 33167,
+    "elixir": 144022,
+    "darkElixir": 2906,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 42
+   },
+   {
+    "time": "2026-12-06T01:29:49Z",
+    "gold": 800996,
+    "elixir": 374327,
+    "darkElixir": 7118,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-06T01:30:12Z",
+    "gold": 628869,
+    "elixir": 475701,
+    "darkElixir": 13520,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-06T01:30:34Z",
+    "gold": 661116,
+    "elixir": 208464,
+    "darkElixir": 1345,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
    }
   ]
  },
@@ -84678,7 +84733,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -194250,7 +194305,7 @@
  {
   "tag": "#R2JJ0JP9G",
   "name": "Iskimaka Dorara",
-  "clan": "Payitaht Unt 3",
+  "clan": "",
   "th": 15,
   "entries": [
    {
