@@ -1252,6 +1252,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Arc'Zen",
+  "tag": "#G808UVU92",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18060,
+  "avgLoot": 3612.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "ASL",
   "tag": "#28R82CJQ9",
   "attacks": 2,
@@ -1272,19 +1285,6 @@
   "missed": null,
   "loot": 10091,
   "avgLoot": 5045.5
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Arc'Zen",
-  "tag": "#G808UVU92",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 7225,
-  "avgLoot": 3612.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
