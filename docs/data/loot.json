@@ -13169,7 +13169,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "THE WARRIOR",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -60700,6 +60700,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-06T01:11:45Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 98
    }
   ]
  },
@@ -70702,6 +70713,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-06T01:12:21Z",
+    "gold": 356724,
+    "elixir": 474521,
+    "darkElixir": 3189,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-06T01:12:43Z",
+    "gold": 1289078,
+    "elixir": 1134048,
+    "darkElixir": 9357,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
