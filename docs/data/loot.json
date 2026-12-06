@@ -61071,6 +61071,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T03:52:40Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 96
    }
   ]
  },
@@ -71513,6 +71524,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-06T03:53:37Z",
+    "gold": 557041,
+    "elixir": 1428386,
+    "darkElixir": 2620,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-06T03:54:13Z",
+    "gold": 809046,
+    "elixir": 570601,
+    "darkElixir": 3658,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-06T03:54:44Z",
+    "gold": 605238,
+    "elixir": 2024716,
+    "darkElixir": 5319,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-06T03:55:10Z",
+    "gold": 821496,
+    "elixir": 271606,
+    "darkElixir": 8739,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -153474,7 +153529,7 @@
  {
   "tag": "#PJQGUCGC2",
   "name": "SIDDHARTH",
-  "clan": "Req and leave",
+  "clan": "Req N Leave",
   "th": 17,
   "entries": [
    {
