@@ -112857,6 +112857,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T21:58:07Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 5068,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-06T22:01:15Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -127401,6 +127423,17 @@
     "time": "2026-12-06T21:48:35Z",
     "gold": 1035000,
     "elixir": 905022,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-06T22:01:23Z",
+    "gold": 1035000,
+    "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 180,
     "league": "",
@@ -155982,7 +156015,7 @@
  {
   "tag": "#VRRPCLP",
   "name": "MORITZ",
-  "clan": "Syndicate",
+  "clan": "SportplatzMinis",
   "th": 17,
   "entries": [
    {
