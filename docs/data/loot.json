@@ -94623,6 +94623,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-06T00:07:30Z",
+    "gold": 828000,
+    "elixir": 777453,
+    "darkElixir": 8280,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 85
    }
   ]
  },
@@ -181911,7 +181922,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "Syndicate",
+  "clan": "امدادگر",
   "th": 16,
   "entries": [
    {
@@ -187921,6 +187932,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 21
+   },
+   {
+    "time": "2026-12-06T00:08:01Z",
+    "gold": 525255,
+    "elixir": 752465,
+    "darkElixir": 8057,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-06T00:08:55Z",
+    "gold": 735611,
+    "elixir": 841889,
+    "darkElixir": 7091,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
