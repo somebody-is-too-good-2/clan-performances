@@ -73089,7 +73089,7 @@
  {
   "tag": "#8PPRV9RP",
   "name": "Rana",
-  "clan": "BERU'S WORLD",
+  "clan": "Indian legends",
   "th": 19,
   "entries": [
    {
@@ -162626,7 +162626,7 @@
  {
   "tag": "#Y0GJRVC0R",
   "name": "ZAYROx302",
-  "clan": "Sanatani Legend",
+  "clan": "HINDU RASHTRA",
   "th": 17,
   "entries": [
    {
@@ -184426,6 +184426,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 7
+   },
+   {
+    "time": "2026-12-06T16:13:52Z",
+    "gold": 181584,
+    "elixir": 821584,
+    "darkElixir": 9477,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 30
    }
   ]
  },
@@ -194622,7 +194633,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "سوري وافتخر",
   "th": 16,
   "entries": [
    {
@@ -197753,7 +197764,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN 2",
+  "clan": "KING & QUEEN 3",
   "th": 16,
   "entries": [
    {
@@ -221613,6 +221624,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-06T16:14:04Z",
+    "gold": 243109,
+    "elixir": 333222,
+    "darkElixir": 6256,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
