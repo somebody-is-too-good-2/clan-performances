@@ -19685,6 +19685,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T20:17:55Z",
+    "gold": 1592307,
+    "elixir": 922938,
+    "darkElixir": 13279,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -128916,6 +128927,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-07T20:20:11Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -139833,7 +139855,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -144017,6 +144039,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-07T20:14:25Z",
+    "gold": 1014630,
+    "elixir": 767449,
+    "darkElixir": 11267,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T20:17:33Z",
+    "gold": 1538745,
+    "elixir": 1292501,
+    "darkElixir": 11259,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -220277,6 +220321,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T20:17:55Z",
+    "gold": 983420,
+    "elixir": 1024000,
+    "darkElixir": 9110,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
