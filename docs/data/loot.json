@@ -59728,7 +59728,7 @@
  {
   "tag": "#PP8CLJC2G",
   "name": "Mochi",
-  "clan": "Reaper Two",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -75554,6 +75554,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-07T15:26:35Z",
+    "gold": 397786,
+    "elixir": 473811,
+    "darkElixir": 5035,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-07T15:27:44Z",
+    "gold": 1860106,
+    "elixir": 1500426,
+    "darkElixir": 10425,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-07T15:28:48Z",
+    "gold": 116630,
+    "elixir": 361612,
+    "darkElixir": 3294,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
