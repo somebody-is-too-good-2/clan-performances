@@ -2887,7 +2887,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -106600,6 +106600,17 @@
     "elixir": 2032583,
     "darkElixir": 11075,
     "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T00:50:59Z",
+    "gold": 1525226,
+    "elixir": 2135490,
+    "darkElixir": 14256,
+    "battleTime": 96,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
