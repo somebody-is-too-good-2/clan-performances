@@ -49561,7 +49561,7 @@
  {
   "tag": "#Y2RL98L20",
   "name": "Levi Hero!",
-  "clan": "Syndicate",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -56131,6 +56131,28 @@
     "elixir": 832755,
     "darkElixir": 10801,
     "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T09:52:35Z",
+    "gold": 2283319,
+    "elixir": 2119440,
+    "darkElixir": 9202,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-07T09:54:11Z",
+    "gold": 1211633,
+    "elixir": 999412,
+    "darkElixir": 12941,
+    "battleTime": 70,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -152849,6 +152871,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 2
+   },
+   {
+    "time": "2026-12-07T09:51:40Z",
+    "gold": 819229,
+    "elixir": 787822,
+    "darkElixir": 10067,
+    "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -197109,7 +197142,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
