@@ -936,6 +936,19 @@
   "avgLoot": 4699.0
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "WE MD. NAHIDUL",
+  "tag": "#9P9GRLCPJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27863,
+  "avgLoot": 4643.8
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1469,19 +1482,6 @@
   "avgLoot": 3654.2
  },
  {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "WE MD. NAHIDUL",
-  "tag": "#9P9GRLCPJ",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 20097,
-  "avgLoot": 5024.2
- },
- {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1623,6 +1623,19 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "RishiShukla",
+  "tag": "#L8L9UPVR0",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 4350,
+  "avgLoot": 4350.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
