@@ -1109,6 +1109,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "MD. NAHIDUL",
+  "tag": "#8JQR80YVV",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25640,
+  "avgLoot": 4273.3
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "ANKARA MESSI",
   "tag": "#2RGPY8PRQ",
   "attacks": 6,
@@ -1259,6 +1272,19 @@
   "missed": 0,
   "loot": 24510,
   "avgLoot": 4085.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "AGENT~FuRiOuS",
+  "tag": "#LVYGJQGRP",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24149,
+  "avgLoot": 4024.8
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
@@ -1460,19 +1486,6 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
-  "name": "MD. NAHIDUL",
-  "tag": "#8JQR80YVV",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18770,
-  "avgLoot": 4692.5
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
   "name": "Lucifer",
   "tag": "#PCVP0U92U",
   "attacks": 4,
@@ -1532,19 +1545,6 @@
   "missed": null,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "AGENT~FuRiOuS",
-  "tag": "#LVYGJQGRP",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12104,
-  "avgLoot": 4034.7
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -2088,6 +2088,19 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "WE MD. NAHIDUL",
+  "tag": "#9P9GRLCPJ",
+  "attacks": 0,
+  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null

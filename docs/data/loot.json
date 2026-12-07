@@ -63600,6 +63600,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:22:49Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:26:18Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -78199,6 +78221,28 @@
     "elixir": 2229510,
     "darkElixir": 15609,
     "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:22:36Z",
+    "gold": 963879,
+    "elixir": 1004453,
+    "darkElixir": 11071,
+    "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:25:32Z",
+    "gold": 1594496,
+    "elixir": 698819,
+    "darkElixir": 20108,
+    "battleTime": 122,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -107429,6 +107473,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-07T04:24:56Z",
+    "gold": 2097812,
+    "elixir": 2094286,
+    "darkElixir": 14350,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -207566,7 +207621,7 @@
  {
   "tag": "#2RGPY8PRQ",
   "name": "ANKARA MESSI",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
