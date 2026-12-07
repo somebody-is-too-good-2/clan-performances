@@ -87,12 +87,12 @@
   "tag": "#9JJP09P02",
   "th": 19,
   "pos": 5,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 1,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 1,
+  "avgDestruction": 94.0,
+  "attackDetail": "1★ 94%"
  },
  {
   "date": "2026-12-07T02:43:00Z",
@@ -15173,12 +15173,12 @@
   "tag": "#GG2RQ9UPY",
   "th": 16,
   "pos": 21,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 1,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 3,
+  "avgDestruction": 100.0,
+  "attackDetail": "3★ 100%"
  },
  {
   "date": "2026-12-07T18:38:35Z",
