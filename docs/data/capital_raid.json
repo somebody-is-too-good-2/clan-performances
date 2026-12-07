@@ -1499,6 +1499,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Lucifer",
+  "tag": "#PCVP0U92U",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 14824,
+  "avgLoot": 4941.3
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Tiny Mochi",
   "tag": "#R8PLRL2LJ",
   "attacks": 4,
@@ -1506,19 +1519,6 @@
   "missed": null,
   "loot": 11088,
   "avgLoot": 2772.0
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Lucifer",
-  "tag": "#PCVP0U92U",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10194,
-  "avgLoot": 5097.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
