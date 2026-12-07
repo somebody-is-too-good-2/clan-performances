@@ -16187,7 +16187,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Two",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -142158,7 +142158,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "Jai Shree Ram",
+  "clan": "LEGEND'S CLUB",
   "th": 18,
   "entries": [
    {
@@ -232107,6 +232107,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-07T06:11:27Z",
+    "gold": 67300,
+    "elixir": 94780,
+    "darkElixir": 6044,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 42
    }
   ]
  },
