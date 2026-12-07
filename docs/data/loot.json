@@ -9696,7 +9696,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "THE WARRIOR",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -69116,6 +69116,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-07T01:23:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -90921,7 +90932,7 @@
  {
   "tag": "#98UU0GUY",
   "name": "TrueG",
-  "clan": "",
+  "clan": "# Req n Leave",
   "th": 19,
   "entries": [
    {
@@ -167805,6 +167816,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T01:22:07Z",
+    "gold": 491994,
+    "elixir": 1452284,
+    "darkElixir": 4918,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T01:23:24Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 2
    }
   ]
  },
