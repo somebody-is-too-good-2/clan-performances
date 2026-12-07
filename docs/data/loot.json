@@ -13792,6 +13792,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-07T21:09:01Z",
+    "gold": 1450632,
+    "elixir": 1450514,
+    "darkElixir": 9186,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-07T21:09:30Z",
+    "gold": 794728,
+    "elixir": 728500,
+    "darkElixir": 6862,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-07T21:10:00Z",
+    "gold": 1676845,
+    "elixir": 734903,
+    "darkElixir": 12851,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-07T21:10:43Z",
+    "gold": 1675006,
+    "elixir": 891276,
+    "darkElixir": 4087,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-07T21:11:48Z",
+    "gold": 276350,
+    "elixir": 1262176,
+    "darkElixir": 6446,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -188477,7 +188532,7 @@
  {
   "tag": "#GPJYQPP20",
   "name": "Ian99",
-  "clan": "Fallen Homeless",
+  "clan": "Req & Leave",
   "th": 16,
   "entries": [
    {
@@ -190056,6 +190111,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T21:09:08Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 154,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
