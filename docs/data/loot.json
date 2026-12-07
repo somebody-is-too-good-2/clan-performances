@@ -205314,7 +205314,7 @@
  {
   "tag": "#LV2GYQJG0",
   "name": "꧁༒☬ᶜᴿᴬᶻᵞ®☬༒꧂",
-  "clan": "TAJIK┇LEGA♛",
+  "clan": "BOHTAR SITI",
   "th": 16,
   "entries": [
    {
@@ -220524,7 +220524,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
@@ -221489,6 +221489,61 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T02:28:24Z",
+    "gold": 818400,
+    "elixir": 833236,
+    "darkElixir": 10300,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-07T02:32:20Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T02:35:00Z",
+    "gold": 480572,
+    "elixir": 559794,
+    "darkElixir": 2060,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-07T02:37:37Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T02:39:42Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 127,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
