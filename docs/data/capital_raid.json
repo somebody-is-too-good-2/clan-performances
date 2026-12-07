@@ -1443,6 +1443,19 @@
   "avgLoot": 3744.3
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "RishiShukla",
+  "tag": "#L8L9UPVR0",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22458,
+  "avgLoot": 3743.0
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1558,19 +1571,6 @@
   "missed": null,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "RishiShukla",
-  "tag": "#L8L9UPVR0",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14120,
-  "avgLoot": 3530.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
