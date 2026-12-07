@@ -16324,6 +16324,83 @@
     "battleType": "legend",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-07T20:22:37Z",
+    "gold": 306229,
+    "elixir": 1529102,
+    "darkElixir": 10588,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-07T20:22:59Z",
+    "gold": 572401,
+    "elixir": 419330,
+    "darkElixir": 745,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-07T20:23:36Z",
+    "gold": 2120935,
+    "elixir": 2120928,
+    "darkElixir": 15916,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-07T20:24:15Z",
+    "gold": 772633,
+    "elixir": 1678937,
+    "darkElixir": 8072,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-07T20:24:34Z",
+    "gold": 389895,
+    "elixir": 334223,
+    "darkElixir": 2096,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-07T20:24:54Z",
+    "gold": 121471,
+    "elixir": 384290,
+    "darkElixir": 887,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-07T20:25:18Z",
+    "gold": 562533,
+    "elixir": 702850,
+    "darkElixir": 8717,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -163218,13 +163295,6 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 96
-   },
-   {
-    "time": "2026-11-05T20:22:57Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 109
    },
    {
     "time": "2026-11-05T20:33:12Z",
