@@ -9696,7 +9696,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Payitaht",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -155626,6 +155626,17 @@
     "battleType": "ranked",
     "stars": 0,
     "destruction": 49
+   },
+   {
+    "time": "2026-12-07T00:01:59Z",
+    "gold": 819200,
+    "elixir": 819200,
+    "darkElixir": 3594,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
