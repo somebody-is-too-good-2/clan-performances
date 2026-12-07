@@ -1460,6 +1460,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Lucifer",
+  "tag": "#PCVP0U92U",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18733,
+  "avgLoot": 4683.2
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Dora Dreiders",
   "tag": "#R2QVQRULP",
   "attacks": 6,
@@ -1499,13 +1512,13 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
-  "name": "Lucifer",
-  "tag": "#PCVP0U92U",
-  "attacks": 3,
+  "name": "Sniperjaden_4",
+  "tag": "#YCY08LR",
+  "attacks": 5,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 14824,
-  "avgLoot": 4941.3
+  "loot": 14084,
+  "avgLoot": 2816.8
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
