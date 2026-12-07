@@ -144304,7 +144304,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "Jai Shree Ram",
+  "clan": "INDIA",
   "th": 18,
   "entries": [
    {
@@ -149894,7 +149894,7 @@
  {
   "tag": "#Q80Q20LP0",
   "name": "Waltuhh",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -152394,6 +152394,39 @@
     "elixir": 256000,
     "darkElixir": 1524,
     "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 2
+   },
+   {
+    "time": "2026-12-07T08:06:23Z",
+    "gold": 271142,
+    "elixir": 259767,
+    "darkElixir": 10126,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 44
+   },
+   {
+    "time": "2026-12-07T08:07:09Z",
+    "gold": 35275,
+    "elixir": 30980,
+    "darkElixir": 3601,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 16
+   },
+   {
+    "time": "2026-12-07T08:07:47Z",
+    "gold": 543,
+    "elixir": 219,
+    "darkElixir": 68,
+    "battleTime": 13,
     "league": "",
     "battleType": "homeVillage",
     "stars": 1,
@@ -203807,7 +203840,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "ELITE WARLORDS",
+  "clan": "سوري وافتخر",
   "th": 16,
   "entries": [
    {
