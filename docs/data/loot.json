@@ -66505,6 +66505,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T09:41:33Z",
+    "gold": 1181318,
+    "elixir": 1246468,
+    "darkElixir": 7698,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-07T09:42:35Z",
+    "gold": 1849280,
+    "elixir": 1179345,
+    "darkElixir": 4958,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -152761,6 +152783,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 2
+   },
+   {
+    "time": "2026-12-07T09:46:08Z",
+    "gold": 1514728,
+    "elixir": 1514728,
+    "darkElixir": 8766,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -187855,7 +187888,7 @@
  {
   "tag": "#9L9PGQ28",
   "name": "Kahluah",
-  "clan": "renaissance",
+  "clan": "SlaughterGang",
   "th": 16,
   "entries": [
    {
@@ -201572,7 +201605,7 @@
  {
   "tag": "#YVCRYVPRQ",
   "name": "ДАРКСИДЕ⚡",
-  "clan": "Uzbekistan",
+  "clan": "",
   "th": 16,
   "entries": [
    {
