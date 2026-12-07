@@ -5207,7 +5207,7 @@
  {
   "tag": "#U0J88QLL",
   "name": "asianmaster8",
-  "clan": "Reapore Crew",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -9818,6 +9818,50 @@
     "elixir": 2038954,
     "darkElixir": 11717,
     "battleTime": 129,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T14:22:29Z",
+    "gold": 2225455,
+    "elixir": 2225468,
+    "darkElixir": 15694,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T14:25:32Z",
+    "gold": 305454,
+    "elixir": 198103,
+    "darkElixir": 3470,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T14:30:36Z",
+    "gold": 206531,
+    "elixir": 229090,
+    "darkElixir": 8501,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T14:33:40Z",
+    "gold": 356892,
+    "elixir": 1975742,
+    "darkElixir": 11978,
+    "battleTime": 144,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -162883,6 +162927,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T23:05:39Z",
+    "gold": 1822959,
+    "elixir": 1208527,
+    "darkElixir": 12568,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -212169,7 +212224,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "Syndicate",
+  "clan": "WarriorsBombers",
   "th": 15,
   "entries": [
    {
