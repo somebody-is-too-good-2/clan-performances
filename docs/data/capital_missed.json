@@ -2,27 +2,36 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
   "missed": 5,
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 7,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#PRCJVPUPJ",
   "name": "King siddharth",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
   "missed": 5,
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 7,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#Q80Q20LP0",
   "name": "Waltuhh",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
   "missed": 2,
-  "attacks": 4,
+  "attacks": 10,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#R8GPG0CCU",
+  "name": "Fiha",
+  "clanTag": "#2R0R982RC",
+  "missed": 1,
+  "attacks": 5,
   "attacksAvailable": 6,
   "seasons": 1
  },
@@ -30,6 +39,24 @@
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
   "clanTag": "#2G9J22R0P",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#L080P9YR0",
+  "name": "Alpha Sierra",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#LQ0C29JLY",
+  "name": "AMIT",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -45,18 +72,54 @@
   "seasons": 1
  },
  {
+  "tag": "#2RGPY8PRQ",
+  "name": "ANKARA MESSI",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#G808UVU92",
+  "name": "Arc'Zen",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
   "tag": "",
   "name": "Archived season total (member details unavailable)",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
   "attacks": 9327,
   "attacksAvailable": 0,
-  "seasons": 79
+  "seasons": 80
+ },
+ {
+  "tag": "#U0J88QLL",
+  "name": "asianmaster8",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
  },
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#GPYYJV0CG",
+  "name": "Azrael",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -65,20 +128,20 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#GJPG0P08C",
@@ -101,7 +164,52 @@
  {
   "tag": "#992CCVJPY",
   "name": "CHAPO GUZHMAN",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#GCY8JPU8L",
+  "name": "Dark God 2",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#R2G8LVV8R",
+  "name": "Dora Dreds 1",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#R2QVQRULP",
+  "name": "Dora Dreiders",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#LC9LLVCRJ",
+  "name": "EK THA PRO",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#8C9R9YLUR",
+  "name": "Flóki",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -110,16 +218,43 @@
  {
   "tag": "#9VJP2Q89J",
   "name": "Het",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#QPJL98L9R",
+  "name": "Hithem V1",
   "clanTag": "#2G9J22R0P",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#G0UGCQGQU",
+  "name": "Hithem V2",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
   "seasons": 1
  },
  {
-  "tag": "#QPJL98L9R",
-  "name": "Hithem V1",
-  "clanTag": "#2G9J22R0P",
+  "tag": "#2UY0YR2YG",
+  "name": "I N F E R N O",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#R2JJ0JP9G",
+  "name": "Iskimaka Dorara",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -139,9 +274,9 @@
   "name": "Juli",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#82CGYU22R",
@@ -155,7 +290,16 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#Y2RL98L20",
+  "name": "Levi Hero!",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -166,14 +310,23 @@
   "name": "liam",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#GL9UC9LL2",
   "name": "Lil Prazy",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#PCVP0U92U",
+  "name": "Lucifer",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -182,7 +335,25 @@
  {
   "tag": "#8JQR80YVV",
   "name": "MD. NAHIDUL",
-  "clanTag": "#2G9J22R0P",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#99UL0J92Q",
+  "name": "MD. NAHIDUL ❣️",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#2RY02LV8",
+  "name": "Mini Kugo",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -193,9 +364,9 @@
   "name": "mini Praz",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#8CRU8Q0V0",
@@ -207,9 +378,27 @@
   "seasons": 1
  },
  {
+  "tag": "#GCVY89CGY",
+  "name": "MIRAJ",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
   "tag": "#PP8CLJC2G",
   "name": "Mochi",
   "clanTag": "#2G9J22R0P",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#LVU2UGCVR",
+  "name": "Muhfli Pakoda",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -225,9 +414,27 @@
   "seasons": 1
  },
  {
+  "tag": "#G99JUCYRJ",
+  "name": "Nurbek",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
   "tag": "#LCL9JRVU",
   "name": "oscer",
   "clanTag": "#2G9J22R0P",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#JYR9UQUU",
+  "name": "Osmir",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -238,14 +445,32 @@
   "name": "Praz",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#RPPY92V0P",
   "name": "Prazy",
   "clanTag": "#2G9J22R0P",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#L8L9UPVR0",
+  "name": "RishiShukla",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "seasons": 1
+ },
+ {
+  "tag": "#LQU9Q8P0U",
+  "name": "Sacred",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
@@ -256,9 +481,9 @@
   "name": "Sniperjaden_4",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#GPP0V0Q92",
@@ -279,22 +504,31 @@
   "seasons": 1
  },
  {
-  "tag": "#R8PLRL2LJ",
-  "name": "Tiny Mochi",
-  "clanTag": "#2G9J22R0P",
+  "tag": "#2R9JLPL9Y",
+  "name": "TEGH THE GREAT",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
   "seasons": 1
  },
  {
+  "tag": "#R8PLRL2LJ",
+  "name": "Tiny Mochi",
+  "clanTag": "#2G9J22R0P",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
   "tag": "#28GQU9V0",
   "name": "Toasty",
   "clanTag": "#2G9J22R0P",
   "missed": 0,
-  "attacks": 6,
-  "attacksAvailable": 6,
-  "seasons": 1
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  },
  {
   "tag": "#QRPY9VLU",
@@ -306,21 +540,39 @@
   "seasons": 1
  },
  {
-  "tag": "#YVPYGG8UQ",
-  "name": "™️⚓VëÑøM⚓™️",
-  "clanTag": "#2G9J22R0P",
+  "tag": "#9U8Y92RJ",
+  "name": "VorReel",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
   "seasons": 1
  },
  {
-  "tag": "#YC02JUPCV",
-  "name": "꧁✰BŁUE✰꧂✈︎",
-  "clanTag": "#2G9J22R0P",
+  "tag": "#9P9GRLCPJ",
+  "name": "WE MD. NAHIDUL",
+  "clanTag": "#QQR8892U",
   "missed": 0,
   "attacks": 6,
   "attacksAvailable": 6,
   "seasons": 1
+ },
+ {
+  "tag": "#YVPYGG8UQ",
+  "name": "™️⚓VëÑøM⚓™️",
+  "clanTag": "#QQR8892U",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
+ },
+ {
+  "tag": "#YC02JUPCV",
+  "name": "꧁✰BŁUE✰꧂✈︎",
+  "clanTag": "#2G9J22R0P",
+  "missed": 0,
+  "attacks": 12,
+  "attacksAvailable": 12,
+  "seasons": 2
  }
 ]
