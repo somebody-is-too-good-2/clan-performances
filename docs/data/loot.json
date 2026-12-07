@@ -180480,6 +180480,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-07T15:37:09Z",
+    "gold": 1057063,
+    "elixir": 945249,
+    "darkElixir": 12167,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-07T15:37:45Z",
+    "gold": 545300,
+    "elixir": 1279045,
+    "darkElixir": 9336,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -195878,7 +195900,7 @@
  {
   "tag": "#909Q0GUQ2",
   "name": "Ninja",
-  "clan": "",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
@@ -215706,7 +215728,7 @@
  {
   "tag": "#G0UGCQGQU",
   "name": "Hithem V2",
-  "clan": "Reaper Two",
+  "clan": "Reapore Crew",
   "th": 15,
   "entries": [
    {
@@ -225171,7 +225193,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "Syndicate",
+  "clan": "Reapore Crew",
   "th": 15,
   "entries": [
    {
