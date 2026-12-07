@@ -120778,6 +120778,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-07T09:31:45Z",
+    "gold": 1944211,
+    "elixir": 1944215,
+    "darkElixir": 16933,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-07T09:32:46Z",
+    "gold": 588349,
+    "elixir": 578990,
+    "darkElixir": 8395,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T09:34:07Z",
+    "gold": 563550,
+    "elixir": 568244,
+    "darkElixir": 6775,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T09:34:30Z",
+    "gold": 556831,
+    "elixir": 568095,
+    "darkElixir": 5160,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 45
+   },
+   {
+    "time": "2026-12-07T09:34:51Z",
+    "gold": 1067281,
+    "elixir": 555591,
+    "darkElixir": 11388,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-07T09:35:54Z",
+    "gold": 813621,
+    "elixir": 1406279,
+    "darkElixir": 7935,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
@@ -194579,7 +194645,7 @@
  {
   "tag": "#909Q0GUQ2",
   "name": "Ninja",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -220755,17 +220821,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-05T09:32:30Z",
-    "gold": 1037665,
-    "elixir": 1101568,
-    "darkElixir": 8369,
-    "battleTime": 153,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-07T07:13:42Z",
     "gold": 958610,
