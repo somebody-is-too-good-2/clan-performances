@@ -13858,6 +13858,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T21:32:22Z",
+    "gold": 1186714,
+    "elixir": 1170399,
+    "darkElixir": 9480,
+    "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -79695,6 +79706,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-07T21:35:47Z",
+    "gold": 2223847,
+    "elixir": 1727321,
+    "darkElixir": 10991,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -119217,6 +119239,17 @@
     "battleTime": 175,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T21:33:27Z",
+    "gold": 1087039,
+    "elixir": 1410118,
+    "darkElixir": 8646,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -207224,7 +207257,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "اسود العراق ♥",
+  "clan": "Alpha Lupus",
   "th": 16,
   "entries": [
    {
@@ -217453,7 +217486,7 @@
  {
   "tag": "#G0UGCQGQU",
   "name": "Hithem V2",
-  "clan": "Reapore Crew",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
@@ -224671,13 +224704,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-05T21:34:41Z",
-    "gold": 965000,
-    "elixir": 965000,
-    "darkElixir": 9970,
-    "battleTime": 147
-   },
    {
     "time": "2026-11-05T21:37:12Z",
     "gold": 965000,

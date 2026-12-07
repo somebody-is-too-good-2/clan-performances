@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T21:32:10Z",
+ "updatedAt": "2026-12-07T21:36:56Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -40,7 +40,7 @@
   {
    "tag": "#22VU0GV8L",
    "name": "Syndicate",
-   "members": 40,
+   "members": 41,
    "level": 19,
    "warLeague": "Master League I",
    "warWins": 218,
@@ -68,6 +68,7 @@
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "525  on /clans/%232J900Y9V0/capitalraidseasons"
+  "525  on /players/%23YY2VVGRCU",
+  "525  on /players/%23YYQGYC200"
  ]
 }
