@@ -121927,6 +121927,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 41
+   },
+   {
+    "time": "2026-12-07T16:54:42Z",
+    "gold": 725270,
+    "elixir": 364342,
+    "darkElixir": 0,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
    }
   ]
  },
@@ -154415,7 +154426,7 @@
  {
   "tag": "#GCRVLQ80U",
   "name": "Allen",
-  "clan": "Legacy 1.0",
+  "clan": "Rising Sins",
   "th": 17,
   "entries": [
    {
@@ -168566,6 +168577,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-07T16:53:51Z",
+    "gold": 2272193,
+    "elixir": 2351483,
+    "darkElixir": 8901,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -171765,13 +171787,6 @@
   "clan": "Band of Reapers",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-05T16:54:26Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 138
-   },
    {
     "time": "2026-11-05T16:58:53Z",
     "gold": 1025000,
@@ -193135,6 +193150,36 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   }
+  ]
+ },
+ {
+  "tag": "#2QL8VLVRR",
+  "name": "MaxWell",
+  "clan": "Reaper Two",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-11-29T10:21:05Z",
+    "gold": 290588,
+    "elixir": 257802,
+    "darkElixir": 5712,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 27
+   },
+   {
+    "time": "2026-11-29T10:23:48Z",
+    "gold": 143841,
+    "elixir": 405714,
+    "darkElixir": 779,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
