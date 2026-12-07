@@ -1313,6 +1313,19 @@
   "avgLoot": 4007.8
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Lucifer",
+  "tag": "#PCVP0U92U",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24038,
+  "avgLoot": 4006.3
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1512,19 +1525,6 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
-  "name": "Lucifer",
-  "tag": "#PCVP0U92U",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18733,
-  "avgLoot": 4683.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
   "name": "Dora Dreiders",
   "tag": "#R2QVQRULP",
   "attacks": 6,
@@ -1579,11 +1579,11 @@
   "clanTag": "#QQR8892U",
   "name": "Alpha Sierra",
   "tag": "#L080P9YR0",
-  "attacks": 3,
+  "attacks": 4,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 11774,
-  "avgLoot": 3924.7
+  "loot": 15505,
+  "avgLoot": 3876.2
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
