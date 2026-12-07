@@ -119285,6 +119285,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T21:46:14Z",
+    "gold": 2443911,
+    "elixir": 1781186,
+    "darkElixir": 12743,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -207290,7 +207301,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Alpha Lupus",
+  "clan": "أساطير العالم",
   "th": 16,
   "entries": [
    {
@@ -224737,20 +224748,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-05T21:42:17Z",
-    "gold": 889551,
-    "elixir": 965000,
-    "darkElixir": 9970,
-    "battleTime": 177
-   },
-   {
-    "time": "2026-11-05T21:45:55Z",
-    "gold": 965000,
-    "elixir": 965000,
-    "darkElixir": 9970,
-    "battleTime": 155
-   },
    {
     "time": "2026-11-05T21:48:36Z",
     "gold": 965000,
