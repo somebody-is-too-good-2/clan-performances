@@ -30487,7 +30487,7 @@
  {
   "tag": "#R0980PPU8",
   "name": "FanTong",
-  "clan": "Phantom",
+  "clan": "AMERICAN X",
   "th": 19,
   "entries": [
    {
@@ -158627,6 +158627,17 @@
     "elixir": 1679477,
     "darkElixir": 9995,
     "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T02:06:19Z",
+    "gold": 1833970,
+    "elixir": 645027,
+    "darkElixir": 12975,
+    "battleTime": 118,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
