@@ -91300,6 +91300,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-07T03:38:59Z",
+    "gold": 931500,
+    "elixir": 927887,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -171169,7 +171180,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "THE WARRIOR",
+  "clan": "Reapore Crew",
   "th": 16,
   "entries": [
    {
@@ -178227,7 +178238,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -185416,6 +185427,17 @@
     "elixir": 815893,
     "darkElixir": 8077,
     "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T03:39:27Z",
+    "gold": 929086,
+    "elixir": 1475056,
+    "darkElixir": 15297,
+    "battleTime": 77,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
