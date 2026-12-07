@@ -2931,7 +2931,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -19441,6 +19441,17 @@
     "battleTime": 134,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T08:21:19Z",
+    "gold": 2026105,
+    "elixir": 2087050,
+    "darkElixir": 12279,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -89056,7 +89067,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -208617,7 +208628,7 @@
  {
   "tag": "#8JCLJLVLQ",
   "name": "Amoo 2.0",
-  "clan": "Reaper Two",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
