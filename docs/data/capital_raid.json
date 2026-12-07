@@ -1460,6 +1460,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "MD. NAHIDUL",
+  "tag": "#8JQR80YVV",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18770,
+  "avgLoot": 4692.5
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Lucifer",
   "tag": "#PCVP0U92U",
   "attacks": 4,
@@ -1525,6 +1538,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "AGENT~FuRiOuS",
+  "tag": "#LVYGJQGRP",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 12104,
+  "avgLoot": 4034.7
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Tiny Mochi",
   "tag": "#R8PLRL2LJ",
   "attacks": 4,
@@ -1532,19 +1558,6 @@
   "missed": null,
   "loot": 11088,
   "avgLoot": 2772.0
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "MD. NAHIDUL",
-  "tag": "#8JQR80YVV",
-  "attacks": 2,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 10890,
-  "avgLoot": 5445.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1584,19 +1597,6 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "AGENT~FuRiOuS",
-  "tag": "#LVYGJQGRP",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 3830,
-  "avgLoot": 3830.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
