@@ -1265,6 +1265,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Alpha Sierra",
+  "tag": "#L080P9YR0",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24544,
+  "avgLoot": 4090.7
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "asianmaster8",
   "tag": "#U0J88QLL",
   "attacks": 6,
@@ -1454,19 +1467,6 @@
   "missed": 0,
   "loot": 22466,
   "avgLoot": 3744.3
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Alpha Sierra",
-  "tag": "#L080P9YR0",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22460,
-  "avgLoot": 4492.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
