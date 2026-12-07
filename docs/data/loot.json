@@ -121960,6 +121960,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T17:06:06Z",
+    "gold": 2273922,
+    "elixir": 2274006,
+    "darkElixir": 11638,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -171821,13 +171832,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-05T17:02:51Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 127
-   },
-   {
     "time": "2026-11-07T08:15:43Z",
     "gold": 1270683,
     "elixir": 1307463,
@@ -205643,7 +205647,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "ميدان تجريش",
+  "clan": "نگهبانان جهنم",
   "th": 16,
   "entries": [
    {
@@ -205838,7 +205842,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "GOD OF WAR",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
