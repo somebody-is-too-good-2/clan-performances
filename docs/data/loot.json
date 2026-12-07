@@ -5113,6 +5113,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-07T03:14:33Z",
+    "gold": 866030,
+    "elixir": 836664,
+    "darkElixir": 10350,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -74702,6 +74713,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-07T03:12:31Z",
+    "gold": 669757,
+    "elixir": 240153,
+    "darkElixir": 1628,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-07T03:13:11Z",
+    "gold": 893114,
+    "elixir": 358340,
+    "darkElixir": 6701,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-07T03:14:47Z",
+    "gold": 381499,
+    "elixir": 527320,
+    "darkElixir": 5036,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -91146,6 +91190,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T03:13:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -203048,7 +203103,7 @@
  {
   "tag": "#LL88G8LGR",
   "name": "♧abolfazl♧",
-  "clan": "بچه های ایران",
+  "clan": "",
   "th": 16,
   "entries": [
    {
