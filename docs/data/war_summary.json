@@ -1,5 +1,47 @@
 [
  {
+  "name": "Mochi",
+  "tag": "#PP8CLJC2G",
+  "clan": "Reaper Two",
+  "th": 19,
+  "wars": 9,
+  "attacksUsed": 18,
+  "attacksAvailable": 18,
+  "missed": 0,
+  "stars": 50,
+  "threeStars": 16,
+  "avgStarsPerAttack": 2.78,
+  "avgDestruction": 96.8
+ },
+ {
+  "name": "Toasty",
+  "tag": "#28GQU9V0",
+  "clan": "Reaper Two",
+  "th": 19,
+  "wars": 8,
+  "attacksUsed": 16,
+  "attacksAvailable": 16,
+  "missed": 0,
+  "stars": 48,
+  "threeStars": 16,
+  "avgStarsPerAttack": 3.0,
+  "avgDestruction": 100.0
+ },
+ {
+  "name": "Bondokk",
+  "tag": "#2LPRVL8CY",
+  "clan": "Reaper Two",
+  "th": 19,
+  "wars": 8,
+  "attacksUsed": 16,
+  "attacksAvailable": 16,
+  "missed": 0,
+  "stars": 45,
+  "threeStars": 14,
+  "avgStarsPerAttack": 2.81,
+  "avgDestruction": 99.3
+ },
+ {
   "name": "Het",
   "tag": "#9VJP2Q89J",
   "clan": "Reaper Crew",
@@ -14,32 +56,18 @@
   "avgDestruction": 83.7
  },
  {
-  "name": "Mochi",
-  "tag": "#PP8CLJC2G",
+  "name": "CHAPO GUZHMAN",
+  "tag": "#992CCVJPY",
   "clan": "Reaper Two",
   "th": 19,
   "wars": 8,
   "attacksUsed": 16,
   "attacksAvailable": 16,
   "missed": 0,
-  "stars": 44,
-  "threeStars": 14,
-  "avgStarsPerAttack": 2.75,
-  "avgDestruction": 96.4
- },
- {
-  "name": "Toasty",
-  "tag": "#28GQU9V0",
-  "clan": "Reaper Two",
-  "th": 19,
-  "wars": 7,
-  "attacksUsed": 14,
-  "attacksAvailable": 14,
-  "missed": 0,
-  "stars": 42,
-  "threeStars": 14,
-  "avgStarsPerAttack": 3.0,
-  "avgDestruction": 100.0
+  "stars": 43,
+  "threeStars": 13,
+  "avgStarsPerAttack": 2.69,
+  "avgDestruction": 96.1
  },
  {
   "name": "VorReel",
@@ -84,6 +112,20 @@
   "avgDestruction": 99.9
  },
  {
+  "name": "Amoo",
+  "tag": "#Y8RLVRJR",
+  "clan": "Reaper Two",
+  "th": 19,
+  "wars": 8,
+  "attacksUsed": 16,
+  "attacksAvailable": 16,
+  "missed": 0,
+  "stars": 40,
+  "threeStars": 12,
+  "avgStarsPerAttack": 2.5,
+  "avgDestruction": 76.4
+ },
+ {
   "name": "Vitosya17",
   "tag": "#8LC0Y2U9L",
   "clan": "THE WARRIOR",
@@ -110,48 +152,6 @@
   "threeStars": 12,
   "avgStarsPerAttack": 2.5,
   "avgDestruction": 96.3
- },
- {
-  "name": "Bondokk",
-  "tag": "#2LPRVL8CY",
-  "clan": "Reaper Two",
-  "th": 19,
-  "wars": 7,
-  "attacksUsed": 14,
-  "attacksAvailable": 14,
-  "missed": 0,
-  "stars": 39,
-  "threeStars": 12,
-  "avgStarsPerAttack": 2.79,
-  "avgDestruction": 99.2
- },
- {
-  "name": "Amoo",
-  "tag": "#Y8RLVRJR",
-  "clan": "Reaper Two",
-  "th": 19,
-  "wars": 7,
-  "attacksUsed": 14,
-  "attacksAvailable": 14,
-  "missed": 0,
-  "stars": 38,
-  "threeStars": 12,
-  "avgStarsPerAttack": 2.71,
-  "avgDestruction": 86.0
- },
- {
-  "name": "CHAPO GUZHMAN",
-  "tag": "#992CCVJPY",
-  "clan": "Reaper Two",
-  "th": 19,
-  "wars": 7,
-  "attacksUsed": 14,
-  "attacksAvailable": 14,
-  "missed": 0,
-  "stars": 37,
-  "threeStars": 11,
-  "avgStarsPerAttack": 2.64,
-  "avgDestruction": 95.6
  },
  {
   "name": "MIRAJ",
@@ -194,6 +194,20 @@
   "threeStars": 12,
   "avgStarsPerAttack": 3.0,
   "avgDestruction": 100.0
+ },
+ {
+  "name": "Hithem V1",
+  "tag": "#QPJL98L9R",
+  "clan": "Reaper Two",
+  "th": 19,
+  "wars": 11,
+  "attacksUsed": 18,
+  "attacksAvailable": 22,
+  "missed": 4,
+  "stars": 35,
+  "threeStars": 8,
+  "avgStarsPerAttack": 1.94,
+  "avgDestruction": 64.2
  },
  {
   "name": "ASL",
@@ -250,20 +264,6 @@
   "threeStars": 9,
   "avgStarsPerAttack": 2.9,
   "avgDestruction": 97.9
- },
- {
-  "name": "Hithem V1",
-  "tag": "#QPJL98L9R",
-  "clan": "Reaper Two",
-  "th": 19,
-  "wars": 10,
-  "attacksUsed": 16,
-  "attacksAvailable": 20,
-  "missed": 4,
-  "stars": 29,
-  "threeStars": 6,
-  "avgStarsPerAttack": 1.81,
-  "avgDestruction": 59.7
  },
  {
   "name": "Неизвестный",
@@ -938,6 +938,20 @@
   "avgDestruction": 100.0
  },
  {
+  "name": "TEGH THE GREAT",
+  "tag": "#2R9JLPL9Y",
+  "clan": "Reaper Two",
+  "th": 17,
+  "wars": 8,
+  "attacksUsed": 11,
+  "attacksAvailable": 16,
+  "missed": 5,
+  "stars": 24,
+  "threeStars": 5,
+  "avgStarsPerAttack": 2.18,
+  "avgDestruction": 93.1
+ },
+ {
   "name": "Toast3r",
   "tag": "#GQUL8P0LR",
   "clan": "Reaper Crew",
@@ -950,20 +964,6 @@
   "threeStars": 6,
   "avgStarsPerAttack": 2.67,
   "avgDestruction": 97.7
- },
- {
-  "name": "TEGH THE GREAT",
-  "tag": "#2R9JLPL9Y",
-  "clan": "Reaper Two",
-  "th": 17,
-  "wars": 7,
-  "attacksUsed": 9,
-  "attacksAvailable": 14,
-  "missed": 5,
-  "stars": 21,
-  "threeStars": 5,
-  "avgStarsPerAttack": 2.33,
-  "avgDestruction": 93.2
  },
  {
   "name": "sq",
@@ -1096,12 +1096,12 @@
   "tag": "#90PCYCLY",
   "clan": "Reaper Two",
   "th": 16,
-  "wars": 7,
-  "attacksUsed": 14,
-  "attacksAvailable": 14,
+  "wars": 8,
+  "attacksUsed": 16,
+  "attacksAvailable": 16,
   "missed": 0,
-  "stars": 42,
-  "threeStars": 14,
+  "stars": 48,
+  "threeStars": 16,
   "avgStarsPerAttack": 3.0,
   "avgDestruction": 100.0
  },
@@ -1306,14 +1306,14 @@
   "tag": "#8JCLJLVLQ",
   "clan": "Reaper Two",
   "th": 15,
-  "wars": 7,
-  "attacksUsed": 14,
-  "attacksAvailable": 14,
+  "wars": 8,
+  "attacksUsed": 16,
+  "attacksAvailable": 16,
   "missed": 0,
-  "stars": 42,
-  "threeStars": 14,
-  "avgStarsPerAttack": 3.0,
-  "avgDestruction": 100.0
+  "stars": 47,
+  "threeStars": 15,
+  "avgStarsPerAttack": 2.94,
+  "avgDestruction": 99.7
  },
  {
   "name": "carbonfin th2",
@@ -1356,6 +1356,20 @@
   "threeStars": 8,
   "avgStarsPerAttack": 2.42,
   "avgDestruction": 93.3
+ },
+ {
+  "name": "Hithem V2",
+  "tag": "#G0UGCQGQU",
+  "clan": "Reaper Two",
+  "th": 15,
+  "wars": 8,
+  "attacksUsed": 14,
+  "attacksAvailable": 16,
+  "missed": 2,
+  "stars": 26,
+  "threeStars": 6,
+  "avgStarsPerAttack": 1.86,
+  "avgDestruction": 53.4
  },
  {
   "name": "Неадекватный",
@@ -1412,20 +1426,6 @@
   "threeStars": 5,
   "avgStarsPerAttack": 2.2,
   "avgDestruction": 86.7
- },
- {
-  "name": "Hithem V2",
-  "tag": "#G0UGCQGQU",
-  "clan": "Reaper Two",
-  "th": 15,
-  "wars": 7,
-  "attacksUsed": 12,
-  "attacksAvailable": 14,
-  "missed": 2,
-  "stars": 20,
-  "threeStars": 4,
-  "avgStarsPerAttack": 1.67,
-  "avgDestruction": 45.6
  },
  {
   "name": "Iskimaka Dorara",
