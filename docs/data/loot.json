@@ -63633,6 +63633,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:33:13Z",
+    "gold": 1035000,
+    "elixir": 907283,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -78291,6 +78302,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-07T04:32:37Z",
+    "gold": 829581,
+    "elixir": 1174016,
+    "darkElixir": 10799,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-07T04:33:33Z",
+    "gold": 668260,
+    "elixir": 656389,
+    "darkElixir": 13148,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-07T04:35:03Z",
+    "gold": 2116460,
+    "elixir": 2153950,
+    "darkElixir": 12904,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
@@ -107539,6 +107583,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-07T04:30:50Z",
+    "gold": 2057644,
+    "elixir": 2057658,
+    "darkElixir": 12367,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-07T04:32:15Z",
+    "gold": 2240756,
+    "elixir": 2213328,
+    "darkElixir": 6628,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:34:16Z",
+    "gold": 1502669,
+    "elixir": 1261365,
+    "darkElixir": 9508,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 89
    }
   ]
  },
@@ -109024,7 +109101,7 @@
  {
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper crew",
   "th": 18,
   "entries": [
    {
@@ -178980,7 +179057,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "Bases",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
