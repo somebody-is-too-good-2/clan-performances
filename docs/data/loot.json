@@ -9696,7 +9696,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reapore Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -13457,7 +13457,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "THE WARRIOR",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -69127,6 +69127,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T01:26:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T01:29:42Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -90932,7 +90954,7 @@
  {
   "tag": "#98UU0GUY",
   "name": "TrueG",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -134392,7 +134414,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Syndicate",
+  "clan": "Reapore Crew",
   "th": 18,
   "entries": [
    {
@@ -167838,6 +167860,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 2
+   },
+   {
+    "time": "2026-12-07T01:26:54Z",
+    "gold": 596573,
+    "elixir": 485752,
+    "darkElixir": 11487,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T01:31:04Z",
+    "gold": 1302053,
+    "elixir": 536801,
+    "darkElixir": 4875,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
