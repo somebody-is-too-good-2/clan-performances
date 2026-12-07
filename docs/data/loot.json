@@ -75368,7 +75368,7 @@
  {
   "tag": "#8PPRV9RP",
   "name": "Rana",
-  "clan": "BERU'S WORLD",
+  "clan": "Indian legends",
   "th": 19,
   "entries": [
    {
@@ -121416,6 +121416,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 43
+   },
+   {
+    "time": "2026-12-07T10:32:15Z",
+    "gold": 480045,
+    "elixir": 887789,
+    "darkElixir": 3752,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-07T10:33:19Z",
+    "gold": 584044,
+    "elixir": 496368,
+    "darkElixir": 3343,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-07T10:34:00Z",
+    "gold": 314198,
+    "elixir": 249856,
+    "darkElixir": 10830,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 46
+   },
+   {
+    "time": "2026-12-07T10:35:42Z",
+    "gold": 1386971,
+    "elixir": 1987057,
+    "darkElixir": 9769,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T10:36:20Z",
+    "gold": 596360,
+    "elixir": 564513,
+    "darkElixir": 11614,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -198340,7 +198395,7 @@
  {
   "tag": "#LRGPRV8UV",
   "name": "SAMARTH",
-  "clan": "Pepies baylar",
+  "clan": "BD BROTHERS",
   "th": 16,
   "entries": [
    {
