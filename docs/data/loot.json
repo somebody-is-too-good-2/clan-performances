@@ -13363,6 +13363,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-07T00:40:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T00:44:14Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -45935,7 +45957,7 @@
  {
   "tag": "#GLLUR8CU2",
   "name": "kepin",
-  "clan": "THE REVENGERS",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -58854,7 +58876,7 @@
  {
   "tag": "#PP8CLJC2G",
   "name": "Mochi",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -88062,7 +88084,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Pancake Platoon",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -155956,6 +155978,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T00:42:02Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },

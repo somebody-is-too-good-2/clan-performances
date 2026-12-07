@@ -1157,6 +1157,19 @@
   "avgLoot": 4152.0
  },
  {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Mochi",
+  "tag": "#PP8CLJC2G",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24883,
+  "avgLoot": 4976.6
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1415,19 +1428,6 @@
   "missed": null,
   "loot": 21925,
   "avgLoot": 3654.2
- },
- {
-  "seasonId": "2026-12-04T07:00:00Z",
-  "seasonStart": "2026-12-04T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Mochi",
-  "tag": "#PP8CLJC2G",
-  "attacks": 4,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 20110,
-  "avgLoot": 5027.5
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
