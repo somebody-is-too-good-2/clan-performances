@@ -76891,13 +76891,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-05T16:16:51Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 158
-   },
-   {
     "time": "2026-11-05T16:37:04Z",
     "gold": 1031533,
     "elixir": 1035000,
@@ -150698,6 +150691,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-07T16:15:09Z",
+    "gold": 1902824,
+    "elixir": 893229,
+    "darkElixir": 11912,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -168778,7 +168782,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "EverWarLeague™",
+  "clan": "Everdraco™",
   "th": 17,
   "entries": [
    {
@@ -171452,13 +171456,6 @@
   "clan": "Band of Reapers",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-05T16:13:41Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 133
-   },
    {
     "time": "2026-11-05T16:17:35Z",
     "gold": 1025000,
@@ -205573,7 +205570,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "BASEKE",
+  "clan": "أبطال الحروب",
   "th": 16,
   "entries": [
    {
