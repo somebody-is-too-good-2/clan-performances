@@ -59508,6 +59508,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 40
+   },
+   {
+    "time": "2026-12-07T10:11:46Z",
+    "gold": 269,
+    "elixir": 137066,
+    "darkElixir": 8010,
+    "battleTime": 3,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 9
+   },
+   {
+    "time": "2026-12-07T10:12:22Z",
+    "gold": 80019,
+    "elixir": 46031,
+    "darkElixir": 6996,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 22
    }
   ]
  },
@@ -121207,6 +121229,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T10:12:19Z",
+    "gold": 2103459,
+    "elixir": 2063460,
+    "darkElixir": 14582,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-07T10:13:22Z",
+    "gold": 1081269,
+    "elixir": 265806,
+    "darkElixir": 5287,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T10:14:32Z",
+    "gold": 809964,
+    "elixir": 732303,
+    "darkElixir": 9348,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 86
    }
   ]
  },
@@ -180109,7 +180164,7 @@
  {
   "tag": "#GYCJJG0UR",
   "name": "charvik",
-  "clan": "*_*WORRIOR'S*_1",
+  "clan": "*CLAN*_*WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -180897,7 +180952,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "Bases",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -191476,7 +191531,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "درمانسرا",
+  "clan": "M.I.S 456",
   "th": 16,
   "entries": [
    {
@@ -207554,7 +207609,7 @@
  {
   "tag": "#QRP8YULQ2",
   "name": "❤wizard❤",
-  "clan": "Persian Gulf",
+  "clan": "mbdyan",
   "th": 16,
   "entries": [
    {
