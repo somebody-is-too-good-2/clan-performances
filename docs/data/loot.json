@@ -89056,7 +89056,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Reaper Two",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -194411,6 +194411,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T07:51:04Z",
+    "gold": 424580,
+    "elixir": 240602,
+    "darkElixir": 4344,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 98
    }
   ]
  },
