@@ -120569,6 +120569,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T08:26:18Z",
+    "gold": 1498828,
+    "elixir": 1654630,
+    "darkElixir": 11004,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -144315,7 +144326,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "INDIA",
+  "clan": "Jai Shree Ram",
   "th": 18,
   "entries": [
    {
@@ -172212,6 +172223,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-07T08:26:13Z",
+    "gold": 1096758,
+    "elixir": 653496,
+    "darkElixir": 1654,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 50
    }
   ]
  },
@@ -208628,7 +208650,7 @@
  {
   "tag": "#8JCLJLVLQ",
   "name": "Amoo 2.0",
-  "clan": "Syndicate",
+  "clan": "Reaper Two",
   "th": 15,
   "entries": [
    {
