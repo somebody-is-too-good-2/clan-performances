@@ -108228,7 +108228,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "Ores",
+  "clan": "Lightborn",
   "th": 18,
   "entries": [
    {
@@ -149376,7 +149376,7 @@
  {
   "tag": "#QR8VY2LYJ",
   "name": "V E N O M",
-  "clan": "DANGEROUS",
+  "clan": "Dm★Legend",
   "th": 18,
   "entries": [
    {
@@ -191089,13 +191089,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-05T08:01:03Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 154
-   },
-   {
     "time": "2026-11-06T16:18:25Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -194415,6 +194408,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-07T07:57:08Z",
+    "gold": 634431,
+    "elixir": 1125544,
+    "darkElixir": 7126,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
