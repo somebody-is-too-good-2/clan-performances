@@ -5080,6 +5080,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-07T03:02:51Z",
+    "gold": 1031870,
+    "elixir": 1035000,
+    "darkElixir": 9020,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -36830,7 +36841,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "GUARDIANS",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -91058,6 +91069,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T03:01:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T03:05:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -229402,6 +229435,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-07T03:02:29Z",
+    "gold": 452189,
+    "elixir": 210735,
+    "darkElixir": 4583,
+    "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
