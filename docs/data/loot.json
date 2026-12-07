@@ -120734,6 +120734,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 28
+   },
+   {
+    "time": "2026-12-07T09:22:24Z",
+    "gold": 1256867,
+    "elixir": 1233566,
+    "darkElixir": 6537,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T09:24:41Z",
+    "gold": 1027133,
+    "elixir": 1041558,
+    "darkElixir": 7319,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-07T09:26:36Z",
+    "gold": 1240824,
+    "elixir": 972648,
+    "darkElixir": 15234,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -180380,7 +180413,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "THE WARRIOR",
+  "clan": "Bases",
   "th": 16,
   "entries": [
    {
@@ -206765,7 +206798,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "سنعود بعد قليل",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -220711,17 +220744,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-05T09:22:51Z",
-    "gold": 9626,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 9
-   },
    {
     "time": "2026-11-05T09:32:30Z",
     "gold": 1037665,
