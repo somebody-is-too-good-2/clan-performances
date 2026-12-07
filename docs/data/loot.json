@@ -63578,6 +63578,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:14:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -78144,6 +78155,17 @@
     "elixir": 2058206,
     "darkElixir": 11146,
     "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:15:04Z",
+    "gold": 2063700,
+    "elixir": 2035448,
+    "darkElixir": 11985,
+    "battleTime": 129,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -108859,7 +108881,7 @@
  {
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
-  "clan": "Reapore Crew",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
    {
@@ -178815,7 +178837,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "Syndicate",
+  "clan": "Bases",
   "th": 16,
   "entries": [
    {
@@ -186048,6 +186070,17 @@
     "elixir": 1792139,
     "darkElixir": 3535,
     "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T04:16:08Z",
+    "gold": 2299343,
+    "elixir": 1811975,
+    "darkElixir": 10331,
+    "battleTime": 136,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,

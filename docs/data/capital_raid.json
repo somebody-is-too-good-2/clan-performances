@@ -1514,11 +1514,11 @@
   "clanTag": "#QQR8892U",
   "name": "Sniperjaden_4",
   "tag": "#YCY08LR",
-  "attacks": 5,
+  "attacks": 6,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 14084,
-  "avgLoot": 2816.8
+  "loot": 17759,
+  "avgLoot": 2959.8
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1532,6 +1532,19 @@
   "missed": null,
   "loot": 11088,
   "avgLoot": 2772.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "MD. NAHIDUL",
+  "tag": "#8JQR80YVV",
+  "attacks": 2,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 10890,
+  "avgLoot": 5445.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1571,6 +1584,19 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
+ },
+ {
+  "seasonId": "2026-12-04T07:00:00Z",
+  "seasonStart": "2026-12-04T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "AGENT~FuRiOuS",
+  "tag": "#LVYGJQGRP",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 3830,
+  "avgLoot": 3830.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
