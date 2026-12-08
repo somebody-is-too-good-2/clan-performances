@@ -10078,7 +10078,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "THE WARRIOR",
+  "clan": "Payitaht",
   "th": 19,
   "entries": [
    {
@@ -42639,6 +42639,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-08T14:12:02Z",
+    "gold": 893988,
+    "elixir": 914309,
+    "darkElixir": 5488,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
    }
   ]
  },
@@ -77362,7 +77373,7 @@
  {
   "tag": "#8PPRV9RP",
   "name": "Rana",
-  "clan": "Indian legends",
+  "clan": "BERU'S WORLD",
   "th": 19,
   "entries": [
    {
@@ -142218,6 +142229,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T14:12:19Z",
+    "gold": 621000,
+    "elixir": 828000,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 86
    }
   ]
  },
@@ -172723,6 +172745,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T14:13:58Z",
+    "gold": 1025000,
+    "elixir": 1023808,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-08T14:15:27Z",
+    "gold": 1963325,
+    "elixir": 2373848,
+    "darkElixir": 8321,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-08T14:16:34Z",
+    "gold": 386948,
+    "elixir": 828620,
+    "darkElixir": 2148,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
@@ -190674,17 +190729,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-06T14:16:03Z",
-    "gold": 614400,
-    "elixir": 703389,
-    "darkElixir": 10310,
-    "battleTime": 179,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
     "time": "2026-11-06T21:29:55Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -192137,7 +192181,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "Reaper Two",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
