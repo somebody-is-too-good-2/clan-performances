@@ -129752,6 +129752,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T04:09:45Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -204423,7 +204434,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "REQ N REQ N GO",
+  "clan": "",
   "th": 16,
   "entries": [
    {
