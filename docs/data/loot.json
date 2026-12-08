@@ -45903,13 +45903,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-06T07:45:09Z",
-    "gold": 621000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-07T22:09:54Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -163154,17 +163147,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-06T07:45:59Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-08T08:05:27Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -171509,6 +171491,17 @@
     "battleTime": 108,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T07:45:32Z",
+    "gold": 1339413,
+    "elixir": 1488055,
+    "darkElixir": 6453,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -188079,7 +188072,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Lemon Choy ссср",
+  "clan": "UZB_GOLD",
   "th": 16,
   "entries": [
    {
@@ -239492,9 +239485,87 @@
  {
   "tag": "#R9R98RJU0",
   "name": "@Legend⁷⁵²⁵",
-  "clan": "Legend ⚡ clan",
+  "clan": "Syndicate",
   "th": 7,
-  "entries": []
+  "entries": [
+   {
+    "time": "2026-12-07T17:57:02Z",
+    "gold": 108166,
+    "elixir": 109475,
+    "darkElixir": 380,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T17:58:31Z",
+    "gold": 21104,
+    "elixir": 21467,
+    "darkElixir": 0,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T18:00:54Z",
+    "gold": 39502,
+    "elixir": 35014,
+    "darkElixir": 0,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T18:01:49Z",
+    "gold": 21416,
+    "elixir": 12436,
+    "darkElixir": 0,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 37
+   },
+   {
+    "time": "2026-12-07T18:14:30Z",
+    "gold": 67000,
+    "elixir": 67000,
+    "darkElixir": 260,
+    "battleTime": 111,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T18:20:07Z",
+    "gold": 22000,
+    "elixir": 22000,
+    "darkElixir": 90,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T18:23:20Z",
+    "gold": 40000,
+    "elixir": 40000,
+    "darkElixir": 160,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
  },
  {
   "tag": "#GCGVPVJ9V",
