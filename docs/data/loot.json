@@ -45965,7 +45965,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "DARK AVENGERS",
+  "clan": "sthh",
   "th": 19,
   "entries": [
    {
@@ -66361,6 +66361,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-08T20:41:15Z",
+    "gold": 960284,
+    "elixir": 1121583,
+    "darkElixir": 11060,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
@@ -78241,6 +78252,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-08T20:36:48Z",
+    "gold": 1176062,
+    "elixir": 1392072,
+    "darkElixir": 6356,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-08T20:37:35Z",
+    "gold": 355785,
+    "elixir": 188979,
+    "darkElixir": 2711,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-08T20:37:59Z",
+    "gold": 1250497,
+    "elixir": 448703,
+    "darkElixir": 4959,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-08T20:38:26Z",
+    "gold": 512639,
+    "elixir": 770184,
+    "darkElixir": 8826,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-08T20:38:47Z",
+    "gold": 412586,
+    "elixir": 603985,
+    "darkElixir": 6081,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
