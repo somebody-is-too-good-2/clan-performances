@@ -112259,7 +112259,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "ZeroToHero!CW's",
+  "clan": "ZeroToHero!",
   "th": 19,
   "entries": [
    {
@@ -186733,6 +186733,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-08T21:05:58Z",
+    "gold": 333952,
+    "elixir": 683630,
+    "darkElixir": 6946,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 41
    }
   ]
  },
