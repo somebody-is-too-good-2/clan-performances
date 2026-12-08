@@ -60504,6 +60504,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 22
+   },
+   {
+    "time": "2026-12-08T08:38:38Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -90726,6 +90737,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T08:36:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T08:40:36Z",
+    "gold": 1003709,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -141184,13 +141217,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-06T08:38:23Z",
-    "gold": 820000,
-    "elixir": 820000,
-    "darkElixir": 8256,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-06T11:53:05Z",
     "gold": 820000,
     "elixir": 820000,
@@ -172545,7 +172571,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "alone❤️✨",
+  "clan": "",
   "th": 17,
   "entries": [
    {
