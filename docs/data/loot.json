@@ -47117,7 +47117,7 @@
  {
   "tag": "#GLLUR8CU2",
   "name": "kepin",
-  "clan": "THE REVENGERS",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -77723,7 +77723,7 @@
  {
   "tag": "#YCY08LR",
   "name": "Sniperjaden_4",
-  "clan": "THE WARRIOR",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -129697,6 +129697,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T03:39:23Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -166886,13 +166897,6 @@
   "clan": "Syndicate",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-06T03:38:47Z",
-    "gold": 891511,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 173
-   },
    {
     "time": "2026-11-06T04:43:27Z",
     "gold": 692644,
