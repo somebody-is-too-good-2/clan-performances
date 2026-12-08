@@ -2931,7 +2931,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "test",
   "th": 19,
   "entries": [
    {
@@ -16880,7 +16880,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Two",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -38306,7 +38306,7 @@
  {
   "tag": "#9VJP2Q89J",
   "name": "Het",
-  "clan": "Unknown 11",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -60867,6 +60867,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T10:02:06Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T10:04:58Z",
+    "gold": 828000,
+    "elixir": 746361,
+    "darkElixir": 8280,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 93
    }
   ]
  },
@@ -185016,7 +185038,7 @@
  {
   "tag": "#GYCJJG0UR",
   "name": "charvik",
-  "clan": "*CLAN*_*WARRIOR",
+  "clan": "*_*WORRIOR'S*_1",
   "th": 16,
   "entries": [
    {
@@ -204399,7 +204421,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "CORONA",
+  "clan": "《THE REVENGERS》",
   "th": 16,
   "entries": [
    {
@@ -209944,7 +209966,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "AKATSKI",
+  "clan": "كلان الاصدقاء",
   "th": 16,
   "entries": [
    {
