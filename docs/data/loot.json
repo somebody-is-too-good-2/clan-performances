@@ -159046,7 +159046,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "IRAQ",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -168457,6 +168457,17 @@
     "elixir": 1560215,
     "darkElixir": 11810,
     "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T11:19:32Z",
+    "gold": 1745340,
+    "elixir": 1713340,
+    "darkElixir": 12852,
+    "battleTime": 137,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -206360,7 +206371,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "",
+  "clan": "STAR GAMMER",
   "th": 16,
   "entries": [
    {
