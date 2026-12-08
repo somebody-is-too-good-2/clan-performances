@@ -57252,6 +57252,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T11:34:00Z",
+    "gold": 1806832,
+    "elixir": 1806853,
+    "darkElixir": 5437,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -103519,13 +103530,6 @@
   "clan": "Syndicate",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-06T11:33:29Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-06T14:29:12Z",
     "gold": 1035000,
