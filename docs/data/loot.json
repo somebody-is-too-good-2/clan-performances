@@ -78472,6 +78472,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-08T20:48:41Z",
+    "gold": 515395,
+    "elixir": 780437,
+    "darkElixir": 2923,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-08T20:49:05Z",
+    "gold": 625428,
+    "elixir": 318367,
+    "darkElixir": 1328,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-08T20:49:28Z",
+    "gold": 600605,
+    "elixir": 1162272,
+    "darkElixir": 3060,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
    }
   ]
  },
@@ -132184,6 +132217,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-08T20:51:11Z",
+    "gold": 1632321,
+    "elixir": 1458140,
+    "darkElixir": 14355,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -211920,7 +211964,7 @@
  {
   "tag": "#PYY8R8RVC",
   "name": "ساحق الجماجم",
-  "clan": "",
+  "clan": "heroes egypt",
   "th": 16,
   "entries": [
    {
