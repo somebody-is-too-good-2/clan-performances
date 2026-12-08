@@ -76451,7 +76451,7 @@
  {
   "tag": "#8PPRV9RP",
   "name": "Rana",
-  "clan": "Polish Power Ak",
+  "clan": "Indian legends",
   "th": 19,
   "entries": [
    {
@@ -237354,6 +237354,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 42
+   },
+   {
+    "time": "2026-12-08T03:02:51Z",
+    "gold": 424854,
+    "elixir": 449850,
+    "darkElixir": 0,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-08T03:04:49Z",
+    "gold": 83920,
+    "elixir": 27348,
+    "darkElixir": 127,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
