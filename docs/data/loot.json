@@ -2931,7 +2931,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -5201,6 +5201,83 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-08T03:34:17Z",
+    "gold": 1954680,
+    "elixir": 2245606,
+    "darkElixir": 11923,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-08T03:35:43Z",
+    "gold": 920456,
+    "elixir": 880056,
+    "darkElixir": 8201,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-08T03:36:35Z",
+    "gold": 1446272,
+    "elixir": 1446265,
+    "darkElixir": 9790,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-08T03:37:29Z",
+    "gold": 338441,
+    "elixir": 242951,
+    "darkElixir": 4653,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-08T03:38:10Z",
+    "gold": 591928,
+    "elixir": 443160,
+    "darkElixir": 8090,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-08T03:38:56Z",
+    "gold": 397518,
+    "elixir": 827299,
+    "darkElixir": 9425,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-08T04:31:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -129780,7 +129857,7 @@
  {
   "tag": "#9C9G80Y8G",
   "name": "JaY 11",
-  "clan": "Req",
+  "clan": "INDIAN KINGDOM",
   "th": 18,
   "entries": [
    {
@@ -140795,6 +140872,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-08T04:30:10Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -207661,7 +207749,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "",
+  "clan": "الفرسان⚔️✨.",
   "th": 16,
   "entries": [
    {
@@ -225361,13 +225449,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-06T04:26:58Z",
-    "gold": 607800,
-    "elixir": 810400,
-    "darkElixir": 0,
-    "battleTime": 167
-   },
    {
     "time": "2026-11-06T04:43:05Z",
     "gold": 1013000,
