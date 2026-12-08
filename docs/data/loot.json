@@ -31493,7 +31493,7 @@
  {
   "tag": "#R0980PPU8",
   "name": "FanTong",
-  "clan": "Phantom",
+  "clan": "AMERICAN X",
   "th": 19,
   "entries": [
    {
@@ -161265,6 +161265,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-08T01:37:22Z",
+    "gold": 1027150,
+    "elixir": 744407,
+    "darkElixir": 10862,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-08T01:37:38Z",
+    "gold": 136196,
+    "elixir": 138243,
+    "darkElixir": 180,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 33
+   },
+   {
+    "time": "2026-12-08T01:38:08Z",
+    "gold": 454778,
+    "elixir": 452322,
+    "darkElixir": 9912,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-08T01:38:58Z",
+    "gold": 675033,
+    "elixir": 1085394,
+    "darkElixir": 7896,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-08T01:39:41Z",
+    "gold": 1100877,
+    "elixir": 839664,
+    "darkElixir": 8054,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-08T01:40:06Z",
+    "gold": 371627,
+    "elixir": 323158,
+    "darkElixir": 5057,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-08T01:40:30Z",
+    "gold": 379032,
+    "elixir": 1069915,
+    "darkElixir": 9641,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-08T01:40:56Z",
+    "gold": 179251,
+    "elixir": 1001993,
+    "darkElixir": 8967,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
