@@ -10100,7 +10100,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "THE WARRIOR",
+  "clan": "ASL",
   "th": 19,
   "entries": [
    {
@@ -16998,7 +16998,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Two",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -66268,7 +66268,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "Will of Salem",
+  "clan": "3 Star in SUN",
   "th": 19,
   "entries": [
    {
@@ -104156,7 +104156,7 @@
  {
   "tag": "#QJ0P0U082",
   "name": "ĐĶ",
-  "clan": "NEVER GIVE UP",
+  "clan": "INDIAN★WARRIORS",
   "th": 19,
   "entries": [
    {
@@ -173684,7 +173684,7 @@
  {
   "tag": "#LRPVYVRV2",
   "name": "xPICx",
-  "clan": "Reaper Two",
+  "clan": "OCEAN 99 [2]",
   "th": 17,
   "entries": [
    {
@@ -195388,6 +195388,17 @@
     "elixir": 1349632,
     "darkElixir": 9057,
     "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T18:33:43Z",
+    "gold": 1089052,
+    "elixir": 959375,
+    "darkElixir": 11517,
+    "battleTime": 118,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -217189,20 +217200,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-06T18:32:09Z",
-    "gold": 213171,
-    "elixir": 151638,
-    "darkElixir": 694,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-06T18:32:42Z",
-    "gold": 291393,
-    "elixir": 106492,
-    "darkElixir": 3490,
-    "battleTime": 27
-   },
    {
     "time": "2026-11-08T21:14:52Z",
     "gold": 1025000,
