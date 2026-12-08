@@ -20425,7 +20425,7 @@
  {
   "tag": "#QQ0UU980",
   "name": "Briscoe",
-  "clan": "THE WARRIOR",
+  "clan": "Ched",
   "th": 19,
   "entries": [
    {
@@ -45888,7 +45888,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "GreenEternity™️",
+  "clan": "DARK AVENGERS",
   "th": 19,
   "entries": [
    {
@@ -103088,6 +103088,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-08T15:57:37Z",
+    "gold": 2199846,
+    "elixir": 1727976,
+    "darkElixir": 8919,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -159755,7 +159766,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "الأبطال",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -184431,6 +184442,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-08T15:58:10Z",
+    "gold": 668579,
+    "elixir": 680527,
+    "darkElixir": 6185,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-08T16:00:01Z",
+    "gold": 1376819,
+    "elixir": 1064477,
+    "darkElixir": 5707,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-08T16:00:59Z",
+    "gold": 892999,
+    "elixir": 832568,
+    "darkElixir": 11404,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-08T16:02:03Z",
+    "gold": 653564,
+    "elixir": 704636,
+    "darkElixir": 10775,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
@@ -214686,7 +214741,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "...",
+  "clan": "KING & QUEEN 2",
   "th": 16,
   "entries": [
    {
