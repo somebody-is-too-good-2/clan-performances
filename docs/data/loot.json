@@ -60559,6 +60559,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T08:54:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -90832,6 +90843,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T08:53:42Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 120,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -184927,6 +184949,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T08:56:19Z",
+    "gold": 2054360,
+    "elixir": 2032770,
+    "darkElixir": 15314,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -193526,7 +193559,7 @@
  {
   "tag": "#29UY28CLP",
   "name": "kenq f d",
-  "clan": "Request Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
