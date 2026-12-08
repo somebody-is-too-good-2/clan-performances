@@ -71715,6 +71715,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-08T12:47:03Z",
+    "gold": 2513262,
+    "elixir": 2271372,
+    "darkElixir": 14667,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -142052,17 +142063,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-06T12:48:28Z",
-    "gold": 768748,
-    "elixir": 817456,
-    "darkElixir": 8256,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 91
-   },
-   {
     "time": "2026-11-06T14:41:11Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -149194,7 +149194,7 @@
  {
   "tag": "#9YULCURQ8",
   "name": "Utkarsh",
-  "clan": "THE WARRIOR",
+  "clan": "The OGs !",
   "th": 18,
   "entries": [
    {
@@ -154208,6 +154208,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-08T12:49:17Z",
+    "gold": 2411210,
+    "elixir": 2311335,
+    "darkElixir": 16392,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
