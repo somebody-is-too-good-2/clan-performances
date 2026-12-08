@@ -103182,7 +103182,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "ELITE SPEC OPS2",
+  "clan": "ELITE SPEC OPS",
   "th": 19,
   "entries": [
    {
@@ -198502,13 +198502,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-06T16:18:25Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 158
-   },
-   {
     "time": "2026-11-06T16:22:36Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -241117,6 +241110,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-08T16:18:29Z",
+    "gold": 541219,
+    "elixir": 383620,
+    "darkElixir": 3038,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-08T16:20:20Z",
+    "gold": 25527,
+    "elixir": 477167,
+    "darkElixir": 5232,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
