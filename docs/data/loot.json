@@ -65123,6 +65123,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-08T05:36:13Z",
+    "gold": 494448,
+    "elixir": 845113,
+    "darkElixir": 4491,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-08T05:36:47Z",
+    "gold": 995354,
+    "elixir": 1464185,
+    "darkElixir": 2551,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
@@ -130000,7 +130022,7 @@
  {
   "tag": "#9C9G80Y8G",
   "name": "JaY 11",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -192173,6 +192195,17 @@
     "elixir": 987000,
     "darkElixir": 10090,
     "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T05:39:17Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 152,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
