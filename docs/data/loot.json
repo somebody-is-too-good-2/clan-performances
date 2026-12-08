@@ -136835,6 +136835,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-08T03:12:50Z",
+    "gold": 1117101,
+    "elixir": 817888,
+    "darkElixir": 4168,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T03:16:12Z",
+    "gold": 666715,
+    "elixir": 2251815,
+    "darkElixir": 13130,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -169676,7 +169698,7 @@
  {
   "tag": "#9JVGJGL8Q",
   "name": "Who's Next ❓",
-  "clan": "Syndicate",
+  "clan": "# Req n Leave",
   "th": 17,
   "entries": [
    {
@@ -237380,6 +237402,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-08T03:14:12Z",
+    "gold": 393390,
+    "elixir": 356795,
+    "darkElixir": 3186,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
