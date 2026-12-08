@@ -694,6 +694,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T16:16:20Z",
+    "gold": 1680213,
+    "elixir": 1121627,
+    "darkElixir": 6238,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -50933,6 +50944,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-08T16:12:40Z",
+    "gold": 2103837,
+    "elixir": 1059385,
+    "darkElixir": 8790,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-08T16:15:24Z",
+    "gold": 473502,
+    "elixir": 567517,
+    "darkElixir": 4428,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-08T16:16:52Z",
+    "gold": 1504763,
+    "elixir": 375597,
+    "darkElixir": 5602,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
    }
   ]
  },
@@ -203626,7 +203670,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "#CTENATION",
+  "clan": "Antihype",
   "th": 16,
   "entries": [
    {
@@ -209185,7 +209229,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "",
+  "clan": "اسياد العرب",
   "th": 16,
   "entries": [
    {
@@ -241062,6 +241106,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-08T16:16:08Z",
+    "gold": 242469,
+    "elixir": 320758,
+    "darkElixir": 7347,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
