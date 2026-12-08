@@ -37674,7 +37674,7 @@
  {
   "tag": "#8JR9YVJ0Y",
   "name": "G3 Pranav",
-  "clan": "G3’s Clan",
+  "clan": "3☆ in the ⓢⓤⓝ",
   "th": 19,
   "entries": [
    {
@@ -145977,6 +145977,70 @@
   ]
  },
  {
+  "tag": "#QV2PQQRJL",
+  "name": "Rishad",
+  "clan": "سلطان",
+  "th": 18,
+  "entries": [
+   {
+    "time": "2026-11-09T17:25:29Z",
+    "gold": 1014510,
+    "elixir": 1629234,
+    "darkElixir": 12730,
+    "battleTime": 34
+   },
+   {
+    "time": "2026-11-09T17:27:12Z",
+    "gold": 678976,
+    "elixir": 549336,
+    "darkElixir": 6843,
+    "battleTime": 48
+   },
+   {
+    "time": "2026-11-10T04:36:27Z",
+    "gold": 2363555,
+    "elixir": 1239964,
+    "darkElixir": 19836,
+    "battleTime": 44
+   },
+   {
+    "time": "2026-11-10T06:10:36Z",
+    "gold": 1999313,
+    "elixir": 1346000,
+    "darkElixir": 12782,
+    "battleTime": 28
+   },
+   {
+    "time": "2026-11-11T03:21:57Z",
+    "gold": 1586460,
+    "elixir": 1995406,
+    "darkElixir": 18411,
+    "battleTime": 128
+   },
+   {
+    "time": "2026-11-11T03:23:53Z",
+    "gold": 2023000,
+    "elixir": 1504593,
+    "darkElixir": 17000,
+    "battleTime": 82
+   },
+   {
+    "time": "2026-11-11T06:24:03Z",
+    "gold": 1232712,
+    "elixir": 1348814,
+    "darkElixir": 9432,
+    "battleTime": 127
+   },
+   {
+    "time": "2026-11-11T06:35:01Z",
+    "gold": 239960,
+    "elixir": 194305,
+    "darkElixir": 7450,
+    "battleTime": 58
+   }
+  ]
+ },
+ {
   "tag": "#YGR89L22L",
   "name": "RohanVIRU5",
   "clan": "CODE: TERMY",
@@ -147489,6 +147553,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 80,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T06:38:38Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 111,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -164885,70 +164960,6 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
-   }
-  ]
- },
- {
-  "tag": "#QV2PQQRJL",
-  "name": "Rishad",
-  "clan": "سلطان",
-  "th": 17,
-  "entries": [
-   {
-    "time": "2026-11-09T17:25:29Z",
-    "gold": 1014510,
-    "elixir": 1629234,
-    "darkElixir": 12730,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-09T17:27:12Z",
-    "gold": 678976,
-    "elixir": 549336,
-    "darkElixir": 6843,
-    "battleTime": 48
-   },
-   {
-    "time": "2026-11-10T04:36:27Z",
-    "gold": 2363555,
-    "elixir": 1239964,
-    "darkElixir": 19836,
-    "battleTime": 44
-   },
-   {
-    "time": "2026-11-10T06:10:36Z",
-    "gold": 1999313,
-    "elixir": 1346000,
-    "darkElixir": 12782,
-    "battleTime": 28
-   },
-   {
-    "time": "2026-11-11T03:21:57Z",
-    "gold": 1586460,
-    "elixir": 1995406,
-    "darkElixir": 18411,
-    "battleTime": 128
-   },
-   {
-    "time": "2026-11-11T03:23:53Z",
-    "gold": 2023000,
-    "elixir": 1504593,
-    "darkElixir": 17000,
-    "battleTime": 82
-   },
-   {
-    "time": "2026-11-11T06:24:03Z",
-    "gold": 1232712,
-    "elixir": 1348814,
-    "darkElixir": 9432,
-    "battleTime": 127
-   },
-   {
-    "time": "2026-11-11T06:35:01Z",
-    "gold": 239960,
-    "elixir": 194305,
-    "darkElixir": 7450,
-    "battleTime": 58
    }
   ]
  },
