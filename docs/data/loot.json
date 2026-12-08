@@ -88151,7 +88151,7 @@
  {
   "tag": "#LLV2JP2CP",
   "name": "sq",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -156321,7 +156321,7 @@
  {
   "tag": "#Q0JRCLLL8",
   "name": "❤️Jash❤️",
-  "clan": "Savage 8.9",
+  "clan": "Nexus",
   "th": 18,
   "entries": [
    {
@@ -192203,6 +192203,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T08:17:54Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 161,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
