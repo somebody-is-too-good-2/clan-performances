@@ -188843,7 +188843,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "UZB",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
@@ -206871,7 +206871,7 @@
  {
   "tag": "#QGV0QJ8U0",
   "name": "{♡mahyar♡}",
-  "clan": "وار زنان برتر",
+  "clan": "نفس",
   "th": 16,
   "entries": [
    {
@@ -209977,7 +209977,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "فرسان العهد",
+  "clan": "اسود العراق ♥",
   "th": 16,
   "entries": [
    {
@@ -221175,7 +221175,7 @@
  {
   "tag": "#R2JJ0JP9G",
   "name": "Iskimaka Dorara",
-  "clan": "Payitaht Unt 3",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -232216,6 +232216,17 @@
     "elixir": 1111230,
     "darkElixir": 6503,
     "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T10:15:27Z",
+    "gold": 1986044,
+    "elixir": 2135397,
+    "darkElixir": 13291,
+    "battleTime": 154,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
