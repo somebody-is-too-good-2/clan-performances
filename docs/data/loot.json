@@ -103523,13 +103523,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-06T11:09:32Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 166
-   },
-   {
     "time": "2026-11-06T11:16:13Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -130754,6 +130747,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 115,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T11:08:50Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 157,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -168453,6 +168457,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T11:07:16Z",
+    "gold": 1733385,
+    "elixir": 1560215,
+    "darkElixir": 11810,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -193580,7 +193595,7 @@
  {
   "tag": "#9L9PGQ28",
   "name": "Kahluah",
-  "clan": "SlaughterGang",
+  "clan": "renaissance",
   "th": 16,
   "entries": [
    {
@@ -212589,7 +212604,7 @@
  {
   "tag": "#P9JU9GVUC",
   "name": "✌الفلسطيني✌",
-  "clan": "اسود الرافدين",
+  "clan": "",
   "th": 16,
   "entries": [
    {
