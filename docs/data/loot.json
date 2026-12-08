@@ -31493,7 +31493,7 @@
  {
   "tag": "#R0980PPU8",
   "name": "FanTong",
-  "clan": "AMERICAN X",
+  "clan": "Phantom",
   "th": 19,
   "entries": [
    {
@@ -140674,6 +140674,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-08T01:29:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -161078,6 +161089,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-08T01:28:07Z",
+    "gold": 986179,
+    "elixir": 1382065,
+    "darkElixir": 14404,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-08T01:28:29Z",
+    "gold": 870858,
+    "elixir": 333440,
+    "darkElixir": 11802,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-08T01:29:01Z",
+    "gold": 170887,
+    "elixir": 1044450,
+    "darkElixir": 3016,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-08T01:29:53Z",
+    "gold": 622375,
+    "elixir": 585732,
+    "darkElixir": 4967,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-08T01:30:20Z",
+    "gold": 701968,
+    "elixir": 543695,
+    "darkElixir": 4427,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-08T01:30:34Z",
+    "gold": 904580,
+    "elixir": 532869,
+    "darkElixir": 716,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 31
+   },
+   {
+    "time": "2026-12-08T01:30:54Z",
+    "gold": 636418,
+    "elixir": 773166,
+    "darkElixir": 7878,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-08T01:31:32Z",
+    "gold": 782851,
+    "elixir": 796413,
+    "darkElixir": 6291,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
