@@ -140695,13 +140695,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-06T03:06:30Z",
-    "gold": 1025000,
-    "elixir": 854325,
-    "darkElixir": 10320,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-06T08:27:22Z",
     "gold": 820000,
     "elixir": 615000,
@@ -171708,7 +171701,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "احلى أصدقاء",
   "th": 17,
   "entries": [
    {
@@ -211409,7 +211402,7 @@
  {
   "tag": "#QVG9LVVJ8",
   "name": "⠀ ⠀",
-  "clan": "Deception",
+  "clan": "G6’s Clan",
   "th": 16,
   "entries": [
    {
@@ -237376,6 +237369,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-08T03:08:35Z",
+    "gold": 116639,
+    "elixir": 84494,
+    "darkElixir": 24,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
