@@ -47593,6 +47593,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-08T19:02:32Z",
+    "gold": 685592,
+    "elixir": 890213,
+    "darkElixir": 8071,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-08T19:04:11Z",
+    "gold": 509749,
+    "elixir": 768146,
+    "darkElixir": 10156,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -66301,7 +66323,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "БРЯНСКИЕ ВОЛКИ",
+  "clan": "3☆ in the ⓢⓤⓝ",
   "th": 19,
   "entries": [
    {
@@ -134315,13 +134337,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-06T19:05:30Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 149
-   },
    {
     "time": "2026-11-06T23:05:53Z",
     "gold": 1025000,
