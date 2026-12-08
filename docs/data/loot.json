@@ -13919,7 +13919,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Brazilian Storm",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -16632,6 +16632,94 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-07T23:15:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T23:18:14Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-07T23:21:16Z",
+    "gold": 828000,
+    "elixir": 640254,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-07T23:23:50Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-07T23:27:15Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T23:30:05Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-07T23:33:39Z",
+    "gold": 1016705,
+    "elixir": 693208,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-07T23:36:25Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 9476,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -159550,13 +159638,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-06T00:04:01Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 111
-   },
    {
     "time": "2026-11-06T00:07:55Z",
     "gold": 1023000,
