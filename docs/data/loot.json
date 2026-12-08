@@ -27284,7 +27284,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "BFSA WARRIORS",
+  "clan": "Inferno Wolves",
   "th": 19,
   "entries": [
    {
@@ -31625,7 +31625,7 @@
  {
   "tag": "#R0980PPU8",
   "name": "FanTong",
-  "clan": "AMERICAN X",
+  "clan": "Phantom",
   "th": 19,
   "entries": [
    {
@@ -90693,6 +90693,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-08T08:26:55Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -141151,20 +141162,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-06T08:27:22Z",
-    "gold": 820000,
-    "elixir": 615000,
-    "darkElixir": 8256,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-06T08:31:18Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 152
-   },
-   {
     "time": "2026-11-06T08:38:23Z",
     "gold": 820000,
     "elixir": 820000,
@@ -156332,7 +156329,7 @@
  {
   "tag": "#Q0JRCLLL8",
   "name": "❤️Jash❤️",
-  "clan": "Nexus",
+  "clan": "Michigan Elite2",
   "th": 18,
   "entries": [
    {
@@ -159645,6 +159642,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 129,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T08:29:47Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 143,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
