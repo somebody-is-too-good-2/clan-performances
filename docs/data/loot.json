@@ -2047,6 +2047,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-08T11:52:01Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T11:54:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -142000,17 +142022,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-06T11:53:05Z",
-    "gold": 820000,
-    "elixir": 820000,
-    "darkElixir": 8256,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 89
-   },
-   {
     "time": "2026-11-06T12:48:28Z",
     "gold": 768748,
     "elixir": 817456,
@@ -157983,7 +157994,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "",
+  "clan": "Havoc Legion",
   "th": 17,
   "entries": [
    {
@@ -161449,13 +161460,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-06T11:54:16Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 177
-   },
    {
     "time": "2026-11-06T11:57:50Z",
     "gold": 1023000,
