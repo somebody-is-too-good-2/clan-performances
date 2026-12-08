@@ -64881,6 +64881,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-08T03:51:35Z",
+    "gold": 1948540,
+    "elixir": 1431007,
+    "darkElixir": 12525,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 53
    }
   ]
  },
@@ -136879,6 +136890,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-08T03:48:22Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -201811,7 +201833,7 @@
  {
   "tag": "#LRGPRV8UV",
   "name": "SAMARTH",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
