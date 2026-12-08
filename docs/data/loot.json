@@ -81645,6 +81645,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-08T18:27:04Z",
+    "gold": 2088061,
+    "elixir": 1923626,
+    "darkElixir": 12306,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -178647,27 +178658,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-06T18:27:54Z",
-    "gold": 615298,
-    "elixir": 509521,
-    "darkElixir": 2502,
-    "battleTime": 56
-   },
-   {
-    "time": "2026-11-06T18:28:41Z",
-    "gold": 65152,
-    "elixir": 27306,
-    "darkElixir": 1323,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-06T18:29:04Z",
-    "gold": 165679,
-    "elixir": 253641,
-    "darkElixir": 9500,
-    "battleTime": 17
-   },
-   {
     "time": "2026-11-08T23:56:23Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -191201,7 +191191,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "THE LAST KNIGHT",
+  "clan": "YAMETE KUDASAI",
   "th": 16,
   "entries": [
    {
@@ -195376,6 +195366,28 @@
     "elixir": 1838201,
     "darkElixir": 10074,
     "battleTime": 118,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T18:27:15Z",
+    "gold": 2096531,
+    "elixir": 2070519,
+    "darkElixir": 15167,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T18:30:13Z",
+    "gold": 826240,
+    "elixir": 1349632,
+    "darkElixir": 9057,
+    "battleTime": 137,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -217177,27 +217189,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-06T18:30:04Z",
-    "gold": 435599,
-    "elixir": 448858,
-    "darkElixir": 7186,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-06T18:30:38Z",
-    "gold": 59066,
-    "elixir": 223151,
-    "darkElixir": 1239,
-    "battleTime": 26
-   },
-   {
-    "time": "2026-11-06T18:31:00Z",
-    "gold": 600573,
-    "elixir": 185629,
-    "darkElixir": 7416,
-    "battleTime": 17
-   },
    {
     "time": "2026-11-06T18:32:09Z",
     "gold": 213171,
