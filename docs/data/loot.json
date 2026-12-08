@@ -1992,6 +1992,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T11:01:53Z",
+    "gold": 621000,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -68370,6 +68381,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-08T11:00:38Z",
+    "gold": 2141640,
+    "elixir": 2080302,
+    "darkElixir": 17114,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -206308,7 +206330,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "حب الوطن العربي",
+  "clan": "ملوك الحرب",
   "th": 16,
   "entries": [
    {
@@ -210043,7 +210065,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Alpha Lupus",
+  "clan": "⚜️اࢦأبࢪاࢪ⚜️",
   "th": 16,
   "entries": [
    {
@@ -221234,7 +221256,7 @@
  {
   "tag": "#GP2LGP08L",
   "name": "indahreza",
-  "clan": "SINGLE GROUP",
+  "clan": "",
   "th": 15,
   "entries": []
  },
