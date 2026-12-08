@@ -2069,6 +2069,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T11:57:27Z",
+    "gold": 962790,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -157994,7 +158005,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "Havoc Legion",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -161460,20 +161471,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-06T11:57:50Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 134
-   },
-   {
-    "time": "2026-11-06T12:01:33Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-06T12:10:03Z",
     "gold": 1023000,
@@ -176684,7 +176681,7 @@
  {
   "tag": "#QYVQYG2YR",
   "name": "Abdul malik",
-  "clan": "Throne Keepers",
+  "clan": "clan for kings",
   "th": 16,
   "entries": [
    {
@@ -191820,7 +191817,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "Syndicate",
+  "clan": "Reaper Two",
   "th": 16,
   "entries": [
    {
