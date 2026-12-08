@@ -37674,7 +37674,7 @@
  {
   "tag": "#8JR9YVJ0Y",
   "name": "G3 Pranav",
-  "clan": "G3 wars",
+  "clan": "G6’s Clan",
   "th": 19,
   "entries": [
    {
@@ -147586,6 +147586,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 94,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T06:46:51Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T06:49:42Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 119,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
