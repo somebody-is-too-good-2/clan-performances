@@ -166980,7 +166980,7 @@
  {
   "tag": "#2R9JLPL9Y",
   "name": "TEGH THE GREAT",
-  "clan": "Syndicate",
+  "clan": "Reaper Two",
   "th": 17,
   "entries": [
    {
@@ -232231,6 +232231,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-08T10:19:55Z",
+    "gold": 1238539,
+    "elixir": 1142917,
+    "darkElixir": 12105,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
