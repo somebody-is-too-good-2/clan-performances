@@ -3027,7 +3027,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "THE WARRIOR",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -50376,6 +50376,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-09T04:57:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T05:00:38Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -73124,7 +73146,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -114327,7 +114349,7 @@
  {
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
-  "clan": "",
+  "clan": "Reaper crew",
   "th": 18,
   "entries": [
    {
@@ -165620,7 +165642,7 @@
  {
   "tag": "#PCVP0U92U",
   "name": "Lucifer",
-  "clan": "THE WARRIOR",
+  "clan": "fw",
   "th": 17,
   "entries": [
    {
@@ -184048,6 +184070,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 13
+   },
+   {
+    "time": "2026-12-09T04:59:11Z",
+    "gold": 8669,
+    "elixir": 14329,
+    "darkElixir": 0,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
@@ -220733,7 +220766,7 @@
  {
   "tag": "#LUVUVQL8L",
   "name": "Aryan",
-  "clan": "Reaper crew",
+  "clan": "fw",
   "th": 15,
   "entries": [
    {
@@ -238250,7 +238283,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "BANGLADESH KING",
+  "clan": "CWL Mester",
   "th": 14,
   "entries": [
    {
@@ -246124,6 +246157,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-09T04:59:26Z",
+    "gold": 711000,
+    "elixir": 711000,
+    "darkElixir": 7230,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T05:01:37Z",
+    "gold": 691000,
+    "elixir": 691000,
+    "darkElixir": 6830,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -246713,7 +246768,7 @@
  {
   "tag": "#RPPY92V0P",
   "name": "Prazy",
-  "clan": "Reaper crew",
+  "clan": "fw",
   "th": 6,
   "entries": [
    {
