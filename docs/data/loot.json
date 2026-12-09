@@ -113689,7 +113689,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "Ores",
+  "clan": "Lightborn",
   "th": 18,
   "entries": [
    {
@@ -198020,6 +198020,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-09T07:38:51Z",
+    "gold": 1925443,
+    "elixir": 1885922,
+    "darkElixir": 7237,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
