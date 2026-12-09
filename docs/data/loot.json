@@ -2,7 +2,7 @@
  {
   "tag": "#8CUCYG9",
   "name": "/Sam\\",
-  "clan": "July 2.0",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -17421,35 +17421,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T18:15:57Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 82
-   },
-   {
-    "time": "2026-11-07T18:19:05Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 124,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-07T18:21:49Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 107,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-07T18:25:12Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -24771,7 +24742,7 @@
  {
   "tag": "#992CCVJPY",
   "name": "CHAPO GUZHMAN",
-  "clan": "Blue Diamond",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -134834,6 +134805,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T18:20:57Z",
+    "gold": 1475927,
+    "elixir": 1473517,
+    "darkElixir": 11130,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -203929,6 +203911,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T18:15:51Z",
+    "gold": 615000,
+    "elixir": 556882,
+    "darkElixir": 8256,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-09T18:18:58Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -218027,7 +218031,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "أبطال الحروب",
+  "clan": "اسود العراق ♥",
   "th": 16,
   "entries": [
    {
@@ -220930,7 +220934,7 @@
  {
   "tag": "#QRP8YULQ2",
   "name": "❤wizard❤",
-  "clan": ".m.m.m.m",
+  "clan": "Shiraz.Bax10",
   "th": 16,
   "entries": [
    {
@@ -224971,7 +224975,7 @@
  {
   "tag": "#GUVG8U2JR",
   "name": "Bang Luxy",
-  "clan": "Syndicate",
+  "clan": "warrior CIAN",
   "th": 15,
   "entries": [
    {
@@ -238915,7 +238919,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "الكهف المظلم",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -250180,7 +250184,7 @@
  {
   "tag": "#R9R98RJU0",
   "name": "@Legend⁷⁵²⁵",
-  "clan": "Donat clan",
+  "clan": "Syndicate",
   "th": 7,
   "entries": [
    {
@@ -250255,6 +250259,50 @@
     "elixir": 40000,
     "darkElixir": 160,
     "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T15:11:18Z",
+    "gold": 416988,
+    "elixir": 304140,
+    "darkElixir": 741,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T15:13:54Z",
+    "gold": 187000,
+    "elixir": 162000,
+    "darkElixir": 150,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 44
+   },
+   {
+    "time": "2026-12-08T15:18:24Z",
+    "gold": 97000,
+    "elixir": 97000,
+    "darkElixir": 380,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T15:33:51Z",
+    "gold": 140000,
+    "elixir": 140000,
+    "darkElixir": 560,
+    "battleTime": 115,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
