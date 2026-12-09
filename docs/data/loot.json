@@ -67297,7 +67297,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "THE REVENGERS",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -112034,6 +112034,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T00:56:28Z",
+    "gold": 242863,
+    "elixir": 1217662,
+    "darkElixir": 2348,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
