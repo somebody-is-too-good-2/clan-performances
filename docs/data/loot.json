@@ -117297,7 +117297,7 @@
  {
   "tag": "#G808UVU92",
   "name": "Arc'Zen",
-  "clan": "Band of Reapers",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -120764,7 +120764,7 @@
  {
   "tag": "#GPYYJV0CG",
   "name": "Azrael",
-  "clan": "Band of Reapers",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -169663,7 +169663,7 @@
  {
   "tag": "#PPQLV29P0",
   "name": "RohanV1RUS",
-  "clan": "Juicer Esports",
+  "clan": "TermyNation",
   "th": 17,
   "entries": [
    {
@@ -175147,7 +175147,7 @@
  {
   "tag": "#9JVGJGL8Q",
   "name": "Who's Next ❓",
-  "clan": "Syndicate",
+  "clan": "AVENGERS 007",
   "th": 17,
   "entries": [
    {
@@ -230465,6 +230465,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T09:25:03Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 172,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
