@@ -71259,13 +71259,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T17:37:13Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 119
-   },
-   {
     "time": "2026-11-07T17:41:23Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -127902,6 +127895,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:32:48Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 179,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -195615,7 +195619,7 @@
  {
   "tag": "#QQ8VCYRCL",
   "name": "E. RAMIREZ",
-  "clan": "NO MERCY",
+  "clan": "ＡＲＴϟＣ ＳＰＯＲＴ",
   "th": 16,
   "entries": [
    {
@@ -209917,7 +209921,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "#CTENATION",
+  "clan": "Antihype",
   "th": 16,
   "entries": [
    {
@@ -217824,7 +217828,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Alpha Lupus",
+  "clan": "أبطال الحروب",
   "th": 16,
   "entries": [
    {
@@ -232412,6 +232416,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:35:17Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 107,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
