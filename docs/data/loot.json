@@ -2110,6 +2110,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-09T10:05:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -14288,6 +14299,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-09T10:02:42Z",
+    "gold": 1668840,
+    "elixir": 1509539,
+    "darkElixir": 9364,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -43108,7 +43130,7 @@
  {
   "tag": "#QPJL98L9R",
   "name": "Hithem V1",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -44699,7 +44721,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "Band of Reapers",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -79853,7 +79875,7 @@
  {
   "tag": "#8PPRV9RP",
   "name": "Rana",
-  "clan": "Indian legends",
+  "clan": "Req",
   "th": 19,
   "entries": [
    {
@@ -209511,7 +209533,7 @@
  {
   "tag": "#LRGPRV8UV",
   "name": "SAMARTH",
-  "clan": "WARRIORS",
+  "clan": "Indian Warrior",
   "th": 16,
   "entries": [
    {
@@ -215273,7 +215295,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "نحن لا نهزم",
+  "clan": "کلان البوناظر",
   "th": 16,
   "entries": [
    {
