@@ -66420,6 +66420,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-09T03:22:21Z",
+    "gold": 2255388,
+    "elixir": 1109069,
+    "darkElixir": 7229,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-09T03:23:41Z",
+    "gold": 598994,
+    "elixir": 1080358,
+    "darkElixir": 11770,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
    }
   ]
  },
@@ -150429,7 +150451,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "INDIA",
+  "clan": "LEGEND'S CLUB",
   "th": 18,
   "entries": [
    {
@@ -244249,6 +244271,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-09T03:23:37Z",
+    "gold": 432868,
+    "elixir": 360785,
+    "darkElixir": 5370,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-09T03:25:57Z",
+    "gold": 549156,
+    "elixir": 391822,
+    "darkElixir": 2350,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
    }
   ]
  },
