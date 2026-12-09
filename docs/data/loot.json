@@ -5594,6 +5594,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:52:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -50342,6 +50353,28 @@
     "league": "",
     "battleType": "ranked",
     "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-09T04:52:36Z",
+    "gold": 828000,
+    "elixir": 759449,
+    "darkElixir": 8280,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-09T04:55:04Z",
+    "gold": 693209,
+    "elixir": 754437,
+    "darkElixir": 0,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
     "destruction": 81
    }
   ]
@@ -112719,7 +112752,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "DARK WARRIOR",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -114294,7 +114327,7 @@
  {
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
-  "clan": "STRIKING SWORD",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -201360,7 +201393,7 @@
  {
   "tag": "#99UL0J92Q",
   "name": "MD. NAHIDUL ❣️",
-  "clan": "THE WARRIOR",
+  "clan": "WINNER'S",
   "th": 16,
   "entries": [
    {
@@ -202698,6 +202731,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-09T04:52:29Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:56:38Z",
+    "gold": 810400,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -232495,23 +232550,9 @@
  {
   "tag": "#9P9GRLCPJ",
   "name": "WE MD. NAHIDUL",
-  "clan": "WINNER'S",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-07T03:00:19Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 153
-   },
-   {
-    "time": "2026-11-07T03:08:23Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 141
-   },
    {
     "time": "2026-11-07T06:16:39Z",
     "gold": 1013000,
@@ -246072,6 +246113,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:56:20Z",
+    "gold": 447600,
+    "elixir": 447600,
+    "darkElixir": 0,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
