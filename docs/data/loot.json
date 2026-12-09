@@ -50519,13 +50519,35 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-09T05:38:25Z",
+    "gold": 1035000,
+    "elixir": 720934,
+    "darkElixir": 2070,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-09T05:41:05Z",
+    "gold": 986327,
+    "elixir": 897898,
+    "darkElixir": 10350,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -236141,20 +236163,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-07T05:37:36Z",
-    "gold": 818400,
-    "elixir": 818400,
-    "darkElixir": 8240,
-    "battleTime": 151
-   },
-   {
-    "time": "2026-11-07T05:40:37Z",
-    "gold": 1023000,
-    "elixir": 873354,
-    "darkElixir": 10300,
-    "battleTime": 154
-   },
    {
     "time": "2026-11-07T05:46:00Z",
     "gold": 1023000,
