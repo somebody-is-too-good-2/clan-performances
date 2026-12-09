@@ -72505,6 +72505,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T00:17:23Z",
+    "gold": 713850,
+    "elixir": 713898,
+    "darkElixir": 4245,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-09T00:18:21Z",
+    "gold": 631636,
+    "elixir": 1335387,
+    "darkElixir": 12382,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-09T00:20:42Z",
+    "gold": 1610060,
+    "elixir": 1805753,
+    "darkElixir": 8144,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-09T00:21:55Z",
+    "gold": 1593091,
+    "elixir": 1389692,
+    "darkElixir": 9397,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
@@ -143497,6 +143541,50 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-09T00:17:14Z",
+    "gold": 342769,
+    "elixir": 591869,
+    "darkElixir": 6009,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-09T00:17:33Z",
+    "gold": 993991,
+    "elixir": 159209,
+    "darkElixir": 1637,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-09T00:18:44Z",
+    "gold": 755182,
+    "elixir": 948287,
+    "darkElixir": 5290,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-09T00:19:47Z",
+    "gold": 826598,
+    "elixir": 1110274,
+    "darkElixir": 7868,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
    }
   ]
  },
