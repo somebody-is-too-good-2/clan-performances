@@ -186944,7 +186944,7 @@
  {
   "tag": "#8RJVQUURP",
   "name": "BRUXA BRANCA ❄️",
-  "clan": "liga d/campeões",
+  "clan": "Aurora Eterna",
   "th": 16,
   "entries": [
    {
@@ -231367,6 +231367,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T02:28:12Z",
+    "gold": 1631261,
+    "elixir": 1276488,
+    "darkElixir": 12958,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-09T02:29:36Z",
+    "gold": 567045,
+    "elixir": 629964,
+    "darkElixir": 6417,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
