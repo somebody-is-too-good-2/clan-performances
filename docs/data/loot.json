@@ -17421,13 +17421,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T17:41:05Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-07T17:46:05Z",
     "gold": 884657,
     "elixir": 828000,
@@ -71258,13 +71251,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-07T17:41:23Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 146
-   },
    {
     "time": "2026-11-07T17:45:11Z",
     "gold": 1035000,
@@ -146379,7 +146365,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Syndicate",
+  "clan": "Reapore Crew",
   "th": 18,
   "entries": [
    {
@@ -199721,6 +199707,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 43
+   },
+   {
+    "time": "2026-12-09T17:39:53Z",
+    "gold": 950772,
+    "elixir": 963573,
+    "darkElixir": 6382,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -209921,7 +209918,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "Antihype",
+  "clan": "R.S.P king",
   "th": 16,
   "entries": [
    {
@@ -237680,7 +237677,7 @@
  {
   "tag": "#PGLPY2V8C",
   "name": "¥ ViPeR ¥",
-  "clan": "KNIGHT RIDERS",
+  "clan": "IMMORTALS",
   "th": 15,
   "entries": [
    {
