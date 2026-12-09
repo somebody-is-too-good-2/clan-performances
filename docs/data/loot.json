@@ -109450,7 +109450,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "Band of Reapers",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -112485,6 +112485,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-09T03:49:37Z",
+    "gold": 1941253,
+    "elixir": 1941253,
+    "darkElixir": 12243,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -191555,6 +191566,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T03:51:02Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 157,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
