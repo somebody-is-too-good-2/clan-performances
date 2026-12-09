@@ -51420,7 +51420,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -84441,6 +84441,28 @@
     "elixir": 2071987,
     "darkElixir": 12583,
     "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T23:07:14Z",
+    "gold": 2010861,
+    "elixir": 2087313,
+    "darkElixir": 12887,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T23:10:49Z",
+    "gold": 1471331,
+    "elixir": 2086624,
+    "darkElixir": 11445,
+    "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
