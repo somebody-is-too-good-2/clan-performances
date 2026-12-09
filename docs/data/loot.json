@@ -17421,17 +17421,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T18:34:51Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T13:57:56Z",
     "gold": 1818823,
     "elixir": 2030907,
@@ -63218,6 +63207,17 @@
     "battleTime": 121,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T18:36:47Z",
+    "gold": 1944513,
+    "elixir": 2051114,
+    "darkElixir": 12739,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -114182,7 +114182,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "DARK WARRIOR",
   "th": 19,
   "entries": [
    {
