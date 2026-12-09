@@ -68619,7 +68619,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "JOHN WICK",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -197955,6 +197955,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 26
+   },
+   {
+    "time": "2026-12-09T09:01:27Z",
+    "gold": 745006,
+    "elixir": 710513,
+    "darkElixir": 9369,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
