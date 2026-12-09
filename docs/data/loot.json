@@ -109142,7 +109142,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "Band of Reapers",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -167223,7 +167223,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Dragon Taco",
+  "clan": "CWL",
   "th": 17,
   "entries": [
    {
@@ -231356,6 +231356,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T02:25:05Z",
+    "gold": 1490696,
+    "elixir": 1610696,
+    "darkElixir": 6023,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -234552,13 +234563,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-07T02:23:52Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 135
-   },
    {
     "time": "2026-11-07T02:50:19Z",
     "gold": 1023000,
