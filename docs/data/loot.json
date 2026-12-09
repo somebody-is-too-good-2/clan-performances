@@ -110145,6 +110145,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T07:21:46Z",
+    "gold": 1061271,
+    "elixir": 1263796,
+    "darkElixir": 12565,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-09T07:24:47Z",
+    "gold": 2245248,
+    "elixir": 2169892,
+    "darkElixir": 14166,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -192797,7 +192819,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "UZB_GOLD",
+  "clan": "UZB LEGENDA",
   "th": 16,
   "entries": [
    {
@@ -197138,6 +197160,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T07:25:22Z",
+    "gold": 45935,
+    "elixir": 133240,
+    "darkElixir": 429,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 26
    }
   ]
  },
@@ -241442,7 +241475,7 @@
  {
   "tag": "#929VYPQ2U",
   "name": "super king",
-  "clan": "THE WARRIOR",
+  "clan": "STRIKING SWORD",
   "th": 14,
   "entries": [
    {
