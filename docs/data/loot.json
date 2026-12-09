@@ -5539,6 +5539,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 14
+   },
+   {
+    "time": "2026-12-09T04:33:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -90408,6 +90419,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:34:46Z",
+    "gold": 2007867,
+    "elixir": 1224731,
+    "darkElixir": 9696,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -162837,6 +162859,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:32:51Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 161,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -238021,7 +238054,7 @@
  {
   "tag": "#9G8LJ9VV9",
   "name": "MD. NAHIDUL -04",
-  "clan": "KING WITH BD",
+  "clan": "WINNER'S",
   "th": 14,
   "entries": [
    {
