@@ -194537,7 +194537,7 @@
  {
   "tag": "#GPJYQPP20",
   "name": "Ian99",
-  "clan": "Unknown",
+  "clan": "Fallen Homeless",
   "th": 16,
   "entries": [
    {
@@ -229068,6 +229068,168 @@
   "entries": []
  },
  {
+  "tag": "#R9YLCUV08",
+  "name": "Mini Chris.",
+  "clan": "Syndicate",
+  "th": 15,
+  "entries": [
+   {
+    "time": "2026-12-03T03:24:35Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T03:27:25Z",
+    "gold": 1012000,
+    "elixir": 1001153,
+    "darkElixir": 10240,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-03T03:30:05Z",
+    "gold": 636784,
+    "elixir": 562366,
+    "darkElixir": 10240,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-03T03:32:54Z",
+    "gold": 809600,
+    "elixir": 441906,
+    "darkElixir": 10240,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-03T03:35:44Z",
+    "gold": 809600,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-03T03:38:35Z",
+    "gold": 809600,
+    "elixir": 662808,
+    "darkElixir": 2048,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-08T15:25:01Z",
+    "gold": 1403442,
+    "elixir": 1603103,
+    "darkElixir": 9329,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 49
+   },
+   {
+    "time": "2026-12-08T15:27:04Z",
+    "gold": 1160149,
+    "elixir": 1649133,
+    "darkElixir": 18131,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 37
+   },
+   {
+    "time": "2026-12-09T01:46:16Z",
+    "gold": 388209,
+    "elixir": 370197,
+    "darkElixir": 9866,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2026-12-09T01:46:50Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 6394,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 5
+   },
+   {
+    "time": "2026-12-09T01:47:18Z",
+    "gold": 166789,
+    "elixir": 134354,
+    "darkElixir": 11253,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
+   },
+   {
+    "time": "2026-12-09T01:47:48Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 1743,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 3
+   },
+   {
+    "time": "2026-12-09T01:48:16Z",
+    "gold": 236850,
+    "elixir": 0,
+    "darkElixir": 2088,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 5
+   },
+   {
+    "time": "2026-12-09T01:50:11Z",
+    "gold": 1697227,
+    "elixir": 1669856,
+    "darkElixir": 13515,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   }
+  ]
+ },
+ {
   "tag": "#2RY02LV8",
   "name": "Mini Kugo",
   "clan": "Syndicate",
@@ -235192,13 +235354,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-07T03:57:47Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 143
-   },
    {
     "time": "2026-11-07T05:13:16Z",
     "gold": 1023000,
