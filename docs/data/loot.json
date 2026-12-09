@@ -109142,7 +109142,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -112133,6 +112133,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-09T02:24:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T02:28:22Z",
+    "gold": 828000,
+    "elixir": 743426,
+    "darkElixir": 8280,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-09T02:31:49Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-09T02:35:19Z",
+    "gold": 621000,
+    "elixir": 711501,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -164894,6 +164938,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-09T02:37:27Z",
+    "gold": 629777,
+    "elixir": 1344884,
+    "darkElixir": 13547,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-09T02:38:17Z",
+    "gold": 1959793,
+    "elixir": 1906289,
+    "darkElixir": 7611,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
