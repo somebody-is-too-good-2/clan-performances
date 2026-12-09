@@ -47875,7 +47875,7 @@
  {
   "tag": "#GLLUR8CU2",
   "name": "kepin",
-  "clan": "THE REVENGERS",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -202400,6 +202400,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-09T04:03:12Z",
+    "gold": 928067,
+    "elixir": 1012684,
+    "darkElixir": 5699,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-09T04:05:19Z",
+    "gold": 607800,
+    "elixir": 694729,
+    "darkElixir": 10250,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-09T04:06:35Z",
+    "gold": 724418,
+    "elixir": 967797,
+    "darkElixir": 6896,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -229070,7 +229103,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "Syndicate",
+  "clan": "Holly CWL 17",
   "th": 15,
   "entries": [
    {
