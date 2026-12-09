@@ -137758,7 +137758,7 @@
  {
   "tag": "#8JQR80YVV",
   "name": "MD. NAHIDUL",
-  "clan": "THE WARRIOR",
+  "clan": "WINNER'S",
   "th": 18,
   "entries": [
    {
@@ -176327,13 +176327,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-07T04:30:32Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 154
-   },
-   {
     "time": "2026-11-07T04:40:02Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -178307,6 +178300,17 @@
     "elixir": 1928949,
     "darkElixir": 12115,
     "battleTime": 139,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:29:57Z",
+    "gold": 2111584,
+    "elixir": 1941204,
+    "darkElixir": 16101,
+    "battleTime": 103,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -191710,6 +191714,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:26:30Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 170,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -228888,6 +228903,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-09T04:27:03Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -229195,7 +229221,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "✳️N∆Z∆R£¥£S✳️",
+  "clan": "",
   "th": 15,
   "entries": [
    {
