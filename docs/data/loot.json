@@ -14074,7 +14074,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Brazilian Storm",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -16919,6 +16919,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-09T00:43:00Z",
+    "gold": 1035000,
+    "elixir": 1021713,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-09T00:46:01Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T00:49:03Z",
+    "gold": 1035000,
+    "elixir": 847688,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-09T00:52:28Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T00:55:37Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-09T00:58:23Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-09T01:01:24Z",
+    "gold": 848790,
+    "elixir": 828000,
+    "darkElixir": 2846,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-09T01:04:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
