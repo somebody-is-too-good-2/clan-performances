@@ -14500,7 +14500,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -47390,17 +47390,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T22:24:09Z",
-    "gold": 939633,
-    "elixir": 1035000,
-    "darkElixir": 6183,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
     "time": "2026-11-07T22:28:20Z",
     "gold": 777453,
     "elixir": 621000,
@@ -74884,7 +74873,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -80843,6 +80832,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-09T22:24:36Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -218780,7 +218780,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Alpha Lupus",
+  "clan": "كيمو",
   "th": 16,
   "entries": [
    {
@@ -230054,28 +230054,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-07T22:22:42Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-07T22:24:55Z",
-    "gold": 607800,
-    "elixir": 405200,
-    "darkElixir": 3894,
-    "battleTime": 96,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 63
-   },
    {
     "time": "2026-11-07T22:27:25Z",
     "gold": 1013000,
@@ -250459,17 +250437,6 @@
   "clan": "Reaper Two",
   "th": 10,
   "entries": [
-   {
-    "time": "2026-11-07T22:23:11Z",
-    "gold": 595064,
-    "elixir": 579414,
-    "darkElixir": 3998,
-    "battleTime": 94,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T06:07:16Z",
     "gold": 563458,
