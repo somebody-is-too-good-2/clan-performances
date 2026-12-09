@@ -202927,6 +202927,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-09T18:58:35Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -219108,7 +219119,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "SYRIA™",
+  "clan": "وحوش",
   "th": 16,
   "entries": [
    {
@@ -235782,7 +235793,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
@@ -236022,6 +236033,17 @@
     "elixir": 1293900,
     "darkElixir": 7667,
     "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T15:22:19Z",
+    "gold": 1753045,
+    "elixir": 1674991,
+    "darkElixir": 10154,
+    "battleTime": 145,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
