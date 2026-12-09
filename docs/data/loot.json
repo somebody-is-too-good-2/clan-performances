@@ -50398,6 +50398,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T05:04:31Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -62122,7 +62133,7 @@
  {
   "tag": "#PP8CLJC2G",
   "name": "Mochi",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -73146,7 +73157,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper crew",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -80383,7 +80394,7 @@
  {
   "tag": "#YCY08LR",
   "name": "Sniperjaden_4",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -184081,6 +184092,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 7
+   },
+   {
+    "time": "2026-12-09T05:03:45Z",
+    "gold": 233394,
+    "elixir": 1101705,
+    "darkElixir": 2074,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -220766,7 +220788,7 @@
  {
   "tag": "#LUVUVQL8L",
   "name": "Aryan",
-  "clan": "fw",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -246768,7 +246790,7 @@
  {
   "tag": "#RPPY92V0P",
   "name": "Prazy",
-  "clan": "fw",
+  "clan": "Reaper crew",
   "th": 6,
   "entries": [
    {
