@@ -20943,7 +20943,7 @@
  {
   "tag": "#QQ0UU980",
   "name": "Briscoe",
-  "clan": "THE WARRIOR",
+  "clan": "Ched",
   "th": 19,
   "entries": [
    {
@@ -28107,7 +28107,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -69290,7 +69290,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "CG TITANS",
+  "clan": "⚡ SOUL SOCIETY⚡",
   "th": 19,
   "entries": [
    {
@@ -115939,53 +115939,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-07T17:19:45Z",
-    "gold": 915267,
-    "elixir": 1980342,
-    "darkElixir": 7076,
-    "battleTime": 55
-   },
-   {
-    "time": "2026-11-07T17:20:42Z",
-    "gold": 1447355,
-    "elixir": 1611342,
-    "darkElixir": 5216,
-    "battleTime": 43
-   },
-   {
-    "time": "2026-11-07T17:23:27Z",
-    "gold": 1177538,
-    "elixir": 2299217,
-    "darkElixir": 17295,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
-    "time": "2026-11-07T17:24:50Z",
-    "gold": 733479,
-    "elixir": 708630,
-    "darkElixir": 9698,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-07T17:26:43Z",
-    "gold": 1222867,
-    "elixir": 1571517,
-    "darkElixir": 10227,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
     "time": "2026-11-07T17:27:40Z",
     "gold": 531769,
     "elixir": 498483,
@@ -127854,6 +127807,105 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T15:55:07Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T16:02:26Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T16:06:25Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T16:09:55Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T16:14:38Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T16:18:16Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T16:22:30Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:08:45Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:16:22Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -128015,7 +128067,7 @@
  {
   "tag": "#LC9LLVCRJ",
   "name": "EK THA PRO",
-  "clan": "CHALLENGERS....",
+  "clan": "Reapore Crew",
   "th": 18,
   "entries": [
    {
@@ -151475,7 +151527,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Band of Reapers",
+  "clan": "DEMOLITION ARMY",
   "th": 18,
   "entries": [
    {
@@ -158123,6 +158175,94 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:06:40Z",
+    "gold": 1844922,
+    "elixir": 1969618,
+    "darkElixir": 11013,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-09T17:10:40Z",
+    "gold": 1891843,
+    "elixir": 1958073,
+    "darkElixir": 11093,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:13:16Z",
+    "gold": 1018957,
+    "elixir": 2004769,
+    "darkElixir": 3109,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:16:50Z",
+    "gold": 1514392,
+    "elixir": 2151385,
+    "darkElixir": 12842,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-09T17:20:23Z",
+    "gold": 2062146,
+    "elixir": 2048453,
+    "darkElixir": 7323,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-09T17:21:06Z",
+    "gold": 332849,
+    "elixir": 350391,
+    "darkElixir": 4291,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 28
+   },
+   {
+    "time": "2026-12-09T17:23:41Z",
+    "gold": 1026995,
+    "elixir": 933948,
+    "darkElixir": 11425,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:26:24Z",
+    "gold": 1425593,
+    "elixir": 2004366,
+    "darkElixir": 11901,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -161393,6 +161533,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:25:37Z",
+    "gold": 2102784,
+    "elixir": 2129832,
+    "darkElixir": 13910,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -163609,7 +163760,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "TH17 KOTH",
+  "clan": "DHAKA clan",
   "th": 17,
   "entries": [
    {
@@ -178429,7 +178580,7 @@
  {
   "tag": "#GL2JQP000",
   "name": "×͜× ᴅ ʀ ᴀ ᴄ ᴏ 亗",
-  "clan": "Cebu Rockstar",
+  "clan": "CEBU ROCKSTAR",
   "th": 17,
   "entries": [
    {
@@ -183709,7 +183860,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "INDIA",
+  "clan": "Reapore Crew",
   "th": 16,
   "entries": [
    {
@@ -195181,7 +195332,7 @@
  {
   "tag": "#QQ8VCYRCL",
   "name": "E. RAMIREZ",
-  "clan": "AVALONG",
+  "clan": "NO MERCY",
   "th": 16,
   "entries": [
    {
@@ -212095,7 +212246,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "OLI SOMON 001",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -212430,7 +212581,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "",
+  "clan": "امدادگر",
   "th": 16,
   "entries": [
    {
@@ -220271,7 +220422,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "الجنرالات ال6",
+  "clan": "كلان الخليفة",
   "th": 16,
   "entries": [
    {
@@ -222615,7 +222766,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "BombersWarriors",
+  "clan": "WarriorsBombers",
   "th": 15,
   "entries": [
    {
@@ -237481,7 +237632,7 @@
  {
   "tag": "#PGLPY2V8C",
   "name": "¥ ViPeR ¥",
-  "clan": "UNITED UDYAVARA",
+  "clan": "KNIGHT RIDERS",
   "th": 15,
   "entries": [
    {
@@ -237723,17 +237874,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-07T17:11:55Z",
-    "gold": 1011000,
-    "elixir": 1011000,
-    "darkElixir": 10230,
-    "battleTime": 175,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T04:51:23Z",
     "gold": 1011000,
@@ -241108,7 +241248,7 @@
  {
   "tag": "#GJVUPJLYY",
   "name": "Farhan q",
-  "clan": "no purpose",
+  "clan": "",
   "th": 14,
   "entries": [
    {
