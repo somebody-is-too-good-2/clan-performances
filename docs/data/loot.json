@@ -150110,7 +150110,7 @@
  {
   "tag": "#YGR89L22L",
   "name": "RohanVIRU5",
-  "clan": "Juicer Esports",
+  "clan": "CODE: TERMY",
   "th": 18,
   "entries": [
    {
@@ -150474,7 +150474,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Band of Reapers",
+  "clan": "THE VENOMS",
   "th": 18,
   "entries": [
    {
@@ -169663,7 +169663,7 @@
  {
   "tag": "#PPQLV29P0",
   "name": "RohanV1RUS",
-  "clan": "TermyNation",
+  "clan": "Juicer Esports",
   "th": 17,
   "entries": [
    {
@@ -198021,6 +198021,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T09:32:07Z",
+    "gold": 293332,
+    "elixir": 197032,
+    "darkElixir": 1768,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
    }
   ]
  },
@@ -202066,7 +202077,7 @@
  {
   "tag": "#GJRVQ9QC2",
   "name": "Legend⚡DRAGON",
-  "clan": "Syndicate",
+  "clan": "هم قبیله",
   "th": 16,
   "entries": [
    {
@@ -219563,7 +219574,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN 2",
+  "clan": "KING & QUEEN",
   "th": 16,
   "entries": [
    {
@@ -230487,6 +230498,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T09:35:21Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 160,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
