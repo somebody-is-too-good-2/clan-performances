@@ -17425,7 +17425,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Two",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -27503,6 +27503,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-09T21:47:28Z",
+    "gold": 188935,
+    "elixir": 272491,
+    "darkElixir": 4599,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-09T21:47:55Z",
+    "gold": 1521155,
+    "elixir": 511376,
+    "darkElixir": 10492,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-09T21:48:30Z",
+    "gold": 866955,
+    "elixir": 712196,
+    "darkElixir": 8276,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-09T21:49:08Z",
+    "gold": 1643156,
+    "elixir": 284428,
+    "darkElixir": 7675,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-09T21:50:10Z",
+    "gold": 412549,
+    "elixir": 674821,
+    "darkElixir": 171,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-09T21:50:34Z",
+    "gold": 343919,
+    "elixir": 286493,
+    "darkElixir": 7019,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-09T21:51:03Z",
+    "gold": 376656,
+    "elixir": 358434,
+    "darkElixir": 1782,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-09T21:51:27Z",
+    "gold": 498724,
+    "elixir": 1345283,
+    "darkElixir": 7670,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
