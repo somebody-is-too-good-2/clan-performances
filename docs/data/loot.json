@@ -51420,7 +51420,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -52529,6 +52529,61 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T23:09:07Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T23:13:36Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T23:19:49Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T23:23:20Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T23:26:28Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 150,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -154213,7 +154268,7 @@
  {
   "tag": "#9YULCURQ8",
   "name": "Utkarsh",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -232447,7 +232502,7 @@
  {
   "tag": "#PR8P02QJQ",
   "name": "JeRRy",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 15,
   "entries": [
    {
