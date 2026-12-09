@@ -5561,6 +5561,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-09T04:41:51Z",
+    "gold": 796709,
+    "elixir": 644682,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-09T04:45:30Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 2070,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -50277,13 +50299,24 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-09T04:44:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -178385,6 +178418,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:43:21Z",
+    "gold": 340373,
+    "elixir": 546479,
+    "darkElixir": 5225,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -192272,7 +192316,7 @@
  {
   "tag": "#QQ8VCYRCL",
   "name": "E. RAMIREZ",
-  "clan": "NO MERCY",
+  "clan": "Príncipe",
   "th": 16,
   "entries": [
    {
@@ -238110,7 +238154,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "CWL Mester",
+  "clan": "BANGLADESH KING",
   "th": 14,
   "entries": [
    {
