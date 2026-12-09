@@ -17421,13 +17421,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T17:55:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152
-   },
-   {
     "time": "2026-11-07T17:59:11Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -71238,20 +71231,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T17:52:44Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 176
-   },
-   {
-    "time": "2026-11-07T17:56:03Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152
-   },
-   {
     "time": "2026-11-07T17:59:08Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -114311,7 +114290,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "halwa puri",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -127875,6 +127854,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:55:05Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 168,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -151072,7 +151062,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "سلطان",
+  "clan": "Farme Minérios",
   "th": 18,
   "entries": [
    {
@@ -232422,6 +232412,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T17:56:25Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -240322,7 +240323,7 @@
  {
   "tag": "#Q0LRGLCR0",
   "name": "亗CRAZY〆ᴰᴬᴰᴬ",
-  "clan": "Enjoy Game",
+  "clan": "CLASH ON FIRE",
   "th": 15,
   "entries": [
    {
