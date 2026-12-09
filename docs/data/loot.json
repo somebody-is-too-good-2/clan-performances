@@ -126759,7 +126759,7 @@
  {
   "tag": "#LC9LLVCRJ",
   "name": "EK THA PRO",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
    {
@@ -129501,6 +129501,127 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-06T22:15:00Z",
+    "gold": 809052,
+    "elixir": 734274,
+    "darkElixir": 9486,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T22:18:03Z",
+    "gold": 1917761,
+    "elixir": 398356,
+    "darkElixir": 11591,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T22:16:13Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T22:19:10Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T22:23:16Z",
+    "gold": 615000,
+    "elixir": 820000,
+    "darkElixir": 8183,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-08T22:53:09Z",
+    "gold": 820000,
+    "elixir": 820000,
+    "darkElixir": 8256,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-09T03:06:33Z",
+    "gold": 906215,
+    "elixir": 1060612,
+    "darkElixir": 10277,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T03:09:25Z",
+    "gold": 2140100,
+    "elixir": 2131987,
+    "darkElixir": 13366,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T03:22:21Z",
+    "gold": 890672,
+    "elixir": 719835,
+    "darkElixir": 881,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T03:25:33Z",
+    "gold": 1382181,
+    "elixir": 2093537,
+    "darkElixir": 14793,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T03:27:06Z",
+    "gold": 682467,
+    "elixir": 547945,
+    "darkElixir": 3561,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 32
    }
   ]
  },
@@ -229838,7 +229959,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "ДРАКОНЫ",
+  "clan": "",
   "th": 15,
   "entries": [
    {
