@@ -43882,7 +43882,7 @@
  {
   "tag": "#QPJL98L9R",
   "name": "Hithem V1",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -47389,17 +47389,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-07T22:38:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-07T22:42:18Z",
     "gold": 1035000,
@@ -80854,6 +80843,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-09T22:38:42Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -197790,7 +197790,7 @@
  {
   "tag": "#9J8V2UL2Y",
   "name": "Gasai-yuno",
-  "clan": "",
+  "clan": "Moonstre",
   "th": 16,
   "entries": [
    {
@@ -230109,17 +230109,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-07T22:39:14Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T13:00:47Z",
     "gold": 49696,
