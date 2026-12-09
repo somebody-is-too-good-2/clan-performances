@@ -47390,28 +47390,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-07T22:42:18Z",
-    "gold": 1035000,
-    "elixir": 974536,
-    "darkElixir": 10350,
-    "battleTime": 177,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 88
-   },
-   {
-    "time": "2026-11-07T22:45:05Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-09T00:28:32Z",
     "gold": 2197892,
     "elixir": 627785,
@@ -80854,6 +80832,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-09T22:41:20Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-09T22:44:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -164820,7 +164820,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "باب العرب",
   "th": 17,
   "entries": [
    {
@@ -242616,7 +242616,7 @@
  {
   "tag": "#GJVUPJLYY",
   "name": "Farhan q",
-  "clan": "",
+  "clan": "REQ",
   "th": 14,
   "entries": [
    {
