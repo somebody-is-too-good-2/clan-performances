@@ -5583,6 +5583,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-09T04:48:31Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -50310,6 +50321,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-09T04:47:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-09T04:50:05Z",
+    "gold": 513782,
+    "elixir": 1035000,
+    "darkElixir": 10277,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -112686,7 +112719,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "DARK WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -178429,6 +178462,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-09T04:46:28Z",
+    "gold": 583983,
+    "elixir": 1770951,
+    "darkElixir": 13708,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T04:48:28Z",
+    "gold": 217280,
+    "elixir": 270202,
+    "darkElixir": 4000,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 44
    }
   ]
  },
@@ -192316,7 +192371,7 @@
  {
   "tag": "#QQ8VCYRCL",
   "name": "E. RAMIREZ",
-  "clan": "Príncipe",
+  "clan": "lapurga",
   "th": 16,
   "entries": [
    {
