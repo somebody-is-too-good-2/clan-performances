@@ -46675,6 +46675,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T12:27:25Z",
+    "gold": 2107552,
+    "elixir": 1944668,
+    "darkElixir": 19371,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -183294,7 +183305,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "THE WARRIOR",
+  "clan": "Payitaht",
   "th": 16,
   "entries": [
    {
@@ -188935,6 +188946,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-09T12:30:26Z",
+    "gold": 1023000,
+    "elixir": 818400,
+    "darkElixir": 10300,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -197032,7 +197054,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "KAAL SENA",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -208946,7 +208968,7 @@
  {
   "tag": "#Y8PRJUCJR",
   "name": "queen warrior ☺",
-  "clan": "",
+  "clan": "[REQ__&__GO]",
   "th": 16,
   "entries": [
    {
@@ -239359,28 +239381,6 @@
   "clan": "Reaper Crew",
   "th": 14,
   "entries": [
-   {
-    "time": "2026-11-07T12:28:45Z",
-    "gold": 933776,
-    "elixir": 785371,
-    "darkElixir": 9900,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-07T12:31:28Z",
-    "gold": 945000,
-    "elixir": 945000,
-    "darkElixir": 9900,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
    {
     "time": "2026-11-07T13:08:17Z",
     "gold": 925000,
