@@ -26773,17 +26773,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T13:19:58Z",
-    "gold": 994562,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
     "time": "2026-11-08T13:34:42Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -83495,6 +83484,39 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:19:01Z",
+    "gold": 1732382,
+    "elixir": 1423411,
+    "darkElixir": 13190,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-10T13:19:39Z",
+    "gold": 215186,
+    "elixir": 156023,
+    "darkElixir": 575,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-10T13:20:42Z",
+    "gold": 180072,
+    "elixir": 121992,
+    "darkElixir": 4860,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -222594,7 +222616,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "Máu Chiến",
+  "clan": "The war",
   "th": 16,
   "entries": [
    {
@@ -247486,7 +247508,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "✿ سـنـدريـلا ✿",
+  "clan": "EVERAFTER♾️",
   "th": 15,
   "entries": [
    {
