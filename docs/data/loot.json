@@ -24816,7 +24816,7 @@
  {
   "tag": "#992CCVJPY",
   "name": "CHAPO GUZHMAN",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -38196,7 +38196,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -126032,7 +126032,7 @@
  {
   "tag": "#GG9UPV2UV",
   "name": "CLAY",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
    {
@@ -136425,17 +136425,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T02:41:40Z",
-    "gold": 589098,
-    "elixir": 1250023,
-    "darkElixir": 10985,
-    "battleTime": 70,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
    {
     "time": "2026-11-08T02:42:34Z",
     "gold": 537898,
@@ -179996,7 +179985,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Wolf Legend",
+  "clan": "Grumpy old men",
   "th": 17,
   "entries": [
    {
@@ -243594,7 +243583,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "Tessie Empire",
+  "clan": "CWL Mester",
   "th": 14,
   "entries": [
    {
@@ -250572,6 +250561,17 @@
     "battleType": "ranked",
     "stars": 0,
     "destruction": 31
+   },
+   {
+    "time": "2026-12-10T02:39:31Z",
+    "gold": 66,
+    "elixir": 214343,
+    "darkElixir": 5360,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
