@@ -40493,7 +40493,7 @@
  {
   "tag": "#9VJP2Q89J",
   "name": "Het",
-  "clan": "Syndicate",
+  "clan": "Dm★Legend",
   "th": 19,
   "entries": [
    {
@@ -206996,7 +206996,7 @@
  {
   "tag": "#29UY28CLP",
   "name": "kenq f d",
-  "clan": "کردستان",
+  "clan": "kakaQuickeeLang",
   "th": 16,
   "entries": [
    {
@@ -225087,7 +225087,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "قلب واحد1",
+  "clan": "وحوش",
   "th": 16,
   "entries": [
    {
@@ -243723,6 +243723,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:06:24Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -256313,6 +256324,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-10T12:09:15Z",
+    "gold": 670259,
+    "elixir": 433385,
+    "darkElixir": 7693,
+    "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-10T12:10:55Z",
+    "gold": 1395480,
+    "elixir": 38179,
+    "darkElixir": 0,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 42
    }
   ]
  },
