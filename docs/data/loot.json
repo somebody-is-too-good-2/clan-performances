@@ -115196,6 +115196,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-10T01:51:23Z",
+    "gold": 2205444,
+    "elixir": 1580864,
+    "darkElixir": 13473,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T01:54:17Z",
+    "gold": 1947594,
+    "elixir": 1987566,
+    "darkElixir": 11595,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -136293,20 +136315,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T01:51:35Z",
-    "gold": 940843,
-    "elixir": 1013785,
-    "darkElixir": 11827,
-    "battleTime": 70
-   },
-   {
-    "time": "2026-11-08T01:52:38Z",
-    "gold": 72278,
-    "elixir": 945214,
-    "darkElixir": 537,
-    "battleTime": 35
-   },
    {
     "time": "2026-11-08T02:07:05Z",
     "gold": 1829172,
@@ -179892,7 +179900,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Everdraco™",
+  "clan": "Wolf Legend",
   "th": 17,
   "entries": [
    {
