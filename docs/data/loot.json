@@ -183128,6 +183128,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T04:07:16Z",
+    "gold": 556269,
+    "elixir": 1243820,
+    "darkElixir": 9170,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-10T04:08:25Z",
+    "gold": 159112,
+    "elixir": 593556,
+    "darkElixir": 218,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 41
+   },
+   {
+    "time": "2026-12-10T04:10:49Z",
+    "gold": 1619474,
+    "elixir": 920414,
+    "darkElixir": 2242,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
    }
   ]
  },
@@ -194123,7 +194156,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "Indian Primes",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -196961,6 +196994,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-10T04:00:14Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
