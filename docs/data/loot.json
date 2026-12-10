@@ -21148,6 +21148,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T08:56:27Z",
+    "gold": 87597,
+    "elixir": 86078,
+    "darkElixir": 1605,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T09:01:00Z",
+    "gold": 293038,
+    "elixir": 584105,
+    "darkElixir": 11064,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -46341,7 +46363,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "The Saviours",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -53905,6 +53927,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-10T08:56:17Z",
+    "gold": 1170419,
+    "elixir": 1491154,
+    "darkElixir": 8347,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T08:58:27Z",
+    "gold": 568125,
+    "elixir": 1076543,
+    "darkElixir": 2688,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -176818,6 +176862,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T09:00:31Z",
+    "gold": 928785,
+    "elixir": 759491,
+    "darkElixir": 6745,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -246816,7 +246871,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "CWL Mester",
+  "clan": "BANGLADESH KING",
   "th": 14,
   "entries": [
    {
