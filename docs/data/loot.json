@@ -96700,17 +96700,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T22:07:00Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 96
-   },
-   {
     "time": "2026-11-08T22:17:37Z",
     "gold": 995140,
     "elixir": 1035000,
@@ -126585,13 +126574,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-08T22:04:53Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173
-   },
-   {
     "time": "2026-11-09T02:04:46Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -129561,6 +129543,17 @@
     "elixir": 1881987,
     "darkElixir": 13661,
     "battleTime": 138,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T22:05:50Z",
+    "gold": 1858195,
+    "elixir": 1952266,
+    "darkElixir": 13581,
+    "battleTime": 176,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -171973,6 +171966,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T22:02:53Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 136,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -232076,28 +232080,6 @@
   "clan": "Reaper Two",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T22:03:20Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-08T22:06:19Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T22:11:57Z",
     "gold": 1025000,
