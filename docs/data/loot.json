@@ -38816,7 +38816,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "X-CaLiBeR™",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -201772,7 +201772,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "Ocean Rising",
+  "clan": "VΛNGUΛRD",
   "th": 16,
   "entries": [
    {
@@ -236086,6 +236086,47 @@
   ]
  },
  {
+  "tag": "#9LYVV8Q29",
+  "name": "dimas GT",
+  "clan": "Syndicate",
+  "th": 15,
+  "entries": [
+   {
+    "time": "2026-11-14T12:46:38Z",
+    "gold": 333105,
+    "elixir": 33336,
+    "darkElixir": 7200,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-11-14T12:49:36Z",
+    "gold": 1635098,
+    "elixir": 1635098,
+    "darkElixir": 9776,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-11-14T12:53:36Z",
+    "gold": 1270585,
+    "elixir": 1113661,
+    "darkElixir": 10165,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
+   }
+  ]
+ },
+ {
   "tag": "#GUG0Y2QU9",
   "name": "elstrt",
   "clan": "Syndicate",
@@ -240318,17 +240359,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T15:20:07Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T15:33:28Z",
     "gold": 1012000,
@@ -246800,7 +246830,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -247704,6 +247734,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T14:28:41Z",
+    "gold": 922893,
+    "elixir": 818400,
+    "darkElixir": 2060,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
    }
   ]
  },
