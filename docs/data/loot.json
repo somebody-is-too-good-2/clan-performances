@@ -71844,6 +71844,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:38:22Z",
+    "gold": 1226226,
+    "elixir": 910692,
+    "darkElixir": 16798,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:40:36Z",
+    "gold": 1502860,
+    "elixir": 562199,
+    "darkElixir": 9050,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -123041,20 +123063,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T19:39:04Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144
-   },
-   {
-    "time": "2026-11-08T19:41:57Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 139
-   },
    {
     "time": "2026-11-08T19:45:09Z",
     "gold": 828000,
@@ -208357,6 +208365,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:40:46Z",
+    "gold": 1591960,
+    "elixir": 1527960,
+    "darkElixir": 3784,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:41:19Z",
+    "gold": 272763,
+    "elixir": 88459,
+    "darkElixir": 0,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 0
    }
   ]
  },
@@ -224235,7 +224265,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "ابطال. الحروب",
+  "clan": "أسياد الشرق",
   "th": 16,
   "entries": [
    {
@@ -225817,7 +225847,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "@IRAN@WAR",
+  "clan": "نگهبانان جهنم",
   "th": 16,
   "entries": [
    {
