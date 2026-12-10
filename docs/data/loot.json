@@ -71723,6 +71723,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T18:58:41Z",
+    "gold": 711306,
+    "elixir": 499943,
+    "darkElixir": 9762,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:00:36Z",
+    "gold": 545717,
+    "elixir": 869450,
+    "darkElixir": 3429,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -218242,7 +218264,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "REQ",
+  "clan": "Request & Leave",
   "th": 16,
   "entries": [
    {
@@ -228890,7 +228912,7 @@
  {
   "tag": "#QRP8YULQ2",
   "name": "❤wizard❤",
-  "clan": "Persian Gulf",
+  "clan": "هند کوچک",
   "th": 16,
   "entries": [
    {
@@ -243872,7 +243894,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Burnt Couch",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -258507,6 +258529,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-10T18:59:10Z",
+    "gold": 1063672,
+    "elixir": 542178,
+    "darkElixir": 5294,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:01:43Z",
+    "gold": 540819,
+    "elixir": 817920,
+    "darkElixir": 5311,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
