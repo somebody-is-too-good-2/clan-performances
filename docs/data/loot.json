@@ -100685,6 +100685,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:13:02Z",
+    "gold": 991508,
+    "elixir": 1067183,
+    "darkElixir": 14171,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:15:43Z",
+    "gold": 1236587,
+    "elixir": 1293793,
+    "darkElixir": 17006,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -112901,13 +112923,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-08T10:12:41Z",
-    "gold": 387354,
-    "elixir": 356540,
-    "darkElixir": 1590,
-    "battleTime": 158
-   },
    {
     "time": "2026-11-09T16:02:20Z",
     "gold": 265703,
@@ -154880,7 +154895,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "THE WARRIOR",
+  "clan": "SADNESS",
   "th": 18,
   "entries": [
    {
@@ -202740,7 +202755,7 @@
  {
   "tag": "#QRL8YVLYP",
   "name": "God of War",
-  "clan": "Syndicate",
+  "clan": "KING",
   "th": 16,
   "entries": [
    {
@@ -215985,7 +216000,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
@@ -245219,7 +245234,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "سوري و افتخر",
   "th": 15,
   "entries": [
    {
@@ -255659,6 +255674,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 46
+   },
+   {
+    "time": "2026-12-10T10:15:48Z",
+    "gold": 320582,
+    "elixir": 316431,
+    "darkElixir": 5853,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
