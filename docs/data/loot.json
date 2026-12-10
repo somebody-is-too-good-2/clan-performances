@@ -155263,7 +155263,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "AÑGÂNvÄDIZzz",
+  "clan": "Oblivion Bound",
   "th": 18,
   "entries": [
    {
@@ -186158,6 +186158,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:47:10Z",
+    "gold": 1821620,
+    "elixir": 1892733,
+    "darkElixir": 12871,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:47:44Z",
+    "gold": 131432,
+    "elixir": 39549,
+    "darkElixir": 0,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
+   },
+   {
+    "time": "2026-12-10T12:49:45Z",
+    "gold": 298175,
+    "elixir": 57977,
+    "darkElixir": 4257,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -205704,7 +205737,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "شاهان کلش",
+  "clan": "جنگجویان",
   "th": 16,
   "entries": [
    {
@@ -256520,6 +256553,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-10T12:46:45Z",
+    "gold": 730571,
+    "elixir": 763518,
+    "darkElixir": 2885,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-10T12:48:42Z",
+    "gold": 149601,
+    "elixir": 168523,
+    "darkElixir": 1586,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-10T12:50:34Z",
+    "gold": 706982,
+    "elixir": 727690,
+    "darkElixir": 5243,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
    }
   ]
  },
