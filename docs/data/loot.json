@@ -14622,7 +14622,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Dragon King",
+  "clan": "青年英雄",
   "th": 19,
   "entries": [
    {
@@ -25475,6 +25475,17 @@
     "elixir": 621952,
     "darkElixir": 3460,
     "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:45:58Z",
+    "gold": 720628,
+    "elixir": 91018,
+    "darkElixir": 6242,
+    "battleTime": 78,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -49069,6 +49080,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:42:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:45:40Z",
+    "gold": 1035000,
+    "elixir": 739284,
+    "darkElixir": 10350,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-10T16:46:31Z",
+    "gold": 414000,
+    "elixir": 510522,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 0,
+    "destruction": 46
    }
   ]
  },
@@ -74741,6 +74785,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-10T16:44:15Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -118773,7 +118828,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "litti chokha",
   "th": 19,
   "entries": [
    {
@@ -164105,13 +164160,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-08T16:44:57Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 154
-   },
-   {
     "time": "2026-11-08T16:48:27Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -183796,7 +183844,7 @@
  {
   "tag": "#Y0GJRVC0R",
   "name": "ZAYROx302",
-  "clan": "G6’s Clan",
+  "clan": "HINDU RASHTRA",
   "th": 17,
   "entries": [
    {
@@ -225087,7 +225135,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "MARAMISM",
+  "clan": "بامرام",
   "th": 16,
   "entries": [
    {
@@ -247572,7 +247620,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -248487,6 +248535,83 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-10T16:14:38Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:18:51Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:22:01Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:25:32Z",
+    "gold": 666314,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-10T16:28:57Z",
+    "gold": 926403,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-10T16:32:05Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:36:09Z",
+    "gold": 818400,
+    "elixir": 1023000,
+    "darkElixir": 3036,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -249730,7 +249855,7 @@
  {
   "tag": "#GJVUPJLYY",
   "name": "Farhan q",
-  "clan": "DÊVÎL BÔYS",
+  "clan": "TH10 Consortium",
   "th": 14,
   "entries": [
    {
