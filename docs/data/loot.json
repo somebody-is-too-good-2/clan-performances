@@ -72875,7 +72875,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "THE WARRIOR",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -169034,7 +169034,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "",
+  "clan": "setilagoon",
   "th": 17,
   "entries": [
    {
@@ -170514,7 +170514,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "ألأشباح",
   "th": 17,
   "entries": [
    {
@@ -189171,6 +189171,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-10T21:07:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T21:10:32Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -238339,6 +238361,212 @@
   ]
  },
  {
+  "tag": "#LJQ2C8VRU",
+  "name": "Ilyos.avgan",
+  "clan": "Syndicate",
+  "th": 15,
+  "entries": [
+   {
+    "time": "2026-12-09T10:34:25Z",
+    "gold": 561377,
+    "elixir": 607645,
+    "darkElixir": 1970,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-09T10:36:52Z",
+    "gold": 940000,
+    "elixir": 940000,
+    "darkElixir": 9850,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T07:00:41Z",
+    "gold": 940000,
+    "elixir": 940000,
+    "darkElixir": 9850,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T07:04:21Z",
+    "gold": 922000,
+    "elixir": 922000,
+    "darkElixir": 9850,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T07:06:19Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 0,
+    "destruction": 0
+   },
+   {
+    "time": "2026-12-10T07:39:45Z",
+    "gold": 940000,
+    "elixir": 940000,
+    "darkElixir": 9850,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T07:42:33Z",
+    "gold": 940000,
+    "elixir": 940000,
+    "darkElixir": 9850,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T07:45:14Z",
+    "gold": 940000,
+    "elixir": 940000,
+    "darkElixir": 9850,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T07:48:22Z",
+    "gold": 914000,
+    "elixir": 914000,
+    "darkElixir": 9850,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T07:50:42Z",
+    "gold": 752000,
+    "elixir": 752000,
+    "darkElixir": 9850,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-10T20:31:26Z",
+    "gold": 1639732,
+    "elixir": 1641873,
+    "darkElixir": 12754,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:40:34Z",
+    "gold": 1839768,
+    "elixir": 760844,
+    "darkElixir": 10173,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-10T20:42:30Z",
+    "gold": 2022885,
+    "elixir": 1927725,
+    "darkElixir": 3214,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-10T20:45:52Z",
+    "gold": 1260842,
+    "elixir": 1271547,
+    "darkElixir": 4800,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:48:49Z",
+    "gold": 1364049,
+    "elixir": 1197164,
+    "darkElixir": 9970,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-10T20:53:49Z",
+    "gold": 1350134,
+    "elixir": 1569173,
+    "darkElixir": 10083,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:57:40Z",
+    "gold": 1763423,
+    "elixir": 726964,
+    "darkElixir": 4508,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T21:00:58Z",
+    "gold": 1469711,
+    "elixir": 1464768,
+    "darkElixir": 9817,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   }
+  ]
+ },
+ {
   "tag": "#GP2LGP08L",
   "name": "indahreza",
   "clan": "",
@@ -242010,17 +242238,6 @@
   "clan": "Reaper Two",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T21:08:57Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T21:12:28Z",
     "gold": 445230,
@@ -250831,6 +251048,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T21:09:32Z",
+    "gold": 658696,
+    "elixir": 1257465,
+    "darkElixir": 12685,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
