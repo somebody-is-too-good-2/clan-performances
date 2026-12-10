@@ -180525,7 +180525,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "أني عراقي وفتخر",
   "th": 17,
   "entries": [
    {
@@ -183102,6 +183102,28 @@
     "elixir": 764787,
     "darkElixir": 8851,
     "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T04:02:46Z",
+    "gold": 231247,
+    "elixir": 1313296,
+    "darkElixir": 12491,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T04:04:57Z",
+    "gold": 1822420,
+    "elixir": 1789301,
+    "darkElixir": 6831,
+    "battleTime": 109,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -238609,13 +238631,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T04:02:39Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 119
-   },
    {
     "time": "2026-11-08T05:45:38Z",
     "gold": 1013000,
