@@ -171908,6 +171908,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-10T00:32:28Z",
+    "gold": 277942,
+    "elixir": 787504,
+    "darkElixir": 2062,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 56
    }
   ]
  },
@@ -204017,6 +204028,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-10T00:35:38Z",
+    "gold": 820000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -212615,7 +212637,7 @@
  {
   "tag": "#LRGPRV8UV",
   "name": "SAMARTH",
-  "clan": "INDIAN ARMY",
+  "clan": "Pepies baylar",
   "th": 16,
   "entries": [
    {
@@ -237898,6 +237920,39 @@
     "elixir": 1082040,
     "darkElixir": 5958,
     "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T00:32:52Z",
+    "gold": 1691341,
+    "elixir": 1571341,
+    "darkElixir": 7932,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T00:35:16Z",
+    "gold": 1774880,
+    "elixir": 1917021,
+    "darkElixir": 13184,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T00:37:04Z",
+    "gold": 1421724,
+    "elixir": 1889006,
+    "darkElixir": 10205,
+    "battleTime": 89,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
