@@ -5781,6 +5781,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T03:11:59Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -182949,6 +182960,17 @@
     "elixir": 1164023,
     "darkElixir": 8903,
     "battleTime": 138,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T03:12:38Z",
+    "gold": 388108,
+    "elixir": 855694,
+    "darkElixir": 3689,
+    "battleTime": 148,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
