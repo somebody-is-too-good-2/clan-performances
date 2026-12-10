@@ -28851,7 +28851,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -48750,6 +48750,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T15:38:12Z",
+    "gold": 1035000,
+    "elixir": 931500,
+    "darkElixir": 10350,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -141516,6 +141527,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-10T15:39:24Z",
+    "gold": 658644,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -201632,7 +201654,7 @@
  {
   "tag": "#YP8J82JLG",
   "name": "en1gma",
-  "clan": "OLI SOMON 001",
+  "clan": "ТРОЯ",
   "th": 16,
   "entries": [
    {
@@ -238936,7 +238958,7 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "KlausfromBD",
-  "clan": "Gulab Jamun",
+  "clan": "TH15 KOTH",
   "th": 15,
   "entries": [
    {
@@ -242719,7 +242741,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "VANIALA",
+  "clan": "req and..",
   "th": 15,
   "entries": [
    {
