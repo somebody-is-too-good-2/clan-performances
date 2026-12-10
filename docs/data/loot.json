@@ -749,6 +749,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T21:46:12Z",
+    "gold": 650614,
+    "elixir": 639186,
+    "darkElixir": 15472,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -96667,17 +96678,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T21:45:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 128,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-08T21:55:53Z",
     "gold": 1035000,
     "elixir": 931500,
@@ -126562,13 +126562,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T21:44:21Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 139
-   },
    {
     "time": "2026-11-08T21:47:14Z",
     "gold": 1035000,
@@ -189366,6 +189359,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-10T21:42:37Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -208991,7 +208995,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "Syndicate",
+  "clan": "Red Carpet",
   "th": 16,
   "entries": [
    {
@@ -232081,28 +232085,6 @@
   "clan": "Reaper Two",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T21:42:25Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-08T21:45:45Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T21:49:03Z",
     "gold": 1025000,
