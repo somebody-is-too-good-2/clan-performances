@@ -71811,6 +71811,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:17:16Z",
+    "gold": 498869,
+    "elixir": 471667,
+    "darkElixir": 8460,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -85494,7 +85505,7 @@
  {
   "tag": "#L8220CQUU",
   "name": "Roy RR",
-  "clan": "3☆ in the ⓢⓤⓝ",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -123009,13 +123020,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-08T19:19:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144
-   },
-   {
     "time": "2026-11-08T19:22:10Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -140122,6 +140126,17 @@
     "gold": 132447,
     "elixir": 1849889,
     "darkElixir": 10864,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:20:06Z",
+    "gold": 1641045,
+    "elixir": 1655348,
+    "darkElixir": 10370,
     "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
@@ -213925,6 +213940,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:17:44Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:21:27Z",
+    "gold": 819200,
+    "elixir": 819200,
+    "darkElixir": 2567,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -244009,7 +244046,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "La panchiza",
+  "clan": "_F_A_E_R_B_O_L_",
   "th": 15,
   "entries": [
    {
