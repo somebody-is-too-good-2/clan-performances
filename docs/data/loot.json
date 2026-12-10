@@ -96568,13 +96568,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T20:52:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 128
-   },
-   {
     "time": "2026-11-08T21:05:59Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -189134,6 +189127,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-10T20:53:28Z",
+    "gold": 832813,
+    "elixir": 828000,
+    "darkElixir": 2415,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-10T20:55:41Z",
+    "gold": 693209,
+    "elixir": 828000,
+    "darkElixir": 2070,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
@@ -218766,7 +218781,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
@@ -224410,7 +224425,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "دماااار☠",
+  "clan": "قبيلة الاساطير",
   "th": 16,
   "entries": [
    {
@@ -250724,6 +250739,28 @@
     "elixir": 943363,
     "darkElixir": 7713,
     "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:52:42Z",
+    "gold": 769736,
+    "elixir": 207281,
+    "darkElixir": 4976,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-10T20:56:02Z",
+    "gold": 500671,
+    "elixir": 121051,
+    "darkElixir": 3180,
+    "battleTime": 150,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
