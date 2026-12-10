@@ -100707,6 +100707,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:19:17Z",
+    "gold": 387977,
+    "elixir": 198491,
+    "darkElixir": 4617,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -117551,6 +117562,28 @@
     "elixir": 2322559,
     "darkElixir": 16787,
     "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:17:32Z",
+    "gold": 1773404,
+    "elixir": 1307732,
+    "darkElixir": 10405,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-10T10:20:58Z",
+    "gold": 2002595,
+    "elixir": 2002588,
+    "darkElixir": 11849,
+    "battleTime": 71,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -154895,7 +154928,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "SADNESS",
+  "clan": "LooT$ HunT£r$",
   "th": 18,
   "entries": [
    {
@@ -255685,6 +255718,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-10T10:19:22Z",
+    "gold": 515580,
+    "elixir": 598001,
+    "darkElixir": 3219,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-10T10:20:49Z",
+    "gold": 160266,
+    "elixir": 263126,
+    "darkElixir": 4213,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
    }
   ]
  },
