@@ -46655,7 +46655,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "The Saviours",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -48662,6 +48662,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-10T12:04:01Z",
+    "gold": 507161,
+    "elixir": 409384,
+    "darkElixir": 8675,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-10T12:05:08Z",
+    "gold": 1662156,
+    "elixir": 1033411,
+    "darkElixir": 12010,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-10T12:06:26Z",
+    "gold": 688774,
+    "elixir": 721829,
+    "darkElixir": 14059,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:07:21Z",
+    "gold": 1332166,
+    "elixir": 1602945,
+    "darkElixir": 11736,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-10T12:08:20Z",
+    "gold": 683260,
+    "elixir": 667850,
+    "darkElixir": 4479,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:09:36Z",
+    "gold": 501795,
+    "elixir": 317998,
+    "darkElixir": 9222,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:11:35Z",
+    "gold": 1830583,
+    "elixir": 244977,
+    "darkElixir": 4541,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:12:51Z",
+    "gold": 852445,
+    "elixir": 862587,
+    "darkElixir": 7219,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -138780,6 +138868,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T15:36:06Z",
+    "gold": 2439706,
+    "elixir": 1263625,
+    "darkElixir": 12982,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -141406,6 +141505,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T15:35:13Z",
+    "gold": 705528,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -240360,17 +240470,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-08T15:33:28Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-08T21:08:57Z",
     "gold": 1012000,
     "elixir": 1012000,
@@ -242620,7 +242719,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Ae caungang",
+  "clan": "VANIALA",
   "th": 15,
   "entries": [
    {
