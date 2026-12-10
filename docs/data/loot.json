@@ -115811,6 +115811,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 27
+   },
+   {
+    "time": "2026-12-10T06:07:49Z",
+    "gold": 2072332,
+    "elixir": 2048448,
+    "darkElixir": 4133,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-10T06:10:09Z",
+    "gold": 691564,
+    "elixir": 2531788,
+    "darkElixir": 12461,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -164775,7 +164797,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "",
+  "clan": "GELADIATOR",
   "th": 17,
   "entries": [
    {
@@ -253052,17 +253074,6 @@
   "clan": "Reaper Two",
   "th": 10,
   "entries": [
-   {
-    "time": "2026-11-08T06:07:16Z",
-    "gold": 563458,
-    "elixir": 389135,
-    "darkElixir": 2900,
-    "battleTime": 65,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T03:27:30Z",
     "gold": 338075,
