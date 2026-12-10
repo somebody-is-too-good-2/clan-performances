@@ -3091,7 +3091,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "THE WARRIOR",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -39241,6 +39241,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 37
+   },
+   {
+    "time": "2026-12-10T08:22:22Z",
+    "gold": 1235263,
+    "elixir": 822704,
+    "darkElixir": 9093,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T08:24:36Z",
+    "gold": 544246,
+    "elixir": 595823,
+    "darkElixir": 1346,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-10T08:26:25Z",
+    "gold": 704038,
+    "elixir": 544289,
+    "darkElixir": 5408,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -46114,13 +46147,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T08:22:22Z",
-    "gold": 1469499,
-    "elixir": 1880458,
-    "darkElixir": 13530,
-    "battleTime": 40
-   },
-   {
     "time": "2026-11-09T21:20:12Z",
     "gold": 875419,
     "elixir": 1034813,
@@ -47779,6 +47805,28 @@
     "elixir": 820629,
     "darkElixir": 15328,
     "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T08:21:43Z",
+    "gold": 705314,
+    "elixir": 706429,
+    "darkElixir": 10746,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T08:24:06Z",
+    "gold": 392034,
+    "elixir": 947875,
+    "darkElixir": 4540,
+    "battleTime": 100,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -53406,6 +53454,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-10T08:23:31Z",
+    "gold": 442347,
+    "elixir": 748769,
+    "darkElixir": 4603,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -64746,6 +64805,17 @@
     "elixir": 1165703,
     "darkElixir": 3290,
     "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T08:22:15Z",
+    "gold": 694256,
+    "elixir": 665121,
+    "darkElixir": 11666,
+    "battleTime": 76,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -203052,7 +203122,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "شاهان کلش",
+  "clan": "Rajput kings",
   "th": 16,
   "entries": [
    {
