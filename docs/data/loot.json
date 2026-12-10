@@ -155553,7 +155553,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Band of Reapers",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -165855,7 +165855,7 @@
  {
   "tag": "#LRPVYVRV2",
   "name": "xPICx",
-  "clan": "British Banter",
+  "clan": "nibs",
   "th": 18,
   "entries": [
    {
@@ -175572,7 +175572,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Indian claSherS",
+  "clan": "Dragon Taco",
   "th": 17,
   "entries": [
    {
@@ -222333,7 +222333,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "وحوش اليمن",
+  "clan": "خفاش الظلام",
   "th": 16,
   "entries": [
    {
@@ -256487,6 +256487,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-10T12:37:26Z",
+    "gold": 238638,
+    "elixir": 221125,
+    "darkElixir": 1853,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-10T12:39:36Z",
+    "gold": 100903,
+    "elixir": 232315,
+    "darkElixir": 5328,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
