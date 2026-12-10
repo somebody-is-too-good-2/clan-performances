@@ -53513,7 +53513,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "فرسان اليمن",
+  "clan": "اساطير الحروب",
   "th": 19,
   "entries": [
    {
@@ -75034,6 +75034,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 107,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:29:28Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:31:19Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 68,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -225495,7 +225517,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
