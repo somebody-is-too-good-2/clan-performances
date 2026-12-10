@@ -155263,7 +155263,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "Oblivion Bound",
+  "clan": "DARK SOULS",
   "th": 18,
   "entries": [
    {
@@ -168686,7 +168686,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "",
+  "clan": "DHAKA clan",
   "th": 17,
   "entries": [
    {
@@ -168782,7 +168782,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "Shrik FC",
   "th": 17,
   "entries": [
    {
@@ -186198,6 +186198,28 @@
     "elixir": 1639829,
     "darkElixir": 15604,
     "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:58:53Z",
+    "gold": 339703,
+    "elixir": 292345,
+    "darkElixir": 3183,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:01:31Z",
+    "gold": 1399737,
+    "elixir": 1517098,
+    "darkElixir": 5757,
+    "battleTime": 84,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -225162,7 +225184,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "وحوش",
+  "clan": "✨.",
   "th": 16,
   "entries": [
    {
@@ -247258,7 +247280,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "اهوااك.؟!",
+  "clan": "سيد الخواتم",
   "th": 15,
   "entries": [
    {
@@ -256630,6 +256652,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-10T12:59:11Z",
+    "gold": 119707,
+    "elixir": 170487,
+    "darkElixir": 7576,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
