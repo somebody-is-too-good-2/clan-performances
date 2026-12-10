@@ -3091,7 +3091,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -20968,6 +20968,17 @@
     "elixir": 1443443,
     "darkElixir": 10906,
     "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T04:19:27Z",
+    "gold": 2270662,
+    "elixir": 1595925,
+    "darkElixir": 13245,
+    "battleTime": 140,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -175684,6 +175695,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T04:20:56Z",
+    "gold": 1538603,
+    "elixir": 1848658,
+    "darkElixir": 11500,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -197016,6 +197038,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T04:20:16Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -201619,7 +201652,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "itz77",
+  "clan": "شورسیتی",
   "th": 16,
   "entries": [
    {
@@ -208001,7 +208034,7 @@
  {
   "tag": "#GCCVR0290",
   "name": "meysam",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 16,
   "entries": [
    {
