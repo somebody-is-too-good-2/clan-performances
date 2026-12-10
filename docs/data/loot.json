@@ -48959,6 +48959,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:22:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:25:17Z",
+    "gold": 828000,
+    "elixir": 530108,
+    "darkElixir": 8280,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 88
    }
   ]
  },
@@ -71910,7 +71932,7 @@
  {
   "tag": "#QQCJJ8U2V",
   "name": "Mr.Timefail",
-  "clan": "BENCH GANG COC",
+  "clan": "TEAM SPARTAN",
   "th": 19,
   "entries": [
    {
@@ -74565,6 +74587,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:24:32Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -118597,7 +118630,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "DEVILS KOTH",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -212090,28 +212123,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-08T16:22:11Z",
-    "gold": 431101,
-    "elixir": 631312,
-    "darkElixir": 12447,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-08T16:25:30Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-08T16:35:31Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -231894,7 +231905,7 @@
  {
   "tag": "#LG22JCPJ2",
   "name": "ASL 4.0",
-  "clan": "TH15 KOTH",
+  "clan": "",
   "th": 15,
   "entries": [
    {
