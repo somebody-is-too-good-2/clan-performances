@@ -52825,7 +52825,7 @@
  {
   "tag": "#Y2RL98L20",
   "name": "Levi Hero!",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -171875,6 +171875,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-10T00:23:57Z",
+    "gold": 1024000,
+    "elixir": 819200,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
