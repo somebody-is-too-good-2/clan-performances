@@ -3126,7 +3126,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -38196,7 +38196,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "THE WARRIOR",
+  "clan": "dooki",
   "th": 19,
   "entries": [
    {
@@ -122279,6 +122279,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T02:04:46Z",
+    "gold": 2094236,
+    "elixir": 1681239,
+    "darkElixir": 12297,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -184111,7 +184122,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "Reaper crew",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
