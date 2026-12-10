@@ -114467,6 +114467,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:34:06Z",
+    "gold": 548479,
+    "elixir": 684279,
+    "darkElixir": 7277,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -168782,7 +168793,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "On다",
   "th": 17,
   "entries": [
    {
@@ -207027,7 +207038,7 @@
  {
   "tag": "#29UY28CLP",
   "name": "kenq f d",
-  "clan": "تاسیان",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -222322,7 +222333,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "ههنهههه",
+  "clan": "وحوش اليمن",
   "th": 16,
   "entries": [
    {
@@ -245437,7 +245448,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "أسہٰودألہٰحہٰرب",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -245665,7 +245676,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "بسم الشعب",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -256454,6 +256465,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 43
+   },
+   {
+    "time": "2026-12-10T12:33:05Z",
+    "gold": 107799,
+    "elixir": 168018,
+    "darkElixir": 6750,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-10T12:35:16Z",
+    "gold": 529237,
+    "elixir": 495638,
+    "darkElixir": 7426,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
