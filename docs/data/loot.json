@@ -14583,6 +14583,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:10:24Z",
+    "gold": 371916,
+    "elixir": 0,
+    "darkElixir": 1137,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
    }
   ]
  },
@@ -72301,20 +72312,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T13:09:30Z",
-    "gold": 1257302,
-    "elixir": 1426118,
-    "darkElixir": 11713,
-    "battleTime": 27
-   },
-   {
-    "time": "2026-11-08T13:10:39Z",
-    "gold": 1445896,
-    "elixir": 104599,
-    "darkElixir": 7104,
-    "battleTime": 37
-   },
-   {
     "time": "2026-11-09T19:45:05Z",
     "gold": 887364,
     "elixir": 949039,
@@ -77335,6 +77332,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-10T13:06:57Z",
+    "gold": 755830,
+    "elixir": 842957,
+    "darkElixir": 2106,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-10T13:07:27Z",
+    "gold": 361014,
+    "elixir": 516279,
+    "darkElixir": 5957,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-10T13:08:10Z",
+    "gold": 536700,
+    "elixir": 466989,
+    "darkElixir": 4995,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-10T13:09:05Z",
+    "gold": 262312,
+    "elixir": 437164,
+    "darkElixir": 3588,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-10T13:10:38Z",
+    "gold": 904917,
+    "elixir": 1171017,
+    "darkElixir": 7870,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -168782,7 +168834,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "Shrik FC",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -175566,6 +175618,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-10T13:08:31Z",
+    "gold": 507237,
+    "elixir": 762805,
+    "darkElixir": 8248,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-10T13:11:03Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -186231,6 +186305,28 @@
     "elixir": 1517098,
     "darkElixir": 5757,
     "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:06:24Z",
+    "gold": 1611612,
+    "elixir": 747004,
+    "darkElixir": 11043,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:10:57Z",
+    "gold": 474757,
+    "elixir": 140733,
+    "darkElixir": 9097,
+    "battleTime": 105,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -205775,13 +205871,35 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:06:59Z",
+    "gold": 535629,
+    "elixir": 645256,
+    "darkElixir": 13601,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:08:39Z",
+    "gold": 1248844,
+    "elixir": 858054,
+    "darkElixir": 5702,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "شورسیتی",
+  "clan": "itz77",
   "th": 16,
   "entries": [
    {
@@ -247291,7 +247409,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "T.O.R.P.O",
+  "clan": "✿ سـنـدريـلا ✿",
   "th": 15,
   "entries": [
    {
