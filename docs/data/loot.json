@@ -112139,7 +112139,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "Reaper Crew",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -115295,6 +115295,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-10T02:48:23Z",
+    "gold": 2205177,
+    "elixir": 2195081,
+    "darkElixir": 14587,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -165588,7 +165599,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "",
+  "clan": "DHAKA clan",
   "th": 17,
   "entries": [
    {
@@ -182633,6 +182644,17 @@
     "elixir": 425794,
     "darkElixir": 12298,
     "battleTime": 148,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T02:49:41Z",
+    "gold": 2254768,
+    "elixir": 2303383,
+    "darkElixir": 16429,
+    "battleTime": 129,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -226649,6 +226671,102 @@
   ]
  },
  {
+  "tag": "#89YC9JLUY",
+  "name": "BECARDI",
+  "clan": "Syndicate",
+  "th": 15,
+  "entries": [
+   {
+    "time": "2026-12-02T06:50:43Z",
+    "gold": 1849482,
+    "elixir": 2152300,
+    "darkElixir": 16001,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-02T07:15:08Z",
+    "gold": 2225196,
+    "elixir": 1539259,
+    "darkElixir": 16850,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T11:27:00Z",
+    "gold": 672636,
+    "elixir": 411054,
+    "darkElixir": 4928,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T11:29:54Z",
+    "gold": 828060,
+    "elixir": 843561,
+    "darkElixir": 8145,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T11:31:56Z",
+    "gold": 1603500,
+    "elixir": 606764,
+    "darkElixir": 2121,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-05T11:34:22Z",
+    "gold": 2207847,
+    "elixir": 1492393,
+    "darkElixir": 9498,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T04:36:43Z",
+    "gold": 1359720,
+    "elixir": 1736291,
+    "darkElixir": 11973,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T04:39:21Z",
+    "gold": 320119,
+    "elixir": 566519,
+    "darkElixir": 11945,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
   "tag": "#GQ9QL0YUC",
   "name": "Blinne 2.0",
   "clan": "Brazilian Storm",
@@ -250594,6 +250712,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-10T02:51:51Z",
+    "gold": 16506,
+    "elixir": 11428,
+    "darkElixir": 950,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 45
    }
   ]
  },
