@@ -3126,7 +3126,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -5726,6 +5726,39 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T02:35:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-10T02:56:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-10T03:00:57Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -182839,6 +182872,28 @@
     "elixir": 1332364,
     "darkElixir": 10005,
     "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T02:58:39Z",
+    "gold": 733925,
+    "elixir": 763499,
+    "darkElixir": 2838,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T03:01:33Z",
+    "gold": 902320,
+    "elixir": 1322868,
+    "darkElixir": 8646,
+    "battleTime": 132,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
