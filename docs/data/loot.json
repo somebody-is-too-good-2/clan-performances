@@ -26664,6 +26664,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:28:42Z",
+    "gold": 2068722,
+    "elixir": 984619,
+    "darkElixir": 12106,
+    "battleTime": 129,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:31:26Z",
+    "gold": 2035204,
+    "elixir": 1995719,
+    "darkElixir": 5371,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -71736,7 +71758,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "THE REVENGERS",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -100718,6 +100740,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:29:47Z",
+    "gold": 344227,
+    "elixir": 1034388,
+    "darkElixir": 11996,
+    "battleTime": 129,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -117599,6 +117632,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-10T10:27:35Z",
+    "gold": 1591558,
+    "elixir": 1678910,
+    "darkElixir": 9650,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-10T10:29:29Z",
+    "gold": 2147591,
+    "elixir": 2130968,
+    "darkElixir": 16176,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:31:41Z",
+    "gold": 1426586,
+    "elixir": 1481349,
+    "darkElixir": 8678,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
    }
   ]
  },
