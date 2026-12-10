@@ -5792,6 +5792,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T03:15:37Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -180515,7 +180526,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "بروبکس باحال",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -182971,6 +182982,17 @@
     "elixir": 855694,
     "darkElixir": 3689,
     "battleTime": 148,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T03:15:37Z",
+    "gold": 927133,
+    "elixir": 1156401,
+    "darkElixir": 10572,
+    "battleTime": 131,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
