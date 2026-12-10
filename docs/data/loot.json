@@ -25490,6 +25490,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:47:37Z",
+    "gold": 1989912,
+    "elixir": 381124,
+    "darkElixir": 6952,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -74796,6 +74807,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-10T16:47:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:51:01Z",
+    "gold": 1035000,
+    "elixir": 941127,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -164160,20 +164193,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-08T16:48:27Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 136
-   },
-   {
-    "time": "2026-11-08T16:51:58Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160
-   },
-   {
     "time": "2026-11-08T16:55:33Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -239605,42 +239624,9 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "KlausfromBD",
-  "clan": "TH15 KOTH",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T16:35:52Z",
-    "gold": 337625,
-    "elixir": 897425,
-    "darkElixir": 7153,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-08T16:47:18Z",
-    "gold": 211300,
-    "elixir": 207590,
-    "darkElixir": 13126,
-    "battleTime": 75,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-08T16:48:51Z",
-    "gold": 539042,
-    "elixir": 835172,
-    "darkElixir": 6829,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T20:32:25Z",
     "gold": 1024000,
@@ -240664,6 +240650,17 @@
     "battleTime": 163,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T15:43:37Z",
+    "gold": 711293,
+    "elixir": 786711,
+    "darkElixir": 9658,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -249855,7 +249852,7 @@
  {
   "tag": "#GJVUPJLYY",
   "name": "Farhan q",
-  "clan": "TH10 Consortium",
+  "clan": "DÊVÎL BÔYS",
   "th": 14,
   "entries": [
    {
