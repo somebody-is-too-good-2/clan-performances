@@ -14517,6 +14517,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-10T09:07:30Z",
+    "gold": 667721,
+    "elixir": 370516,
+    "darkElixir": 6592,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-10T09:08:14Z",
+    "gold": 525637,
+    "elixir": 1375367,
+    "darkElixir": 14919,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-10T09:08:55Z",
+    "gold": 890472,
+    "elixir": 830325,
+    "darkElixir": 11400,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-10T09:09:41Z",
+    "gold": 901304,
+    "elixir": 499180,
+    "darkElixir": 1827,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-10T09:10:35Z",
+    "gold": 270224,
+    "elixir": 67740,
+    "darkElixir": 5400,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
    }
   ]
  },
@@ -21177,6 +21232,17 @@
     "elixir": 412312,
     "darkElixir": 6498,
     "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T09:06:37Z",
+    "gold": 761722,
+    "elixir": 908903,
+    "darkElixir": 8924,
+    "battleTime": 119,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -48117,6 +48183,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 39
+   },
+   {
+    "time": "2026-12-10T09:06:36Z",
+    "gold": 123157,
+    "elixir": 518512,
+    "darkElixir": 4711,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-10T09:07:30Z",
+    "gold": 1201400,
+    "elixir": 1287077,
+    "darkElixir": 7967,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-10T09:09:09Z",
+    "gold": 868278,
+    "elixir": 872460,
+    "darkElixir": 7367,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-10T09:10:42Z",
+    "gold": 793279,
+    "elixir": 1589265,
+    "darkElixir": 9484,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
@@ -53982,6 +54092,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-10T09:06:54Z",
+    "gold": 725463,
+    "elixir": 358433,
+    "darkElixir": 3004,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-10T09:09:22Z",
+    "gold": 392297,
+    "elixir": 365952,
+    "darkElixir": 7323,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T09:10:22Z",
+    "gold": 248767,
+    "elixir": 85310,
+    "darkElixir": 7847,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -149016,7 +149159,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -153115,6 +153258,39 @@
     "battleTime": 132,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:52:37Z",
+    "gold": 820000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-10T06:05:19Z",
+    "gold": 0,
+    "elixir": 40,
+    "darkElixir": 0,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 6
+   },
+   {
+    "time": "2026-12-10T06:08:13Z",
+    "gold": 704487,
+    "elixir": 328565,
+    "darkElixir": 6973,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -205322,7 +205498,7 @@
  {
   "tag": "#29UY28CLP",
   "name": "kenq f d",
-  "clan": "امپراطوری مزار",
+  "clan": "Mahdi.R.M.Z",
   "th": 16,
   "entries": [
    {
@@ -254249,6 +254425,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T09:08:53Z",
+    "gold": 470023,
+    "elixir": 468532,
+    "darkElixir": 1574,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
