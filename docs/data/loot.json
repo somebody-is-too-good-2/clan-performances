@@ -10543,6 +10543,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:14:45Z",
+    "gold": 1035000,
+    "elixir": 931500,
+    "darkElixir": 10350,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-10T17:17:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:20:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -14622,7 +14655,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "青年英雄",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -17742,7 +17775,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Crew",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -21298,6 +21331,28 @@
     "elixir": 1221295,
     "darkElixir": 7186,
     "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:05:32Z",
+    "gold": 1919469,
+    "elixir": 2039870,
+    "darkElixir": 10691,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:07:53Z",
+    "gold": 947615,
+    "elixir": 1027857,
+    "darkElixir": 10859,
+    "battleTime": 90,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -25501,6 +25556,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-10T17:10:22Z",
+    "gold": 700554,
+    "elixir": 762527,
+    "darkElixir": 4717,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
@@ -71550,7 +71616,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "INDIA",
   "th": 19,
   "entries": [
    {
@@ -72707,7 +72773,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "ECLIPSE ELITES",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -74858,6 +74924,94 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 101,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:00:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:02:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:06:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:09:43Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:12:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:15:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:17:38Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T17:20:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 121,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -85139,7 +85293,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "",
+  "clan": "3☆ in the ⓢⓤⓝ",
   "th": 19,
   "entries": [
    {
@@ -139589,7 +139743,7 @@
  {
   "tag": "#9C9G80Y8G",
   "name": "JaY 11",
-  "clan": "Dark Riders",
+  "clan": "INDIAN KINGDOM",
   "th": 18,
   "entries": [
    {
@@ -164225,48 +164379,6 @@
   "clan": "Syndicate",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T17:02:56Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 143
-   },
-   {
-    "time": "2026-11-08T17:05:39Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 147
-   },
-   {
-    "time": "2026-11-08T17:08:48Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 140
-   },
-   {
-    "time": "2026-11-08T17:11:50Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 132
-   },
-   {
-    "time": "2026-11-08T17:14:46Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 158
-   },
-   {
-    "time": "2026-11-08T17:19:20Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145
-   },
    {
     "time": "2026-11-08T17:22:28Z",
     "gold": 1035000,
@@ -207013,7 +207125,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "itz77",
+  "clan": "Avin coc",
   "th": 16,
   "entries": [
    {
@@ -211837,7 +211949,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "",
+  "clan": "Req",
   "th": 16,
   "entries": [
    {
@@ -217667,7 +217779,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
@@ -223591,7 +223703,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "وحوش اليمن",
+  "clan": "قبيلة الاساطير",
   "th": 16,
   "entries": [
    {
@@ -225173,7 +225285,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "بامرام",
+  "clan": "✨️iran✨️",
   "th": 16,
   "entries": [
    {
@@ -225368,7 +225480,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "تعالي",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -225431,7 +225543,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "",
+  "clan": "اساطير العالم",
   "th": 16,
   "entries": [
    {
@@ -248634,7 +248746,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "أسد الغابة",
+  "clan": "اهوااك.؟!",
   "th": 15,
   "entries": [
    {
