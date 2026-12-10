@@ -25842,6 +25842,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-10T21:58:36Z",
+    "gold": 806887,
+    "elixir": 805555,
+    "darkElixir": 4948,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -126553,6 +126564,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T21:58:12Z",
+    "gold": 1781982,
+    "elixir": 1879747,
+    "darkElixir": 12689,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -126562,20 +126584,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T21:58:43Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 147
-   },
-   {
-    "time": "2026-11-08T22:01:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 125
-   },
    {
     "time": "2026-11-08T22:04:53Z",
     "gold": 1035000,
@@ -171958,6 +171966,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T21:59:06Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -208967,7 +208986,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "SELTA EMPIRE",
+  "clan": "من و داداشام",
   "th": 16,
   "entries": [
    {
@@ -226678,7 +226697,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "ابطال الجنوب",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
@@ -242549,17 +242568,6 @@
   "clan": "Reaper Two",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T22:01:46Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 171,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T22:10:57Z",
     "gold": 1012000,
