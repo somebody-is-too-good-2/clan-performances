@@ -29002,7 +29002,7 @@
  {
   "tag": "#L0LJP9C8C",
   "name": "demon empire",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -48981,6 +48981,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-10T16:27:51Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:30:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -74598,6 +74620,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-10T16:27:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:31:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -137683,7 +137727,7 @@
  {
   "tag": "#2UY0YR2YG",
   "name": "I N F E R N O",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
    {
@@ -139293,6 +139337,17 @@
     "elixir": 1128991,
     "darkElixir": 9554,
     "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:31:00Z",
+    "gold": 1935342,
+    "elixir": 1935349,
+    "darkElixir": 10764,
+    "battleTime": 98,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -163939,13 +163994,6 @@
   "clan": "Syndicate",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T16:29:37Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 169
-   },
    {
     "time": "2026-11-08T16:32:37Z",
     "gold": 1035000,
@@ -209982,6 +210030,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-10T16:30:07Z",
+    "gold": 555310,
+    "elixir": 205000,
+    "darkElixir": 8256,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 0,
+    "destruction": 39
    }
   ]
  },
@@ -226002,7 +226061,7 @@
  {
   "tag": "#2VPUR28LU",
   "name": "۞سجاد۩۩مغاوير۞",
-  "clan": "req",
+  "clan": "عالم الانمي",
   "th": 16,
   "entries": [
    {
