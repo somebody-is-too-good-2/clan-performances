@@ -96557,13 +96557,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T20:38:58Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 143
-   },
-   {
     "time": "2026-11-08T20:43:56Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -102537,6 +102530,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 39
+   },
+   {
+    "time": "2026-12-10T20:37:40Z",
+    "gold": 803863,
+    "elixir": 412573,
+    "darkElixir": 2039,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-10T20:40:20Z",
+    "gold": 603153,
+    "elixir": 460900,
+    "darkElixir": 11061,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -147676,6 +147691,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-10T20:40:45Z",
+    "gold": 828000,
+    "elixir": 461417,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -203544,7 +203570,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "VΛNGUΛRD",
+  "clan": "INNOCENT's",
   "th": 16,
   "entries": [
    {
@@ -212818,7 +212844,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "Req",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
@@ -250628,6 +250654,17 @@
     "elixir": 1495956,
     "darkElixir": 17443,
     "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:38:43Z",
+    "gold": 1424708,
+    "elixir": 1427455,
+    "darkElixir": 11388,
+    "battleTime": 150,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
