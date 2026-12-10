@@ -25435,6 +25435,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:12:22Z",
+    "gold": 452326,
+    "elixir": 773999,
+    "darkElixir": 5929,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:15:28Z",
+    "gold": 604107,
+    "elixir": 417898,
+    "darkElixir": 3198,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -48878,6 +48900,39 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:11:49Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:13:09Z",
+    "gold": 210018,
+    "elixir": 149407,
+    "darkElixir": 0,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
+   },
+   {
+    "time": "2026-12-10T16:15:33Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 121,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -74451,6 +74506,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:14:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 124,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -155942,7 +156008,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "ROCK EMPIRE",
   "th": 18,
   "entries": [
    {
@@ -211460,7 +211526,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "درمانسرا",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -242209,7 +242275,7 @@
  {
   "tag": "#QU0JQY8UG",
   "name": "shahim",
-  "clan": "عهد الأصدقاء",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -243082,7 +243148,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "req and..",
+  "clan": "Burnt Couch",
   "th": 15,
   "entries": [
    {
@@ -244033,7 +244099,7 @@
  {
   "tag": "#9P9GRLCPJ",
   "name": "WE MD. NAHIDUL",
-  "clan": "TH15 KOTH",
+  "clan": "TH15",
   "th": 15,
   "entries": [
    {
@@ -247292,7 +247358,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 15,
   "entries": [
    {
