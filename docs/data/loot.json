@@ -154722,7 +154722,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "INDIA",
+  "clan": "LEGEND'S CLUB",
   "th": 18,
   "entries": [
    {
@@ -194651,7 +194651,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -197507,6 +197507,50 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:01:57Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:16:55Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:35:35Z",
+    "gold": 1024000,
+    "elixir": 819200,
+    "darkElixir": 10310,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-10T05:38:55Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 130,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -239701,13 +239745,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-08T05:45:38Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 141
-   },
-   {
     "time": "2026-11-08T05:49:14Z",
     "gold": 1013000,
     "elixir": 810400,
@@ -242320,7 +242357,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "سوري و افتخر",
   "th": 15,
   "entries": [
    {
