@@ -122334,6 +122334,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T02:24:33Z",
+    "gold": 2122120,
+    "elixir": 1382033,
+    "darkElixir": 7714,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -201693,17 +201704,6 @@
   "clan": "Reaper Two",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-08T02:23:40Z",
-    "gold": 1011000,
-    "elixir": 1011000,
-    "darkElixir": 10230,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T02:33:50Z",
     "gold": 808800,
