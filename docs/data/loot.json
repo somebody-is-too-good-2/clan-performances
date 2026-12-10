@@ -760,6 +760,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T21:55:33Z",
+    "gold": 2111789,
+    "elixir": 1874260,
+    "darkElixir": 12049,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -96678,17 +96689,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T21:55:53Z",
-    "gold": 1035000,
-    "elixir": 931500,
-    "darkElixir": 10070,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 91
-   },
-   {
     "time": "2026-11-08T22:07:00Z",
     "gold": 828000,
     "elixir": 828000,
@@ -126562,20 +126562,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T21:52:44Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 104
-   },
-   {
-    "time": "2026-11-08T21:55:35Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 125
-   },
    {
     "time": "2026-11-08T21:58:43Z",
     "gold": 1035000,
@@ -208981,7 +208967,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "Red Carpet",
+  "clan": "SELTA EMPIRE",
   "th": 16,
   "entries": [
    {
