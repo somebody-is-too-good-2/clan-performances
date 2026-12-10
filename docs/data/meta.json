@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T19:42:44Z",
+ "updatedAt": "2026-12-10T19:47:44Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -22,7 +22,7 @@
   {
    "tag": "#QQR8892U",
    "name": "THE WARRIOR",
-   "members": 37,
+   "members": 38,
    "level": 29,
    "warLeague": "Champion League II",
    "warWins": 643,
@@ -67,6 +67,9 @@
   "500 unknownException on /leaguegroup/%238GQPC2C/1795410000",
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
-  "500 unknownException on /leaguegroup/%238UG00UC/1795410000"
+  "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
+  "525  on /leaguegroup/%230/1773032400",
+  "525  on /leaguegroup/%239P08L20/1796619600",
+  "525  on /leaguegroup/%239PLY08L/1796619600"
  ]
 }

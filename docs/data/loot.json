@@ -123064,13 +123064,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-08T19:45:09Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 2070,
-    "battleTime": 145
-   },
-   {
     "time": "2026-11-08T19:48:29Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -140126,6 +140119,17 @@
     "elixir": 1655348,
     "darkElixir": 10370,
     "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T19:45:51Z",
+    "gold": 336830,
+    "elixir": 1197093,
+    "darkElixir": 11750,
+    "battleTime": 121,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -218448,7 +218452,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "# Req n Leave",
+  "clan": "بی مرام",
   "th": 16,
   "entries": [
    {
@@ -227344,7 +227348,7 @@
  {
   "tag": "#YUV2GQC0G",
   "name": "ᴡᴏʟғ",
-  "clan": "دهکدی جهانی",
+  "clan": "یگانه",
   "th": 16,
   "entries": [
    {
@@ -244078,7 +244082,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "GoldeN ShiELD",
+  "clan": "S.",
   "th": 15,
   "entries": [
    {
@@ -245051,7 +245055,7 @@
  {
   "tag": "#9P9GRLCPJ",
   "name": "WE MD. NAHIDUL",
-  "clan": "TH15",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -245771,6 +245775,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-10T17:16:57Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
