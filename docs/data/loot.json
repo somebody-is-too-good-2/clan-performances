@@ -25457,6 +25457,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:38:16Z",
+    "gold": 695954,
+    "elixir": 545242,
+    "darkElixir": 9667,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:40:36Z",
+    "gold": 272876,
+    "elixir": 621952,
+    "darkElixir": 3460,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -49021,6 +49043,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:37:35Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-10T16:39:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 127,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -74675,6 +74719,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:37:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T16:40:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -156184,7 +156250,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "Oblivion Bound",
+  "clan": "DARK SOULS",
   "th": 18,
   "entries": [
    {
@@ -164038,13 +164104,6 @@
   "clan": "Syndicate",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-08T16:41:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160
-   },
    {
     "time": "2026-11-08T16:44:57Z",
     "gold": 828000,
@@ -211300,7 +211359,7 @@
  {
   "tag": "#GJRVQ9QC2",
   "name": "Legend⚡DRAGON",
-  "clan": "MARAMISM",
+  "clan": "بامرام",
   "th": 16,
   "entries": [
    {
@@ -211692,7 +211751,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "درمانسرا",
+  "clan": "",
   "th": 16,
   "entries": [
    {
