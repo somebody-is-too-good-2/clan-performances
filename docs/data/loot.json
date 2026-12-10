@@ -63065,7 +63065,7 @@
  {
   "tag": "#GGGYYYQ2",
   "name": "Mir The Meerkat",
-  "clan": "FixThatBase",
+  "clan": "Cynic",
   "th": 19,
   "entries": [
    {
@@ -85920,7 +85920,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "",
+  "clan": "Pars Group",
   "th": 19,
   "entries": [
    {
@@ -126560,6 +126560,17 @@
     "elixir": 1879747,
     "darkElixir": 12689,
     "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T22:10:46Z",
+    "gold": 1944115,
+    "elixir": 2069990,
+    "darkElixir": 15706,
+    "battleTime": 152,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -220722,7 +220733,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "Savage",
-  "clan": "",
+  "clan": "La Passion",
   "th": 16,
   "entries": [
    {
@@ -242550,17 +242561,6 @@
   "clan": "Reaper Two",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-08T22:10:57Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 125,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-08T22:21:19Z",
     "gold": 1012000,
