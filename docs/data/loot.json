@@ -26740,13 +26740,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T12:24:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145
-   },
-   {
     "time": "2026-11-08T12:28:52Z",
     "gold": 685474,
     "elixir": 600803,
@@ -72326,13 +72319,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T12:26:30Z",
-    "gold": 643050,
-    "elixir": 679998,
-    "darkElixir": 16992,
-    "battleTime": 27
-   },
-   {
     "time": "2026-11-08T13:09:30Z",
     "gold": 1257302,
     "elixir": 1426118,
@@ -114440,6 +114426,17 @@
     "elixir": 1330994,
     "darkElixir": 10420,
     "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:23:06Z",
+    "gold": 1185300,
+    "elixir": 197721,
+    "darkElixir": 8129,
+    "battleTime": 139,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -205681,7 +205678,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "شورسیتی",
+  "clan": "شاهان کلش",
   "th": 16,
   "entries": [
    {
@@ -207004,7 +207001,7 @@
  {
   "tag": "#29UY28CLP",
   "name": "kenq f d",
-  "clan": "",
+  "clan": "akia",
   "th": 16,
   "entries": [
    {
@@ -224139,7 +224136,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Alpha Lupus",
+  "clan": "اسود الحرب",
   "th": 16,
   "entries": [
    {
