@@ -726,13 +726,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-08T03:46:14Z",
-    "gold": 778748,
-    "elixir": 776729,
-    "darkElixir": 9614,
-    "battleTime": 71
-   },
-   {
     "time": "2026-11-08T03:47:41Z",
     "gold": 481720,
     "elixir": 803476,
@@ -196886,6 +196879,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T03:45:10Z",
+    "gold": 100303,
+    "elixir": 111210,
+    "darkElixir": 1516,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-10T03:45:38Z",
+    "gold": 961862,
+    "elixir": 1753660,
+    "darkElixir": 7150,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-10T03:46:14Z",
+    "gold": 1061331,
+    "elixir": 1723154,
+    "darkElixir": 13140,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -240160,6 +240186,13 @@
   ]
  },
  {
+  "tag": "#Q00GY982Y",
+  "name": "zourl",
+  "clan": "Reaper Two",
+  "th": 15,
+  "entries": []
+ },
+ {
   "tag": "#PGLPY2V8C",
   "name": "¥ ViPeR ¥",
   "clan": "IMMORTALS",
@@ -241176,7 +241209,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "وحوش العرب",
+  "clan": "South",
   "th": 15,
   "entries": [
    {
