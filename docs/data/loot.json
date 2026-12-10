@@ -186191,6 +186191,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:52:31Z",
+    "gold": 1269249,
+    "elixir": 1639829,
+    "darkElixir": 15604,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -205737,7 +205748,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "جنگجویان",
+  "clan": "گرگ زخمی",
   "th": 16,
   "entries": [
    {
@@ -256586,6 +256597,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-10T12:52:55Z",
+    "gold": 793337,
+    "elixir": 788732,
+    "darkElixir": 7094,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-10T12:54:43Z",
+    "gold": 472430,
+    "elixir": 537928,
+    "darkElixir": 0,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
+   },
+   {
+    "time": "2026-12-10T12:56:45Z",
+    "gold": 327697,
+    "elixir": 244184,
+    "darkElixir": 3194,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
