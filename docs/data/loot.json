@@ -46735,7 +46735,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "prazinho goat",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -72325,20 +72325,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-08T12:18:21Z",
-    "gold": 784817,
-    "elixir": 657689,
-    "darkElixir": 3432,
-    "battleTime": 26
-   },
-   {
-    "time": "2026-11-08T12:19:19Z",
-    "gold": 2152751,
-    "elixir": 2152751,
-    "darkElixir": 3954,
-    "battleTime": 75
-   },
    {
     "time": "2026-11-08T12:26:30Z",
     "gold": 643050,
@@ -114443,6 +114429,17 @@
     "elixir": 2001971,
     "darkElixir": 13452,
     "battleTime": 155,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T12:20:02Z",
+    "gold": 1524052,
+    "elixir": 1330994,
+    "darkElixir": 10420,
+    "battleTime": 126,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -168666,7 +168663,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "req",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -207007,7 +207004,7 @@
  {
   "tag": "#29UY28CLP",
   "name": "kenq f d",
-  "clan": "kakaQuickeeLang",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -256379,6 +256376,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-10T12:17:14Z",
+    "gold": 566077,
+    "elixir": 920000,
+    "darkElixir": 1890,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 42
+   },
+   {
+    "time": "2026-12-10T12:18:52Z",
+    "gold": 197555,
+    "elixir": 343480,
+    "darkElixir": 6191,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-10T12:20:34Z",
+    "gold": 81566,
+    "elixir": 36843,
+    "darkElixir": 360,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
