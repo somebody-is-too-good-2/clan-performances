@@ -71964,7 +71964,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "friends forever",
+  "clan": "ECLIPSE ELITES",
   "th": 19,
   "entries": [
    {
@@ -201058,6 +201058,28 @@
     "battleTime": 114,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:53:35Z",
+    "gold": 1108820,
+    "elixir": 1032486,
+    "darkElixir": 6825,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T10:56:00Z",
+    "gold": 157083,
+    "elixir": 470210,
+    "darkElixir": 1433,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
