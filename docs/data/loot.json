@@ -85226,7 +85226,7 @@
  {
   "tag": "#88Y9PY0RG",
   "name": "Reigns",
-  "clan": "Reaper Crew",
+  "clan": "BENCH GANG COC",
   "th": 19,
   "entries": [
    {
@@ -175716,17 +175716,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-08T22:41:04Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 102,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-08T22:49:13Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -198719,6 +198708,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-10T22:36:24Z",
+    "gold": 353981,
+    "elixir": 1861639,
+    "darkElixir": 7218,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T22:39:31Z",
+    "gold": 1191297,
+    "elixir": 1177090,
+    "darkElixir": 13062,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
