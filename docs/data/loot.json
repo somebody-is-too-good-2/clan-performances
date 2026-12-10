@@ -66889,7 +66889,7 @@
  {
   "tag": "#PP8CLJC2G",
   "name": "Mochi",
-  "clan": "Reaper Crew",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -140216,6 +140216,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:50:59Z",
+    "gold": 2259835,
+    "elixir": 784452,
+    "darkElixir": 5548,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -189101,6 +189112,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-10T20:48:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:51:21Z",
+    "gold": 1035000,
+    "elixir": 906707,
+    "darkElixir": 2070,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -220175,7 +220208,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "Savage",
-  "clan": "Reaper Two",
+  "clan": "Rising Rain",
   "th": 16,
   "entries": [
    {
@@ -247566,7 +247599,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "ARB(;@",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -250680,6 +250713,17 @@
     "elixir": 1427455,
     "darkElixir": 11388,
     "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T20:48:19Z",
+    "gold": 1116046,
+    "elixir": 943363,
+    "darkElixir": 7713,
+    "battleTime": 119,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
