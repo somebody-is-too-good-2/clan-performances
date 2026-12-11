@@ -2262,6 +2262,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-11T08:12:29Z",
+    "gold": 621000,
+    "elixir": 749759,
+    "darkElixir": 8280,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-11T08:16:22Z",
+    "gold": 1035000,
+    "elixir": 866500,
+    "darkElixir": 8506,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -180005,7 +180027,7 @@
  {
   "tag": "#2R9JLPL9Y",
   "name": "TEGH THE GREAT",
-  "clan": "Reaper Two",
+  "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
    {
@@ -209802,6 +209824,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 0
+   },
+   {
+    "time": "2026-12-11T08:16:01Z",
+    "gold": 1123989,
+    "elixir": 1974472,
+    "darkElixir": 14459,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -209815,7 +209848,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "PERSIAN CALEN",
+  "clan": "Land of Aryans",
   "th": 16,
   "entries": [
    {
@@ -230860,7 +230893,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN 2",
+  "clan": "KING & QUEEN",
   "th": 16,
   "entries": [
    {
