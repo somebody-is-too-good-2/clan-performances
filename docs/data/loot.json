@@ -56439,7 +56439,7 @@
  {
   "tag": "#Y2RL98L20",
   "name": "Levi Hero!",
-  "clan": "Syndicate",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -89687,6 +89687,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-11T05:28:23Z",
+    "gold": 2137635,
+    "elixir": 2275701,
+    "darkElixir": 16746,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T05:29:52Z",
+    "gold": 1613363,
+    "elixir": 1337501,
+    "darkElixir": 15953,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -159428,7 +159450,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "INDIA",
+  "clan": "Jai Shree Ram",
   "th": 18,
   "entries": [
    {
@@ -239070,6 +239092,17 @@
     "elixir": 1292789,
     "darkElixir": 6541,
     "battleTime": 160,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T05:31:03Z",
+    "gold": 1301536,
+    "elixir": 1226344,
+    "darkElixir": 7584,
+    "battleTime": 81,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
