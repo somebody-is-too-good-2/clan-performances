@@ -31237,6 +31237,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-11T10:40:04Z",
+    "gold": 2364904,
+    "elixir": 2205387,
+    "darkElixir": 16267,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -86249,6 +86260,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-11T10:36:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -98207,39 +98229,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-09T10:37:09Z",
-    "gold": 1121189,
-    "elixir": 1185717,
-    "darkElixir": 12615,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T10:39:41Z",
-    "gold": 2382904,
-    "elixir": 2257098,
-    "darkElixir": 20098,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T10:40:55Z",
-    "gold": 1321577,
-    "elixir": 1310188,
-    "darkElixir": 17718,
-    "battleTime": 40,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T10:42:13Z",
     "gold": 916432,
@@ -231878,7 +231867,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "DĒMØÑ ÄBYSS",
+  "clan": "самарканд",
   "th": 16,
   "entries": [
    {
@@ -246129,7 +246118,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "REGNUM 1NVICTA",
+  "clan": "Kloneng",
   "th": 15,
   "entries": [
    {
