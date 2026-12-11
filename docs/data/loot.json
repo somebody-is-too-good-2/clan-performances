@@ -86238,6 +86238,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-11T10:32:49Z",
+    "gold": 941127,
+    "elixir": 1035000,
+    "darkElixir": 6558,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -98196,39 +98207,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-09T10:31:34Z",
-    "gold": 1621515,
-    "elixir": 2457895,
-    "darkElixir": 14605,
-    "battleTime": 48,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T10:32:49Z",
-    "gold": 1573817,
-    "elixir": 1502546,
-    "darkElixir": 15261,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T10:34:42Z",
-    "gold": 1791507,
-    "elixir": 1830621,
-    "darkElixir": 6097,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T10:37:09Z",
     "gold": 1121189,
@@ -246151,7 +246129,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "00034",
+  "clan": "REGNUM 1NVICTA",
   "th": 15,
   "entries": [
    {
