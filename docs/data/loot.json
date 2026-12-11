@@ -122026,7 +122026,7 @@
  {
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
-  "clan": "Syndicate",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -123986,6 +123986,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-11T05:13:37Z",
+    "gold": 540923,
+    "elixir": 630664,
+    "darkElixir": 14154,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T05:15:45Z",
+    "gold": 507174,
+    "elixir": 718186,
+    "darkElixir": 4457,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
@@ -203854,7 +203876,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "UZBEKISTON",
+  "clan": "",
   "th": 16,
   "entries": [
    {
