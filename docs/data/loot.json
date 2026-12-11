@@ -3190,7 +3190,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reapore Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -14990,6 +14990,50 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 21
+   },
+   {
+    "time": "2026-12-11T07:38:31Z",
+    "gold": 677649,
+    "elixir": 556932,
+    "darkElixir": 11744,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-11T07:39:17Z",
+    "gold": 731419,
+    "elixir": 717173,
+    "darkElixir": 7335,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-11T07:40:54Z",
+    "gold": 1610164,
+    "elixir": 1325916,
+    "darkElixir": 21281,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T07:41:33Z",
+    "gold": 1496945,
+    "elixir": 408170,
+    "darkElixir": 6241,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -26093,48 +26137,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-09T07:36:57Z",
-    "gold": 621822,
-    "elixir": 459367,
-    "darkElixir": 8201,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-09T07:37:14Z",
-    "gold": 353154,
-    "elixir": 264388,
-    "darkElixir": 6041,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-09T07:38:39Z",
-    "gold": 462116,
-    "elixir": 400694,
-    "darkElixir": 14828,
-    "battleTime": 55
-   },
-   {
-    "time": "2026-11-09T07:39:27Z",
-    "gold": 225898,
-    "elixir": 185971,
-    "darkElixir": 4473,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-09T07:39:52Z",
-    "gold": 541597,
-    "elixir": 669622,
-    "darkElixir": 8168,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-09T07:41:06Z",
-    "gold": 1155564,
-    "elixir": 1235886,
-    "darkElixir": 17215,
-    "battleTime": 55
-   },
    {
     "time": "2026-11-09T08:20:28Z",
     "gold": 309191,
@@ -63988,7 +63990,7 @@
  {
   "tag": "#GCVY89CGY",
   "name": "MIRAJ",
-  "clan": "THE WARRIOR",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -74086,7 +74088,7 @@
  {
   "tag": "#G99JUCYRJ",
   "name": "Nurbek",
-  "clan": "THE WARRIOR",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -165295,7 +165297,7 @@
  {
   "tag": "#R89VV0P9V",
   "name": "Vaxshiy",
-  "clan": "UZBEK",
+  "clan": "Reapore Crew",
   "th": 18,
   "entries": [
    {
@@ -191985,6 +191987,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 27
+   },
+   {
+    "time": "2026-12-11T07:40:52Z",
+    "gold": 1807839,
+    "elixir": 1025974,
+    "darkElixir": 12663,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
