@@ -702,6 +702,19 @@
   "avgLoot": 5411.7
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Praz",
+  "tag": "#2Q0QYYGGL",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 32465,
+  "avgLoot": 8116.2
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1584,19 +1597,6 @@
   "missed": 0,
   "loot": 21925,
   "avgLoot": 3654.2
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Praz",
-  "tag": "#2Q0QYYGGL",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 21700,
-  "avgLoot": 7233.3
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
