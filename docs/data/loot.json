@@ -22469,6 +22469,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T17:28:28Z",
+    "gold": 2150053,
+    "elixir": 1840453,
+    "darkElixir": 12433,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -159677,20 +159688,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-09T17:27:43Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 162
-   },
-   {
-    "time": "2026-11-09T17:30:31Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 130
-   },
-   {
     "time": "2026-11-09T17:33:31Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -173263,17 +173260,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-09T17:31:24Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 117,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T21:00:38Z",
     "gold": 1013000,
@@ -199939,6 +199925,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T17:28:51Z",
+    "gold": 903751,
+    "elixir": 874789,
+    "darkElixir": 6766,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -202561,7 +202558,7 @@
  {
   "tag": "#QLCG0RQGP",
   "name": "COBRA",
-  "clan": "",
+  "clan": "أني عراقي وفتخر",
   "th": 16,
   "entries": [
    {
