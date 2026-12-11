@@ -11166,7 +11166,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reaper Crew",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -173467,7 +173467,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "On다",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
@@ -245501,7 +245501,7 @@
  {
   "tag": "#YRGPU220J",
   "name": "SARSILMAZ",
-  "clan": "承诺",
+  "clan": "God Of War",
   "th": 15,
   "entries": [
    {
@@ -262015,6 +262015,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-11T12:07:43Z",
+    "gold": 43534,
+    "elixir": 136201,
+    "darkElixir": 372,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-11T12:09:16Z",
+    "gold": 409407,
+    "elixir": 333613,
+    "darkElixir": 1820,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 44
    }
   ]
  },
