@@ -207018,7 +207018,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Ms.Army",
+  "clan": "zerikandan",
   "th": 16,
   "entries": [
    {
@@ -227551,7 +227551,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "الهواشم313",
+  "clan": "كلان أبطال",
   "th": 16,
   "entries": [
    {
@@ -256094,6 +256094,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-11T21:21:20Z",
+    "gold": 701373,
+    "elixir": 664454,
+    "darkElixir": 6360,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-11T21:24:15Z",
+    "gold": 579173,
+    "elixir": 1329803,
+    "darkElixir": 6635,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
