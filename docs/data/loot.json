@@ -75272,6 +75272,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-11T16:12:07Z",
+    "gold": 345036,
+    "elixir": 402048,
+    "darkElixir": 12341,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-11T16:13:42Z",
+    "gold": 509289,
+    "elixir": 626742,
+    "darkElixir": 9904,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
@@ -153946,6 +153968,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T16:16:03Z",
+    "gold": 462353,
+    "elixir": 1247346,
+    "darkElixir": 1256,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-11T16:16:43Z",
+    "gold": 741112,
+    "elixir": 212066,
+    "darkElixir": 4763,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -171278,7 +171322,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "setilagoon",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -172758,7 +172802,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "باب العرب",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -174213,7 +174257,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "جنگجویان",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
@@ -232027,7 +232071,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "الفخامه السوريه",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
@@ -253077,7 +253121,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "اسود. سوريا",
+  "clan": "شغف",
   "th": 15,
   "entries": [
    {
