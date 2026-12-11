@@ -22392,6 +22392,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T13:48:26Z",
+    "gold": 1761408,
+    "elixir": 712331,
+    "darkElixir": 16151,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -241084,6 +241095,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T13:47:57Z",
+    "gold": 951930,
+    "elixir": 786264,
+    "darkElixir": 5653,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -247149,7 +247171,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Summer Steam",
+  "clan": "",
   "th": 15,
   "entries": [
    {
