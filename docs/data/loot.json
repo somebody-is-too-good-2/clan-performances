@@ -188683,6 +188683,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T00:46:52Z",
+    "gold": 1772987,
+    "elixir": 1882690,
+    "darkElixir": 11626,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T00:51:20Z",
+    "gold": 269461,
+    "elixir": 467989,
+    "darkElixir": 4254,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -190432,28 +190454,6 @@
   "clan": "Syndicate",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-09T00:47:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 175,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T00:50:42Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 155,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T00:54:12Z",
     "gold": 1035000,
@@ -239141,7 +239141,7 @@
  {
   "tag": "#R2JJ0JP9G",
   "name": "Iskimaka Dorara",
-  "clan": "Reapore Crew",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -244965,7 +244965,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "MVP",
   "th": 15,
   "entries": [
    {
