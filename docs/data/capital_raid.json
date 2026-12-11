@@ -988,6 +988,19 @@
   "avgLoot": 4699.0
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Briscoe",
+  "tag": "#QQ0UU980",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27904,
+  "avgLoot": 4650.7
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1404,6 +1417,19 @@
   "avgLoot": 3995.0
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "MD. NAHIDUL ❣️",
+  "tag": "#99UL0J92Q",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23966,
+  "avgLoot": 4793.2
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1667,27 +1693,14 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "MD. NAHIDUL ❣️",
-  "tag": "#99UL0J92Q",
-  "attacks": 2,
+  "clanTag": "#2G9J22R0P",
+  "name": "SS GOURAV ⚔️",
+  "tag": "#Q8CCQUQL9",
+  "attacks": 3,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 11919,
-  "avgLoot": 5959.5
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Briscoe",
-  "tag": "#QQ0UU980",
-  "attacks": 2,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 9565,
-  "avgLoot": 4782.5
+  "loot": 11637,
+  "avgLoot": 3879.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
