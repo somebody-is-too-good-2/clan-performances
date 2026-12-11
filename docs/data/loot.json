@@ -14996,7 +14996,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "",
+  "clan": "SAIGON NO.1",
   "th": 19,
   "entries": [
    {
@@ -52517,13 +52517,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T05:59:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 177
-   },
-   {
     "time": "2026-11-09T06:04:07Z",
     "gold": 828000,
     "elixir": 828000,
@@ -89819,6 +89812,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-11T05:57:49Z",
+    "gold": 1906080,
+    "elixir": 1906080,
+    "darkElixir": 10633,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -159571,7 +159575,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "INDIA",
+  "clan": "ROCK$TAR#",
   "th": 18,
   "entries": [
    {
@@ -228139,7 +228143,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "وحوش",
+  "clan": "SYRIA™",
   "th": 16,
   "entries": [
    {
@@ -232938,6 +232942,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-11T06:01:24Z",
+    "gold": 78520,
+    "elixir": 58335,
+    "darkElixir": 1429,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
