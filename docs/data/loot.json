@@ -29594,7 +29594,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "",
+  "clan": "Inferno Wolves",
   "th": 19,
   "entries": [
    {
@@ -73993,7 +73993,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "1SUPREME",
+  "clan": "⚡ SOUL SOCIETY⚡",
   "th": 19,
   "entries": [
    {
@@ -209828,6 +209828,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:21:48Z",
+    "gold": 2077717,
+    "elixir": 2098833,
+    "darkElixir": 15922,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:22:49Z",
+    "gold": 145063,
+    "elixir": 534504,
+    "darkElixir": 2124,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 32
+   },
+   {
+    "time": "2026-12-11T08:23:43Z",
+    "gold": 633932,
+    "elixir": 238519,
+    "darkElixir": 7875,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
