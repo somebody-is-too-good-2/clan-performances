@@ -3404,13 +3404,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T20:39:05Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 174
-   },
-   {
     "time": "2026-11-09T20:42:25Z",
     "gold": 828000,
     "elixir": 828000,
@@ -69530,6 +69523,28 @@
     "elixir": 1975347,
     "darkElixir": 3772,
     "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:38:42Z",
+    "gold": 626459,
+    "elixir": 557745,
+    "darkElixir": 8770,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:41:08Z",
+    "gold": 1249409,
+    "elixir": 1279726,
+    "darkElixir": 16667,
+    "battleTime": 73,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -143760,6 +143775,17 @@
     "elixir": 772059,
     "darkElixir": 6383,
     "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:41:34Z",
+    "gold": 1240868,
+    "elixir": 1081387,
+    "darkElixir": 14330,
+    "battleTime": 102,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -232328,7 +232354,7 @@
  {
   "tag": "#9VJYCG99Q",
   "name": "♥️ AHAD♥️",
-  "clan": "REQ",
+  "clan": "با معرفت ها",
   "th": 16,
   "entries": [
    {
