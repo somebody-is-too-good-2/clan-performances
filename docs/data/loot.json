@@ -46966,13 +46966,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T15:51:33Z",
-    "gold": 132132,
-    "elixir": 423346,
-    "darkElixir": 3723,
-    "battleTime": 42
-   },
-   {
     "time": "2026-11-10T14:30:04Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -53618,6 +53611,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T15:47:22Z",
+    "gold": 113894,
+    "elixir": 254228,
+    "darkElixir": 557,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-11T15:48:19Z",
+    "gold": 289107,
+    "elixir": 421528,
+    "darkElixir": 6368,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-11T15:49:10Z",
+    "gold": 1005149,
+    "elixir": 1286376,
+    "darkElixir": 8976,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-11T15:50:09Z",
+    "gold": 544255,
+    "elixir": 554820,
+    "darkElixir": 5104,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
@@ -169714,6 +169751,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-11T15:46:57Z",
+    "gold": 768695,
+    "elixir": 1557552,
+    "darkElixir": 10422,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T15:48:51Z",
+    "gold": 1022368,
+    "elixir": 1144099,
+    "darkElixir": 11957,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T15:50:25Z",
+    "gold": 923389,
+    "elixir": 1721372,
+    "darkElixir": 11268,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -232023,7 +232093,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "Kurtlar Vadisi",
+  "clan": "يمني وفتخر",
   "th": 16,
   "entries": [
    {
