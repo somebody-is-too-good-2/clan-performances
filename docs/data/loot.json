@@ -3404,20 +3404,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T20:31:56Z",
-    "gold": 1035000,
-    "elixir": 1018439,
-    "darkElixir": 10350,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-09T20:35:21Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 166
-   },
-   {
     "time": "2026-11-09T20:39:05Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -54062,6 +54048,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-11T20:32:15Z",
+    "gold": 193561,
+    "elixir": 210697,
+    "darkElixir": 1617,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-11T20:32:53Z",
+    "gold": 352954,
+    "elixir": 548986,
+    "darkElixir": 15851,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
    }
   ]
  },
@@ -69500,6 +69508,28 @@
     "elixir": 489995,
     "darkElixir": 987,
     "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:32:38Z",
+    "gold": 925079,
+    "elixir": 951073,
+    "darkElixir": 14260,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:35:04Z",
+    "gold": 1974406,
+    "elixir": 1975347,
+    "darkElixir": 3772,
+    "battleTime": 89,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -143719,6 +143749,17 @@
     "elixir": 708096,
     "darkElixir": 2759,
     "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:31:50Z",
+    "gold": 592197,
+    "elixir": 772059,
+    "darkElixir": 6383,
+    "battleTime": 105,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -244972,13 +245013,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-09T20:32:25Z",
-    "gold": 1024000,
-    "elixir": 614400,
-    "darkElixir": 10310,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-10T08:42:09Z",
     "gold": 1024000,
