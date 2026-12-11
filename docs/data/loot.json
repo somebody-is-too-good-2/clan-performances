@@ -5944,6 +5944,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-11T04:39:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -56455,17 +56466,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T04:38:12Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 87,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
     "time": "2026-11-09T04:42:16Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -74080,7 +74080,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "War Heroes",
   "th": 19,
   "entries": [
    {
@@ -197949,7 +197949,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "Reaper Two",
+  "clan": "",
   "th": 16,
   "entries": [
    {
