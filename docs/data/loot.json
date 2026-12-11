@@ -39817,6 +39817,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-11T09:42:22Z",
+    "gold": 2220290,
+    "elixir": 656696,
+    "darkElixir": 14788,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-11T09:44:02Z",
+    "gold": 1773459,
+    "elixir": 1855032,
+    "darkElixir": 5335,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-11T09:46:14Z",
+    "gold": 1368116,
+    "elixir": 1259208,
+    "darkElixir": 3302,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
@@ -74118,7 +74151,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "friends forever",
+  "clan": "Dholakpur",
   "th": 19,
   "entries": [
    {
@@ -176858,7 +176891,7 @@
  {
   "tag": "#909Q0GUQ2",
   "name": "Ninja",
-  "clan": "REQ",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -187327,31 +187360,9 @@
  {
   "tag": "#GP8VVG9JY",
   "name": "《GENERAL》",
-  "clan": "On다",
+  "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-09T04:31:25Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T04:34:18Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T13:17:13Z",
     "gold": 2982256,
@@ -189749,6 +189760,61 @@
     "elixir": 620338,
     "darkElixir": 9982,
     "battleTime": 152,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T01:53:20Z",
+    "gold": 2246457,
+    "elixir": 1892468,
+    "darkElixir": 16972,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T02:00:51Z",
+    "gold": 1600617,
+    "elixir": 1568613,
+    "darkElixir": 11771,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T02:04:29Z",
+    "gold": 525739,
+    "elixir": 1135886,
+    "darkElixir": 10439,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T02:08:43Z",
+    "gold": 586525,
+    "elixir": 567513,
+    "darkElixir": 5649,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T09:42:46Z",
+    "gold": 847205,
+    "elixir": 832927,
+    "darkElixir": 13350,
+    "battleTime": 140,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -220179,7 +220245,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "Ayapir",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
