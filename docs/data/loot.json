@@ -244998,7 +244998,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "Reaper Two",
   "th": 15,
   "entries": [
    {
@@ -245253,6 +245253,94 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-10T09:06:09Z",
+    "gold": 51430,
+    "elixir": 35340,
+    "darkElixir": 1126,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T09:14:18Z",
+    "gold": 445250,
+    "elixir": 234004,
+    "darkElixir": 3433,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T13:50:05Z",
+    "gold": 202650,
+    "elixir": 391757,
+    "darkElixir": 10101,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-10T13:54:17Z",
+    "gold": 544549,
+    "elixir": 503441,
+    "darkElixir": 6468,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-12-10T13:55:31Z",
+    "gold": 457651,
+    "elixir": 531290,
+    "darkElixir": 6874,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 29
+   },
+   {
+    "time": "2026-12-10T13:58:07Z",
+    "gold": 250561,
+    "elixir": 514269,
+    "darkElixir": 12631,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 40
+   },
+   {
+    "time": "2026-12-10T13:58:41Z",
+    "gold": 281378,
+    "elixir": 275959,
+    "darkElixir": 8356,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2026-12-10T13:59:09Z",
+    "gold": 125000,
+    "elixir": 118055,
+    "darkElixir": 3600,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 4
    }
   ]
  },
