@@ -28061,6 +28061,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T15:32:08Z",
+    "gold": 2409716,
+    "elixir": 1525626,
+    "darkElixir": 12385,
+    "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T15:35:16Z",
+    "gold": 708867,
+    "elixir": 678791,
+    "darkElixir": 14820,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -149707,6 +149729,17 @@
     "battleType": "ranked",
     "stars": 0,
     "destruction": 0
+   },
+   {
+    "time": "2026-12-11T15:32:25Z",
+    "gold": 900209,
+    "elixir": 988015,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -231924,7 +231957,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "Rise & Grind",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -252930,7 +252963,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "",
+  "clan": "سكريت",
   "th": 15,
   "entries": [
    {
