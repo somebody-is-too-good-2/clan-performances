@@ -1053,6 +1053,19 @@
   "avgLoot": 4634.8
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "MD. NAHIDUL ❣️",
+  "tag": "#99UL0J92Q",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27781,
+  "avgLoot": 4630.2
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1415,19 +1428,6 @@
   "missed": 0,
   "loot": 23970,
   "avgLoot": 3995.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "MD. NAHIDUL ❣️",
-  "tag": "#99UL0J92Q",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 23966,
-  "avgLoot": 4793.2
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
