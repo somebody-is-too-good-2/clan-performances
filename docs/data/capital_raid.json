@@ -1534,6 +1534,19 @@
   "avgLoot": 3820.7
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Indrathereal",
+  "tag": "#UL8CPVLY",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22870,
+  "avgLoot": 3811.7
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1740,19 +1753,6 @@
   "missed": null,
   "loot": 6449,
   "avgLoot": 1074.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Indrathereal",
-  "tag": "#UL8CPVLY",
-  "attacks": 2,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 6275,
-  "avgLoot": 3137.5
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
