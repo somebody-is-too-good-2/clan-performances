@@ -159448,7 +159448,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "INDIA",
+  "clan": "LEGEND'S CLUB",
   "th": 18,
   "entries": [
    {
@@ -191943,7 +191943,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "Bad cat",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -198832,6 +198832,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T01:30:51Z",
+    "gold": 1015198,
+    "elixir": 524932,
+    "darkElixir": 4481,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-11T01:31:41Z",
+    "gold": 710282,
+    "elixir": 730613,
+    "darkElixir": 2928,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
