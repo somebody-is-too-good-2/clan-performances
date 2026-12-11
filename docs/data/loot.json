@@ -52517,20 +52517,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T06:07:40Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 2070,
-    "battleTime": 161
-   },
-   {
-    "time": "2026-11-09T06:11:02Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 143
-   },
-   {
     "time": "2026-11-09T06:16:52Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -54673,6 +54659,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T06:08:07Z",
+    "gold": 941306,
+    "elixir": 1102150,
+    "darkElixir": 3698,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -73966,7 +73963,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "ECLIPSE ELITES",
   "th": 19,
   "entries": [
    {
@@ -191332,7 +191329,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "Syndicate",
+  "clan": "Reapore Crew",
   "th": 16,
   "entries": [
    {
@@ -233012,6 +233009,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T06:06:55Z",
+    "gold": 88694,
+    "elixir": 285356,
+    "darkElixir": 4543,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 30
    }
   ]
  },
