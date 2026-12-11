@@ -22249,6 +22249,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T11:18:19Z",
+    "gold": 677961,
+    "elixir": 761077,
+    "darkElixir": 12713,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -29875,6 +29886,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T11:20:36Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 148,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -50534,7 +50556,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "GreenEternity™️",
+  "clan": "sksmsm",
   "th": 19,
   "entries": [
    {
@@ -55244,6 +55266,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-11T11:17:12Z",
+    "gold": 546571,
+    "elixir": 787624,
+    "darkElixir": 8519,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-11T11:17:53Z",
+    "gold": 754891,
+    "elixir": 1113870,
+    "darkElixir": 4132,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-11T11:19:23Z",
+    "gold": 900899,
+    "elixir": 342470,
+    "darkElixir": 11731,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-11T11:20:25Z",
+    "gold": 740893,
+    "elixir": 742412,
+    "darkElixir": 8066,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-11T11:20:48Z",
+    "gold": 450166,
+    "elixir": 383090,
+    "darkElixir": 7738,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
@@ -157831,7 +157908,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "ميدان الرجال",
+  "clan": "جنگجویان سمل",
   "th": 18,
   "entries": [
    {
@@ -206824,6 +206901,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T11:18:47Z",
+    "gold": 1947955,
+    "elixir": 1587404,
+    "darkElixir": 12635,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -250864,7 +250952,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -251955,6 +252043,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-11T11:14:41Z",
+    "gold": 818400,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
