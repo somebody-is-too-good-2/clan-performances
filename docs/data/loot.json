@@ -73984,6 +73984,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-11T02:33:42Z",
+    "gold": 82821,
+    "elixir": 94184,
+    "darkElixir": 5497,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -183399,6 +183410,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T02:35:44Z",
+    "gold": 948116,
+    "elixir": 503179,
+    "darkElixir": 6678,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -227962,7 +227984,7 @@
  {
   "tag": "#2VPUR28LU",
   "name": "۞سجاد۩۩مغاوير۞",
-  "clan": "عالم الانمي",
+  "clan": "قهرمان",
   "th": 16,
   "entries": [
    {
@@ -235145,17 +235167,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-09T02:32:19Z",
-    "gold": 960000,
-    "elixir": 960000,
-    "darkElixir": 9960,
-    "battleTime": 89,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T00:02:43Z",
     "gold": 965000,
