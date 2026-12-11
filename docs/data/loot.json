@@ -29546,7 +29546,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "REQ",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -72667,7 +72667,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "TEAM ⭐️⭐️⭐️",
   "th": 19,
   "entries": [
    {
@@ -73945,7 +73945,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "LONELY WOLVES",
+  "clan": "1SUPREME",
   "th": 19,
   "entries": [
    {
@@ -223959,6 +223959,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 17
+   },
+   {
+    "time": "2026-12-11T08:01:13Z",
+    "gold": 982190,
+    "elixir": 1804136,
+    "darkElixir": 13093,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
@@ -260553,6 +260564,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T07:57:09Z",
+    "gold": 624213,
+    "elixir": 562764,
+    "darkElixir": 3784,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-11T07:58:38Z",
+    "gold": 628516,
+    "elixir": 502160,
+    "darkElixir": 5966,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-11T08:01:26Z",
+    "gold": 258795,
+    "elixir": 393812,
+    "darkElixir": 3081,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
