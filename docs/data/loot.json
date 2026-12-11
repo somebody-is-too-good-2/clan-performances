@@ -3404,20 +3404,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T20:42:25Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 170
-   },
-   {
-    "time": "2026-11-09T20:46:21Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 169
-   },
-   {
     "time": "2026-11-09T20:49:55Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -69545,6 +69531,28 @@
     "elixir": 1279726,
     "darkElixir": 16667,
     "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:43:50Z",
+    "gold": 170237,
+    "elixir": 172394,
+    "darkElixir": 1653,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 30
+   },
+   {
+    "time": "2026-12-11T20:46:05Z",
+    "gold": 1918392,
+    "elixir": 997657,
+    "darkElixir": 11449,
+    "battleTime": 98,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -233337,7 +233345,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "الجبابرة",
+  "clan": "شباب وبنات 10",
   "th": 16,
   "entries": [
    {
