@@ -22508,7 +22508,7 @@
  {
   "tag": "#QQ0UU980",
   "name": "Briscoe",
-  "clan": "Reaper Crew",
+  "clan": "3☆ on the ⓜⓞⓞⓝ",
   "th": 19,
   "entries": [
    {
@@ -64724,7 +64724,7 @@
  {
   "tag": "#GPRRPYG08",
   "name": "m@¥@ñk 2.0",
-  "clan": "Unknown 11",
+  "clan": "DANGEROUS",
   "th": 19,
   "entries": [
    {
@@ -75580,6 +75580,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-11T18:02:16Z",
+    "gold": 1008127,
+    "elixir": 302869,
+    "darkElixir": 11065,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-11T18:04:03Z",
+    "gold": 1440000,
+    "elixir": 760103,
+    "darkElixir": 8689,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-11T18:05:56Z",
+    "gold": 1105169,
+    "elixir": 804340,
+    "darkElixir": 8860,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 48
    }
   ]
  },
