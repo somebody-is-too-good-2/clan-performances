@@ -3404,13 +3404,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T20:49:55Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 170
-   },
-   {
     "time": "2026-11-09T20:53:30Z",
     "gold": 1035000,
     "elixir": 828000,
@@ -69557,6 +69550,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:48:04Z",
+    "gold": 204885,
+    "elixir": 226295,
+    "darkElixir": 2099,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -81610,6 +81614,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T20:48:58Z",
+    "gold": 505283,
+    "elixir": 403935,
+    "darkElixir": 7748,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-11T20:49:48Z",
+    "gold": 608975,
+    "elixir": 1479228,
+    "darkElixir": 7743,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-11T20:50:49Z",
+    "gold": 1624208,
+    "elixir": 1342961,
+    "darkElixir": 6019,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -192173,7 +192210,7 @@
  {
   "tag": "#YC02JUPCV",
   "name": "꧁✰BŁUE✰꧂✈︎",
-  "clan": "beatzeusproyect",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -214692,17 +214729,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-09T20:49:35Z",
-    "gold": 454521,
-    "elixir": 298524,
-    "darkElixir": 9812,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T17:33:20Z",
     "gold": 1561715,
     "elixir": 2525433,
@@ -233345,7 +233371,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "شباب وبنات 10",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
