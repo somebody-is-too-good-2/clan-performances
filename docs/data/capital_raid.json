@@ -1677,6 +1677,19 @@
   "avgLoot": 1074.8
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "King siddharth",
+  "tag": "#PRCJVPUPJ",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 5701,
+  "avgLoot": 2850.5
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1701,19 +1714,6 @@
   "missed": 5,
   "loot": 3748,
   "avgLoot": 3748.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "King siddharth",
-  "tag": "#PRCJVPUPJ",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 3279,
-  "avgLoot": 3279.0
  },
  {
   "seasonId": "2025-12-05T07:00:00Z",
