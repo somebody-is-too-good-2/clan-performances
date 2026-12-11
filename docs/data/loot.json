@@ -120405,6 +120405,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T03:50:12Z",
+    "gold": 1952950,
+    "elixir": 2183165,
+    "darkElixir": 8283,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -185125,7 +185136,7 @@
  {
   "tag": "#P828JUQG9",
   "name": "Yasin",
-  "clan": "BENGAL TIGERS",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -209305,30 +209316,7 @@
   "name": "Joao 2",
   "clan": "Reaper Two",
   "th": 16,
-  "entries": [
-   {
-    "time": "2026-11-09T03:47:25Z",
-    "gold": 26479,
-    "elixir": 0,
-    "darkElixir": 3134,
-    "battleTime": 4,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 9
-   },
-   {
-    "time": "2026-11-09T03:47:45Z",
-    "gold": 17621,
-    "elixir": 252228,
-    "darkElixir": 10530,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 10
-   }
-  ]
+  "entries": []
  },
  {
   "tag": "#GP9YRQGLV",
