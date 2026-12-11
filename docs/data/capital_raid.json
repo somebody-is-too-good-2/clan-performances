@@ -1716,6 +1716,19 @@
   "avgLoot": 3748.0
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Blinne",
+  "tag": "#GLCR9LCU2",
+  "attacks": 1,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 2813,
+  "avgLoot": 2813.0
+ },
+ {
   "seasonId": "2025-12-05T07:00:00Z",
   "seasonStart": "2025-12-05T07:00:00Z",
   "state": "ended",
