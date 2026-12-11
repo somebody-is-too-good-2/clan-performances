@@ -67659,17 +67659,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-09T03:39:06Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-09T03:42:23Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -123946,6 +123935,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-11T03:37:13Z",
+    "gold": 1348748,
+    "elixir": 1003820,
+    "darkElixir": 8047,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -169172,6 +169172,102 @@
   "entries": []
  },
  {
+  "tag": "#GUGVYJPYC",
+  "name": "Aditya demo",
+  "clan": "Coucou",
+  "th": 17,
+  "entries": [
+   {
+    "time": "2026-12-01T19:12:27Z",
+    "gold": 1652115,
+    "elixir": 1175239,
+    "darkElixir": 3311,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-03T14:46:26Z",
+    "gold": 754944,
+    "elixir": 48369,
+    "darkElixir": 2435,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T14:49:07Z",
+    "gold": 704976,
+    "elixir": 267677,
+    "darkElixir": 7226,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-03T14:52:02Z",
+    "gold": 637902,
+    "elixir": 651569,
+    "darkElixir": 6009,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T14:54:33Z",
+    "gold": 532269,
+    "elixir": 547905,
+    "darkElixir": 6291,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-03T14:55:57Z",
+    "gold": 1319700,
+    "elixir": 616313,
+    "darkElixir": 5090,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T14:59:03Z",
+    "gold": 596772,
+    "elixir": 1809062,
+    "darkElixir": 15964,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T15:03:35Z",
+    "gold": 220435,
+    "elixir": 1181592,
+    "darkElixir": 2468,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
   "tag": "#GCRVLQ80U",
   "name": "Allen",
   "clan": "Legacy 1.0",
@@ -191229,102 +191325,6 @@
   ]
  },
  {
-  "tag": "#GUGVYJPYC",
-  "name": "Aditya demo",
-  "clan": "Coucou",
-  "th": 16,
-  "entries": [
-   {
-    "time": "2026-12-01T19:12:27Z",
-    "gold": 1652115,
-    "elixir": 1175239,
-    "darkElixir": 3311,
-    "battleTime": 103,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 70
-   },
-   {
-    "time": "2026-12-03T14:46:26Z",
-    "gold": 754944,
-    "elixir": 48369,
-    "darkElixir": 2435,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-03T14:49:07Z",
-    "gold": 704976,
-    "elixir": 267677,
-    "darkElixir": 7226,
-    "battleTime": 72,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 92
-   },
-   {
-    "time": "2026-12-03T14:52:02Z",
-    "gold": 637902,
-    "elixir": 651569,
-    "darkElixir": 6009,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-03T14:54:33Z",
-    "gold": 532269,
-    "elixir": 547905,
-    "darkElixir": 6291,
-    "battleTime": 90,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
-    "time": "2026-12-03T14:55:57Z",
-    "gold": 1319700,
-    "elixir": 616313,
-    "darkElixir": 5090,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-03T14:59:03Z",
-    "gold": 596772,
-    "elixir": 1809062,
-    "darkElixir": 15964,
-    "battleTime": 98,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-03T15:03:35Z",
-    "gold": 220435,
-    "elixir": 1181592,
-    "darkElixir": 2468,
-    "battleTime": 108,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   }
-  ]
- },
- {
   "tag": "#QR280PR2C",
   "name": "Ahmad 1",
   "clan": "الحاكم المدمر",
@@ -203453,7 +203453,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Ms.Army",
+  "clan": "Lemon Choy ссср",
   "th": 16,
   "entries": [
    {
@@ -212321,17 +212321,6 @@
   "clan": "Reaper Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-09T03:39:40Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T03:42:29Z",
     "gold": 1025000,
@@ -259873,6 +259862,28 @@
     "elixir": 369026,
     "darkElixir": 2390,
     "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T03:37:26Z",
+    "gold": 361785,
+    "elixir": 748130,
+    "darkElixir": 3149,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T03:39:57Z",
+    "gold": 122015,
+    "elixir": 130930,
+    "darkElixir": 998,
+    "battleTime": 115,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
