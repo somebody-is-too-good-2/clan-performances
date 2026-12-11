@@ -201085,7 +201085,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -223943,7 +223943,7 @@
  {
   "tag": "#LJQ090JU8",
   "name": "X¹•PCULツ",
-  "clan": "Syndicate",
+  "clan": "JOMBLO GAMERS",
   "th": 16,
   "entries": [
    {
@@ -250930,6 +250930,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:54:23Z",
+    "gold": 1023000,
+    "elixir": 1006923,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
