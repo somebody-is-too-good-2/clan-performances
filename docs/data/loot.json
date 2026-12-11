@@ -29594,7 +29594,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -224051,6 +224051,28 @@
     "elixir": 165879,
     "darkElixir": 7796,
     "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:29:26Z",
+    "gold": 1808405,
+    "elixir": 1645753,
+    "darkElixir": 11847,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-11T08:31:13Z",
+    "gold": 699119,
+    "elixir": 589516,
+    "darkElixir": 5938,
+    "battleTime": 71,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
