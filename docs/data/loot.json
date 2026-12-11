@@ -56439,7 +56439,7 @@
  {
   "tag": "#Y2RL98L20",
   "name": "Levi Hero!",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -73969,7 +73969,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "War Heroes",
+  "clan": "friends forever",
   "th": 19,
   "entries": [
    {
@@ -89665,6 +89665,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T05:23:26Z",
+    "gold": 2195112,
+    "elixir": 2195112,
+    "darkElixir": 14324,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-11T05:26:01Z",
+    "gold": 379798,
+    "elixir": 331691,
+    "darkElixir": 4911,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 95
    }
   ]
  },
@@ -100306,7 +100328,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Pancake Platoon",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -124063,6 +124085,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-11T05:23:25Z",
+    "gold": 1600237,
+    "elixir": 592954,
+    "darkElixir": 6317,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -239019,6 +239052,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-11T05:22:38Z",
+    "gold": 1497771,
+    "elixir": 2084014,
+    "darkElixir": 14192,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T05:26:19Z",
+    "gold": 1373079,
+    "elixir": 1292789,
+    "darkElixir": 6541,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -250168,6 +250223,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T05:22:53Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T05:26:06Z",
+    "gold": 1023000,
+    "elixir": 1019907,
+    "darkElixir": 10300,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
