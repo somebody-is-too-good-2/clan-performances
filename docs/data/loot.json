@@ -40460,7 +40460,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "",
+  "clan": "Reaper Two",
   "th": 19,
   "entries": [
    {
@@ -41008,6 +41008,28 @@
     "elixir": 2260964,
     "darkElixir": 14757,
     "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T14:53:52Z",
+    "gold": 566593,
+    "elixir": 497026,
+    "darkElixir": 1025,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-10T14:56:15Z",
+    "gold": 1302711,
+    "elixir": 937248,
+    "darkElixir": 4968,
+    "battleTime": 106,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -67614,17 +67636,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-09T03:19:12Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T03:22:59Z",
     "gold": 1035000,
@@ -212332,28 +212343,6 @@
   "clan": "Reaper Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-09T03:19:09Z",
-    "gold": 1025000,
-    "elixir": 822288,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
-    "time": "2026-11-09T03:21:50Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 139,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T03:24:49Z",
     "gold": 1025000,
