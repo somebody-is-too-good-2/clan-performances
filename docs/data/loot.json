@@ -179336,7 +179336,7 @@
  {
   "tag": "#909Q0GUQ2",
   "name": "Ninja",
-  "clan": "RJ Misty Boy",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -179600,28 +179600,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-09T22:26:59Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 172,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T22:28:16Z",
-    "gold": 2634636,
-    "elixir": 3445025,
-    "darkElixir": 15399,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T14:04:51Z",
     "gold": 1024000,
@@ -180739,6 +180717,17 @@
     "elixir": 920334,
     "darkElixir": 18870,
     "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T22:27:37Z",
+    "gold": 1870790,
+    "elixir": 1248042,
+    "darkElixir": 15685,
+    "battleTime": 128,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -228902,7 +228891,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "وحوش إب",
+  "clan": "قبيلة الاساطير",
   "th": 16,
   "entries": [
    {
