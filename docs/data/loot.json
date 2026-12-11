@@ -22183,6 +22183,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T10:52:57Z",
+    "gold": 2032818,
+    "elixir": 2035514,
+    "darkElixir": 12082,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -86333,6 +86344,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 170,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T10:51:21Z",
+    "gold": 888940,
+    "elixir": 664324,
+    "darkElixir": 10350,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-11T10:54:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 174,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -232139,7 +232172,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "motherflower",
+  "clan": "legends",
   "th": 16,
   "entries": [
    {
@@ -246390,7 +246423,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "La mafia",
+  "clan": "",
   "th": 15,
   "entries": [
    {
