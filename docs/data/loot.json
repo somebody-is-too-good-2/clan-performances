@@ -29546,7 +29546,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "",
+  "clan": "BD FIGHTER",
   "th": 19,
   "entries": [
    {
@@ -72667,7 +72667,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "TEAM ⭐️⭐️⭐️",
+  "clan": "INDIA",
   "th": 19,
   "entries": [
    {
@@ -143420,17 +143420,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-09T08:04:56Z",
-    "gold": 2244181,
-    "elixir": 2273489,
-    "darkElixir": 16068,
-    "battleTime": 64,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-09T22:00:53Z",
     "gold": 2025434,
     "elixir": 1762578,
@@ -157898,24 +157887,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-09T08:05:12Z",
-    "gold": 2007178,
-    "elixir": 2147613,
-    "darkElixir": 28314,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-09T08:06:07Z",
-    "gold": 807658,
-    "elixir": 803989,
-    "darkElixir": 10610,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-09T08:06:52Z",
     "gold": 345201,
@@ -181114,6 +181085,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:02:37Z",
+    "gold": 1207562,
+    "elixir": 1228321,
+    "darkElixir": 9425,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:05:01Z",
+    "gold": 171321,
+    "elixir": 859976,
+    "darkElixir": 5142,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:06:28Z",
+    "gold": 1371690,
+    "elixir": 1414734,
+    "darkElixir": 0,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -210733,7 +210737,7 @@
  {
   "tag": "#29UY28CLP",
   "name": "kenq f d",
-  "clan": "یاران یار",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -223970,6 +223974,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-11T08:03:14Z",
+    "gold": 622150,
+    "elixir": 1051275,
+    "darkElixir": 1620,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T08:06:33Z",
+    "gold": 237106,
+    "elixir": 165879,
+    "darkElixir": 7796,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
