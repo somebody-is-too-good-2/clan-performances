@@ -11166,7 +11166,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reaper Two",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -22267,6 +22267,17 @@
     "elixir": 371346,
     "darkElixir": 12408,
     "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T12:15:53Z",
+    "gold": 1047964,
+    "elixir": 1272309,
+    "darkElixir": 12353,
+    "battleTime": 87,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -231741,7 +231752,7 @@
  {
   "tag": "#QVG9LVVJ8",
   "name": "⠀ ⠀",
-  "clan": "Rise & Grind",
+  "clan": "Deception",
   "th": 16,
   "entries": [
    {
@@ -245501,7 +245512,7 @@
  {
   "tag": "#YRGPU220J",
   "name": "SARSILMAZ",
-  "clan": "God Of War",
+  "clan": "Astralis™",
   "th": 15,
   "entries": [
    {
