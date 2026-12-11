@@ -22216,6 +22216,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T11:05:12Z",
+    "gold": 1311036,
+    "elixir": 1073841,
+    "darkElixir": 11539,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -210550,7 +210561,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "Iranian friends",
+  "clan": "Tabriz",
   "th": 16,
   "entries": [
    {
