@@ -28336,6 +28336,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-11T17:54:25Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 0,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 0,
+    "destruction": 0
    }
   ]
  },
@@ -48739,6 +48750,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T17:54:24Z",
+    "gold": 1570526,
+    "elixir": 1217852,
+    "darkElixir": 11319,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -174432,7 +174454,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "Avacs Castle",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
