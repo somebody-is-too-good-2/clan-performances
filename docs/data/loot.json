@@ -85233,6 +85233,28 @@
     "battleType": "legend",
     "stars": 1,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-11T00:17:14Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-11T00:20:15Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -190379,28 +190401,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-09T00:18:08Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-09T00:21:21Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-09T00:29:15Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -238890,6 +238890,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 36
+   },
+   {
+    "time": "2026-12-11T00:17:40Z",
+    "gold": 831134,
+    "elixir": 650129,
+    "darkElixir": 14790,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T00:21:26Z",
+    "gold": 1991953,
+    "elixir": 1779736,
+    "darkElixir": 6871,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -250168,6 +250190,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-11T00:20:43Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
