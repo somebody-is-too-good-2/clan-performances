@@ -29546,7 +29546,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "REQ",
   "th": 19,
   "entries": [
    {
@@ -52518,20 +52518,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-09T07:55:24Z",
-    "gold": 1329794,
-    "elixir": 804113,
-    "darkElixir": 12064,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-09T07:55:38Z",
-    "gold": 346023,
-    "elixir": 296505,
-    "darkElixir": 7808,
-    "battleTime": 6
-   },
    {
     "time": "2026-11-10T04:41:04Z",
     "gold": 636028,
@@ -250793,6 +250779,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T07:52:41Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -251071,7 +251068,7 @@
  {
   "tag": "#Q0LRGLCR0",
   "name": "亗CRAZY〆ᴰᴬᴰᴬ",
-  "clan": "Enjoy Game",
+  "clan": "CLASH ON FIRE",
   "th": 15,
   "entries": [
    {
@@ -256876,6 +256873,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T07:51:33Z",
+    "gold": 1139042,
+    "elixir": 919624,
+    "darkElixir": 13190,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T07:53:31Z",
+    "gold": 944270,
+    "elixir": 801396,
+    "darkElixir": 8426,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T07:55:08Z",
+    "gold": 1081728,
+    "elixir": 1125244,
+    "darkElixir": 3470,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -260508,6 +260538,17 @@
     "elixir": 1039349,
     "darkElixir": 7950,
     "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T07:54:23Z",
+    "gold": 169284,
+    "elixir": 125820,
+    "darkElixir": 1768,
+    "battleTime": 95,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
