@@ -3190,7 +3190,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "Reapore Crew",
   "th": 19,
   "entries": [
    {
@@ -14996,7 +14996,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "SAIGON NO.1",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -72551,6 +72551,28 @@
     "elixir": 541200,
     "darkElixir": 6056,
     "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T06:28:05Z",
+    "gold": 742938,
+    "elixir": 1829772,
+    "darkElixir": 12160,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T06:30:27Z",
+    "gold": 704056,
+    "elixir": 468221,
+    "darkElixir": 2189,
+    "battleTime": 92,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -204878,7 +204900,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "CLAW HAMMER 2",
+  "clan": "Ninja Hunter",
   "th": 16,
   "entries": [
    {
@@ -245287,17 +245309,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-09T07:13:33Z",
-    "gold": 1588411,
-    "elixir": 1628397,
-    "darkElixir": 5429,
-    "battleTime": 128,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-30T06:11:28Z",
     "gold": 1716832,
