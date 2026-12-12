@@ -6710,13 +6710,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T20:46:19Z",
-    "gold": 322627,
-    "elixir": 96587,
-    "darkElixir": 12295,
-    "battleTime": 34
-   },
-   {
     "time": "2026-11-10T20:47:01Z",
     "gold": 439770,
     "elixir": 456259,
@@ -80167,6 +80160,50 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 14
+   },
+   {
+    "time": "2026-12-12T20:44:01Z",
+    "gold": 35788,
+    "elixir": 88178,
+    "darkElixir": 1568,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 24
+   },
+   {
+    "time": "2026-12-12T20:44:27Z",
+    "gold": 7373,
+    "elixir": 5735,
+    "darkElixir": 3568,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 17
+   },
+   {
+    "time": "2026-12-12T20:45:10Z",
+    "gold": 22650,
+    "elixir": 75790,
+    "darkElixir": 0,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-12-12T20:46:01Z",
+    "gold": 171718,
+    "elixir": 92177,
+    "darkElixir": 1383,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 31
    }
   ]
  },
@@ -198476,7 +198513,7 @@
  {
   "tag": "#QRJYUYULG",
   "name": "Ahmed",
-  "clan": "INDOFIGHTER",
+  "clan": "VEXOR",
   "th": 16,
   "entries": [
    {
