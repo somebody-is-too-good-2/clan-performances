@@ -41124,6 +41124,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:23:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -101564,6 +101575,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-12T09:23:06Z",
+    "gold": 1031587,
+    "elixir": 517355,
+    "darkElixir": 4881,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-12T09:24:41Z",
+    "gold": 222912,
+    "elixir": 466803,
+    "darkElixir": 2136,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -126423,17 +126456,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T09:25:06Z",
-    "gold": 970974,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
     "time": "2026-11-10T09:28:47Z",
     "gold": 828000,
     "elixir": 779860,
@@ -128705,6 +128727,39 @@
     "elixir": 674373,
     "darkElixir": 6851,
     "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:21:39Z",
+    "gold": 433087,
+    "elixir": 1869844,
+    "darkElixir": 10645,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:24:04Z",
+    "gold": 1367715,
+    "elixir": 1216772,
+    "darkElixir": 1436,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-12T09:26:35Z",
+    "gold": 929275,
+    "elixir": 931339,
+    "darkElixir": 17657,
+    "battleTime": 92,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -182598,7 +182653,7 @@
  {
   "tag": "#QLR9VUY2G",
   "name": "PM♦️ JOD",
-  "clan": "pinoy malditos",
+  "clan": "SWAT TEAM",
   "th": 17,
   "entries": [
    {
@@ -205773,17 +205828,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-10T09:26:38Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
    {
     "time": "2026-11-10T09:36:47Z",
     "gold": 1024000,
