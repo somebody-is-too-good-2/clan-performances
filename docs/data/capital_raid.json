@@ -1771,6 +1771,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Levantine",
+  "tag": "#2R0GQ99CV",
+  "attacks": 4,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 12390,
+  "avgLoot": 3097.5
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "I N F E R N O",
   "tag": "#2UY0YR2YG",
@@ -1779,19 +1792,6 @@
   "missed": null,
   "loot": 11810,
   "avgLoot": 5905.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Levantine",
-  "tag": "#2R0GQ99CV",
-  "attacks": 3,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 8020,
-  "avgLoot": 2673.3
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1870,6 +1870,19 @@
   "missed": 5,
   "loot": 3748,
   "avgLoot": 3748.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "krkic",
+  "tag": "#82CGYU22R",
+  "attacks": 1,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 1670,
+  "avgLoot": 1670.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
