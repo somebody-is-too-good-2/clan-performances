@@ -152425,20 +152425,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T19:12:54Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 2
-   },
-   {
-    "time": "2026-11-10T19:15:16Z",
-    "gold": 85509,
-    "elixir": 55443,
-    "darkElixir": 351,
-    "battleTime": 82
-   },
-   {
     "time": "2026-11-10T19:18:39Z",
     "gold": 807753,
     "elixir": 831816,
@@ -187351,20 +187337,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T19:12:48Z",
-    "gold": 1297728,
-    "elixir": 1509031,
-    "darkElixir": 8120,
-    "battleTime": 136
-   },
-   {
-    "time": "2026-11-10T19:13:36Z",
-    "gold": 109273,
-    "elixir": 97283,
-    "darkElixir": 6182,
-    "battleTime": 29
-   },
-   {
     "time": "2026-11-11T18:08:56Z",
     "gold": 85440,
     "elixir": 167771,
@@ -220771,6 +220743,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-12T19:13:05Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T19:15:53Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -253733,7 +253727,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "TITANS",
+  "clan": "ᴅʜメ",
   "th": 15,
   "entries": [
    {
