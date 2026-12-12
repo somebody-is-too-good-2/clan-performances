@@ -1781,6 +1781,19 @@
   "avgLoot": 5905.0
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Levantine",
+  "tag": "#2R0GQ99CV",
+  "attacks": 3,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 8020,
+  "avgLoot": 2673.3
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
