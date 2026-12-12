@@ -1664,6 +1664,19 @@
   "avgLoot": 3654.2
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "EK THA PRO",
+  "tag": "#LC9LLVCRJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20522,
+  "avgLoot": 3420.3
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1727,19 +1740,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "EK THA PRO",
-  "tag": "#LC9LLVCRJ",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10796,
-  "avgLoot": 3598.7
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1818,6 +1818,19 @@
   "missed": null,
   "loot": 215,
   "avgLoot": 215.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "AMIT",
+  "tag": "#LQ0C29JLY",
+  "attacks": 0,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
  },
  {
   "seasonId": "2026-10-09T07:00:00Z",
