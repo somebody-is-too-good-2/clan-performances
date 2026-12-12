@@ -11345,20 +11345,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T12:46:41Z",
-    "gold": 873621,
-    "elixir": 991924,
-    "darkElixir": 12950,
-    "battleTime": 49
-   },
-   {
-    "time": "2026-11-10T12:47:35Z",
-    "gold": 1728076,
-    "elixir": 1451567,
-    "darkElixir": 11373,
-    "battleTime": 30
-   },
-   {
     "time": "2026-11-10T15:38:58Z",
     "gold": 3577490,
     "elixir": 3607246,
@@ -116283,6 +116269,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T12:49:47Z",
+    "gold": 278010,
+    "elixir": 289589,
+    "darkElixir": 3021,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -139588,6 +139585,28 @@
     "elixir": 846561,
     "darkElixir": 7673,
     "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T12:47:17Z",
+    "gold": 896387,
+    "elixir": 437356,
+    "darkElixir": 10663,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-12T12:51:18Z",
+    "gold": 1737891,
+    "elixir": 1737894,
+    "darkElixir": 12046,
+    "battleTime": 116,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -190818,7 +190837,7 @@
  {
   "tag": "#QUVJYLPCL",
   "name": "ɪᴛᴀᴄʜɪ ᴜᴄʜɪʜᴀ",
-  "clan": "AVENGERS 007",
+  "clan": "REQ & LEAVE",
   "th": 17,
   "entries": [
    {
@@ -212940,7 +212959,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "",
+  "clan": "Dead Locks",
   "th": 16,
   "entries": [
    {
