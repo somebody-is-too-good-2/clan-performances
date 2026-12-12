@@ -29103,27 +29103,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T18:17:09Z",
-    "gold": 577544,
-    "elixir": 534191,
-    "darkElixir": 6813,
-    "battleTime": 53
-   },
-   {
-    "time": "2026-11-10T18:17:56Z",
-    "gold": 823997,
-    "elixir": 718744,
-    "darkElixir": 8623,
-    "battleTime": 32
-   },
-   {
-    "time": "2026-11-10T18:19:08Z",
-    "gold": 617999,
-    "elixir": 518449,
-    "darkElixir": 5796,
-    "battleTime": 38
-   },
-   {
     "time": "2026-11-10T18:24:01Z",
     "gold": 722746,
     "elixir": 1294560,
@@ -113346,13 +113325,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T18:17:11Z",
-    "gold": 804169,
-    "elixir": 1619548,
-    "darkElixir": 17506,
-    "battleTime": 48
-   },
-   {
     "time": "2026-11-10T18:36:01Z",
     "gold": 842917,
     "elixir": 808058,
@@ -122633,17 +122605,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T18:18:24Z",
-    "gold": 1576092,
-    "elixir": 1577700,
-    "darkElixir": 13993,
-    "battleTime": 53,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T01:50:58Z",
     "gold": 1295866,
@@ -163753,7 +163714,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "LordsOfAnarchy",
+  "clan": "سلطان",
   "th": 18,
   "entries": [
    {
@@ -186962,7 +186923,7 @@
  {
   "tag": "#QJRGRLJPY",
   "name": "ThatOneGuy",
-  "clan": "ELITE SPEC OPS2",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -220700,6 +220661,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T18:18:43Z",
+    "gold": 888332,
+    "elixir": 1025000,
+    "darkElixir": 4644,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
    }
   ]
  },
@@ -221710,7 +221682,7 @@
  {
   "tag": "#99UL0J92Q",
   "name": "MD. NAHIDUL ❣️",
-  "clan": "fc",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -222691,6 +222663,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-12T17:26:59Z",
+    "gold": 819200,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
