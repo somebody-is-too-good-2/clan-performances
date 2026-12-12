@@ -54264,13 +54264,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T05:44:25Z",
-    "gold": 985210,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-10T05:48:34Z",
     "gold": 1035000,
     "elixir": 828000,
@@ -88274,6 +88267,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 18
+   },
+   {
+    "time": "2026-12-12T05:44:16Z",
+    "gold": 63681,
+    "elixir": 231404,
+    "darkElixir": 0,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
+   },
+   {
+    "time": "2026-12-12T05:45:01Z",
+    "gold": 10356,
+    "elixir": 0,
+    "darkElixir": 927,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
@@ -89337,7 +89352,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "AÑGÂNvÄDIZzz",
+  "clan": "DARK SOULS",
   "th": 19,
   "entries": [
    {
@@ -172845,17 +172860,6 @@
   "clan": "Band of Reapers",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-10T05:45:07Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 163,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T06:25:42Z",
     "gold": 1035000,
