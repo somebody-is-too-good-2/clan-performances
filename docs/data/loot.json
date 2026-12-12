@@ -15481,13 +15481,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T01:14:46Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 138
-   },
-   {
     "time": "2026-11-10T01:17:27Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -102567,7 +102560,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Reaper Crew",
+  "clan": "Pancake Platoon",
   "th": 19,
   "entries": [
    {
@@ -159329,6 +159322,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-12T01:16:21Z",
+    "gold": 795623,
+    "elixir": 515638,
+    "darkElixir": 1168,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -192406,6 +192410,17 @@
     "elixir": 552127,
     "darkElixir": 6967,
     "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:15:56Z",
+    "gold": 932091,
+    "elixir": 886200,
+    "darkElixir": 12371,
+    "battleTime": 139,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -236800,6 +236815,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 30
+   },
+   {
+    "time": "2026-12-12T01:15:23Z",
+    "gold": 1455072,
+    "elixir": 903232,
+    "darkElixir": 11579,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:16:24Z",
+    "gold": 1069966,
+    "elixir": 529695,
+    "darkElixir": 7545,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -246670,7 +246707,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "Warrior of BD",
+  "clan": "dyson sphere",
   "th": 15,
   "entries": [
    {
@@ -265541,7 +265578,7 @@
  {
   "tag": "#GU9LV9PY2",
   "name": "Too Toasty",
-  "clan": "Reaper Two",
+  "clan": "",
   "th": 10,
   "entries": [
    {
