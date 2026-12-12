@@ -1911,6 +1911,19 @@
   "avgLoot": 5113.0
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Toast3r",
+  "tag": "#GQUL8P0LR",
+  "attacks": 1,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 4245,
+  "avgLoot": 4245.0
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",

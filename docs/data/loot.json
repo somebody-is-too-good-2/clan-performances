@@ -29103,20 +29103,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T18:24:01Z",
-    "gold": 722746,
-    "elixir": 1294560,
-    "darkElixir": 7328,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-10T18:26:28Z",
-    "gold": 1406709,
-    "elixir": 1392866,
-    "darkElixir": 15500,
-    "battleTime": 57
-   },
-   {
     "time": "2026-11-10T19:10:47Z",
     "gold": 769285,
     "elixir": 971314,
@@ -186923,7 +186909,7 @@
  {
   "tag": "#QJRGRLJPY",
   "name": "ThatOneGuy",
-  "clan": "",
+  "clan": "ELITE SPEC OPS2",
   "th": 17,
   "entries": [
    {
@@ -220672,6 +220658,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-12T18:23:31Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -222776,7 +222773,7 @@
  {
   "tag": "#GCCVR0290",
   "name": "meysam",
-  "clan": "Kings Of IRAN",
+  "clan": "",
   "th": 16,
   "entries": [
    {
