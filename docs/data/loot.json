@@ -101153,6 +101153,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-12T08:26:37Z",
+    "gold": 662846,
+    "elixir": 726510,
+    "darkElixir": 4396,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-12T08:28:09Z",
+    "gold": 682816,
+    "elixir": 1420903,
+    "darkElixir": 9024,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-12T08:29:42Z",
+    "gold": 350301,
+    "elixir": 518192,
+    "darkElixir": 12974,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-12T08:31:16Z",
+    "gold": 604668,
+    "elixir": 596138,
+    "darkElixir": 6927,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -134880,6 +134924,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:29:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -174936,7 +174991,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "WARRIORS",
+  "clan": "",
   "th": 17,
   "entries": []
  },
@@ -182143,7 +182198,7 @@
  {
   "tag": "#QLR9VUY2G",
   "name": "PM♦️ JOD",
-  "clan": "حرب ودعم",
+  "clan": "ملوك الحرب",
   "th": 17,
   "entries": [
    {
