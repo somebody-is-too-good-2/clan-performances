@@ -23049,6 +23049,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T17:14:03Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -42795,7 +42806,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "",
+  "clan": "GUARDIANS",
   "th": 19,
   "entries": [
    {
@@ -79804,6 +79815,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 49
+   },
+   {
+    "time": "2026-12-12T17:13:42Z",
+    "gold": 139105,
+    "elixir": 3125,
+    "darkElixir": 0,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 17
+   },
+   {
+    "time": "2026-12-12T17:14:31Z",
+    "gold": 58192,
+    "elixir": 56631,
+    "darkElixir": 0,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 18
+   },
+   {
+    "time": "2026-12-12T17:16:05Z",
+    "gold": 1314759,
+    "elixir": 1182574,
+    "darkElixir": 7229,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -253194,7 +253238,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Indo Islands",
+  "clan": "ELDER KNIGHTS",
   "th": 15,
   "entries": [
    {
@@ -254255,7 +254299,7 @@
  {
   "tag": "#9P9GRLCPJ",
   "name": "WE MD. NAHIDUL",
-  "clan": "TRYOUT TH15",
+  "clan": "KING WITH BD",
   "th": 15,
   "entries": [
    {
