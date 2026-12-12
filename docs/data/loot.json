@@ -31010,7 +31010,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -51811,6 +51811,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T15:30:06Z",
+    "gold": 455006,
+    "elixir": 494703,
+    "darkElixir": 4751,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -66314,13 +66325,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T15:30:34Z",
-    "gold": 427373,
-    "elixir": 1341997,
-    "darkElixir": 10579,
-    "battleTime": 27
-   },
    {
     "time": "2026-11-10T15:31:56Z",
     "gold": 2209926,
@@ -154082,6 +154086,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-12T15:27:47Z",
+    "gold": 621000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -226295,6 +226310,234 @@
   ]
  },
  {
+  "tag": "#YY2C2PPUG",
+  "name": "ravan",
+  "clan": "THE WARRIOR",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-12-04T09:39:29Z",
+    "gold": 1011000,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-04T09:43:15Z",
+    "gold": 1011000,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T14:15:26Z",
+    "gold": 951028,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-06T14:18:14Z",
+    "gold": 1011000,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T14:21:05Z",
+    "gold": 1011000,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-06T14:23:25Z",
+    "gold": 606600,
+    "elixir": 606600,
+    "darkElixir": 8184,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-06T14:26:44Z",
+    "gold": 1011000,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-06T14:29:27Z",
+    "gold": 881014,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-06T14:32:15Z",
+    "gold": 808800,
+    "elixir": 808800,
+    "darkElixir": 2046,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-06T15:13:54Z",
+    "gold": 1011000,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-06T15:16:33Z",
+    "gold": 1011000,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-06T15:20:18Z",
+    "gold": 955249,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-06T15:23:00Z",
+    "gold": 763487,
+    "elixir": 606600,
+    "darkElixir": 10230,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-06T15:25:07Z",
+    "gold": 404400,
+    "elixir": 633410,
+    "darkElixir": 10230,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-07T12:55:15Z",
+    "gold": 1720863,
+    "elixir": 1567926,
+    "darkElixir": 10586,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-07T12:58:09Z",
+    "gold": 633001,
+    "elixir": 1664804,
+    "darkElixir": 11207,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T10:55:06Z",
+    "gold": 404400,
+    "elixir": 673998,
+    "darkElixir": 4774,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-08T12:36:12Z",
+    "gold": 1280707,
+    "elixir": 666587,
+    "darkElixir": 131,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-08T12:39:07Z",
+    "gold": 1360500,
+    "elixir": 1361300,
+    "darkElixir": 8302,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-09T15:52:56Z",
+    "gold": 1011000,
+    "elixir": 926122,
+    "darkElixir": 10230,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
+   }
+  ]
+ },
+ {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
   "clan": "REQ",
@@ -248459,7 +248702,7 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "KlausfromBD",
-  "clan": "THE WARRIOR",
+  "clan": "TRYOUT TH15",
   "th": 15,
   "entries": [
    {
@@ -249758,7 +250001,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "PolarFox",
+  "clan": "Imperium",
   "th": 15,
   "entries": [
    {
@@ -256511,7 +256754,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "TRYOUT TH15",
+  "clan": "",
   "th": 15,
   "entries": [
    {
