@@ -100602,6 +100602,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T06:33:20Z",
+    "gold": 449570,
+    "elixir": 509427,
+    "darkElixir": 9473,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-12T06:34:34Z",
+    "gold": 974872,
+    "elixir": 98799,
+    "darkElixir": 9530,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-12T06:35:48Z",
+    "gold": 310471,
+    "elixir": 894751,
+    "darkElixir": 4685,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -172810,17 +172843,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T06:31:56Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T09:44:59Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -192860,28 +192882,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-10T06:32:47Z",
-    "gold": 958662,
-    "elixir": 558566,
-    "darkElixir": 13495,
-    "battleTime": 71,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T06:34:26Z",
-    "gold": 897106,
-    "elixir": 1126684,
-    "darkElixir": 19269,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T03:20:45Z",
     "gold": 1275316,
@@ -230584,7 +230584,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "Kurtlar Vadisi",
+  "clan": "الاصدقاء",
   "th": 16,
   "entries": [
    {
@@ -231084,7 +231084,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "مدافعان",
+  "clan": "نگهبانان جهنم",
   "th": 16,
   "entries": [
    {
