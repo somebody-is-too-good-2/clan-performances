@@ -1849,6 +1849,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "ravan",
+  "tag": "#YY2C2PPUG",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 11710,
+  "avgLoot": 3903.3
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "King siddharth",
   "tag": "#PRCJVPUPJ",
@@ -1857,19 +1870,6 @@
   "missed": null,
   "loot": 11686,
   "avgLoot": 3895.3
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "ravan",
-  "tag": "#YY2C2PPUG",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 6680,
-  "avgLoot": 3340.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
