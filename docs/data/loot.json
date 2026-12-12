@@ -54264,13 +54264,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T05:48:34Z",
-    "gold": 1035000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 165
-   },
-   {
     "time": "2026-11-10T05:52:32Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -74598,6 +74591,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-12T05:47:44Z",
+    "gold": 407409,
+    "elixir": 859579,
+    "darkElixir": 5826,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T05:49:34Z",
+    "gold": 268796,
+    "elixir": 486023,
+    "darkElixir": 10141,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-12T05:51:12Z",
+    "gold": 986336,
+    "elixir": 966041,
+    "darkElixir": 6853,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -103152,7 +103178,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "@ te@m",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
