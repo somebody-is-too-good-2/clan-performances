@@ -162566,6 +162566,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-12T05:12:34Z",
+    "gold": 322440,
+    "elixir": 299738,
+    "darkElixir": 12147,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-12T05:13:41Z",
+    "gold": 1462682,
+    "elixir": 1290565,
+    "darkElixir": 549,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-12T05:15:13Z",
+    "gold": 2037391,
+    "elixir": 2037412,
+    "darkElixir": 16584,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -182971,34 +183004,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-10T05:12:58Z",
-    "gold": 904166,
-    "elixir": 906535,
-    "darkElixir": 10209,
-    "battleTime": 31
-   },
-   {
-    "time": "2026-11-10T05:14:07Z",
-    "gold": 2501777,
-    "elixir": 2484152,
-    "darkElixir": 18942,
-    "battleTime": 51
-   },
-   {
-    "time": "2026-11-10T05:15:59Z",
-    "gold": 1827654,
-    "elixir": 1057606,
-    "darkElixir": 13461,
-    "battleTime": 28
-   },
-   {
-    "time": "2026-11-10T05:16:52Z",
-    "gold": 1506524,
-    "elixir": 2376631,
-    "darkElixir": 11717,
-    "battleTime": 29
-   },
    {
     "time": "2026-11-10T08:20:42Z",
     "gold": 324443,
@@ -213790,6 +213795,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T05:16:22Z",
+    "gold": 1659810,
+    "elixir": 1622137,
+    "darkElixir": 10040,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -231150,7 +231166,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "gasSclasher",
+  "clan": "نگهبانان جهنم",
   "th": 16,
   "entries": [
    {
@@ -247176,7 +247192,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "",
+  "clan": "TEAM MUSA",
   "th": 15,
   "entries": [
    {
