@@ -3433,7 +3433,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Lotus",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -92627,6 +92627,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-12T05:23:24Z",
+    "gold": 2158782,
+    "elixir": 2038789,
+    "darkElixir": 12055,
+    "battleTime": 129,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -247189,7 +247200,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "TEAM MUSA",
+  "clan": "PolarFox",
   "th": 15,
   "entries": [
    {
