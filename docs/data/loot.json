@@ -78255,27 +78255,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T02:08:34Z",
-    "gold": 495161,
-    "elixir": 733432,
-    "darkElixir": 10876,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-10T02:09:18Z",
-    "gold": 757140,
-    "elixir": 983359,
-    "darkElixir": 14285,
-    "battleTime": 35
-   },
-   {
-    "time": "2026-11-10T02:10:14Z",
-    "gold": 1081286,
-    "elixir": 1124437,
-    "darkElixir": 5496,
-    "battleTime": 27
-   },
-   {
     "time": "2026-11-10T16:32:50Z",
     "gold": 822588,
     "elixir": 456721,
@@ -88819,6 +88798,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T02:09:01Z",
+    "gold": 1597156,
+    "elixir": 1167388,
+    "darkElixir": 9511,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -204167,17 +204157,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-10T02:08:53Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T02:29:08Z",
     "gold": 685841,
     "elixir": 819200,
@@ -232283,7 +232262,7 @@
  {
   "tag": "#YUV2GQC0G",
   "name": "ᴡᴏʟғ",
-  "clan": "دهکدی جهانی",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
