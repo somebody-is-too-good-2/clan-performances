@@ -15477,7 +15477,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -144617,13 +144617,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T01:30:23Z",
-    "gold": 578650,
-    "elixir": 287815,
-    "darkElixir": 10344,
-    "battleTime": 14
-   },
-   {
     "time": "2026-11-10T23:40:52Z",
     "gold": 526157,
     "elixir": 582771,
@@ -146092,6 +146085,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-12T01:30:17Z",
+    "gold": 314039,
+    "elixir": 1013810,
+    "darkElixir": 8058,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-12T01:31:15Z",
+    "gold": 1103728,
+    "elixir": 999079,
+    "darkElixir": 10186,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -159353,6 +159368,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-12T01:27:22Z",
+    "gold": 358018,
+    "elixir": 473475,
+    "darkElixir": 4794,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-12T01:29:29Z",
+    "gold": 1497700,
+    "elixir": 1687725,
+    "darkElixir": 11022,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:31:08Z",
+    "gold": 1069595,
+    "elixir": 1460557,
+    "darkElixir": 2050,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
    }
   ]
  },
@@ -192463,6 +192511,17 @@
     "elixir": 926509,
     "darkElixir": 11588,
     "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:29:05Z",
+    "gold": 585403,
+    "elixir": 1767071,
+    "darkElixir": 11380,
+    "battleTime": 108,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
