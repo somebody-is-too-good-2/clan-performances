@@ -3433,7 +3433,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -28466,6 +28466,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-12T04:08:49Z",
+    "gold": 1035000,
+    "elixir": 859772,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -90009,27 +90020,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T04:07:29Z",
-    "gold": 581262,
-    "elixir": 749083,
-    "darkElixir": 10823,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-10T04:08:14Z",
-    "gold": 823485,
-    "elixir": 887469,
-    "darkElixir": 15214,
-    "battleTime": 27
-   },
-   {
-    "time": "2026-11-10T04:09:09Z",
-    "gold": 1073239,
-    "elixir": 625950,
-    "darkElixir": 18230,
-    "battleTime": 36
-   },
-   {
     "time": "2026-11-10T04:39:20Z",
     "gold": 1160532,
     "elixir": 1830764,
@@ -149281,17 +149271,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T04:10:29Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 132,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T04:37:22Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -201419,7 +201398,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "kïńģš-●•s♧guard",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -203813,39 +203792,6 @@
   "clan": "Syndicate",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-10T04:08:16Z",
-    "gold": 1090961,
-    "elixir": 939417,
-    "darkElixir": 14694,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T04:08:54Z",
-    "gold": 1127738,
-    "elixir": 1146614,
-    "darkElixir": 20682,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T04:09:41Z",
-    "gold": 433728,
-    "elixir": 471896,
-    "darkElixir": 7051,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-08T08:56:19Z",
     "gold": 2054360,
@@ -226884,7 +226830,7 @@
  {
   "tag": "#QCVR892RL",
   "name": "TITAN-KING",
-  "clan": "TRESDERY FOR ..",
+  "clan": "CHAMPION",
   "th": 16,
   "entries": [
    {
