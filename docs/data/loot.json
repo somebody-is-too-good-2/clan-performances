@@ -3742,13 +3742,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T22:23:43Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 4024,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-10T22:27:33Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -90544,6 +90537,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T22:22:23Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-12T22:26:14Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -118859,41 +118874,6 @@
   "clan": "Syndicate",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T22:24:30Z",
-    "gold": 306379,
-    "elixir": 319583,
-    "darkElixir": 9305,
-    "battleTime": 26
-   },
-   {
-    "time": "2026-11-10T22:24:55Z",
-    "gold": 37836,
-    "elixir": 41750,
-    "darkElixir": 7684,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-10T22:25:20Z",
-    "gold": 511592,
-    "elixir": 407574,
-    "darkElixir": 10593,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-10T22:25:55Z",
-    "gold": 281003,
-    "elixir": 171339,
-    "darkElixir": 11078,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-10T22:26:25Z",
-    "gold": 1053067,
-    "elixir": 1012621,
-    "darkElixir": 11897,
-    "battleTime": 17
-   },
    {
     "time": "2026-11-10T22:26:53Z",
     "gold": 361368,
@@ -148408,17 +148388,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T22:24:16Z",
-    "gold": 615000,
-    "elixir": 615000,
-    "darkElixir": 2924,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 71
-   },
    {
     "time": "2026-11-15T22:51:56Z",
     "gold": 1025000,
@@ -218629,7 +218598,7 @@
  {
   "tag": "#82PL82QQ0",
   "name": "khamees864",
-  "clan": "NEW ZONE +62",
+  "clan": "KSA",
   "th": 16,
   "entries": [
    {
