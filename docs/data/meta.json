@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T03:46:51Z",
+ "updatedAt": "2026-12-12T03:51:47Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -57,6 +57,7 @@
   }
  ],
  "errors": [
+  "500 unknownException on /leaguegroup/%232JJRY8V/1777870800",
   "500 unknownException on /leaguegroup/%23800UR9P/1795410000",
   "500 unknownException on /leaguegroup/%23880JGR2/1795410000",
   "500 unknownException on /leaguegroup/%2388QGQQG/1782709200",
@@ -67,7 +68,6 @@
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "520  on /leaguegroup/%232JJRY8V/1777870800",
-  "520  on /leaguegroup/%239PL0J0V/1796619600"
+  "525  on /leaguegroup/%239P20PUY/1796619600"
  ]
 }
