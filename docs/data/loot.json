@@ -49054,13 +49054,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T08:54:59Z",
-    "gold": 176269,
-    "elixir": 816603,
-    "darkElixir": 8244,
-    "battleTime": 25
-   },
-   {
     "time": "2026-11-12T10:56:06Z",
     "gold": 0,
     "elixir": 52,
@@ -101362,6 +101355,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-12T08:51:45Z",
+    "gold": 603140,
+    "elixir": 751778,
+    "darkElixir": 2120,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-12T08:53:17Z",
+    "gold": 334493,
+    "elixir": 522030,
+    "darkElixir": 4283,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-12T08:54:50Z",
+    "gold": 559090,
+    "elixir": 795306,
+    "darkElixir": 3492,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
    }
   ]
  },
@@ -175566,28 +175592,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T08:53:00Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 125,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T08:55:41Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 124,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T08:58:28Z",
     "gold": 810400,
     "elixir": 405200,
@@ -182363,7 +182367,7 @@
  {
   "tag": "#QLR9VUY2G",
   "name": "PM♦️ JOD",
-  "clan": "On다",
+  "clan": "pinoy malditos",
   "th": 17,
   "entries": [
    {
@@ -244598,6 +244602,17 @@
     "elixir": 786264,
     "darkElixir": 5653,
     "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:55:02Z",
+    "gold": 1331461,
+    "elixir": 1206157,
+    "darkElixir": 10974,
+    "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
