@@ -15724,7 +15724,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -106538,27 +106538,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T23:42:53Z",
-    "gold": 593483,
-    "elixir": 1048671,
-    "darkElixir": 13608,
-    "battleTime": 33
-   },
-   {
-    "time": "2026-11-10T23:44:26Z",
-    "gold": 881503,
-    "elixir": 585051,
-    "darkElixir": 7370,
-    "battleTime": 72
-   },
-   {
-    "time": "2026-11-10T23:45:22Z",
-    "gold": 18564,
-    "elixir": 80168,
-    "darkElixir": 8134,
-    "battleTime": 16
-   },
-   {
     "time": "2026-11-11T06:57:50Z",
     "gold": 334878,
     "elixir": 1212556,
@@ -109788,6 +109767,17 @@
     "elixir": 1645224,
     "darkElixir": 12378,
     "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T23:45:13Z",
+    "gold": 567302,
+    "elixir": 855774,
+    "darkElixir": 12641,
+    "battleTime": 158,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -149155,27 +149145,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T23:42:04Z",
-    "gold": 2182069,
-    "elixir": 1488760,
-    "darkElixir": 3566,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-10T23:43:46Z",
-    "gold": 1479966,
-    "elixir": 213804,
-    "darkElixir": 4853,
-    "battleTime": 35
-   },
-   {
-    "time": "2026-11-10T23:45:31Z",
-    "gold": 594089,
-    "elixir": 1082674,
-    "darkElixir": 9625,
-    "battleTime": 16
-   },
    {
     "time": "2026-11-11T11:18:28Z",
     "gold": 298478,
