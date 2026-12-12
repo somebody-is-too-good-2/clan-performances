@@ -1716,6 +1716,19 @@
   "avgLoot": 3420.3
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "⚓DrkEagle⚓",
+  "tag": "#LP2RGJVL0",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20435,
+  "avgLoot": 5108.8
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1818,19 +1831,6 @@
   "missed": null,
   "loot": 11810,
   "avgLoot": 5905.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "⚓DrkEagle⚓",
-  "tag": "#LP2RGJVL0",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10700,
-  "avgLoot": 5350.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
