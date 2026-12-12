@@ -30266,6 +30266,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-12T13:35:11Z",
+    "gold": 1949914,
+    "elixir": 1919545,
+    "darkElixir": 14211,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
@@ -79018,6 +79029,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-12T13:32:40Z",
+    "gold": 877317,
+    "elixir": 495273,
+    "darkElixir": 8732,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-12T13:34:19Z",
+    "gold": 1218929,
+    "elixir": 861464,
+    "darkElixir": 2890,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-12T13:34:46Z",
+    "gold": 58621,
+    "elixir": 34157,
+    "darkElixir": 4994,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
@@ -255098,7 +255142,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Req",
+  "clan": "",
   "th": 15,
   "entries": [
    {
