@@ -3433,7 +3433,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "Lotus",
   "th": 19,
   "entries": [
    {
@@ -88555,20 +88555,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T04:57:54Z",
-    "gold": 621000,
-    "elixir": 621000,
-    "darkElixir": 8280,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-10T05:02:10Z",
-    "gold": 1035000,
-    "elixir": 984453,
-    "darkElixir": 10350,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-11T04:33:51Z",
     "gold": 1035000,
@@ -186894,6 +186880,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 4
+   },
+   {
+    "time": "2026-12-12T04:57:51Z",
+    "gold": 625417,
+    "elixir": 159136,
+    "darkElixir": 14519,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-12T04:59:25Z",
+    "gold": 888500,
+    "elixir": 575155,
+    "darkElixir": 8389,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -188953,7 +188961,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "",
+  "clan": "testttt",
   "th": 17,
   "entries": [
    {
@@ -192883,6 +192891,39 @@
     "elixir": 459203,
     "darkElixir": 7454,
     "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:56:37Z",
+    "gold": 975773,
+    "elixir": 951553,
+    "darkElixir": 9680,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:59:27Z",
+    "gold": 558930,
+    "elixir": 608938,
+    "darkElixir": 10307,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T05:01:50Z",
+    "gold": 574124,
+    "elixir": 473747,
+    "darkElixir": 15368,
+    "battleTime": 102,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
