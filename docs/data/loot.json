@@ -152425,20 +152425,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T19:18:39Z",
-    "gold": 807753,
-    "elixir": 831816,
-    "darkElixir": 19047,
-    "battleTime": 146
-   },
-   {
-    "time": "2026-11-10T19:21:21Z",
-    "gold": 779904,
-    "elixir": 768888,
-    "darkElixir": 9146,
-    "battleTime": 132
-   },
-   {
     "time": "2026-11-10T19:24:26Z",
     "gold": 1381390,
     "elixir": 1413390,
@@ -176916,7 +176902,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "",
+  "clan": "G6’s Clan",
   "th": 17,
   "entries": [
    {
@@ -220765,6 +220751,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T19:18:54Z",
+    "gold": 902476,
+    "elixir": 688800,
+    "darkElixir": 10320,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-12T19:21:34Z",
+    "gold": 895633,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
