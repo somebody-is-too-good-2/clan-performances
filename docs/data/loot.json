@@ -75676,7 +75676,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "VALHEIM",
+  "clan": "We Will Rise",
   "th": 19,
   "entries": [
    {
@@ -146413,13 +146413,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T23:08:39Z",
-    "gold": 971575,
-    "elixir": 1487282,
-    "darkElixir": 14759,
-    "battleTime": 127
-   },
    {
     "time": "2026-11-10T23:12:59Z",
     "gold": 1031275,
@@ -252272,6 +252265,17 @@
     "elixir": 1512949,
     "darkElixir": 9095,
     "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T23:10:07Z",
+    "gold": 686210,
+    "elixir": 1463090,
+    "darkElixir": 4876,
+    "battleTime": 64,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
