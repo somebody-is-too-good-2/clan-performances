@@ -23116,6 +23116,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-12T18:40:51Z",
+    "gold": 544833,
+    "elixir": 632553,
+    "darkElixir": 8280,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 90
    }
   ]
  },
@@ -49669,6 +49680,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T18:41:32Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 134,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -113321,13 +113343,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T18:37:10Z",
-    "gold": 574468,
-    "elixir": 1335190,
-    "darkElixir": 11035,
-    "battleTime": 32
-   },
    {
     "time": "2026-11-11T09:00:31Z",
     "gold": 941157,
@@ -210366,6 +210381,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-12T18:38:49Z",
+    "gold": 568655,
+    "elixir": 405193,
+    "darkElixir": 714,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -216732,7 +216758,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "Syndicate",
+  "clan": "MyRelaxation S♥",
   "th": 16,
   "entries": [
    {
@@ -257183,7 +257209,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Flash light",
+  "clan": "",
   "th": 15,
   "entries": [
    {
