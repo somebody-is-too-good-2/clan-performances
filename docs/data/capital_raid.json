@@ -1849,6 +1849,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "ravan",
+  "tag": "#YY2C2PPUG",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 15485,
+  "avgLoot": 3871.2
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "Levantine",
   "tag": "#2R0GQ99CV",
@@ -1870,19 +1883,6 @@
   "missed": null,
   "loot": 11810,
   "avgLoot": 5905.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "ravan",
-  "tag": "#YY2C2PPUG",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 11710,
-  "avgLoot": 3903.3
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1922,6 +1922,19 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Dash",
+  "tag": "#J2JJLYYY",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 3780,
+  "avgLoot": 3780.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
