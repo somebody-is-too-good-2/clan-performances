@@ -3433,7 +3433,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -40866,7 +40866,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "THE WARRIOR",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -149248,17 +149248,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T03:40:33Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 134,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T03:46:08Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -198668,6 +198657,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T03:38:57Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
