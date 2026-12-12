@@ -134090,27 +134090,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T22:57:40Z",
-    "gold": 497608,
-    "elixir": 574954,
-    "darkElixir": 11330,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-10T22:59:02Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 16587,
-    "battleTime": 6
-   },
-   {
-    "time": "2026-11-10T22:59:55Z",
-    "gold": 482523,
-    "elixir": 458491,
-    "darkElixir": 7464,
-    "battleTime": 13
-   },
-   {
     "time": "2026-11-10T23:01:52Z",
     "gold": 1223525,
     "elixir": 953844,
@@ -171430,6 +171409,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 13
+   },
+   {
+    "time": "2026-12-12T22:59:49Z",
+    "gold": 816440,
+    "elixir": 952249,
+    "darkElixir": 13683,
+    "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -254098,7 +254088,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Summer Steam",
+  "clan": "castle killers",
   "th": 15,
   "entries": [
    {
