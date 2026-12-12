@@ -70077,6 +70077,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T14:01:33Z",
+    "gold": 655162,
+    "elixir": 865512,
+    "darkElixir": 4456,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T14:03:57Z",
+    "gold": 2008644,
+    "elixir": 2501448,
+    "darkElixir": 19577,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -181998,17 +182020,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T14:04:51Z",
-    "gold": 1024000,
-    "elixir": 750894,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
     "time": "2026-11-10T14:07:21Z",
     "gold": 1024000,
     "elixir": 746896,
@@ -227038,7 +227049,7 @@
  {
   "tag": "#LRGPRV8UV",
   "name": "SAMARTH",
-  "clan": "Pepies baylar",
+  "clan": "# REQ AND LEAVE",
   "th": 16,
   "entries": [
    {
@@ -257781,6 +257792,17 @@
     "battleTime": 165,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T14:03:56Z",
+    "gold": 1584029,
+    "elixir": 1043846,
+    "darkElixir": 7423,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
