@@ -49721,6 +49721,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-12T19:30:29Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 99
    }
   ]
  },
@@ -108866,17 +108877,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T19:31:48Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T19:34:54Z",
     "gold": 828000,
     "elixir": 1035000,
@@ -147896,6 +147896,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T19:30:32Z",
+    "gold": 748904,
+    "elixir": 576274,
+    "darkElixir": 6132,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -152413,13 +152424,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T19:28:04Z",
-    "gold": 1590999,
-    "elixir": 332799,
-    "darkElixir": 6596,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-10T19:35:31Z",
     "gold": 790648,
@@ -249894,7 +249898,7 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "KlausfromBD",
-  "clan": "TRYOUT TH15",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -250882,6 +250886,17 @@
     "elixir": 1712350,
     "darkElixir": 2445,
     "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T19:31:25Z",
+    "gold": 1089712,
+    "elixir": 749570,
+    "darkElixir": 7018,
+    "battleTime": 81,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
