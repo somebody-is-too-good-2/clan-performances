@@ -11345,13 +11345,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T15:38:58Z",
-    "gold": 3577490,
-    "elixir": 3607246,
-    "darkElixir": 31006,
-    "battleTime": 40
-   },
-   {
     "time": "2026-11-10T22:47:11Z",
     "gold": 1830100,
     "elixir": 1884983,
@@ -66325,34 +66318,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T15:37:03Z",
-    "gold": 699855,
-    "elixir": 1850297,
-    "darkElixir": 8960,
-    "battleTime": 36
-   },
-   {
-    "time": "2026-11-10T15:38:26Z",
-    "gold": 115845,
-    "elixir": 342240,
-    "darkElixir": 9185,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-10T15:39:20Z",
-    "gold": 76484,
-    "elixir": 0,
-    "darkElixir": 8234,
-    "battleTime": 6
-   },
-   {
-    "time": "2026-11-10T15:40:25Z",
-    "gold": 672443,
-    "elixir": 1740878,
-    "darkElixir": 17768,
-    "battleTime": 33
-   },
    {
     "time": "2026-11-11T05:09:04Z",
     "gold": 1439017,
@@ -154083,6 +154048,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T15:36:18Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T15:39:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 156,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -250002,7 +249989,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "تابعين العلوي",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -258113,7 +258100,7 @@
  {
   "tag": "#LUJJLVJJG",
   "name": "ㄥayanami reiㄟ",
-  "clan": "THE WARRIOR",
+  "clan": "ᴅʜメ",
   "th": 15,
   "entries": [
    {
