@@ -41234,6 +41234,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T10:13:06Z",
+    "gold": 1035000,
+    "elixir": 864322,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -126589,28 +126600,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T10:13:48Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 95
-   },
-   {
-    "time": "2026-11-10T10:16:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 125,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T23:06:17Z",
     "gold": 795755,
     "elixir": 805075,
@@ -205742,17 +205731,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-10T10:14:01Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 120,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T17:00:45Z",
     "gold": 590573,
     "elixir": 574107,
@@ -235282,7 +235260,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "الاسطورة",
+  "clan": "عشاق ميسي",
   "th": 16,
   "entries": [
    {
