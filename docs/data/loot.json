@@ -76730,7 +76730,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "THE WARRIOR",
+  "clan": "# Req n Leave",
   "th": 19,
   "entries": [
    {
@@ -90518,6 +90518,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-12T22:11:30Z",
+    "gold": 661916,
+    "elixir": 947334,
+    "darkElixir": 8906,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-12T22:15:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -130652,34 +130674,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T22:14:16Z",
-    "gold": 590068,
-    "elixir": 184528,
-    "darkElixir": 13006,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-10T22:14:54Z",
-    "gold": 44490,
-    "elixir": 81500,
-    "darkElixir": 15490,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-10T22:15:30Z",
-    "gold": 663,
-    "elixir": 693279,
-    "darkElixir": 15251,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-10T22:16:39Z",
-    "gold": 493049,
-    "elixir": 117921,
-    "darkElixir": 9582,
-    "battleTime": 15
-   },
-   {
     "time": "2026-11-10T22:17:11Z",
     "gold": 0,
     "elixir": 0,
@@ -148438,17 +148432,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T22:14:21Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T22:19:54Z",
     "gold": 1025000,
@@ -217227,7 +217210,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "IRAN 19",
+  "clan": "Persian Warrior",
   "th": 16,
   "entries": [
    {
