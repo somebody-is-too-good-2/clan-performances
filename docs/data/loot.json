@@ -123791,7 +123791,7 @@
  {
   "tag": "#Q0JRCLLL8",
   "name": "❤️Jash❤️",
-  "clan": "INFERNO✨",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -207235,6 +207235,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-12T03:23:52Z",
+    "gold": 722618,
+    "elixir": 834326,
+    "darkElixir": 9656,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-12T03:25:02Z",
+    "gold": 88156,
+    "elixir": 30884,
+    "darkElixir": 4751,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 18
    }
   ]
  },
@@ -265364,17 +265386,6 @@
   "clan": "Reaper Two",
   "th": 10,
   "entries": [
-   {
-    "time": "2026-11-10T03:22:33Z",
-    "gold": 716923,
-    "elixir": 873097,
-    "darkElixir": 11108,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T04:13:23Z",
     "gold": 885831,
