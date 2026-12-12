@@ -1785,6 +1785,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Osmir",
+  "tag": "#JYR9UQUU",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21795,
+  "avgLoot": 4359.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "EK THA PRO",
   "tag": "#LC9LLVCRJ",
   "attacks": 6,
@@ -1857,19 +1870,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Osmir",
-  "tag": "#JYR9UQUU",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 16460,
-  "avgLoot": 4115.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
