@@ -30254,6 +30254,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:10:15Z",
+    "gold": 822124,
+    "elixir": 2341604,
+    "darkElixir": 13412,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:13:14Z",
+    "gold": 585082,
+    "elixir": 535273,
+    "darkElixir": 14686,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-12T08:14:08Z",
+    "gold": 151809,
+    "elixir": 985976,
+    "darkElixir": 10039,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -94214,20 +94247,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T08:11:36Z",
-    "gold": 0,
-    "elixir": 58928,
-    "darkElixir": 0,
-    "battleTime": 52
-   },
-   {
-    "time": "2026-11-10T08:15:11Z",
-    "gold": 0,
-    "elixir": 14331,
-    "darkElixir": 517,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-11T03:56:21Z",
     "gold": 480373,
     "elixir": 449594,
@@ -101035,6 +101054,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-12T08:10:57Z",
+    "gold": 489460,
+    "elixir": 450547,
+    "darkElixir": 5915,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-12T08:14:10Z",
+    "gold": 522868,
+    "elixir": 383934,
+    "darkElixir": 8703,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-12T08:15:45Z",
+    "gold": 149079,
+    "elixir": 659795,
+    "darkElixir": 1000,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 55
    }
   ]
  },
@@ -128059,6 +128111,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:14:10Z",
+    "gold": 1023725,
+    "elixir": 692313,
+    "darkElixir": 2758,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-12T08:16:25Z",
+    "gold": 1375830,
+    "elixir": 1503886,
+    "darkElixir": 8461,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -134656,6 +134730,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:10:19Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:13:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -174708,7 +174804,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "LOVE MODE",
+  "clan": "",
   "th": 17,
   "entries": []
  },
