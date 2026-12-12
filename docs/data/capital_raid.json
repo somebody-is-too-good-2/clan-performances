@@ -1677,6 +1677,19 @@
   "avgLoot": 3420.3
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "AMIT",
+  "tag": "#LQ0C29JLY",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18929,
+  "avgLoot": 3785.8
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1740,19 +1753,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "AMIT",
-  "tag": "#LQ0C29JLY",
-  "attacks": 3,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 10200,
-  "avgLoot": 3400.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
