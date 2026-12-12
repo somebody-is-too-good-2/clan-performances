@@ -41135,6 +41135,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:27:36Z",
+    "gold": 414000,
+    "elixir": 679488,
+    "darkElixir": 3708,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 68
    }
   ]
  },
@@ -49077,6 +49088,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-12T09:27:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-12T09:30:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -101597,6 +101630,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-12T09:29:02Z",
+    "gold": 309259,
+    "elixir": 545915,
+    "darkElixir": 789,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -126455,28 +126499,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T09:28:47Z",
-    "gold": 828000,
-    "elixir": 779860,
-    "darkElixir": 2070,
-    "battleTime": 161,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
-    "time": "2026-11-10T09:31:20Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T09:35:49Z",
     "gold": 1035000,
@@ -176987,6 +177009,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:26:43Z",
+    "gold": 2100661,
+    "elixir": 1901316,
+    "darkElixir": 14275,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -215078,7 +215111,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "Iranian friends",
+  "clan": "SIXTEEN",
   "th": 16,
   "entries": [
    {
@@ -258196,7 +258229,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "WAR CLAN PH.",
+  "clan": "®UAYAN EMPIRE",
   "th": 14,
   "entries": [
    {
