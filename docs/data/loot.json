@@ -15481,20 +15481,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T01:17:27Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 118
-   },
-   {
-    "time": "2026-11-10T01:20:05Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 132
-   },
-   {
     "time": "2026-11-10T01:22:38Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -159333,6 +159319,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:18:57Z",
+    "gold": 571246,
+    "elixir": 957574,
+    "darkElixir": 3589,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-12T01:20:40Z",
+    "gold": 757341,
+    "elixir": 542205,
+    "darkElixir": 13658,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -192421,6 +192429,17 @@
     "elixir": 886200,
     "darkElixir": 12371,
     "battleTime": 139,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:21:13Z",
+    "gold": 683317,
+    "elixir": 1510824,
+    "darkElixir": 6664,
+    "battleTime": 155,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -236837,6 +236856,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:19:45Z",
+    "gold": 984600,
+    "elixir": 826752,
+    "darkElixir": 5105,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T01:21:08Z",
+    "gold": 1121839,
+    "elixir": 1161356,
+    "darkElixir": 6416,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -265578,7 +265619,7 @@
  {
   "tag": "#GU9LV9PY2",
   "name": "Too Toasty",
-  "clan": "",
+  "clan": "Pancake Platoon",
   "th": 10,
   "entries": [
    {
