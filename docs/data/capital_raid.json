@@ -923,6 +923,19 @@
   "avgLoot": 4819.7
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "I N F E R N O",
+  "tag": "#2UY0YR2YG",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28828,
+  "avgLoot": 5765.6
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1259,6 +1272,19 @@
   "missed": 0,
   "loot": 25640,
   "avgLoot": 4273.3
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "ravan",
+  "tag": "#YY2C2PPUG",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25555,
+  "avgLoot": 4259.2
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -1716,19 +1742,6 @@
   "avgLoot": 3675.2
  },
  {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "I N F E R N O",
-  "tag": "#2UY0YR2YG",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22033,
-  "avgLoot": 5508.2
- },
- {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1753,19 +1766,6 @@
   "missed": 0,
   "loot": 21925,
   "avgLoot": 3654.2
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "ravan",
-  "tag": "#YY2C2PPUG",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 21220,
-  "avgLoot": 4244.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
