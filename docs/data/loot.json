@@ -58340,20 +58340,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T05:17:06Z",
-    "gold": 1476683,
-    "elixir": 2039512,
-    "darkElixir": 13923,
-    "battleTime": 26
-   },
-   {
-    "time": "2026-11-10T05:18:41Z",
-    "gold": 2571549,
-    "elixir": 2571841,
-    "darkElixir": 17358,
-    "battleTime": 25
-   },
-   {
     "time": "2026-11-10T07:19:20Z",
     "gold": 877238,
     "elixir": 861863,
@@ -213806,6 +213792,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T05:19:39Z",
+    "gold": 1417020,
+    "elixir": 1234912,
+    "darkElixir": 12782,
+    "battleTime": 115,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -231166,7 +231163,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "نگهبانان جهنم",
+  "clan": "مدافعان",
   "th": 16,
   "entries": [
    {
