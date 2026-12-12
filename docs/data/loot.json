@@ -6384,6 +6384,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-12T04:36:33Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -54253,28 +54264,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T04:41:04Z",
-    "gold": 636028,
-    "elixir": 913187,
-    "darkElixir": 7220,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
-    "time": "2026-11-10T04:41:46Z",
-    "gold": 1962672,
-    "elixir": 2042686,
-    "darkElixir": 11351,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T04:43:54Z",
     "gold": 1856337,
     "elixir": 1461569,
@@ -65097,6 +65086,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:37:32Z",
+    "gold": 554622,
+    "elixir": 919559,
+    "darkElixir": 10457,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -88567,13 +88567,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T04:39:06Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 168
-   },
-   {
     "time": "2026-11-10T04:43:52Z",
     "gold": 784623,
     "elixir": 1035000,
@@ -90159,13 +90152,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T04:39:20Z",
-    "gold": 1160532,
-    "elixir": 1830764,
-    "darkElixir": 10624,
-    "battleTime": 22
-   },
    {
     "time": "2026-11-10T21:33:23Z",
     "gold": 298543,
@@ -103188,7 +103174,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Reaper Crew",
+  "clan": "@ te@m",
   "th": 19,
   "entries": [
    {
@@ -149411,17 +149397,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T04:37:22Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T04:44:16Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -179755,7 +179730,7 @@
  {
   "tag": "#909Q0GUQ2",
   "name": "Ninja",
-  "clan": "",
+  "clan": "SİYAH SANCAK..",
   "th": 17,
   "entries": [
    {
@@ -192841,6 +192816,28 @@
     "elixir": 682611,
     "darkElixir": 16788,
     "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:37:50Z",
+    "gold": 743951,
+    "elixir": 713027,
+    "darkElixir": 10410,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:40:03Z",
+    "gold": 1720238,
+    "elixir": 883741,
+    "darkElixir": 5772,
+    "battleTime": 108,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -209096,7 +209093,7 @@
  {
   "tag": "#GVP8LLG2L",
   "name": "FBI ZEQ !",
-  "clan": "Reaper Two",
+  "clan": "Band of Reapers",
   "th": 16,
   "entries": [
    {
