@@ -47650,28 +47650,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T14:48:01Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T14:51:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T14:57:00Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -51884,6 +51862,28 @@
     "elixir": 192405,
     "darkElixir": 3415,
     "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T14:47:41Z",
+    "gold": 601953,
+    "elixir": 1832329,
+    "darkElixir": 16331,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-12T14:49:03Z",
+    "gold": 899697,
+    "elixir": 1096894,
+    "darkElixir": 6400,
+    "battleTime": 34,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -76742,7 +76742,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "BEST FRIENDS",
   "th": 19,
   "entries": [
    {
@@ -185175,13 +185175,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T14:50:31Z",
-    "gold": 723845,
-    "elixir": 841371,
-    "darkElixir": 7182,
-    "battleTime": 78
-   },
-   {
     "time": "2026-11-10T15:57:03Z",
     "gold": 570105,
     "elixir": 955333,
@@ -233660,7 +233653,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "HIP HOP SEASON",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
@@ -236942,7 +236935,7 @@
  {
   "tag": "#QVG9LVVJ8",
   "name": "⠀ ⠀",
-  "clan": "TRANSFORMERS",
+  "clan": "Deception",
   "th": 16,
   "entries": [
    {
@@ -248394,28 +248387,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-10T14:48:13Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 172,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T14:51:27Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
     "time": "2026-11-10T14:54:41Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -257544,6 +257515,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-12T14:46:54Z",
+    "gold": 64793,
+    "elixir": 532688,
+    "darkElixir": 3121,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T14:48:41Z",
+    "gold": 420853,
+    "elixir": 441580,
+    "darkElixir": 4519,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
