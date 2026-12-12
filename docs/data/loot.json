@@ -51608,6 +51608,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-12T10:32:04Z",
+    "gold": 214540,
+    "elixir": 83435,
+    "darkElixir": 7335,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-12T10:32:59Z",
+    "gold": 380546,
+    "elixir": 579486,
+    "darkElixir": 4984,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-12T10:34:01Z",
+    "gold": 1933048,
+    "elixir": 607745,
+    "darkElixir": 11663,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-12T10:35:01Z",
+    "gold": 580322,
+    "elixir": 295401,
+    "darkElixir": 10843,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-12T10:36:04Z",
+    "gold": 1142835,
+    "elixir": 670984,
+    "darkElixir": 10829,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -174287,28 +174342,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T10:33:02Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
-    "time": "2026-11-10T10:36:28Z",
-    "gold": 1035000,
-    "elixir": 829203,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 95
-   },
-   {
     "time": "2026-11-16T03:28:08Z",
     "gold": 538644,
     "elixir": 536571,
@@ -232552,7 +232585,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
