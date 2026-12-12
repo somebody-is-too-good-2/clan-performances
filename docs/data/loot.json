@@ -6351,6 +6351,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:24:01Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 9128,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -28550,6 +28561,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:22:48Z",
+    "gold": 1035000,
+    "elixir": 900209,
+    "darkElixir": 10350,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-12T04:25:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 148,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -174089,7 +174122,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "G6’s Clan",
   "th": 17,
   "entries": [
    {
@@ -188914,7 +188947,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Strangе War™️",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -219711,13 +219744,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-10T04:26:47Z",
-    "gold": 899460,
-    "elixir": 415519,
-    "darkElixir": 14803,
-    "battleTime": 39
-   },
    {
     "time": "2026-11-10T04:27:39Z",
     "gold": 630175,
