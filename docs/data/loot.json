@@ -41157,6 +41157,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:39:16Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -111981,27 +111992,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T09:40:50Z",
-    "gold": 2028670,
-    "elixir": 2029675,
-    "darkElixir": 11817,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-10T09:41:18Z",
-    "gold": 828198,
-    "elixir": 412278,
-    "darkElixir": 8897,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-10T09:41:42Z",
-    "gold": 489787,
-    "elixir": 608577,
-    "darkElixir": 7047,
-    "battleTime": 14
-   },
-   {
     "time": "2026-11-10T18:15:27Z",
     "gold": 1409747,
     "elixir": 1251746,
@@ -126510,17 +126500,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T09:40:02Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 120,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T09:42:31Z",
     "gold": 1035000,
@@ -258218,7 +258197,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "GLR BROTHERS",
+  "clan": "Iran-turk",
   "th": 14,
   "entries": [
    {
