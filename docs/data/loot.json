@@ -101120,6 +101120,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-12T08:21:55Z",
+    "gold": 382609,
+    "elixir": 277488,
+    "darkElixir": 1687,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-12T08:23:28Z",
+    "gold": 168175,
+    "elixir": 804472,
+    "darkElixir": 9840,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-12T08:25:02Z",
+    "gold": 286400,
+    "elixir": 807011,
+    "darkElixir": 1820,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
    }
   ]
  },
@@ -134825,6 +134858,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:23:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:26:36Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -182088,7 +182143,7 @@
  {
   "tag": "#QLR9VUY2G",
   "name": "PM♦️ JOD",
-  "clan": "مغاوير لبنان",
+  "clan": "حرب ودعم",
   "th": 17,
   "entries": [
    {
@@ -183756,13 +183811,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-10T08:22:32Z",
-    "gold": 273315,
-    "elixir": 170806,
-    "darkElixir": 859,
-    "battleTime": 79
-   },
    {
     "time": "2026-11-10T14:50:31Z",
     "gold": 723845,
