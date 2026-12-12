@@ -11560,20 +11560,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T22:47:11Z",
-    "gold": 1830100,
-    "elixir": 1884983,
-    "darkElixir": 8091,
-    "battleTime": 59
-   },
-   {
-    "time": "2026-11-10T22:49:24Z",
-    "gold": 1222416,
-    "elixir": 1187441,
-    "darkElixir": 10623,
-    "battleTime": 68
-   },
-   {
     "time": "2026-11-10T23:04:13Z",
     "gold": 929239,
     "elixir": 801235,
@@ -91897,7 +91883,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "Date show",
+  "clan": "Pars Group",
   "th": 19,
   "entries": [
    {
@@ -134079,6 +134065,17 @@
     "elixir": 1926590,
     "darkElixir": 14304,
     "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T22:48:50Z",
+    "gold": 1769701,
+    "elixir": 1848266,
+    "darkElixir": 13572,
+    "battleTime": 86,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -254111,7 +254108,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "TITAN PRITE",
+  "clan": "A Bad Ending",
   "th": 15,
   "entries": [
    {
