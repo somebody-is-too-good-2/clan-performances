@@ -2500,7 +2500,7 @@
  {
   "tag": "#GPQVGYJYC",
   "name": "AL|£Ñ Z©",
-  "clan": "3 Star in SUN",
+  "clan": "3 star in sun 4",
   "th": 19,
   "entries": [
    {
@@ -41197,6 +41197,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:52:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -121133,6 +121144,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T09:55:55Z",
+    "gold": 565516,
+    "elixir": 562347,
+    "darkElixir": 5112,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -126544,17 +126566,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T09:53:23Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T09:57:54Z",
     "gold": 1035000,
@@ -174275,17 +174286,6 @@
   "clan": "Band of Reapers",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-10T09:52:17Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 115,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T09:59:37Z",
     "gold": 1035000,
@@ -232577,7 +232577,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "اساطير الرحيبة",
+  "clan": "heroes",
   "th": 16,
   "entries": [
    {
@@ -235359,7 +235359,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "سوري و افتخر",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
