@@ -51575,6 +51575,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T10:27:05Z",
+    "gold": 318488,
+    "elixir": 602334,
+    "darkElixir": 5512,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T10:28:26Z",
+    "gold": 433137,
+    "elixir": 453492,
+    "darkElixir": 1663,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T10:29:36Z",
+    "gold": 652256,
+    "elixir": 1356728,
+    "darkElixir": 4309,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -174254,17 +174287,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T10:29:41Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 170,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T10:33:02Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -191242,7 +191264,7 @@
  {
   "tag": "#QJLPJ29JL",
   "name": "ليث جواد",
-  "clan": "اصدقاء للابد'-'",
+  "clan": "خوة العرب.",
   "th": 17,
   "entries": [
    {
@@ -232530,7 +232552,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "",
+  "clan": "# Req n Leave",
   "th": 16,
   "entries": [
    {
