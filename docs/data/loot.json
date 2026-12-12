@@ -101087,6 +101087,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-12T08:17:17Z",
+    "gold": 867406,
+    "elixir": 665960,
+    "darkElixir": 9549,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-12T08:18:50Z",
+    "gold": 59877,
+    "elixir": 416851,
+    "darkElixir": 9522,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-12T08:20:22Z",
+    "gold": 496773,
+    "elixir": 214372,
+    "darkElixir": 3607,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
    }
   ]
  },
@@ -128133,6 +128166,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:19:03Z",
+    "gold": 1231118,
+    "elixir": 1327103,
+    "darkElixir": 9162,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T08:21:09Z",
+    "gold": 1069202,
+    "elixir": 1945320,
+    "darkElixir": 11070,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -134752,6 +134807,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-12T08:17:10Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-12T08:20:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -174804,7 +174881,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "WARRIORS",
   "th": 17,
   "entries": []
  },
@@ -183680,13 +183757,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T08:20:42Z",
-    "gold": 324443,
-    "elixir": 639846,
-    "darkElixir": 2443,
-    "battleTime": 66
-   },
-   {
     "time": "2026-11-10T08:22:32Z",
     "gold": 273315,
     "elixir": 170806,
@@ -189641,7 +189711,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "",
+  "clan": "Rabid Warfare",
   "th": 17,
   "entries": [
    {
