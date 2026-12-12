@@ -11651,6 +11651,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T19:07:58Z",
+    "gold": 609759,
+    "elixir": 465165,
+    "darkElixir": 4715,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -29125,13 +29136,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T19:10:47Z",
-    "gold": 769285,
-    "elixir": 971314,
-    "darkElixir": 12224,
-    "battleTime": 42
-   },
-   {
     "time": "2026-11-11T07:26:10Z",
     "gold": 117390,
     "elixir": 76614,
@@ -42853,7 +42857,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "GUARDIANS",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -187347,27 +187351,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T19:06:57Z",
-    "gold": 1072425,
-    "elixir": 1015852,
-    "darkElixir": 10488,
-    "battleTime": 43
-   },
-   {
-    "time": "2026-11-10T19:08:42Z",
-    "gold": 545142,
-    "elixir": 428109,
-    "darkElixir": 13399,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-10T19:09:57Z",
-    "gold": 160806,
-    "elixir": 100150,
-    "darkElixir": 2593,
-    "battleTime": 49
-   },
-   {
     "time": "2026-11-10T19:12:48Z",
     "gold": 1297728,
     "elixir": 1509031,
@@ -220777,6 +220760,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T19:10:04Z",
+    "gold": 963737,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -253739,7 +253733,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Shikari Kings",
+  "clan": "TITANS",
   "th": 15,
   "entries": [
    {
