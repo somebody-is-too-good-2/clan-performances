@@ -29082,6 +29082,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-12T18:13:23Z",
+    "gold": 1035000,
+    "elixir": 859139,
+    "darkElixir": 3718,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -29091,13 +29102,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T18:12:20Z",
-    "gold": 998912,
-    "elixir": 1014102,
-    "darkElixir": 13331,
-    "battleTime": 63
-   },
    {
     "time": "2026-11-10T18:17:09Z",
     "gold": 577544,
@@ -113342,20 +113346,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T18:15:27Z",
-    "gold": 1409747,
-    "elixir": 1251746,
-    "darkElixir": 14791,
-    "battleTime": 40
-   },
-   {
-    "time": "2026-11-10T18:16:08Z",
-    "gold": 515598,
-    "elixir": 214551,
-    "darkElixir": 3018,
-    "battleTime": 18
-   },
-   {
     "time": "2026-11-10T18:17:11Z",
     "gold": 804169,
     "elixir": 1619548,
@@ -117349,7 +117339,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "ESO FW: Team A",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -122643,39 +122633,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T18:13:25Z",
-    "gold": 772124,
-    "elixir": 444166,
-    "darkElixir": 4085,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T18:15:03Z",
-    "gold": 1856591,
-    "elixir": 2139866,
-    "darkElixir": 13267,
-    "battleTime": 66,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-10T18:16:54Z",
-    "gold": 106617,
-    "elixir": 1845011,
-    "darkElixir": 5205,
-    "battleTime": 70,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-10T18:18:24Z",
     "gold": 1576092,
@@ -163796,7 +163753,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "INFERNO✨",
+  "clan": "LordsOfAnarchy",
   "th": 18,
   "entries": [
    {
@@ -171182,7 +171139,7 @@
  {
   "tag": "#QR8VY2LYJ",
   "name": "V E N O M",
-  "clan": "LOVER OF INDIA",
+  "clan": "Dm★Legend",
   "th": 18,
   "entries": [
    {
@@ -176941,7 +176898,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "-No Mercy-",
+  "clan": "",
   "th": 17,
   "entries": []
  },
@@ -178606,7 +178563,7 @@
  {
   "tag": "#QJVQCQ9UL",
   "name": "J Hk",
-  "clan": "Band of Reapers",
+  "clan": "Indian Army",
   "th": 17,
   "entries": [
    {
@@ -192733,7 +192690,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "أني عراقي وفتخر",
   "th": 17,
   "entries": [
    {
@@ -216824,7 +216781,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "SELTA EMPIRE",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -257209,7 +257166,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "ابطال‌الاهواز",
   "th": 15,
   "entries": [
    {
