@@ -22714,6 +22714,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T14:34:59Z",
+    "gold": 869207,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -47628,28 +47639,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T14:33:22Z",
-    "gold": 1035000,
-    "elixir": 853128,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-10T14:36:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T14:39:11Z",
     "gold": 828000,
     "elixir": 828000,
@@ -51811,6 +51800,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-12T14:33:11Z",
+    "gold": 384606,
+    "elixir": 376116,
+    "darkElixir": 5138,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-12T14:33:44Z",
+    "gold": 665493,
+    "elixir": 547407,
+    "darkElixir": 7219,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-12T14:34:54Z",
+    "gold": 881516,
+    "elixir": 746860,
+    "darkElixir": 6256,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-12T14:35:46Z",
+    "gold": 998826,
+    "elixir": 1131541,
+    "darkElixir": 10303,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -220794,7 +220827,7 @@
  {
   "tag": "#99UL0J92Q",
   "name": "MD. NAHIDUL ❣️",
-  "clan": "THE WARRIOR",
+  "clan": "Th 16 tryout",
   "th": 16,
   "entries": [
    {
