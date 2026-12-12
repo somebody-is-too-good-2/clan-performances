@@ -6362,6 +6362,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-12T04:28:01Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -28587,6 +28598,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:28:49Z",
+    "gold": 1002745,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -188947,7 +188969,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "",
+  "clan": "Everdraco™",
   "th": 17,
   "entries": [
    {
@@ -192767,6 +192789,28 @@
     "elixir": 459446,
     "darkElixir": 5151,
     "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:27:41Z",
+    "gold": 1904057,
+    "elixir": 2358268,
+    "darkElixir": 15731,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T04:30:10Z",
+    "gold": 1350444,
+    "elixir": 539316,
+    "darkElixir": 12548,
+    "battleTime": 126,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -219744,48 +219788,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-10T04:27:39Z",
-    "gold": 630175,
-    "elixir": 83194,
-    "darkElixir": 9945,
-    "battleTime": 27
-   },
-   {
-    "time": "2026-11-10T04:28:23Z",
-    "gold": 1135497,
-    "elixir": 839333,
-    "darkElixir": 7603,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-10T04:29:06Z",
-    "gold": 496478,
-    "elixir": 372331,
-    "darkElixir": 2678,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-10T04:29:40Z",
-    "gold": 3413443,
-    "elixir": 3183259,
-    "darkElixir": 29434,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-10T04:30:32Z",
-    "gold": 998955,
-    "elixir": 1070279,
-    "darkElixir": 12356,
-    "battleTime": 29
-   },
-   {
-    "time": "2026-11-10T04:31:09Z",
-    "gold": 463865,
-    "elixir": 429590,
-    "darkElixir": 7136,
-    "battleTime": 27
-   },
    {
     "time": "2026-11-10T04:32:38Z",
     "gold": 750437,
