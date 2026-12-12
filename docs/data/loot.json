@@ -108866,17 +108866,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T19:23:44Z",
-    "gold": 414000,
-    "elixir": 517500,
-    "darkElixir": 10350,
-    "battleTime": 87,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-10T19:31:48Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -152425,13 +152414,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T19:24:26Z",
-    "gold": 1381390,
-    "elixir": 1413390,
-    "darkElixir": 7930,
-    "battleTime": 105
-   },
-   {
     "time": "2026-11-10T19:28:04Z",
     "gold": 1590999,
     "elixir": 332799,
@@ -171130,6 +171112,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-12T19:26:20Z",
+    "gold": 13687,
+    "elixir": 487010,
+    "darkElixir": 5649,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
    }
   ]
  },
@@ -235160,7 +235153,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "اساطير الرحيبة",
   "th": 16,
   "entries": [
    {
