@@ -11640,6 +11640,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-12T19:05:54Z",
+    "gold": 684531,
+    "elixir": 434899,
+    "darkElixir": 11255,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -187336,27 +187347,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T19:04:02Z",
-    "gold": 1162210,
-    "elixir": 1388063,
-    "darkElixir": 12589,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-10T19:04:34Z",
-    "gold": 207854,
-    "elixir": 214872,
-    "darkElixir": 3564,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-10T19:05:30Z",
-    "gold": 66267,
-    "elixir": 213480,
-    "darkElixir": 9861,
-    "battleTime": 46
-   },
-   {
     "time": "2026-11-10T19:06:57Z",
     "gold": 1072425,
     "elixir": 1015852,
@@ -257264,7 +257254,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "المدينة",
+  "clan": "",
   "th": 15,
   "entries": [
    {
