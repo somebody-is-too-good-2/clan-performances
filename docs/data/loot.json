@@ -92195,13 +92195,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T21:37:12Z",
-    "gold": 955995,
-    "elixir": 749090,
-    "darkElixir": 17426,
-    "battleTime": 34
-   },
-   {
     "time": "2026-11-11T02:01:36Z",
     "gold": 739156,
     "elixir": 570500,
@@ -216532,6 +216525,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:39:47Z",
+    "gold": 1852868,
+    "elixir": 1852882,
+    "darkElixir": 3283,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -218579,7 +218583,7 @@
  {
   "tag": "#82PL82QQ0",
   "name": "khamees864",
-  "clan": "حصن الشموخ",
+  "clan": "الاسطورة",
   "th": 16,
   "entries": [
    {
@@ -224230,6 +224234,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:40:33Z",
+    "gold": 364298,
+    "elixir": 382671,
+    "darkElixir": 8018,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-12T21:41:41Z",
+    "gold": 547161,
+    "elixir": 523010,
+    "darkElixir": 1712,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
    }
   ]
  },
@@ -251647,6 +251673,17 @@
     "battleTime": 142,
     "league": "",
     "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:37:13Z",
+    "gold": 962000,
+    "elixir": 962000,
+    "darkElixir": 9970,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
     "stars": 3,
     "destruction": 100
    }
