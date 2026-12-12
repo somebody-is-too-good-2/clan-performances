@@ -48050,7 +48050,7 @@
  {
   "tag": "#QPJL98L9R",
   "name": "Hithem V1",
-  "clan": "REQ N GO",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -49695,6 +49695,127 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-12T20:19:41Z",
+    "gold": 678911,
+    "elixir": 900209,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-12T20:30:00Z",
+    "gold": 1032648,
+    "elixir": 1030186,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-12T20:40:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T20:50:18Z",
+    "gold": 796709,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-12T21:00:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-12T21:10:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:20:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:30:40Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 2070,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-12T21:40:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:50:32Z",
+    "gold": 897320,
+    "elixir": 1007500,
+    "darkElixir": 2070,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-12T21:53:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -110331,20 +110452,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-10T21:51:55Z",
-    "gold": 124535,
-    "elixir": 177726,
-    "darkElixir": 12284,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-10T21:53:07Z",
-    "gold": 340094,
-    "elixir": 237616,
-    "darkElixir": 9272,
-    "battleTime": 14
-   },
    {
     "time": "2026-11-11T11:41:37Z",
     "gold": 2017996,
@@ -243708,17 +243815,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-10T21:55:14Z",
-    "gold": 864077,
-    "elixir": 838807,
-    "darkElixir": 1994,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 68
-   },
    {
     "time": "2026-11-11T10:14:55Z",
     "gold": 649698,
