@@ -1872,6 +1872,19 @@
   "avgLoot": 3895.3
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Toast3r",
+  "tag": "#GQUL8P0LR",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 8900,
+  "avgLoot": 4450.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1909,19 +1922,6 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Toast3r",
-  "tag": "#GQUL8P0LR",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 4245,
-  "avgLoot": 4245.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
