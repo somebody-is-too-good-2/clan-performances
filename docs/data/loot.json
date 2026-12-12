@@ -854,7 +854,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "test",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -76613,7 +76613,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "INDO CHAMPS",
   "th": 19,
   "entries": [
    {
@@ -162628,7 +162628,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "TripinTriple",
+  "clan": "Smoke N Glory",
   "th": 18,
   "entries": [
    {
@@ -220762,7 +220762,7 @@
  {
   "tag": "#88RGC2Q2V",
   "name": "Makbul Aditya",
-  "clan": "",
+  "clan": "super shield",
   "th": 16,
   "entries": [
    {
@@ -221920,6 +221920,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T15:54:05Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 155,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
