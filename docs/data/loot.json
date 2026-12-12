@@ -19045,20 +19045,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T17:36:59Z",
-    "gold": 933421,
-    "elixir": 992843,
-    "darkElixir": 14966,
-    "battleTime": 118
-   },
-   {
-    "time": "2026-11-10T17:39:21Z",
-    "gold": 994886,
-    "elixir": 447691,
-    "darkElixir": 14802,
-    "battleTime": 102
-   },
-   {
     "time": "2026-11-10T20:06:41Z",
     "gold": 2247276,
     "elixir": 2190380,
@@ -23104,6 +23090,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T17:38:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -49652,6 +49649,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-12T17:39:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -171154,7 +171162,7 @@
  {
   "tag": "#QR8VY2LYJ",
   "name": "V E N O M",
-  "clan": "Dm★Legend",
+  "clan": "LOVER OF INDIA",
   "th": 18,
   "entries": [
    {
@@ -235720,7 +235728,7 @@
  {
   "tag": "#2VPUR28LU",
   "name": "۞سجاد۩۩مغاوير۞",
-  "clan": "",
+  "clan": "عالم الانمي",
   "th": 16,
   "entries": [
    {
