@@ -75108,7 +75108,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "DANGEROUS",
   "th": 19,
   "entries": [
    {
@@ -79216,6 +79216,72 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 24
+   },
+   {
+    "time": "2026-12-12T13:46:16Z",
+    "gold": 46172,
+    "elixir": 990052,
+    "darkElixir": 7101,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 38
+   },
+   {
+    "time": "2026-12-12T13:46:57Z",
+    "gold": 1616,
+    "elixir": 0,
+    "darkElixir": 9304,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2026-12-12T13:47:24Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 5280,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2026-12-12T13:50:29Z",
+    "gold": 1216255,
+    "elixir": 1009465,
+    "darkElixir": 12709,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 25
+   },
+   {
+    "time": "2026-12-12T13:51:00Z",
+    "gold": 16049,
+    "elixir": 30909,
+    "darkElixir": 7632,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 10
+   },
+   {
+    "time": "2026-12-12T13:51:13Z",
+    "gold": 480,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
@@ -135998,6 +136064,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-12T13:50:59Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -170903,17 +170980,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T13:50:32Z",
-    "gold": 363403,
-    "elixir": 737940,
-    "darkElixir": 2315,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 68
-   },
    {
     "time": "2026-11-10T13:51:55Z",
     "gold": 1268597,
