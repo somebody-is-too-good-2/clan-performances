@@ -88919,6 +88919,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-12T02:31:55Z",
+    "gold": 1860277,
+    "elixir": 1820270,
+    "darkElixir": 11025,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-12T02:35:21Z",
+    "gold": 1547324,
+    "elixir": 1000787,
+    "darkElixir": 9783,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T02:36:35Z",
+    "gold": 677828,
+    "elixir": 1053206,
+    "darkElixir": 7475,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -204297,17 +204330,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-10T02:32:14Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T03:01:57Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -256684,7 +256706,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "Silent Assassin",
+  "clan": "CWL Mester",
   "th": 14,
   "entries": [
    {
