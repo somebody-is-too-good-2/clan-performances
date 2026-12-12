@@ -18747,13 +18747,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T13:57:56Z",
-    "gold": 1818823,
-    "elixir": 2030907,
-    "darkElixir": 19644,
-    "battleTime": 109
-   },
-   {
     "time": "2026-11-10T16:39:20Z",
     "gold": 20478,
     "elixir": 21366,
@@ -75108,7 +75101,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "DANGEROUS",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -79370,6 +79363,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 20
+   },
+   {
+    "time": "2026-12-12T13:57:34Z",
+    "gold": 239692,
+    "elixir": 412808,
+    "darkElixir": 9436,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 49
    }
   ]
  },
@@ -136181,6 +136185,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 105,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T13:56:58Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 118,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -213605,7 +213620,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "THE WARRIOR",
+  "clan": "Th 16 tryout",
   "th": 16,
   "entries": [
    {
@@ -225743,7 +225758,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "",
+  "clan": "Th 16 tryout",
   "th": 16,
   "entries": [
    {
@@ -236251,7 +236266,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "فرسان سوريا",
+  "clan": "⚜️اࢦأبࢪاࢪ⚜️",
   "th": 16,
   "entries": [
    {
