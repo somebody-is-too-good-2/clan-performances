@@ -19000,17 +19000,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T21:27:41Z",
-    "gold": 642248,
-    "elixir": 505403,
-    "darkElixir": 16525,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 90
-   },
-   {
     "time": "2026-11-11T12:52:03Z",
     "gold": 1158996,
     "elixir": 1215713,
@@ -75639,7 +75628,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "kkkk",
+  "clan": "VALHEIM",
   "th": 19,
   "entries": [
    {
@@ -75735,7 +75724,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "shir iran",
   "th": 19,
   "entries": [
    {
@@ -90177,6 +90166,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-12T21:27:14Z",
+    "gold": 197093,
+    "elixir": 176490,
+    "darkElixir": 6758,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-12T21:27:47Z",
+    "gold": 741501,
+    "elixir": 534926,
+    "darkElixir": 6084,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-12T21:28:10Z",
+    "gold": 547957,
+    "elixir": 191521,
+    "darkElixir": 1330,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-12T21:28:54Z",
+    "gold": 432282,
+    "elixir": 314429,
+    "darkElixir": 12889,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-12T21:29:34Z",
+    "gold": 260095,
+    "elixir": 47198,
+    "darkElixir": 10673,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-12T21:30:08Z",
+    "gold": 684729,
+    "elixir": 438235,
+    "darkElixir": 14912,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-12T21:30:31Z",
+    "gold": 975512,
+    "elixir": 708664,
+    "darkElixir": 5355,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-12T21:30:57Z",
+    "gold": 395089,
+    "elixir": 163840,
+    "darkElixir": 4008,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
@@ -251413,6 +251490,102 @@
   "entries": []
  },
  {
+  "tag": "#8LJ00RRLP",
+  "name": "mamun",
+  "clan": "Reaper Two",
+  "th": 15,
+  "entries": [
+   {
+    "time": "2026-12-01T19:48:48Z",
+    "gold": 960000,
+    "elixir": 960000,
+    "darkElixir": 9960,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-01T19:51:52Z",
+    "gold": 554325,
+    "elixir": 738655,
+    "darkElixir": 5400,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-01T20:00:20Z",
+    "gold": 1901692,
+    "elixir": 1688132,
+    "darkElixir": 758,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T18:28:40Z",
+    "gold": 960000,
+    "elixir": 960000,
+    "darkElixir": 9960,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T18:35:35Z",
+    "gold": 1276109,
+    "elixir": 273480,
+    "darkElixir": 2390,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T18:38:55Z",
+    "gold": 1367114,
+    "elixir": 1177580,
+    "darkElixir": 8083,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-03T18:43:58Z",
+    "gold": 1203902,
+    "elixir": 1230574,
+    "darkElixir": 8178,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-04T14:56:06Z",
+    "gold": 2587818,
+    "elixir": 2494054,
+    "darkElixir": 20782,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
   "clan": "LOS BUKIS",
@@ -257465,7 +257638,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "heroes",
+  "clan": "هيل وفستقه ✨",
   "th": 15,
   "entries": [
    {
@@ -270796,6 +270969,39 @@
     "elixir": 473440,
     "darkElixir": 1492,
     "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:27:44Z",
+    "gold": 1218536,
+    "elixir": 393271,
+    "darkElixir": 6979,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:29:15Z",
+    "gold": 526986,
+    "elixir": 515627,
+    "darkElixir": 5400,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T21:31:13Z",
+    "gold": 113386,
+    "elixir": 180298,
+    "darkElixir": 2462,
+    "battleTime": 53,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
