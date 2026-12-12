@@ -51663,6 +51663,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T10:36:55Z",
+    "gold": 1244176,
+    "elixir": 1419743,
+    "darkElixir": 11390,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-12T10:38:31Z",
+    "gold": 1169305,
+    "elixir": 134400,
+    "darkElixir": 11404,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-12T10:40:09Z",
+    "gold": 464638,
+    "elixir": 305938,
+    "darkElixir": 7094,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -254632,7 +254665,7 @@
  {
   "tag": "#L8JPGRG2R",
   "name": "ᵀᴛᵀ‿ＶＯＩＤ多",
-  "clan": "CASTRO CLAN",
+  "clan": "تپه",
   "th": 15,
   "entries": [
    {
