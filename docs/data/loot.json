@@ -175912,28 +175912,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-10T11:08:33Z",
-    "gold": 1004517,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
-    "time": "2026-11-10T11:11:12Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T11:14:18Z",
     "gold": 1013000,
     "elixir": 1013000,
@@ -215046,7 +215024,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "SIXTEEN",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -215312,6 +215290,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-11T09:35:01Z",
+    "gold": 2064649,
+    "elixir": 987129,
+    "darkElixir": 10831,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T14:50:18Z",
+    "gold": 1773801,
+    "elixir": 1888934,
+    "darkElixir": 11042,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-11T14:51:55Z",
+    "gold": 1049297,
+    "elixir": 1277986,
+    "darkElixir": 7986,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-11T15:05:57Z",
+    "gold": 2165340,
+    "elixir": 1675495,
+    "darkElixir": 12036,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-11T15:08:39Z",
+    "gold": 1184213,
+    "elixir": 623094,
+    "darkElixir": 4681,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -266969,7 +267002,7 @@
  {
   "tag": "#R9PGGR9G8",
   "name": "مردعنکبوتی",
-  "clan": "دراگون",
+  "clan": "رفیقان",
   "th": 11,
   "entries": [
    {
