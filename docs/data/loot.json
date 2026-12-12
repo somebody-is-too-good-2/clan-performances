@@ -134090,27 +134090,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-10T22:54:19Z",
-    "gold": 216940,
-    "elixir": 271878,
-    "darkElixir": 15948,
-    "battleTime": 35
-   },
-   {
-    "time": "2026-11-10T22:55:13Z",
-    "gold": 63838,
-    "elixir": 162001,
-    "darkElixir": 16006,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-10T22:56:27Z",
-    "gold": 53297,
-    "elixir": 214440,
-    "darkElixir": 18930,
-    "battleTime": 46
-   },
-   {
     "time": "2026-11-10T22:57:40Z",
     "gold": 497608,
     "elixir": 574954,
@@ -137155,6 +137134,17 @@
     "elixir": 1997584,
     "darkElixir": 13515,
     "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T22:52:02Z",
+    "gold": 2417904,
+    "elixir": 2407224,
+    "darkElixir": 17011,
+    "battleTime": 114,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -254108,7 +254098,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "A Bad Ending",
+  "clan": "Summer Steam",
   "th": 15,
   "entries": [
    {
@@ -271556,7 +271546,7 @@
  {
   "tag": "#GL9UC9LL2",
   "name": "Lil Prazy",
-  "clan": "Syndicate",
+  "clan": "Reaper Crew",
   "th": 6,
   "entries": []
  },
