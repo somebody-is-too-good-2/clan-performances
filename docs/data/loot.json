@@ -23149,6 +23149,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-12T19:39:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -108888,17 +108899,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-10T19:38:18Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 165,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-10T19:42:00Z",
     "gold": 938527,
     "elixir": 1003708,
@@ -152424,13 +152424,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-10T19:40:08Z",
-    "gold": 665172,
-    "elixir": 728830,
-    "darkElixir": 6368,
-    "battleTime": 88
-   },
    {
     "time": "2026-11-11T03:09:29Z",
     "gold": 1098178,
@@ -220774,6 +220767,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-12T19:38:06Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 9708,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -233384,7 +233388,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "(!وحوش؟الظلام!)",
+  "clan": "قبيلة الاساطير",
   "th": 16,
   "entries": [
    {
@@ -250911,7 +250915,7 @@
  {
   "tag": "#R20JPGL9R",
   "name": "Legend⚡ABIR 2.0",
-  "clan": "-ROCKY-",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -253747,7 +253751,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "TEAM MUSA",
+  "clan": "",
   "th": 15,
   "entries": [
    {
