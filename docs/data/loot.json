@@ -3842,17 +3842,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T23:35:49Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 161,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-11T23:39:14Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -11216,7 +11205,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "ASL",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -146712,13 +146701,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T23:32:55Z",
-    "gold": 1431824,
-    "elixir": 1394640,
-    "darkElixir": 15749,
-    "battleTime": 106
-   },
-   {
     "time": "2026-11-11T23:48:43Z",
     "gold": 1577950,
     "elixir": 1579082,
@@ -181292,6 +181274,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T23:35:32Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -195859,28 +195852,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T23:34:12Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 104,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-11T23:36:40Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 121,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T23:38:38Z",
     "gold": 1025000,
@@ -243543,7 +243514,7 @@
  {
   "tag": "#LG22JCPJ2",
   "name": "ASL 4.0",
-  "clan": "ASL",
+  "clan": "coc inspectors",
   "th": 15,
   "entries": [
    {
@@ -258821,7 +258792,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "هيل وفستقه ✨",
+  "clan": "",
   "th": 15,
   "entries": [
    {
