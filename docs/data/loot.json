@@ -42502,7 +42502,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "Ggs",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -223293,6 +223293,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:03:35Z",
+    "gold": 626240,
+    "elixir": 660676,
+    "darkElixir": 10030,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-13T10:05:35Z",
+    "gold": 976000,
+    "elixir": 976000,
+    "darkElixir": 10030,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
