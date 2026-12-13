@@ -15427,6 +15427,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T15:59:59Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -47906,20 +47917,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T15:59:53Z",
-    "gold": 924981,
-    "elixir": 902968,
-    "darkElixir": 16887,
-    "battleTime": 63
-   },
-   {
-    "time": "2026-11-11T16:01:18Z",
-    "gold": 1095024,
-    "elixir": 1202471,
-    "darkElixir": 6838,
-    "battleTime": 60
-   },
-   {
     "time": "2026-11-11T16:03:01Z",
     "gold": 515688,
     "elixir": 716329,
@@ -75374,7 +75371,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "",
+  "clan": "VALHEIM",
   "th": 19,
   "entries": [
    {
@@ -170863,6 +170860,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 27
+   },
+   {
+    "time": "2026-12-13T15:58:30Z",
+    "gold": 1693838,
+    "elixir": 1364163,
+    "darkElixir": 11246,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -262694,6 +262702,39 @@
     "elixir": 975000,
     "darkElixir": 10020,
     "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T15:56:08Z",
+    "gold": 968000,
+    "elixir": 968000,
+    "darkElixir": 10020,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T15:58:42Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:01:21Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 150,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
