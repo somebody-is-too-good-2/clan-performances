@@ -110822,20 +110822,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T18:15:26Z",
-    "gold": 796549,
-    "elixir": 816776,
-    "darkElixir": 8630,
-    "battleTime": 10
-   },
-   {
-    "time": "2026-11-11T18:16:26Z",
-    "gold": 344997,
-    "elixir": 345140,
-    "darkElixir": 16118,
-    "battleTime": 7
-   },
-   {
     "time": "2026-11-11T18:16:59Z",
     "gold": 0,
     "elixir": 90137,
@@ -119359,27 +119345,6 @@
   "clan": "Syndicate",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T18:12:09Z",
-    "gold": 74929,
-    "elixir": 45723,
-    "darkElixir": 11352,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-11T18:12:50Z",
-    "gold": 498891,
-    "elixir": 449675,
-    "darkElixir": 9590,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-11T18:13:42Z",
-    "gold": 678587,
-    "elixir": 1356760,
-    "darkElixir": 17262,
-    "battleTime": 15
-   },
    {
     "time": "2026-11-12T08:57:51Z",
     "gold": 182072,
@@ -148971,41 +148936,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T18:13:07Z",
-    "gold": 316125,
-    "elixir": 140044,
-    "darkElixir": 1587,
-    "battleTime": 16
-   },
-   {
-    "time": "2026-11-11T18:14:01Z",
-    "gold": 874083,
-    "elixir": 881485,
-    "darkElixir": 11512,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-11T18:15:23Z",
-    "gold": 182581,
-    "elixir": 375882,
-    "darkElixir": 6304,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-11T18:15:51Z",
-    "gold": 119196,
-    "elixir": 163864,
-    "darkElixir": 2022,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-11T18:16:32Z",
-    "gold": 197844,
-    "elixir": 302244,
-    "darkElixir": 3200,
-    "battleTime": 17
-   },
-   {
     "time": "2026-11-11T18:17:52Z",
     "gold": 105043,
     "elixir": 37611,
@@ -154954,6 +154884,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-13T18:15:05Z",
+    "gold": 621000,
+    "elixir": 719735,
+    "darkElixir": 8280,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 85
    }
   ]
  },
@@ -187003,34 +186944,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T18:12:24Z",
-    "gold": 638346,
-    "elixir": 450469,
-    "darkElixir": 9134,
-    "battleTime": 50
-   },
-   {
-    "time": "2026-11-11T18:12:57Z",
-    "gold": 675152,
-    "elixir": 588594,
-    "darkElixir": 6872,
-    "battleTime": 17
-   },
-   {
-    "time": "2026-11-11T18:13:59Z",
-    "gold": 69278,
-    "elixir": 38757,
-    "darkElixir": 10233,
-    "battleTime": 27
-   },
-   {
-    "time": "2026-11-11T18:15:27Z",
-    "gold": 890894,
-    "elixir": 989168,
-    "darkElixir": 11991,
-    "battleTime": 59
-   },
    {
     "time": "2026-11-11T18:16:57Z",
     "gold": 1023254,
@@ -223054,7 +222967,7 @@
  {
   "tag": "#99UL0J92Q",
   "name": "MD. NAHIDUL ❣️",
-  "clan": "fc",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -224002,6 +223915,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-13T18:07:04Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -236019,7 +235943,7 @@
  {
   "tag": "#G22P2VVCR",
   "name": "قـيـس",
-  "clan": "الفاتح",
+  "clan": "عالم المافيا ☠️",
   "th": 16,
   "entries": [
    {
@@ -237027,7 +236951,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "",
+  "clan": "Moon whispers",
   "th": 16,
   "entries": [
    {
