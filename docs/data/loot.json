@@ -2712,6 +2712,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T08:43:25Z",
+    "gold": 1167384,
+    "elixir": 546761,
+    "darkElixir": 11689,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T08:45:55Z",
+    "gold": 604230,
+    "elixir": 1182153,
+    "darkElixir": 10461,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -55229,17 +55251,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T08:43:54Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-11T08:47:35Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -96247,13 +96258,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T08:43:44Z",
-    "gold": 605269,
-    "elixir": 1069242,
-    "darkElixir": 6446,
-    "battleTime": 28
-   },
    {
     "time": "2026-11-11T21:40:49Z",
     "gold": 173330,
@@ -144163,27 +144167,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T08:42:30Z",
-    "gold": 1579425,
-    "elixir": 1368673,
-    "darkElixir": 17298,
-    "battleTime": 53
-   },
-   {
-    "time": "2026-11-11T08:44:08Z",
-    "gold": 732905,
-    "elixir": 806992,
-    "darkElixir": 11628,
-    "battleTime": 47
-   },
-   {
-    "time": "2026-11-11T08:45:41Z",
-    "gold": 119257,
-    "elixir": 179284,
-    "darkElixir": 10238,
-    "battleTime": 43
-   },
    {
     "time": "2026-11-11T08:53:05Z",
     "gold": 46957,
@@ -237639,7 +237622,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "Nightmare",
+  "clan": "Req N Leave",
   "th": 16,
   "entries": [
    {
