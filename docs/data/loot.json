@@ -2877,6 +2877,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-13T13:21:53Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-13T13:24:53Z",
+    "gold": 837627,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
@@ -18709,39 +18731,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T13:23:02Z",
-    "gold": 1882103,
-    "elixir": 1807380,
-    "darkElixir": 17161,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-11T13:24:35Z",
-    "gold": 980599,
-    "elixir": 788980,
-    "darkElixir": 11437,
-    "battleTime": 66,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-11T13:26:38Z",
-    "gold": 365470,
-    "elixir": 320976,
-    "darkElixir": 7545,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T14:49:29Z",
     "gold": 1422673,
     "elixir": 1442208,
@@ -22971,6 +22960,17 @@
     "elixir": 1168346,
     "darkElixir": 10718,
     "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:21:37Z",
+    "gold": 1835168,
+    "elixir": 1835182,
+    "darkElixir": 10597,
+    "battleTime": 145,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -75539,7 +75539,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "Underrated",
   "th": 19,
   "entries": [
    {
@@ -135102,13 +135102,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T13:23:48Z",
-    "gold": 1003054,
-    "elixir": 994808,
-    "darkElixir": 12437,
-    "battleTime": 55
-   },
-   {
     "time": "2026-11-11T13:27:25Z",
     "gold": 1557550,
     "elixir": 1177656,
@@ -153193,17 +153186,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T13:26:28Z",
-    "gold": 144381,
-    "elixir": 691849,
-    "darkElixir": 9243,
-    "battleTime": 132,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T13:35:14Z",
     "gold": 1024002,
@@ -199745,7 +199727,7 @@
  {
   "tag": "#YPCRPQ2RY",
   "name": "ALPHA",
-  "clan": "",
+  "clan": "PROJECT: POLAND",
   "th": 16,
   "entries": [
    {
@@ -248901,34 +248883,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-11T13:24:58Z",
-    "gold": 194912,
-    "elixir": 339438,
-    "darkElixir": 5966,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T13:25:17Z",
-    "gold": 104024,
-    "elixir": 57091,
-    "darkElixir": 179,
-    "battleTime": 5
-   },
-   {
-    "time": "2026-11-11T13:25:43Z",
-    "gold": 674121,
-    "elixir": 727009,
-    "darkElixir": 3453,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-11T13:26:05Z",
-    "gold": 141816,
-    "elixir": 225814,
-    "darkElixir": 3969,
-    "battleTime": 14
-   },
-   {
     "time": "2026-11-12T13:22:44Z",
     "gold": 415168,
     "elixir": 325703,
@@ -250617,6 +250571,28 @@
     "elixir": 975000,
     "darkElixir": 10020,
     "battleTime": 96,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:22:59Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:25:02Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 82,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
