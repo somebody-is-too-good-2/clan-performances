@@ -77743,6 +77743,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 51
+   },
+   {
+    "time": "2026-12-13T22:56:14Z",
+    "gold": 521143,
+    "elixir": 519224,
+    "darkElixir": 7294,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-13T22:57:50Z",
+    "gold": 1947641,
+    "elixir": 1787089,
+    "darkElixir": 13083,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-13T22:59:21Z",
+    "gold": 1155255,
+    "elixir": 535304,
+    "darkElixir": 11759,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-13T23:01:06Z",
+    "gold": 1526463,
+    "elixir": 446457,
+    "darkElixir": 11412,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -90747,6 +90791,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 162,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T22:56:42Z",
+    "gold": 1035000,
+    "elixir": 406770,
+    "darkElixir": 4612,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-13T22:59:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -134828,41 +134894,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T22:57:45Z",
-    "gold": 2234236,
-    "elixir": 2111217,
-    "darkElixir": 16047,
-    "battleTime": 53
-   },
-   {
-    "time": "2026-11-11T22:58:41Z",
-    "gold": 211822,
-    "elixir": 167276,
-    "darkElixir": 15225,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T22:59:25Z",
-    "gold": 150331,
-    "elixir": 30355,
-    "darkElixir": 7956,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-11T23:00:03Z",
-    "gold": 69760,
-    "elixir": 376356,
-    "darkElixir": 16300,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-11T23:01:02Z",
-    "gold": 354087,
-    "elixir": 388267,
-    "darkElixir": 11219,
-    "battleTime": 15
-   },
    {
     "time": "2026-11-11T23:02:05Z",
     "gold": 768878,
