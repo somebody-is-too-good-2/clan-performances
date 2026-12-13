@@ -118191,6 +118191,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-13T11:52:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T11:55:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -152667,17 +152689,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T11:52:14Z",
-    "gold": 948865,
-    "elixir": 1106991,
-    "darkElixir": 22393,
-    "battleTime": 105,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 63
-   },
-   {
     "time": "2026-11-11T13:26:28Z",
     "gold": 144381,
     "elixir": 691849,
@@ -176398,6 +176409,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T11:52:34Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 149,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -254580,7 +254602,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Орхалесь",
+  "clan": "bombaclat",
   "th": 15,
   "entries": [
    {
@@ -256381,28 +256403,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T11:53:53Z",
-    "gold": 988348,
-    "elixir": 1070662,
-    "darkElixir": 11307,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-11T11:56:32Z",
-    "gold": 582653,
-    "elixir": 590983,
-    "darkElixir": 5466,
-    "battleTime": 91,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
    {
     "time": "2026-11-11T19:19:47Z",
     "gold": 930613,
