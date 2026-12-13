@@ -23261,6 +23261,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T18:28:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T18:31:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -31472,6 +31494,17 @@
     "elixir": 1614060,
     "darkElixir": 7225,
     "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T18:27:08Z",
+    "gold": 1211162,
+    "elixir": 1943731,
+    "darkElixir": 11392,
+    "battleTime": 107,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -110844,20 +110877,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T18:26:55Z",
-    "gold": 262400,
-    "elixir": 208016,
-    "darkElixir": 6263,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T18:27:39Z",
-    "gold": 1051151,
-    "elixir": 652054,
-    "darkElixir": 14150,
-    "battleTime": 32
-   },
-   {
     "time": "2026-11-11T18:33:49Z",
     "gold": 179622,
     "elixir": 249777,
@@ -127647,7 +127666,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "\"BLACK WORLD\"",
+  "clan": "bizBİZE¥",
   "th": 18,
   "entries": [
    {
