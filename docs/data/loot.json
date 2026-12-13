@@ -6742,13 +6742,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T06:02:37Z",
-    "gold": 533650,
-    "elixir": 631887,
-    "darkElixir": 13589,
-    "battleTime": 24
-   },
-   {
     "time": "2026-11-11T06:09:46Z",
     "gold": 347698,
     "elixir": 308924,
@@ -166637,13 +166630,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T06:05:03Z",
-    "gold": 1761615,
-    "elixir": 1401650,
-    "darkElixir": 5156,
-    "battleTime": 89
-   },
-   {
     "time": "2026-11-11T06:07:44Z",
     "gold": 1652504,
     "elixir": 1707893,
@@ -176733,6 +176719,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T06:04:56Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 146,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -193386,7 +193383,7 @@
  {
   "tag": "#GP8VVG9JY",
   "name": "《GENERAL》",
-  "clan": "THE WARRIOR",
+  "clan": "Shrik FC",
   "th": 17,
   "entries": [
    {
