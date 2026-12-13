@@ -135080,6 +135080,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:59:08Z",
+    "gold": 1598967,
+    "elixir": 1676036,
+    "darkElixir": 11250,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -135089,20 +135100,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T13:59:20Z",
-    "gold": 819194,
-    "elixir": 537329,
-    "darkElixir": 19776,
-    "battleTime": 31
-   },
-   {
-    "time": "2026-11-11T14:01:01Z",
-    "gold": 2788758,
-    "elixir": 2423392,
-    "darkElixir": 17655,
-    "battleTime": 86
-   },
    {
     "time": "2026-11-11T14:01:53Z",
     "gold": 3650554,
@@ -163655,7 +163652,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "Akatsuki✨",
+  "clan": "DRAEKMONT",
   "th": 18,
   "entries": [
    {
@@ -193269,7 +193266,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "ابطال العراق",
   "th": 17,
   "entries": [
    {
@@ -193887,30 +193884,9 @@
  {
   "tag": "#GP8VVG9JY",
   "name": "《GENERAL》",
-  "clan": "friends",
+  "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T13:17:13Z",
-    "gold": 2982256,
-    "elixir": 3047575,
-    "darkElixir": 16185,
-    "battleTime": 123
-   },
-   {
-    "time": "2026-11-11T13:21:07Z",
-    "gold": 1048059,
-    "elixir": 1060164,
-    "darkElixir": 11614,
-    "battleTime": 117
-   },
-   {
-    "time": "2026-11-11T13:28:24Z",
-    "gold": 157394,
-    "elixir": 401631,
-    "darkElixir": 2739,
-    "battleTime": 121
-   },
    {
     "time": "2026-11-11T15:08:40Z",
     "gold": 1357333,
@@ -196705,6 +196681,17 @@
     "elixir": 2227907,
     "darkElixir": 5427,
     "battleTime": 162,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T14:00:00Z",
+    "gold": 2295371,
+    "elixir": 1898228,
+    "darkElixir": 20088,
+    "battleTime": 122,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -211910,7 +211897,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "off TEAM",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
@@ -232459,6 +232446,39 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-13T13:57:24Z",
+    "gold": 534705,
+    "elixir": 857977,
+    "darkElixir": 10230,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-13T13:59:32Z",
+    "gold": 995771,
+    "elixir": 775649,
+    "darkElixir": 2727,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-13T14:01:09Z",
+    "gold": 801022,
+    "elixir": 808800,
+    "darkElixir": 9715,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -259052,7 +259072,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "العاصمة الملكية",
   "th": 15,
   "entries": [
    {
