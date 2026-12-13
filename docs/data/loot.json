@@ -38644,34 +38644,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T12:43:00Z",
-    "gold": 967935,
-    "elixir": 583231,
-    "darkElixir": 12822,
-    "battleTime": 36
-   },
-   {
-    "time": "2026-11-11T12:44:32Z",
-    "gold": 243031,
-    "elixir": 84484,
-    "darkElixir": 8020,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-11T12:45:22Z",
-    "gold": 745030,
-    "elixir": 714690,
-    "darkElixir": 7989,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T12:46:03Z",
-    "gold": 661800,
-    "elixir": 443965,
-    "darkElixir": 10990,
-    "battleTime": 21
-   },
-   {
     "time": "2026-11-11T12:47:08Z",
     "gold": 16430,
     "elixir": 59290,
@@ -75498,7 +75470,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "THE LION CLAN",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -111074,62 +111046,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T12:43:21Z",
-    "gold": 493606,
-    "elixir": 493549,
-    "darkElixir": 14034,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-11T12:43:47Z",
-    "gold": 115811,
-    "elixir": 0,
-    "darkElixir": 9293,
-    "battleTime": 6
-   },
-   {
-    "time": "2026-11-11T12:44:14Z",
-    "gold": 31210,
-    "elixir": 11324,
-    "darkElixir": 8639,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T12:44:30Z",
-    "gold": 0,
-    "elixir": 49426,
-    "darkElixir": 8792,
-    "battleTime": 4
-   },
-   {
-    "time": "2026-11-11T12:44:51Z",
-    "gold": 406935,
-    "elixir": 201059,
-    "darkElixir": 9603,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-11T12:45:11Z",
-    "gold": 60010,
-    "elixir": 383899,
-    "darkElixir": 10714,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-11T12:45:30Z",
-    "gold": 784456,
-    "elixir": 188567,
-    "darkElixir": 13172,
-    "battleTime": 12
-   },
-   {
-    "time": "2026-11-11T12:46:02Z",
-    "gold": 873013,
-    "elixir": 1826576,
-    "darkElixir": 11598,
-    "battleTime": 25
-   },
-   {
     "time": "2026-11-11T17:10:19Z",
     "gold": 51460,
     "elixir": 177762,
@@ -142302,55 +142218,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T12:43:15Z",
-    "gold": 309302,
-    "elixir": 356600,
-    "darkElixir": 2305,
-    "battleTime": 17
-   },
-   {
-    "time": "2026-11-11T12:43:30Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1
-   },
-   {
-    "time": "2026-11-11T12:44:11Z",
-    "gold": 80164,
-    "elixir": 429431,
-    "darkElixir": 1671,
-    "battleTime": 16
-   },
-   {
-    "time": "2026-11-11T12:44:31Z",
-    "gold": 52540,
-    "elixir": 54379,
-    "darkElixir": 9712,
-    "battleTime": 10
-   },
-   {
-    "time": "2026-11-11T12:44:51Z",
-    "gold": 282667,
-    "elixir": 461296,
-    "darkElixir": 3034,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-11T12:45:10Z",
-    "gold": 762654,
-    "elixir": 846156,
-    "darkElixir": 12151,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T12:45:36Z",
-    "gold": 0,
-    "elixir": 343827,
-    "darkElixir": 0,
-    "battleTime": 10
-   },
    {
     "time": "2026-11-11T12:47:01Z",
     "gold": 2868789,
@@ -178194,17 +178061,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T12:46:34Z",
-    "gold": 521438,
-    "elixir": 479925,
-    "darkElixir": 10257,
-    "battleTime": 103,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-11T21:04:37Z",
     "gold": 374646,
     "elixir": 438491,
@@ -205478,6 +205334,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-13T12:42:48Z",
+    "gold": 1165336,
+    "elixir": 1113589,
+    "darkElixir": 4354,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
@@ -255452,7 +255319,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "ClasH Việt Nam3",
+  "clan": "",
   "th": 15,
   "entries": [
    {
