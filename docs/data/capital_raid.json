@@ -767,6 +767,19 @@
   "avgLoot": 5584.3
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Chief Kugo",
+  "tag": "#Y9JPGRURQ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 32794,
+  "avgLoot": 5465.7
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1259,6 +1272,19 @@
   "missed": 0,
   "loot": 27528,
   "avgLoot": 4588.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Fortress",
+  "tag": "#Y2Q202JJJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27504,
+  "avgLoot": 4584.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -2093,19 +2119,6 @@
   "avgLoot": 3097.5
  },
  {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Fortress",
-  "tag": "#Y2Q202JJJ",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12042,
-  "avgLoot": 4014.0
- },
- {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2143,19 +2156,6 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Chief Kugo",
-  "tag": "#Y9JPGRURQ",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 4990,
-  "avgLoot": 4990.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -2208,6 +2208,19 @@
   "missed": 5,
   "loot": 3748,
   "avgLoot": 3748.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Baki",
+  "tag": "#Y9VYJR8GL",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 2962,
+  "avgLoot": 1481.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
