@@ -1339,6 +1339,19 @@
   "avgLoot": 4336.3
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "HWD",
+  "tag": "#2LQP9082P",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25816,
+  "avgLoot": 4302.7
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1863,6 +1876,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Iskimaka Dorara",
+  "tag": "#R2JJ0JP9G",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22217,
+  "avgLoot": 5554.2
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "WE MD. NAHIDUL",
   "tag": "#9P9GRLCPJ",
   "attacks": 6,
@@ -1883,19 +1909,6 @@
   "missed": 0,
   "loot": 22025,
   "avgLoot": 3670.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "HWD",
-  "tag": "#2LQP9082P",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 21926,
-  "avgLoot": 4385.2
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -2000,19 +2013,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Iskimaka Dorara",
-  "tag": "#R2JJ0JP9G",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14657,
-  "avgLoot": 4885.7
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
