@@ -6742,13 +6742,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T06:47:12Z",
-    "gold": 76839,
-    "elixir": 4275,
-    "darkElixir": 7914,
-    "battleTime": 3
-   },
-   {
     "time": "2026-11-11T06:54:34Z",
     "gold": 0,
     "elixir": 115536,
@@ -137290,6 +137283,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T06:48:04Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T06:51:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -210833,7 +210848,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "",
+  "clan": "Lemon Choy ссср",
   "th": 16,
   "entries": [
    {
@@ -251616,7 +251631,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "LOS BUKIS",
+  "clan": "αℓ Qαє∂α",
   "th": 15,
   "entries": [
    {
