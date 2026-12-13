@@ -67261,20 +67261,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T05:09:04Z",
-    "gold": 1439017,
-    "elixir": 915195,
-    "darkElixir": 8061,
-    "battleTime": 44
-   },
-   {
-    "time": "2026-11-11T05:11:52Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 7801,
-    "battleTime": 10
-   },
-   {
     "time": "2026-11-11T05:12:24Z",
     "gold": 129160,
     "elixir": 85651,
@@ -134520,6 +134506,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T05:08:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -144667,20 +144664,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T05:08:48Z",
-    "gold": 1382733,
-    "elixir": 2176348,
-    "darkElixir": 6627,
-    "battleTime": 73
-   },
-   {
-    "time": "2026-11-11T05:10:37Z",
-    "gold": 234540,
-    "elixir": 106615,
-    "darkElixir": 8424,
-    "battleTime": 52
-   },
    {
     "time": "2026-11-11T05:13:52Z",
     "gold": 571106,
@@ -166690,20 +166673,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T05:08:15Z",
-    "gold": 969238,
-    "elixir": 944199,
-    "darkElixir": 12156,
-    "battleTime": 46
-   },
-   {
-    "time": "2026-11-11T05:11:03Z",
-    "gold": 1447364,
-    "elixir": 1445334,
-    "darkElixir": 8090,
-    "battleTime": 125
-   },
    {
     "time": "2026-11-11T05:53:26Z",
     "gold": 755220,
@@ -196204,6 +196173,17 @@
     "elixir": 957566,
     "darkElixir": 5265,
     "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T05:10:29Z",
+    "gold": 2354309,
+    "elixir": 2497478,
+    "darkElixir": 17503,
+    "battleTime": 108,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -266088,7 +266068,7 @@
  {
   "tag": "#R8Q8G298J",
   "name": "(⁠✧⁠Д⁠✧⁠)⁠→WOR",
-  "clan": "He’s Pregnant .",
+  "clan": "ClasH of N¹",
   "th": 12,
   "entries": [
    {
