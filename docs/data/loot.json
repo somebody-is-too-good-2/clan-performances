@@ -55747,6 +55747,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-13T18:52:33Z",
+    "gold": 422450,
+    "elixir": 718866,
+    "darkElixir": 5872,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -83721,27 +83732,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T18:53:50Z",
-    "gold": 83077,
-    "elixir": 322016,
-    "darkElixir": 5310,
-    "battleTime": 21
-   },
-   {
-    "time": "2026-11-11T18:54:42Z",
-    "gold": 787229,
-    "elixir": 1046202,
-    "darkElixir": 7868,
-    "battleTime": 26
-   },
-   {
-    "time": "2026-11-11T18:55:21Z",
-    "gold": 274179,
-    "elixir": 207772,
-    "darkElixir": 2441,
-    "battleTime": 29
-   },
    {
     "time": "2026-11-11T18:56:24Z",
     "gold": 1305783,
@@ -154921,6 +154911,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-13T18:52:34Z",
+    "gold": 828000,
+    "elixir": 842441,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
@@ -154930,13 +154931,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T18:52:04Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 130
-   },
    {
     "time": "2026-11-11T18:55:34Z",
     "gold": 828000,
@@ -166400,20 +166394,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T18:52:10Z",
-    "gold": 1467373,
-    "elixir": 1686764,
-    "darkElixir": 4552,
-    "battleTime": 44
-   },
-   {
-    "time": "2026-11-11T18:54:08Z",
-    "gold": 1048166,
-    "elixir": 644129,
-    "darkElixir": 7382,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-11T19:02:16Z",
     "gold": 246104,
@@ -211386,7 +211366,7 @@
  {
   "tag": "#QQ8VCYRCL",
   "name": "E. RAMIREZ",
-  "clan": "ZIZAR",
+  "clan": "Reyes y Reinas",
   "th": 16,
   "entries": [
    {
@@ -236438,7 +236418,7 @@
  {
   "tag": "#2R9UYJ9UQ",
   "name": "مدريدي وافتخر",
-  "clan": "Eternal Abyss",
+  "clan": "Voltage",
   "th": 16,
   "entries": [
    {
@@ -236946,7 +236926,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "اسود العراق ♥",
+  "clan": "مـلـوك دعــم",
   "th": 16,
   "entries": [
    {
@@ -237990,7 +237970,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "وحوش",
+  "clan": "wi_fi",
   "th": 16,
   "entries": [
    {
@@ -271909,17 +271889,6 @@
   "clan": "Reaper Two",
   "th": 10,
   "entries": [
-   {
-    "time": "2026-11-11T18:52:57Z",
-    "gold": 751000,
-    "elixir": 751000,
-    "darkElixir": 7530,
-    "battleTime": 69,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T19:02:23Z",
     "gold": 799000,
