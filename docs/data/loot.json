@@ -6742,34 +6742,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T06:45:09Z",
-    "gold": 872530,
-    "elixir": 558384,
-    "darkElixir": 9614,
-    "battleTime": 66
-   },
-   {
-    "time": "2026-11-11T06:45:55Z",
-    "gold": 1497973,
-    "elixir": 789822,
-    "darkElixir": 10772,
-    "battleTime": 35
-   },
-   {
-    "time": "2026-11-11T06:46:22Z",
-    "gold": 201984,
-    "elixir": 151621,
-    "darkElixir": 12678,
-    "battleTime": 3
-   },
-   {
-    "time": "2026-11-11T06:46:47Z",
-    "gold": 33866,
-    "elixir": 74876,
-    "darkElixir": 11272,
-    "battleTime": 11
-   },
-   {
     "time": "2026-11-11T06:47:12Z",
     "gold": 76839,
     "elixir": 4275,
@@ -77442,7 +77414,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "⚡ SOUL SOCIETY⚡",
   "th": 19,
   "entries": [
    {
@@ -109751,6 +109723,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 12
+   },
+   {
+    "time": "2026-12-13T06:45:46Z",
+    "gold": 465139,
+    "elixir": 465029,
+    "darkElixir": 5319,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -137281,6 +137264,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T06:42:20Z",
+    "gold": 621000,
+    "elixir": 691568,
+    "darkElixir": 8280,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-13T06:45:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 126,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -166437,13 +166442,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T06:42:47Z",
-    "gold": 2431587,
-    "elixir": 2394208,
-    "darkElixir": 19324,
-    "battleTime": 93
-   },
    {
     "time": "2026-11-11T10:51:35Z",
     "gold": 1919377,
@@ -236361,7 +236359,7 @@
  {
   "tag": "#2VPUR28LU",
   "name": "۞سجاد۩۩مغاوير۞",
-  "clan": "SAMDZIARI",
+  "clan": "",
   "th": 16,
   "entries": [
    {
