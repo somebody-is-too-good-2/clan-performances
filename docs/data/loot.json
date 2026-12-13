@@ -6853,41 +6853,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T21:22:21Z",
-    "gold": 446100,
-    "elixir": 525716,
-    "darkElixir": 10047,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T21:23:09Z",
-    "gold": 720291,
-    "elixir": 674103,
-    "darkElixir": 11644,
-    "battleTime": 23
-   },
-   {
-    "time": "2026-11-11T21:24:00Z",
-    "gold": 1149997,
-    "elixir": 1821111,
-    "darkElixir": 19584,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-11T21:25:00Z",
-    "gold": 127073,
-    "elixir": 148107,
-    "darkElixir": 13214,
-    "battleTime": 28
-   },
-   {
-    "time": "2026-11-11T21:25:51Z",
-    "gold": 597423,
-    "elixir": 1160276,
-    "darkElixir": 17821,
-    "battleTime": 31
-   },
-   {
     "time": "2026-11-12T07:55:24Z",
     "gold": 9038,
     "elixir": 4515,
@@ -29288,7 +29253,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -30782,6 +30747,17 @@
     "elixir": 2115757,
     "darkElixir": 10757,
     "battleTime": 156,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T21:25:20Z",
+    "gold": 423274,
+    "elixir": 1685239,
+    "darkElixir": 11743,
+    "battleTime": 49,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -123801,6 +123777,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-13T21:23:10Z",
+    "gold": 1035000,
+    "elixir": 662826,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-13T21:25:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -155094,20 +155092,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T21:21:48Z",
-    "gold": 109676,
-    "elixir": 153647,
-    "darkElixir": 1517,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-11T21:22:12Z",
-    "gold": 120224,
-    "elixir": 168305,
-    "darkElixir": 2082,
-    "battleTime": 16
-   },
    {
     "time": "2026-11-13T00:56:43Z",
     "gold": 950634,
