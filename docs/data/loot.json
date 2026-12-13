@@ -2822,6 +2822,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T09:13:07Z",
+    "gold": 2226651,
+    "elixir": 2226601,
+    "darkElixir": 15085,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T09:15:41Z",
+    "gold": 255773,
+    "elixir": 612378,
+    "darkElixir": 8794,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -38665,48 +38687,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T09:13:25Z",
-    "gold": 1551353,
-    "elixir": 1476190,
-    "darkElixir": 17331,
-    "battleTime": 23
-   },
-   {
-    "time": "2026-11-11T09:14:29Z",
-    "gold": 704478,
-    "elixir": 761870,
-    "darkElixir": 10473,
-    "battleTime": 48
-   },
-   {
-    "time": "2026-11-11T09:15:35Z",
-    "gold": 184888,
-    "elixir": 360536,
-    "darkElixir": 6460,
-    "battleTime": 29
-   },
-   {
-    "time": "2026-11-11T09:16:00Z",
-    "gold": 83961,
-    "elixir": 14455,
-    "darkElixir": 4512,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-11T09:16:27Z",
-    "gold": 25718,
-    "elixir": 291892,
-    "darkElixir": 2724,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-11T09:17:06Z",
-    "gold": 294483,
-    "elixir": 353603,
-    "darkElixir": 5817,
-    "battleTime": 23
-   },
    {
     "time": "2026-11-11T09:17:56Z",
     "gold": 362387,
@@ -77129,7 +77109,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "TD.com",
+  "clan": "JOHN WICK",
   "th": 19,
   "entries": [
    {
@@ -197283,7 +197263,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "Band of Reapers",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -237674,7 +237654,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "⚡ UNBEATABLE ⚡",
+  "clan": "November",
   "th": 16,
   "entries": [
    {
@@ -261108,6 +261088,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-13T09:13:13Z",
+    "gold": 641142,
+    "elixir": 458676,
+    "darkElixir": 6231,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
@@ -262122,6 +262113,17 @@
     "elixir": 896870,
     "darkElixir": 8248,
     "battleTime": 146,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T09:14:21Z",
+    "gold": 62484,
+    "elixir": 873282,
+    "darkElixir": 7644,
+    "battleTime": 132,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
