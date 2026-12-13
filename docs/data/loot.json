@@ -2805,7 +2805,7 @@
  {
   "tag": "#GPQVGYJYC",
   "name": "AL|£Ñ Z©",
-  "clan": "3 star in sun 4",
+  "clan": "Rush Walkers",
   "th": 19,
   "entries": [
    {
@@ -6741,41 +6741,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T05:58:15Z",
-    "gold": 715568,
-    "elixir": 555478,
-    "darkElixir": 10346,
-    "battleTime": 36
-   },
-   {
-    "time": "2026-11-11T05:59:05Z",
-    "gold": 57354,
-    "elixir": 0,
-    "darkElixir": 10134,
-    "battleTime": 4
-   },
-   {
-    "time": "2026-11-11T06:00:29Z",
-    "gold": 551400,
-    "elixir": 946610,
-    "darkElixir": 16176,
-    "battleTime": 73
-   },
-   {
-    "time": "2026-11-11T06:00:46Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 17622,
-    "battleTime": 4
-   },
-   {
-    "time": "2026-11-11T06:01:53Z",
-    "gold": 797783,
-    "elixir": 554487,
-    "darkElixir": 12135,
-    "battleTime": 56
-   },
    {
     "time": "2026-11-11T06:02:37Z",
     "gold": 533650,
@@ -77595,7 +77560,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "KIIT CLASHERS",
+  "clan": "CG TITANS",
   "th": 19,
   "entries": [
    {
@@ -138348,20 +138313,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T05:57:48Z",
-    "gold": 1221989,
-    "elixir": 987105,
-    "darkElixir": 2231,
-    "battleTime": 75
-   },
-   {
-    "time": "2026-11-11T06:00:43Z",
-    "gold": 591433,
-    "elixir": 586513,
-    "darkElixir": 6107,
-    "battleTime": 26
-   },
-   {
     "time": "2026-11-11T06:28:51Z",
     "gold": 270661,
     "elixir": 86587,
@@ -166686,27 +166637,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T05:58:56Z",
-    "gold": 685260,
-    "elixir": 614988,
-    "darkElixir": 8252,
-    "battleTime": 65
-   },
-   {
-    "time": "2026-11-11T05:59:47Z",
-    "gold": 803642,
-    "elixir": 591265,
-    "darkElixir": 9134,
-    "battleTime": 31
-   },
-   {
-    "time": "2026-11-11T06:01:09Z",
-    "gold": 939120,
-    "elixir": 955239,
-    "darkElixir": 19818,
-    "battleTime": 24
-   },
-   {
     "time": "2026-11-11T06:05:03Z",
     "gold": 1761615,
     "elixir": 1401650,
@@ -176781,6 +176711,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T05:57:49Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T06:02:05Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 155,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
