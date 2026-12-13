@@ -2015,6 +2015,32 @@
   "avgLoot": 3097.5
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "HWD",
+  "tag": "#2LQP9082P",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 12035,
+  "avgLoot": 4011.7
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Iskimaka Dorara",
+  "tag": "#R2JJ0JP9G",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 7677,
+  "avgLoot": 3838.5
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
