@@ -48038,13 +48038,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T17:15:01Z",
-    "gold": 350373,
-    "elixir": 152087,
-    "darkElixir": 8154,
-    "battleTime": 73
-   },
-   {
     "time": "2026-11-11T17:21:07Z",
     "gold": 913221,
     "elixir": 964544,
@@ -118319,6 +118312,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:14:18Z",
+    "gold": 1898914,
+    "elixir": 1588789,
+    "darkElixir": 10636,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:15:18Z",
+    "gold": 586053,
+    "elixir": 496252,
+    "darkElixir": 6420,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -123530,17 +123545,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T17:12:33Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T14:29:03Z",
     "gold": 1035000,
@@ -137901,6 +137905,17 @@
     "battleTime": 122,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:12:35Z",
+    "gold": 411396,
+    "elixir": 411684,
+    "darkElixir": 4583,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -159215,6 +159230,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:12:53Z",
+    "gold": 884928,
+    "elixir": 997102,
+    "darkElixir": 9175,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 87
    }
   ]
  },
@@ -186071,17 +186097,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T17:14:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 164,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T17:17:54Z",
     "gold": 1035000,
@@ -237205,7 +237220,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "پرسپولیس",
+  "clan": "ببر کوهستان",
   "th": 16,
   "entries": [
    {
@@ -253186,7 +253201,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "LOS CARNALES 2",
+  "clan": "ᴅʜメ",
   "th": 15,
   "entries": [
    {
@@ -255765,7 +255780,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "بلوچستان",
+  "clan": "iran love",
   "th": 15,
   "entries": [
    {
