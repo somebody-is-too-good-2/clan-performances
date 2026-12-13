@@ -1989,6 +1989,19 @@
   "avgLoot": 3097.5
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Juli",
+  "tag": "#20QUCQRQY",
+  "attacks": 1,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 9644,
+  "avgLoot": 9644.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
