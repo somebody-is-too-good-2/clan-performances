@@ -1902,6 +1902,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Utkarsh",
+  "tag": "#9YULCURQ8",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 12821,
+  "avgLoot": 4273.7
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Levantine",
   "tag": "#2R0GQ99CV",
   "attacks": 4,
@@ -1909,19 +1922,6 @@
   "missed": null,
   "loot": 12390,
   "avgLoot": 3097.5
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Utkarsh",
-  "tag": "#9YULCURQ8",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 7920,
-  "avgLoot": 3960.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
