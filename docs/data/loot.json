@@ -41371,7 +41371,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "DARK AVENGERS",
+  "clan": "Avengers™",
   "th": 19,
   "entries": [
    {
@@ -117998,6 +117998,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T11:22:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -148655,27 +148666,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T11:23:20Z",
-    "gold": 192954,
-    "elixir": 157305,
-    "darkElixir": 1143,
-    "battleTime": 16
-   },
-   {
-    "time": "2026-11-11T11:23:39Z",
-    "gold": 287498,
-    "elixir": 89666,
-    "darkElixir": 4437,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T11:24:20Z",
-    "gold": 35132,
-    "elixir": 141482,
-    "darkElixir": 97,
-    "battleTime": 14
-   },
    {
     "time": "2026-11-11T18:13:07Z",
     "gold": 316125,
@@ -256177,13 +256167,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-11T11:23:26Z",
-    "gold": 2101245,
-    "elixir": 1218975,
-    "darkElixir": 20796,
-    "battleTime": 139
-   },
-   {
     "time": "2026-11-11T11:42:04Z",
     "gold": 330468,
     "elixir": 196611,
@@ -261805,7 +261788,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "BANGLADESH KING",
+  "clan": "CWL Mester",
   "th": 14,
   "entries": [
    {
