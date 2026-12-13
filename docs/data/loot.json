@@ -96761,27 +96761,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T05:28:41Z",
-    "gold": 1021257,
-    "elixir": 915340,
-    "darkElixir": 11647,
-    "battleTime": 57
-   },
-   {
-    "time": "2026-11-11T05:30:08Z",
-    "gold": 286646,
-    "elixir": 361806,
-    "darkElixir": 3454,
-    "battleTime": 57
-   },
-   {
-    "time": "2026-11-11T05:31:34Z",
-    "gold": 119910,
-    "elixir": 124027,
-    "darkElixir": 3605,
-    "battleTime": 56
-   },
-   {
     "time": "2026-11-11T05:33:00Z",
     "gold": 41394,
     "elixir": 955906,
@@ -134534,6 +134513,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T05:29:04Z",
+    "gold": 1035000,
+    "elixir": 777453,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -235649,7 +235639,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "رومشکان کبیر...",
+  "clan": "",
   "th": 16,
   "entries": [
    {
