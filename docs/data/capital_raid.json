@@ -2002,6 +2002,19 @@
   "avgLoot": 3097.5
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Juli",
+  "tag": "#8Q22RY0G",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 10845,
+  "avgLoot": 3615.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2078,19 +2091,6 @@
   "missed": null,
   "loot": 2252,
   "avgLoot": 2252.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Juli",
-  "tag": "#8Q22RY0G",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 1290,
-  "avgLoot": 1290.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
