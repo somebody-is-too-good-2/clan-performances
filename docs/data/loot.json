@@ -23239,6 +23239,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T18:22:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T18:25:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -110822,48 +110844,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T18:24:03Z",
-    "gold": 475620,
-    "elixir": 518540,
-    "darkElixir": 14689,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-11T18:24:26Z",
-    "gold": 575731,
-    "elixir": 354466,
-    "darkElixir": 11283,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-11T18:24:44Z",
-    "gold": 891219,
-    "elixir": 917820,
-    "darkElixir": 9782,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-11T18:25:17Z",
-    "gold": 92701,
-    "elixir": 77412,
-    "darkElixir": 6923,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T18:25:47Z",
-    "gold": 439552,
-    "elixir": 846095,
-    "darkElixir": 11245,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T18:26:29Z",
-    "gold": 902988,
-    "elixir": 928038,
-    "darkElixir": 10690,
-    "battleTime": 23
-   },
-   {
     "time": "2026-11-11T18:26:55Z",
     "gold": 262400,
     "elixir": 208016,
@@ -146627,13 +146607,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T18:26:38Z",
-    "gold": 990616,
-    "elixir": 1868612,
-    "darkElixir": 16873,
-    "battleTime": 105
-   },
-   {
     "time": "2026-11-11T18:35:05Z",
     "gold": 1424396,
     "elixir": 1708744,
@@ -164265,7 +164238,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Reaper Crew",
+  "clan": "@OnlyFriends",
   "th": 18,
   "entries": [
    {
@@ -177220,7 +177193,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "Huge Clashticle",
+  "clan": "",
   "th": 17,
   "entries": []
  },
@@ -236814,7 +236787,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "فُرسان الحرب",
   "th": 16,
   "entries": [
    {
