@@ -22755,6 +22755,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T11:44:14Z",
+    "gold": 2102593,
+    "elixir": 1411185,
+    "darkElixir": 6801,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -41314,6 +41325,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-13T11:44:47Z",
+    "gold": 747606,
+    "elixir": 741348,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
    }
   ]
  },
@@ -53162,7 +53184,7 @@
  {
   "tag": "#20QUCQRQY",
   "name": "Juli",
-  "clan": "Reaper Crew",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -110681,41 +110703,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T11:42:03Z",
-    "gold": 326997,
-    "elixir": 266898,
-    "darkElixir": 9212,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T11:42:25Z",
-    "gold": 1255361,
-    "elixir": 682473,
-    "darkElixir": 17248,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T11:43:18Z",
-    "gold": 871734,
-    "elixir": 973916,
-    "darkElixir": 19475,
-    "battleTime": 27
-   },
-   {
-    "time": "2026-11-11T11:43:46Z",
-    "gold": 107939,
-    "elixir": 233107,
-    "darkElixir": 8391,
-    "battleTime": 6
-   },
-   {
-    "time": "2026-11-11T11:45:30Z",
-    "gold": 117619,
-    "elixir": 33290,
-    "darkElixir": 11002,
-    "battleTime": 13
-   },
-   {
     "time": "2026-11-11T12:03:39Z",
     "gold": 380582,
     "elixir": 703601,
@@ -118149,6 +118136,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T11:44:50Z",
+    "gold": 1035000,
+    "elixir": 723803,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -176338,6 +176336,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-13T11:44:37Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -193057,7 +193066,7 @@
  {
   "tag": "#GP8VVG9JY",
   "name": "《GENERAL》",
-  "clan": "Bteekh clan",
+  "clan": "friends",
   "th": 17,
   "entries": [
    {
@@ -256317,20 +256326,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T11:42:04Z",
-    "gold": 330468,
-    "elixir": 196611,
-    "darkElixir": 3655,
-    "battleTime": 125
-   },
-   {
-    "time": "2026-11-11T11:46:21Z",
-    "gold": 977096,
-    "elixir": 963471,
-    "darkElixir": 12836,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-11T11:49:15Z",
     "gold": 832660,
