@@ -11400,6 +11400,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:52:44Z",
+    "gold": 2026309,
+    "elixir": 2005515,
+    "darkElixir": 12856,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -48104,17 +48115,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T17:53:57Z",
-    "gold": 453322,
-    "elixir": 315960,
-    "darkElixir": 12538,
-    "battleTime": 75,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
     "time": "2026-11-11T18:01:23Z",
     "gold": 1878137,
     "elixir": 491014,
@@ -80317,27 +80317,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T17:52:32Z",
-    "gold": 196076,
-    "elixir": 240672,
-    "darkElixir": 7383,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T17:53:03Z",
-    "gold": 141023,
-    "elixir": 163996,
-    "darkElixir": 1211,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T17:53:34Z",
-    "gold": 353313,
-    "elixir": 501798,
-    "darkElixir": 7565,
-    "battleTime": 23
-   },
    {
     "time": "2026-11-11T21:39:39Z",
     "gold": 411629,
@@ -137977,6 +137956,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:53:51Z",
+    "gold": 819200,
+    "elixir": 533617,
+    "darkElixir": 8248,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 84
    }
   ]
  },
@@ -185955,184 +185945,19 @@
  {
   "tag": "#9PY92UQQC",
   "name": "Stephan",
-  "clan": "SportplatzMinis",
+  "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-05T11:39:24Z",
-    "gold": 684685,
-    "elixir": 828000,
-    "darkElixir": 2070,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 93
-   },
-   {
-    "time": "2026-11-06T11:27:18Z",
-    "gold": 276588,
-    "elixir": 630765,
-    "darkElixir": 8020,
-    "battleTime": 97,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-07T18:53:56Z",
-    "gold": 621000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
+    "time": "2026-12-09T23:50:08Z",
+    "gold": 752435,
+    "elixir": 1120486,
+    "darkElixir": 9994,
     "battleTime": 100,
     "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 81
-   },
-   {
-    "time": "2026-11-07T19:05:22Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-07T19:36:43Z",
-    "gold": 965196,
-    "elixir": 931500,
-    "darkElixir": 10350,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-07T19:57:05Z",
-    "gold": 621000,
-    "elixir": 423627,
-    "darkElixir": 5778,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-07T22:20:08Z",
-    "gold": 879124,
-    "elixir": 487989,
-    "darkElixir": 10350,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-07T23:27:55Z",
-    "gold": 416018,
-    "elixir": 589709,
-    "darkElixir": 6833,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-08T07:51:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 126,
-    "league": "",
-    "battleType": "ranked",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
-   },
-   {
-    "time": "2026-11-08T08:18:26Z",
-    "gold": 621000,
-    "elixir": 727768,
-    "darkElixir": 10350,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-08T19:31:02Z",
-    "gold": 1032544,
-    "elixir": 729313,
-    "darkElixir": 2070,
-    "battleTime": 131,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 81
-   },
-   {
-    "time": "2026-11-08T19:47:21Z",
-    "gold": 916599,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 129,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-08T22:12:07Z",
-    "gold": 759400,
-    "elixir": 801523,
-    "darkElixir": 2070,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
-    "time": "2026-11-08T22:38:30Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 129,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-08T22:46:13Z",
-    "gold": 1035000,
-    "elixir": 885767,
-    "darkElixir": 10350,
-    "battleTime": 171,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
-    "time": "2026-11-08T23:02:32Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 174,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 93
    }
   ]
  },
@@ -186142,20 +185967,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T17:53:36Z",
-    "gold": 798266,
-    "elixir": 832528,
-    "darkElixir": 10021,
-    "battleTime": 119
-   },
-   {
-    "time": "2026-11-11T17:55:06Z",
-    "gold": 886308,
-    "elixir": 842825,
-    "darkElixir": 8298,
-    "battleTime": 23
-   },
    {
     "time": "2026-11-11T17:56:11Z",
     "gold": 903766,
@@ -222881,120 +222692,19 @@
  {
   "tag": "#8JQUPJ0QQ",
   "name": "Little Stephan",
-  "clan": "SportplatzMinis",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-04T10:42:01Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-04T11:05:25Z",
-    "gold": 1025000,
-    "elixir": 906862,
-    "darkElixir": 10320,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-04T11:28:11Z",
-    "gold": 481511,
-    "elixir": 608369,
-    "darkElixir": 8256,
-    "battleTime": 153
-   },
-   {
-    "time": "2026-11-04T23:08:56Z",
-    "gold": 379011,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 118
-   },
-   {
-    "time": "2026-11-05T10:30:35Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 141
-   },
-   {
-    "time": "2026-11-05T11:25:14Z",
-    "gold": 1025000,
-    "elixir": 867589,
-    "darkElixir": 10320,
-    "battleTime": 118
-   },
-   {
-    "time": "2026-11-05T11:36:17Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 110
-   },
-   {
-    "time": "2026-11-06T11:31:18Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 121
-   },
-   {
-    "time": "2026-11-07T18:50:58Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 123
-   },
-   {
-    "time": "2026-11-07T19:01:29Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 158
-   },
-   {
-    "time": "2026-11-07T19:13:33Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 116
-   },
-   {
-    "time": "2026-11-07T19:33:30Z",
-    "gold": 820000,
-    "elixir": 820000,
-    "darkElixir": 10320,
-    "battleTime": 151
-   },
-   {
-    "time": "2026-11-07T19:43:36Z",
-    "gold": 1025000,
-    "elixir": 717500,
-    "darkElixir": 9660,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-07T20:07:28Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 170
-   },
-   {
-    "time": "2026-11-07T22:16:58Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 113
-   },
-   {
-    "time": "2026-11-07T23:24:18Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 160
+    "time": "2026-11-23T20:27:36Z",
+    "gold": 1232612,
+    "elixir": 1616228,
+    "darkElixir": 14688,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -253213,7 +252923,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "GOWA KING COBRA",
+  "clan": "",
   "th": 15,
   "entries": [
    {
