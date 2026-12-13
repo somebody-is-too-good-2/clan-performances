@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The SavORES",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -15533,6 +15533,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:47:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-13T16:50:37Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -48015,13 +48037,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T16:47:36Z",
-    "gold": 106571,
-    "elixir": 106642,
-    "darkElixir": 9626,
-    "battleTime": 58
-   },
    {
     "time": "2026-11-11T16:52:08Z",
     "gold": 693275,
@@ -127974,7 +127989,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "Lightborn",
+  "clan": "REQ",
   "th": 18,
   "entries": [
    {
@@ -186005,17 +186020,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T16:50:13Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
     "time": "2026-11-11T16:53:47Z",
     "gold": 828000,
     "elixir": 621000,
@@ -190295,7 +190299,7 @@
  {
   "tag": "#9JVGJGL8Q",
   "name": "Who's Next ❓",
-  "clan": "THE LEGENDS",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
@@ -214688,6 +214692,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:48:21Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:50:50Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -237193,7 +237219,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "نگهبانان جهنم",
+  "clan": "پرسپولیس",
   "th": 16,
   "entries": [
    {
