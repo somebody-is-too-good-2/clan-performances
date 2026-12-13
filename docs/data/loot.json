@@ -6853,27 +6853,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T21:20:35Z",
-    "gold": 229817,
-    "elixir": 589803,
-    "darkElixir": 6959,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T21:21:14Z",
-    "gold": 725284,
-    "elixir": 869330,
-    "darkElixir": 9666,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-11T21:21:42Z",
-    "gold": 516087,
-    "elixir": 548075,
-    "darkElixir": 6326,
-    "battleTime": 13
-   },
-   {
     "time": "2026-11-11T21:22:21Z",
     "gold": 446100,
     "elixir": 525716,
@@ -123800,6 +123779,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-13T21:17:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T21:19:54Z",
+    "gold": 828000,
+    "elixir": 671062,
+    "darkElixir": 8280,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -138123,6 +138124,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T21:17:23Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 101,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -155082,34 +155094,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T21:19:03Z",
-    "gold": 123981,
-    "elixir": 48713,
-    "darkElixir": 108,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-11T21:19:45Z",
-    "gold": 763733,
-    "elixir": 483245,
-    "darkElixir": 2924,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-11T21:20:17Z",
-    "gold": 600190,
-    "elixir": 67976,
-    "darkElixir": 1426,
-    "battleTime": 12
-   },
-   {
-    "time": "2026-11-11T21:21:21Z",
-    "gold": 614281,
-    "elixir": 587783,
-    "darkElixir": 6981,
-    "battleTime": 13
-   },
    {
     "time": "2026-11-11T21:21:48Z",
     "gold": 109676,
@@ -214787,7 +214771,7 @@
  {
   "tag": "#L9CL9PQ9L",
   "name": "hihi^me",
-  "clan": "",
+  "clan": "ایران کلش",
   "th": 16,
   "entries": [
    {
