@@ -15515,6 +15515,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:39:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -47993,13 +48004,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T16:41:47Z",
-    "gold": 1960423,
-    "elixir": 1879140,
-    "darkElixir": 8004,
-    "battleTime": 90
-   },
    {
     "time": "2026-11-11T16:47:36Z",
     "gold": 106571,
@@ -126830,7 +126834,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "Aura FW",
   "th": 19,
   "entries": [
    {
@@ -178709,7 +178713,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "طوفان مرگ",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
@@ -185990,20 +185994,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T16:37:39Z",
-    "gold": 1035000,
-    "elixir": 1027779,
-    "darkElixir": 2070,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-11T16:40:56Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 166
-   },
-   {
     "time": "2026-11-11T16:43:33Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -190316,7 +190306,7 @@
  {
   "tag": "#9JVGJGL8Q",
   "name": "Who's Next ❓",
-  "clan": "Reaper Crew",
+  "clan": "THE LEGENDS",
   "th": 17,
   "entries": [
    {
@@ -191902,7 +191892,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Everdraco™",
+  "clan": "Strangе War™️",
   "th": 17,
   "entries": [
    {
@@ -214672,6 +214662,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:37:41Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:41:12Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 173,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -239930,7 +239942,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "سوري و افتخر",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
