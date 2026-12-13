@@ -32944,6 +32944,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-13T17:58:02Z",
+    "gold": 81967,
+    "elixir": 384975,
+    "darkElixir": 2145,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -48114,17 +48125,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T18:01:23Z",
-    "gold": 1878137,
-    "elixir": 491014,
-    "darkElixir": 11365,
-    "battleTime": 87,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
    {
     "time": "2026-11-12T00:50:25Z",
     "gold": 1157277,
@@ -77261,7 +77261,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "TH19 KOTH⚡️",
+  "clan": "friends forever",
   "th": 19,
   "entries": [
    {
@@ -119360,62 +119360,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T17:56:49Z",
-    "gold": 225035,
-    "elixir": 359085,
-    "darkElixir": 6899,
-    "battleTime": 5
-   },
-   {
-    "time": "2026-11-11T17:57:41Z",
-    "gold": 56213,
-    "elixir": 96295,
-    "darkElixir": 7646,
-    "battleTime": 41
-   },
-   {
-    "time": "2026-11-11T17:58:02Z",
-    "gold": 840724,
-    "elixir": 72668,
-    "darkElixir": 8087,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-11T17:58:57Z",
-    "gold": 251243,
-    "elixir": 53774,
-    "darkElixir": 9093,
-    "battleTime": 23
-   },
-   {
-    "time": "2026-11-11T17:59:46Z",
-    "gold": 323446,
-    "elixir": 326316,
-    "darkElixir": 7439,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-11T18:00:00Z",
-    "gold": 4224,
-    "elixir": 162846,
-    "darkElixir": 6333,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-11T18:00:43Z",
-    "gold": 25288,
-    "elixir": 0,
-    "darkElixir": 7040,
-    "battleTime": 6
-   },
-   {
-    "time": "2026-11-11T18:01:43Z",
-    "gold": 403470,
-    "elixir": 854102,
-    "darkElixir": 10551,
-    "battleTime": 21
-   },
-   {
     "time": "2026-11-11T18:07:04Z",
     "gold": 8446,
     "elixir": 0,
@@ -137967,6 +137911,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-13T17:56:30Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T18:00:35Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -163404,7 +163370,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "AsLan PençeLeRi",
+  "clan": "Smoke N Glory",
   "th": 18,
   "entries": [
    {
@@ -185967,34 +185933,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T17:56:11Z",
-    "gold": 903766,
-    "elixir": 704551,
-    "darkElixir": 3352,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-11T17:57:40Z",
-    "gold": 1227454,
-    "elixir": 2018298,
-    "darkElixir": 21474,
-    "battleTime": 41
-   },
-   {
-    "time": "2026-11-11T17:58:55Z",
-    "gold": 3088996,
-    "elixir": 2819472,
-    "darkElixir": 21895,
-    "battleTime": 37
-   },
-   {
-    "time": "2026-11-11T18:00:21Z",
-    "gold": 801217,
-    "elixir": 815110,
-    "darkElixir": 7026,
-    "battleTime": 19
-   },
    {
     "time": "2026-11-11T18:02:40Z",
     "gold": 1183984,
@@ -260659,7 +260597,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "الاصدقاء",
+  "clan": "ملوك العالم",
   "th": 15,
   "entries": [
    {
@@ -266195,7 +266133,7 @@
  {
   "tag": "#LQU8V8RC9",
   "name": "Piko Stephan",
-  "clan": "wilde 14",
+  "clan": "Sportplatz 2.0",
   "th": 13,
   "entries": [
    {
