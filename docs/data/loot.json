@@ -15482,6 +15482,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:19:55Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -186004,20 +186015,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T16:18:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 141
-   },
-   {
-    "time": "2026-11-11T16:21:59Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 170
-   },
-   {
     "time": "2026-11-11T16:24:55Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -214449,6 +214446,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:20:25Z",
+    "gold": 763835,
+    "elixir": 820000,
+    "darkElixir": 2064,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -258990,7 +258998,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "سوري و افتخر",
+  "clan": "فـوضئ ؏آࢪمـةُ",
   "th": 15,
   "entries": [
    {
@@ -260694,6 +260702,17 @@
     "elixir": 1828061,
     "darkElixir": 6605,
     "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:19:03Z",
+    "gold": 1780728,
+    "elixir": 1880953,
+    "darkElixir": 14469,
+    "battleTime": 123,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
