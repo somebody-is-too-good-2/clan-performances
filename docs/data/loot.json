@@ -52436,6 +52436,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T09:52:07Z",
+    "gold": 382463,
+    "elixir": 460550,
+    "darkElixir": 6474,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-13T09:53:02Z",
+    "gold": 580008,
+    "elixir": 737297,
+    "darkElixir": 6588,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T09:53:49Z",
+    "gold": 683501,
+    "elixir": 672962,
+    "darkElixir": 5088,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-13T09:54:59Z",
+    "gold": 857682,
+    "elixir": 1164395,
+    "darkElixir": 5515,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T09:56:00Z",
+    "gold": 606025,
+    "elixir": 499274,
+    "darkElixir": 7452,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -123132,6 +123187,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-13T09:56:06Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 4657,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -158883,13 +158949,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T09:55:22Z",
-    "gold": 538946,
-    "elixir": 899089,
-    "darkElixir": 11032,
-    "battleTime": 180
-   },
    {
     "time": "2026-11-11T12:32:24Z",
     "gold": 1570624,
@@ -223164,6 +223223,36 @@
   ]
  },
  {
+  "tag": "#QC0QGUPRV",
+  "name": "Might Guy",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-12-13T09:49:01Z",
+    "gold": 976000,
+    "elixir": 976000,
+    "darkElixir": 10030,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T09:51:06Z",
+    "gold": 585600,
+    "elixir": 0,
+    "darkElixir": 8024,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 73
+   }
+  ]
+ },
+ {
   "tag": "#R0LUUG9Y2",
   "name": "mini Praz",
   "clan": "THE WARRIOR",
@@ -251282,7 +251371,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "LOS CARNALES 2",
+  "clan": "",
   "th": 15,
   "entries": [
    {
