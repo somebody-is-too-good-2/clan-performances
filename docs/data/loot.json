@@ -166314,27 +166314,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T20:14:10Z",
-    "gold": 293067,
-    "elixir": 375538,
-    "darkElixir": 10670,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T20:15:28Z",
-    "gold": 429108,
-    "elixir": 100000,
-    "darkElixir": 17111,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T20:16:37Z",
-    "gold": 15708,
-    "elixir": 67273,
-    "darkElixir": 3588,
-    "battleTime": 5
-   },
-   {
     "time": "2026-11-11T20:22:05Z",
     "gold": 246034,
     "elixir": 65394,
@@ -174010,6 +173989,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-13T20:14:05Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 99
    }
   ]
  },
@@ -225357,7 +225347,7 @@
  {
   "tag": "#L822YGQUV",
   "name": "Mostafa",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -229944,7 +229934,7 @@
  {
   "tag": "#8RRLJ8Y9U",
   "name": "sahil 2.o",
-  "clan": "ملوك الحروب ☠️",
+  "clan": "LOYAL CLANS 111",
   "th": 16,
   "entries": [
    {
@@ -257260,6 +257250,28 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T20:11:41Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T20:14:38Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 150,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
