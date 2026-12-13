@@ -1352,6 +1352,19 @@
   "avgLoot": 4259.2
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "liam",
+  "tag": "#Y2L00Y9G",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25514,
+  "avgLoot": 4252.3
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1857,19 +1870,6 @@
   "missed": null,
   "loot": 20522,
   "avgLoot": 3420.3
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "liam",
-  "tag": "#Y2L00Y9G",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 20254,
-  "avgLoot": 4050.8
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
