@@ -22810,6 +22810,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T12:15:11Z",
+    "gold": 2026840,
+    "elixir": 2036603,
+    "darkElixir": 13253,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -175471,6 +175482,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T12:11:38Z",
+    "gold": 932378,
+    "elixir": 819157,
+    "darkElixir": 11005,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T12:16:13Z",
+    "gold": 955612,
+    "elixir": 424649,
+    "darkElixir": 10640,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -176377,7 +176410,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "doosti",
+  "clan": "MADE IN ROMANIA",
   "th": 17,
   "entries": [
    {
@@ -177226,6 +177259,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 129,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T12:15:05Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 160,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -200134,13 +200178,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-11T12:15:59Z",
-    "gold": 271993,
-    "elixir": 814433,
-    "darkElixir": 9517,
-    "battleTime": 48
-   },
-   {
     "time": "2026-11-11T12:26:23Z",
     "gold": 794120,
     "elixir": 835556,
@@ -203545,55 +203582,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-11T12:12:09Z",
-    "gold": 332050,
-    "elixir": 120673,
-    "darkElixir": 6639,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-11T12:13:09Z",
-    "gold": 1254699,
-    "elixir": 936863,
-    "darkElixir": 5573,
-    "battleTime": 40
-   },
-   {
-    "time": "2026-11-11T12:13:52Z",
-    "gold": 1669100,
-    "elixir": 1121011,
-    "darkElixir": 14223,
-    "battleTime": 21
-   },
-   {
-    "time": "2026-11-11T12:14:35Z",
-    "gold": 944483,
-    "elixir": 1152799,
-    "darkElixir": 8156,
-    "battleTime": 29
-   },
-   {
-    "time": "2026-11-11T12:15:26Z",
-    "gold": 1022449,
-    "elixir": 879773,
-    "darkElixir": 13761,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-11T12:16:06Z",
-    "gold": 49570,
-    "elixir": 106394,
-    "darkElixir": 6560,
-    "battleTime": 23
-   },
-   {
-    "time": "2026-11-11T12:16:49Z",
-    "gold": 720395,
-    "elixir": 1492165,
-    "darkElixir": 10167,
-    "battleTime": 34
-   },
    {
     "time": "2026-11-11T12:18:24Z",
     "gold": 1006378,
@@ -208588,7 +208576,7 @@
  {
   "tag": "#QLCG0RQGP",
   "name": "COBRA",
-  "clan": "أني عراقي وفتخر",
+  "clan": "عبود ياكله لصره",
   "th": 16,
   "entries": [
    {
@@ -212090,7 +212078,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "sam",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -237138,7 +237126,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "سوري وافتخر",
   "th": 16,
   "entries": [
    {
