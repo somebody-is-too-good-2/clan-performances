@@ -22832,6 +22832,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T12:30:20Z",
+    "gold": 2213074,
+    "elixir": 2202343,
+    "darkElixir": 15349,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -41457,6 +41468,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-13T12:29:42Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -200174,20 +200196,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-11T12:30:23Z",
-    "gold": 215039,
-    "elixir": 130798,
-    "darkElixir": 3012,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T12:30:48Z",
-    "gold": 462820,
-    "elixir": 444682,
-    "darkElixir": 4468,
-    "battleTime": 16
-   },
-   {
     "time": "2026-11-11T13:27:15Z",
     "gold": 20000,
     "elixir": 275620,
@@ -255450,7 +255458,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "S.",
+  "clan": "CAM",
   "th": 15,
   "entries": [
    {
