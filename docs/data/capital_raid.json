@@ -1677,6 +1677,19 @@
   "avgLoot": 4085.0
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "VorReel",
+  "tag": "#9U8Y92RJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24217,
+  "avgLoot": 4036.2
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1974,19 +1987,6 @@
   "missed": null,
   "loot": 19462,
   "avgLoot": 3243.7
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "VorReel",
-  "tag": "#9U8Y92RJ",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 19167,
-  "avgLoot": 3833.4
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",

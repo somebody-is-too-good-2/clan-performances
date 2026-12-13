@@ -23294,6 +23294,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T18:37:52Z",
+    "gold": 955856,
+    "elixir": 997593,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -55681,6 +55692,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-13T18:39:05Z",
+    "gold": 1394978,
+    "elixir": 1502090,
+    "darkElixir": 10574,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-13T18:41:36Z",
+    "gold": 1480032,
+    "elixir": 1255997,
+    "darkElixir": 9226,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -127656,7 +127689,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "bizBİZE¥",
+  "clan": "\"BLACK WORLD\"",
   "th": 18,
   "entries": [
    {
@@ -154812,20 +154845,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T18:38:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 133
-   },
-   {
-    "time": "2026-11-11T18:41:30Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 134
-   },
    {
     "time": "2026-11-11T18:45:26Z",
     "gold": 1035000,
@@ -219296,7 +219315,7 @@
  {
   "tag": "#RQ80CU00",
   "name": "Kil",
-  "clan": "",
+  "clan": "The 200 Club",
   "th": 16,
   "entries": [
    {
