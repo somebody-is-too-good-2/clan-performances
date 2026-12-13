@@ -75539,7 +75539,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "Underrated",
+  "clan": "DEVEL WARRIORS",
   "th": 19,
   "entries": [
    {
@@ -83684,41 +83684,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T13:27:37Z",
-    "gold": 1264629,
-    "elixir": 1074537,
-    "darkElixir": 7360,
-    "battleTime": 32
-   },
-   {
-    "time": "2026-11-11T13:28:25Z",
-    "gold": 954838,
-    "elixir": 1000182,
-    "darkElixir": 10611,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-11T13:29:18Z",
-    "gold": 643630,
-    "elixir": 690248,
-    "darkElixir": 8637,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-11T13:30:29Z",
-    "gold": 1226758,
-    "elixir": 264403,
-    "darkElixir": 8123,
-    "battleTime": 17
-   },
-   {
-    "time": "2026-11-11T13:31:09Z",
-    "gold": 621054,
-    "elixir": 413637,
-    "darkElixir": 6478,
-    "battleTime": 14
-   },
    {
     "time": "2026-11-11T13:32:21Z",
     "gold": 1003581,
@@ -135102,27 +135067,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T13:27:25Z",
-    "gold": 1557550,
-    "elixir": 1177656,
-    "darkElixir": 14423,
-    "battleTime": 88
-   },
-   {
-    "time": "2026-11-11T13:28:37Z",
-    "gold": 1325674,
-    "elixir": 1059566,
-    "darkElixir": 13101,
-    "battleTime": 55
-   },
-   {
-    "time": "2026-11-11T13:31:38Z",
-    "gold": 2554725,
-    "elixir": 2433026,
-    "darkElixir": 20281,
-    "battleTime": 86
-   },
-   {
     "time": "2026-11-11T13:34:30Z",
     "gold": 713332,
     "elixir": 597500,
@@ -142004,6 +141948,17 @@
     "elixir": 1737894,
     "darkElixir": 12046,
     "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:31:01Z",
+    "gold": 1927221,
+    "elixir": 1444213,
+    "darkElixir": 12219,
+    "battleTime": 174,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -159614,57 +159569,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T13:28:48Z",
-    "gold": 10656,
-    "elixir": 37863,
-    "darkElixir": 2556,
-    "battleTime": 10
-   },
-   {
-    "time": "2026-11-11T13:29:40Z",
-    "gold": 165961,
-    "elixir": 372087,
-    "darkElixir": 2252,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
-   {
-    "time": "2026-11-11T13:30:47Z",
-    "gold": 1086668,
-    "elixir": 657267,
-    "darkElixir": 4692,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 23
-   },
-   {
-    "time": "2026-11-11T13:31:08Z",
-    "gold": 224860,
-    "elixir": 276138,
-    "darkElixir": 4163,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-11T13:31:34Z",
-    "gold": 805831,
-    "elixir": 701320,
-    "darkElixir": 6298,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 18
-   },
    {
     "time": "2026-11-11T20:58:16Z",
     "gold": 272463,
@@ -179468,7 +179372,7 @@
  {
   "tag": "#QQ0Q89JRG",
   "name": "L-KillerAqua",
-  "clan": "beatzeusproyect",
+  "clan": "winter cup th17",
   "th": 17,
   "entries": [
    {
@@ -199727,7 +199631,7 @@
  {
   "tag": "#YPCRPQ2RY",
   "name": "ALPHA",
-  "clan": "PROJECT: POLAND",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -199936,13 +199840,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-11T13:27:15Z",
-    "gold": 20000,
-    "elixir": 275620,
-    "darkElixir": 846,
-    "battleTime": 8
-   },
    {
     "time": "2026-11-11T13:32:24Z",
     "gold": 426370,
@@ -232063,6 +231960,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-13T13:27:55Z",
+    "gold": 765249,
+    "elixir": 908914,
+    "darkElixir": 10230,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-13T13:29:33Z",
+    "gold": 1011000,
+    "elixir": 808800,
+    "darkElixir": 10230,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -236631,7 +236550,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "",
+  "clan": "نگهبانان جهنم",
   "th": 16,
   "entries": [
    {
@@ -250597,6 +250516,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:29:00Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -258623,7 +258553,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "عشاق رونالدو",
+  "clan": "فرسان اليمن",
   "th": 15,
   "entries": [
    {
