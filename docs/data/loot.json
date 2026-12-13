@@ -3842,28 +3842,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T23:27:05Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 76
-   },
-   {
-    "time": "2026-11-11T23:31:56Z",
-    "gold": 889714,
-    "elixir": 1035000,
-    "darkElixir": 4485,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
     "time": "2026-11-11T23:35:49Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -15495,7 +15473,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -146734,13 +146712,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T23:30:13Z",
-    "gold": 2626114,
-    "elixir": 2626115,
-    "darkElixir": 16792,
-    "battleTime": 112
-   },
-   {
     "time": "2026-11-11T23:32:55Z",
     "gold": 1431824,
     "elixir": 1394640,
@@ -181299,6 +181270,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T23:27:16Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T23:31:10Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -195866,28 +195859,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T23:29:15Z",
-    "gold": 820000,
-    "elixir": 820000,
-    "darkElixir": 8256,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 95
-   },
-   {
-    "time": "2026-11-11T23:31:27Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T23:34:12Z",
     "gold": 1025000,
@@ -245039,34 +245010,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T23:27:01Z",
-    "gold": 90480,
-    "elixir": 715803,
-    "darkElixir": 6248,
-    "battleTime": 57
-   },
-   {
-    "time": "2026-11-11T23:28:28Z",
-    "gold": 325519,
-    "elixir": 238700,
-    "darkElixir": 1878,
-    "battleTime": 58
-   },
-   {
-    "time": "2026-11-11T23:29:55Z",
-    "gold": 264645,
-    "elixir": 270664,
-    "darkElixir": 8054,
-    "battleTime": 56
-   },
-   {
-    "time": "2026-11-11T23:31:19Z",
-    "gold": 661702,
-    "elixir": 662677,
-    "darkElixir": 4919,
-    "battleTime": 56
-   },
    {
     "time": "2026-11-11T23:37:01Z",
     "gold": 971680,
