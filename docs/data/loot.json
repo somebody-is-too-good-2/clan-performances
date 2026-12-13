@@ -29103,6 +29103,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-13T05:38:36Z",
+    "gold": 1035000,
+    "elixir": 621000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -134528,6 +134539,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-13T05:35:49Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -193013,7 +193035,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "Shrik FC",
   "th": 17,
   "entries": [
    {
@@ -196203,6 +196225,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-13T05:38:22Z",
+    "gold": 1086989,
+    "elixir": 1651811,
+    "darkElixir": 4520,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-13T05:41:52Z",
+    "gold": 800442,
+    "elixir": 2227907,
+    "darkElixir": 5427,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -260675,17 +260719,6 @@
   "clan": "Reaper Crew",
   "th": 14,
   "entries": [
-   {
-    "time": "2026-11-11T05:41:24Z",
-    "gold": 1864732,
-    "elixir": 1638372,
-    "darkElixir": 16708,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T05:43:04Z",
     "gold": 1252786,
