@@ -2866,6 +2866,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:18:33Z",
+    "gold": 919512,
+    "elixir": 938912,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -22949,6 +22960,17 @@
     "elixir": 2092387,
     "darkElixir": 15507,
     "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T13:17:10Z",
+    "gold": 1750936,
+    "elixir": 1168346,
+    "darkElixir": 10718,
+    "battleTime": 91,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -127889,7 +127911,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "",
+  "clan": "\"BLACK WORLD\"",
   "th": 18,
   "entries": [
    {
@@ -223103,17 +223125,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-11T13:20:30Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T14:35:25Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -255193,7 +255204,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Cosmic Jewels",
+  "clan": "",
   "th": 15,
   "entries": [
    {
