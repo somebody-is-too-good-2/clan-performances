@@ -1329,6 +1329,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Sacred",
+  "tag": "#LQU9Q8P0U",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25613,
+  "avgLoot": 5122.6
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "ravan",
   "tag": "#YY2C2PPUG",
@@ -1928,19 +1941,6 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
-  "name": "Sacred",
-  "tag": "#LQU9Q8P0U",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 15869,
-  "avgLoot": 5289.7
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
   "name": "Utkarsh",
   "tag": "#9YULCURQ8",
   "attacks": 3,
@@ -1961,6 +1961,19 @@
   "missed": null,
   "loot": 12390,
   "avgLoot": 3097.5
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "liam",
+  "tag": "#Y2L00Y9G",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 11740,
+  "avgLoot": 3913.3
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -2032,13 +2045,13 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
-  "name": "liam",
-  "tag": "#Y2L00Y9G",
+  "name": "Lucifer",
+  "tag": "#PCVP0U92U",
   "attacks": 1,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 2567,
-  "avgLoot": 2567.0
+  "loot": 2252,
+  "avgLoot": 2252.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
