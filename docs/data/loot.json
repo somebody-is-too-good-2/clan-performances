@@ -33086,20 +33086,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T21:04:58Z",
-    "gold": 675384,
-    "elixir": 785864,
-    "darkElixir": 9771,
-    "battleTime": 31
-   },
-   {
-    "time": "2026-11-11T21:06:51Z",
-    "gold": 190268,
-    "elixir": 330315,
-    "darkElixir": 9917,
-    "battleTime": 96
-   },
-   {
     "time": "2026-11-11T21:07:47Z",
     "gold": 1194341,
     "elixir": 1698116,
@@ -106725,48 +106711,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T21:03:18Z",
-    "gold": 409330,
-    "elixir": 1467702,
-    "darkElixir": 10344,
-    "battleTime": 66
-   },
-   {
-    "time": "2026-11-11T21:03:44Z",
-    "gold": 12261,
-    "elixir": 112757,
-    "darkElixir": 2880,
-    "battleTime": 13
-   },
-   {
-    "time": "2026-11-11T21:04:47Z",
-    "gold": 253245,
-    "elixir": 816403,
-    "darkElixir": 16672,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-11T21:05:30Z",
-    "gold": 405803,
-    "elixir": 538058,
-    "darkElixir": 8640,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-11T21:05:59Z",
-    "gold": 72104,
-    "elixir": 16925,
-    "darkElixir": 1593,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-11T21:06:53Z",
-    "gold": 432031,
-    "elixir": 216370,
-    "darkElixir": 2347,
-    "battleTime": 35
-   },
-   {
     "time": "2026-11-11T21:07:42Z",
     "gold": 419478,
     "elixir": 370492,
@@ -118803,7 +118747,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "FC Dojo",
+  "clan": "ELITE SPEC OPS",
   "th": 19,
   "entries": [
    {
@@ -174232,6 +174176,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T21:04:39Z",
+    "gold": 834684,
+    "elixir": 828000,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -177724,17 +177679,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T21:04:37Z",
-    "gold": 374646,
-    "elixir": 438491,
-    "darkElixir": 13260,
-    "battleTime": 102,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T11:42:15Z",
     "gold": 762958,
@@ -183130,17 +183074,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-11T21:02:22Z",
-    "gold": 580863,
-    "elixir": 684073,
-    "darkElixir": 1211,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 76
-   },
    {
     "time": "2026-11-12T15:41:45Z",
     "gold": 2456708,
@@ -199359,27 +199292,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-11T21:05:35Z",
-    "gold": 935704,
-    "elixir": 1063591,
-    "darkElixir": 19402,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T21:06:04Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-11T21:06:55Z",
-    "gold": 658942,
-    "elixir": 736959,
-    "darkElixir": 6857,
-    "battleTime": 22
-   },
    {
     "time": "2026-11-11T21:07:31Z",
     "gold": 250047,
@@ -221266,7 +221178,7 @@
  {
   "tag": "#82CGYU22R",
   "name": "krkic",
-  "clan": "FC Dojo",
+  "clan": "Reaper Crew",
   "th": 16,
   "entries": [
    {
@@ -231938,7 +231850,7 @@
  {
   "tag": "#G99RYYJJ2",
   "name": "SSTxGOLDENBOY",
-  "clan": "INDOFIGHTER",
+  "clan": "مجرمين",
   "th": 16,
   "entries": [
    {
