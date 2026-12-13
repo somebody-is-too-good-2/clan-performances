@@ -11264,20 +11264,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T21:32:09Z",
-    "gold": 511204,
-    "elixir": 548145,
-    "darkElixir": 8959,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T21:34:58Z",
-    "gold": 597065,
-    "elixir": 720628,
-    "darkElixir": 4848,
-    "battleTime": 88
-   },
-   {
     "time": "2026-11-11T21:41:39Z",
     "gold": 1460790,
     "elixir": 1732587,
@@ -30773,6 +30759,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-13T21:32:50Z",
+    "gold": 1659730,
+    "elixir": 1144116,
+    "darkElixir": 7141,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -77770,55 +77767,9 @@
  {
   "tag": "#G99JUCYRJ",
   "name": "Nurbek",
-  "clan": "Banten",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T18:20:54Z",
-    "gold": 2085920,
-    "elixir": 2073221,
-    "darkElixir": 20068,
-    "battleTime": 47
-   },
-   {
-    "time": "2026-11-11T18:21:42Z",
-    "gold": 511118,
-    "elixir": 496861,
-    "darkElixir": 4215,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T18:24:17Z",
-    "gold": 197388,
-    "elixir": 469038,
-    "darkElixir": 3959,
-    "battleTime": 52
-   },
-   {
-    "time": "2026-11-11T18:25:30Z",
-    "gold": 1070091,
-    "elixir": 805878,
-    "darkElixir": 6807,
-    "battleTime": 52
-   },
-   {
-    "time": "2026-11-11T18:26:30Z",
-    "gold": 1060979,
-    "elixir": 1148168,
-    "darkElixir": 8656,
-    "battleTime": 41
-   },
-   {
-    "time": "2026-11-11T18:27:17Z",
-    "gold": 1634871,
-    "elixir": 507733,
-    "darkElixir": 11627,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 73
-   },
    {
     "time": "2026-11-12T16:26:30Z",
     "gold": 1105376,
@@ -118630,6 +118581,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-13T21:35:11Z",
+    "gold": 244807,
+    "elixir": 281573,
+    "darkElixir": 3842,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
