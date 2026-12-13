@@ -28786,13 +28786,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T07:26:10Z",
-    "gold": 117390,
-    "elixir": 76614,
-    "darkElixir": 7893,
-    "battleTime": 31
-   },
-   {
     "time": "2026-11-11T07:27:25Z",
     "gold": 578961,
     "elixir": 248364,
@@ -137261,6 +137254,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T07:22:38Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 7233,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-13T07:25:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -190241,7 +190256,7 @@
  {
   "tag": "#9JVGJGL8Q",
   "name": "Who's Next ❓",
-  "clan": "Winter cup th17",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
@@ -238810,7 +238825,7 @@
  {
   "tag": "#QVG9LVVJ8",
   "name": "⠀ ⠀",
-  "clan": "La Family",
+  "clan": "Aarde",
   "th": 16,
   "entries": [
    {
