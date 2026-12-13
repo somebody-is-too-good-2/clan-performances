@@ -6742,20 +6742,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T07:07:22Z",
-    "gold": 909971,
-    "elixir": 872164,
-    "darkElixir": 14874,
-    "battleTime": 45
-   },
-   {
-    "time": "2026-11-11T07:08:02Z",
-    "gold": 933846,
-    "elixir": 1055430,
-    "darkElixir": 24283,
-    "battleTime": 19
-   },
-   {
     "time": "2026-11-11T20:54:54Z",
     "gold": 1029275,
     "elixir": 833867,
@@ -31104,7 +31090,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -137220,6 +137206,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T07:06:50Z",
+    "gold": 1035000,
+    "elixir": 818322,
+    "darkElixir": 2070,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-13T07:10:23Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 4503,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 97
    }
   ]
  },
@@ -158998,6 +159006,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-13T07:07:57Z",
+    "gold": 653523,
+    "elixir": 1022713,
+    "darkElixir": 9140,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-13T07:08:51Z",
+    "gold": 323780,
+    "elixir": 234135,
+    "darkElixir": 2154,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-13T07:09:46Z",
+    "gold": 1747146,
+    "elixir": 636122,
+    "darkElixir": 13083,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-13T07:10:54Z",
+    "gold": 1903875,
+    "elixir": 1974084,
+    "darkElixir": 5051,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -176861,7 +176913,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "Toman Gang",
+  "clan": "",
   "th": 17,
   "entries": []
  },
