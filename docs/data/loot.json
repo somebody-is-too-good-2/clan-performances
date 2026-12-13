@@ -91269,13 +91269,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T04:49:02Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 150
-   },
-   {
     "time": "2026-11-11T04:52:21Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -134482,6 +134475,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T04:48:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -166652,20 +166656,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T04:49:20Z",
-    "gold": 935845,
-    "elixir": 504645,
-    "darkElixir": 0,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T04:50:40Z",
-    "gold": 596367,
-    "elixir": 80929,
-    "darkElixir": 3184,
-    "battleTime": 32
-   },
    {
     "time": "2026-11-11T04:53:42Z",
     "gold": 1413936,
@@ -228585,7 +228575,7 @@
  {
   "tag": "#L8L9UPVR0",
   "name": "RishiShukla",
-  "clan": "",
+  "clan": "Reaper crew",
   "th": 16,
   "entries": [
    {
