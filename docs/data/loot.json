@@ -48038,13 +48038,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T17:08:06Z",
-    "gold": 936066,
-    "elixir": 933975,
-    "darkElixir": 10544,
-    "battleTime": 53
-   },
-   {
     "time": "2026-11-11T17:15:01Z",
     "gold": 350373,
     "elixir": 152087,
@@ -75518,7 +75511,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "Roman Empire",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -110847,13 +110840,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T17:10:19Z",
-    "gold": 51460,
-    "elixir": 177762,
-    "darkElixir": 14240,
-    "battleTime": 9
-   },
-   {
     "time": "2026-11-11T17:16:51Z",
     "gold": 187284,
     "elixir": 118281,
@@ -118300,6 +118286,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-13T17:07:32Z",
+    "gold": 588383,
+    "elixir": 1088875,
+    "darkElixir": 4836,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-13T17:08:43Z",
+    "gold": 721330,
+    "elixir": 506776,
+    "darkElixir": 12242,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-13T17:10:34Z",
+    "gold": 987032,
+    "elixir": 996531,
+    "darkElixir": 7210,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -128000,7 +128019,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "# Req n Leave",
+  "clan": "REQ",
   "th": 18,
   "entries": [
    {
@@ -159174,6 +159193,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:10:19Z",
+    "gold": 581316,
+    "elixir": 538834,
+    "darkElixir": 6528,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-13T17:11:10Z",
+    "gold": 603350,
+    "elixir": 663759,
+    "darkElixir": 6968,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -186031,28 +186072,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T17:08:40Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-11T17:11:38Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 80
-   },
-   {
     "time": "2026-11-11T17:14:38Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -204802,7 +204821,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": ":-)دوستانه:-)",
+  "clan": "D R A G O N",
   "th": 16,
   "entries": [
    {
