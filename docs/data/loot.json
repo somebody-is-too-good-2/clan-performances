@@ -77241,7 +77241,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "CTG Friend club",
+  "clan": "Dholakpur",
   "th": 19,
   "entries": [
    {
@@ -123455,17 +123455,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T16:26:09Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 165,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T16:30:27Z",
     "gold": 828000,
@@ -186015,13 +186004,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T16:24:55Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 156
-   },
-   {
     "time": "2026-11-11T16:28:27Z",
     "gold": 621000,
     "elixir": 621000,
@@ -214457,6 +214439,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-13T16:24:03Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -219640,7 +219633,7 @@
  {
   "tag": "#RQ80CU00",
   "name": "Kil",
-  "clan": "Harbi Dynasty",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -260713,6 +260706,17 @@
     "elixir": 1880953,
     "darkElixir": 14469,
     "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:22:24Z",
+    "gold": 572654,
+    "elixir": 500028,
+    "darkElixir": 7797,
+    "battleTime": 105,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
