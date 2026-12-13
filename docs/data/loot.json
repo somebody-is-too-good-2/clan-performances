@@ -134524,34 +134524,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T03:02:11Z",
-    "gold": 114282,
-    "elixir": 276580,
-    "darkElixir": 10845,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-11T03:02:42Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 8838,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-11T03:03:21Z",
-    "gold": 212457,
-    "elixir": 207152,
-    "darkElixir": 9619,
-    "battleTime": 12
-   },
-   {
-    "time": "2026-11-11T03:04:02Z",
-    "gold": 14676,
-    "elixir": 0,
-    "darkElixir": 13234,
-    "battleTime": 7
-   },
-   {
     "time": "2026-11-11T04:13:07Z",
     "gold": 2404490,
     "elixir": 2010643,
@@ -190221,6 +190193,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-13T03:03:00Z",
+    "gold": 1356343,
+    "elixir": 1222253,
+    "darkElixir": 10505,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T03:03:25Z",
+    "gold": 842891,
+    "elixir": 1204795,
+    "darkElixir": 2762,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
@@ -198059,7 +198053,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -198794,6 +198788,39 @@
     "elixir": 1324076,
     "darkElixir": 10150,
     "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T03:03:03Z",
+    "gold": 1336385,
+    "elixir": 1463299,
+    "darkElixir": 7946,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T03:05:10Z",
+    "gold": 860665,
+    "elixir": 797000,
+    "darkElixir": 11244,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T03:06:06Z",
+    "gold": 728553,
+    "elixir": 783265,
+    "darkElixir": 9637,
+    "battleTime": 40,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
