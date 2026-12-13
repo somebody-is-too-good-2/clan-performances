@@ -2161,6 +2161,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "ASL",
+  "tag": "#28R82CJQ9",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 16496,
+  "avgLoot": 4124.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "Azrael",
   "tag": "#GPYYJV0CG",
@@ -2221,19 +2234,6 @@
   "missed": null,
   "loot": 10262,
   "avgLoot": 5131.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "ASL",
-  "tag": "#28R82CJQ9",
-  "attacks": 2,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 9720,
-  "avgLoot": 4860.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
