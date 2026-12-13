@@ -1193,13 +1193,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T07:41:06Z",
-    "gold": 1391906,
-    "elixir": 1120330,
-    "darkElixir": 9335,
-    "battleTime": 90
-   },
-   {
     "time": "2026-11-11T07:42:54Z",
     "gold": 1722544,
     "elixir": 1914981,
@@ -179779,13 +179772,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T07:41:08Z",
-    "gold": 902576,
-    "elixir": 794491,
-    "darkElixir": 7776,
-    "battleTime": 12
-   },
-   {
     "time": "2026-11-11T07:41:29Z",
     "gold": 414559,
     "elixir": 307705,
@@ -216415,6 +216401,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T07:38:03Z",
+    "gold": 733676,
+    "elixir": 411805,
+    "darkElixir": 4121,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -240627,7 +240624,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "Warrior of BD",
+  "clan": "LAZY WARRIOS BD",
   "th": 15,
   "entries": [
    {
