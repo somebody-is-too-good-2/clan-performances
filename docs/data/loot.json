@@ -96761,13 +96761,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T05:33:00Z",
-    "gold": 41394,
-    "elixir": 955906,
-    "darkElixir": 5783,
-    "battleTime": 57
-   },
-   {
     "time": "2026-11-11T08:43:44Z",
     "gold": 605269,
     "elixir": 1069242,
@@ -134524,6 +134517,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-13T05:32:34Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
