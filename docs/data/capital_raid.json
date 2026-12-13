@@ -1369,6 +1369,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Blinne 3.0",
+  "tag": "#GY9UYUUYQ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25194,
+  "avgLoot": 4199.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "SS GOURAV ⚔️",
   "tag": "#Q8CCQUQL9",
   "attacks": 6,
@@ -1922,19 +1935,6 @@
   "missed": null,
   "loot": 12390,
   "avgLoot": 3097.5
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Blinne 3.0",
-  "tag": "#GY9UYUUYQ",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10830,
-  "avgLoot": 3610.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
