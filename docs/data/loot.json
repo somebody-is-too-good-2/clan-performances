@@ -118031,6 +118031,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-13T10:53:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:57:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -126669,6 +126691,17 @@
     "elixir": 2101581,
     "darkElixir": 14363,
     "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:56:27Z",
+    "gold": 1768047,
+    "elixir": 1768047,
+    "darkElixir": 11753,
+    "battleTime": 103,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -166276,13 +166309,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T10:55:02Z",
-    "gold": 1389013,
-    "elixir": 1270001,
-    "darkElixir": 8226,
-    "battleTime": 97
-   },
-   {
     "time": "2026-11-11T10:57:24Z",
     "gold": 1000188,
     "elixir": 896672,
@@ -174175,7 +174201,7 @@
  {
   "tag": "#LRPVYVRV2",
   "name": "xPICx",
-  "clan": "FC-SLF 9.0",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -174551,6 +174577,94 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 5
+   },
+   {
+    "time": "2026-12-11T11:41:21Z",
+    "gold": 204502,
+    "elixir": 366155,
+    "darkElixir": 8100,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 40
+   },
+   {
+    "time": "2026-12-11T11:43:03Z",
+    "gold": 859673,
+    "elixir": 1183703,
+    "darkElixir": 17848,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-11T11:44:57Z",
+    "gold": 680127,
+    "elixir": 819610,
+    "darkElixir": 10579,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 38
+   },
+   {
+    "time": "2026-12-11T11:45:44Z",
+    "gold": 6638,
+    "elixir": 7435,
+    "darkElixir": 0,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
+   },
+   {
+    "time": "2026-12-11T11:46:41Z",
+    "gold": 48257,
+    "elixir": 323314,
+    "darkElixir": 8246,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 27
+   },
+   {
+    "time": "2026-12-11T11:47:09Z",
+    "gold": 104945,
+    "elixir": 90890,
+    "darkElixir": 597,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2026-12-11T13:38:37Z",
+    "gold": 427,
+    "elixir": 863,
+    "darkElixir": 72,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 6
+   },
+   {
+    "time": "2026-12-12T14:51:26Z",
+    "gold": 0,
+    "elixir": 152080,
+    "darkElixir": 1606,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
    }
   ]
  },
@@ -195541,7 +195655,7 @@
  {
   "tag": "#R0PVPVU80",
   "name": "亗HAMID亗",
-  "clan": "Алаш Прайд",
+  "clan": "Lampa",
   "th": 17,
   "entries": [
    {
@@ -207238,7 +207352,7 @@
  {
   "tag": "#QLCG0RQGP",
   "name": "COBRA",
-  "clan": "",
+  "clan": "أني عراقي وفتخر",
   "th": 16,
   "entries": [
    {
@@ -231605,7 +231719,7 @@
  {
   "tag": "#LG9P28G9U",
   "name": "TN__ASUURAÑ",
-  "clan": "",
+  "clan": "TN__ASURAÑ",
   "th": 16,
   "entries": [
    {
@@ -240686,7 +240800,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "SHAAKAL",
+  "clan": "NÉVÈR GÎVE ÚP",
   "th": 15,
   "entries": [
    {
@@ -243765,27 +243879,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T10:53:18Z",
-    "gold": 966556,
-    "elixir": 1138874,
-    "darkElixir": 14070,
-    "battleTime": 56
-   },
-   {
-    "time": "2026-11-11T10:54:44Z",
-    "gold": 60396,
-    "elixir": 113735,
-    "darkElixir": 9006,
-    "battleTime": 58
-   },
-   {
-    "time": "2026-11-11T10:56:09Z",
-    "gold": 404502,
-    "elixir": 193040,
-    "darkElixir": 5936,
-    "battleTime": 57
-   },
    {
     "time": "2026-11-11T10:57:34Z",
     "gold": 436053,
@@ -257712,7 +257805,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "ليبيا ما بعد",
+  "clan": "lion's Syria",
   "th": 15,
   "entries": [
    {
@@ -259415,7 +259508,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "أسد الغابة",
+  "clan": "الاصدقاء",
   "th": 15,
   "entries": [
    {
