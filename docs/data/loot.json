@@ -123410,6 +123410,28 @@
     "battleType": "ranked",
     "stars": 0,
     "destruction": 0
+   },
+   {
+    "time": "2026-12-13T20:06:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T20:11:14Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -152723,7 +152745,7 @@
  {
   "tag": "#8JQR80YVV",
   "name": "MD. NAHIDUL",
-  "clan": "Bangla Bangla",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -166292,34 +166314,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T20:07:02Z",
-    "gold": 326806,
-    "elixir": 4175,
-    "darkElixir": 8099,
-    "battleTime": 36
-   },
-   {
-    "time": "2026-11-11T20:07:44Z",
-    "gold": 0,
-    "elixir": 171340,
-    "darkElixir": 9048,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-11T20:08:18Z",
-    "gold": 100786,
-    "elixir": 212591,
-    "darkElixir": 5773,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-11T20:08:52Z",
-    "gold": 62907,
-    "elixir": 192506,
-    "darkElixir": 11845,
-    "battleTime": 16
-   },
-   {
     "time": "2026-11-11T20:14:10Z",
     "gold": 293067,
     "elixir": 375538,
@@ -174005,6 +173999,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T20:09:15Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 9521,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -225350,6 +225355,168 @@
   ]
  },
  {
+  "tag": "#L822YGQUV",
+  "name": "Mostafa",
+  "clan": "Syndicate",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-12-09T09:07:44Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:34:24Z",
+    "gold": 809600,
+    "elixir": 809600,
+    "darkElixir": 8192,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-10T05:37:19Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:41:14Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:44:50Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T05:47:44Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 129,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-10T18:24:45Z",
+    "gold": 162986,
+    "elixir": 426236,
+    "darkElixir": 5679,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T22:04:05Z",
+    "gold": 27275,
+    "elixir": 535796,
+    "darkElixir": 6637,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T22:06:39Z",
+    "gold": 1819528,
+    "elixir": 1859521,
+    "darkElixir": 13093,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T22:09:54Z",
+    "gold": 103754,
+    "elixir": 272264,
+    "darkElixir": 8521,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-12T22:13:56Z",
+    "gold": 1103239,
+    "elixir": 917659,
+    "darkElixir": 10434,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:19:24Z",
+    "gold": 732815,
+    "elixir": 575123,
+    "darkElixir": 11876,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:22:38Z",
+    "gold": 1721567,
+    "elixir": 1654636,
+    "darkElixir": 11226,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:29:12Z",
+    "gold": 418038,
+    "elixir": 427581,
+    "darkElixir": 4082,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
   "tag": "#LGU28U9QY",
   "name": "MR. NISHAD",
   "clan": "gorkha",
@@ -229777,7 +229944,7 @@
  {
   "tag": "#8RRLJ8Y9U",
   "name": "sahil 2.o",
-  "clan": "INDIAN ARMY",
+  "clan": "ملوك الحروب ☠️",
   "th": 16,
   "entries": [
    {
@@ -236987,7 +237154,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "فُرسان الحرب",
+  "clan": "حرب",
   "th": 16,
   "entries": [
    {
@@ -237050,7 +237217,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "الشجعان⭐",
+  "clan": "",
   "th": 16,
   "entries": [
    {
