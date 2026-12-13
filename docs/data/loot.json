@@ -22821,6 +22821,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T12:28:02Z",
+    "gold": 1109081,
+    "elixir": 752462,
+    "darkElixir": 6483,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -75454,7 +75465,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "THE LION CLAN",
   "th": 19,
   "entries": [
    {
@@ -177790,7 +177801,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "",
+  "clan": "DHAKA clan",
   "th": 17,
   "entries": [
    {
@@ -200162,34 +200173,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-11T12:27:31Z",
-    "gold": 342229,
-    "elixir": 323640,
-    "darkElixir": 8124,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T12:28:02Z",
-    "gold": 1543452,
-    "elixir": 1955826,
-    "darkElixir": 12781,
-    "battleTime": 23
-   },
-   {
-    "time": "2026-11-11T12:28:21Z",
-    "gold": 815776,
-    "elixir": 832265,
-    "darkElixir": 9427,
-    "battleTime": 12
-   },
-   {
-    "time": "2026-11-11T12:28:56Z",
-    "gold": 411947,
-    "elixir": 1645479,
-    "darkElixir": 1889,
-    "battleTime": 26
-   },
    {
     "time": "2026-11-11T12:30:23Z",
     "gold": 215039,
