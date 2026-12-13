@@ -176202,7 +176202,7 @@
  {
   "tag": "#2JQLRUY8G",
   "name": "Creaamy",
-  "clan": "Band of Reapers",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
@@ -176772,6 +176772,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T05:44:10Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 140,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -258700,17 +258711,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-11T05:45:39Z",
-    "gold": 829205,
-    "elixir": 880478,
-    "darkElixir": 12522,
-    "battleTime": 104,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-11T05:47:25Z",
     "gold": 862018,
     "elixir": 831208,
@@ -260719,17 +260719,6 @@
   "clan": "Reaper Crew",
   "th": 14,
   "entries": [
-   {
-    "time": "2026-11-11T05:43:04Z",
-    "gold": 1252786,
-    "elixir": 1308896,
-    "darkElixir": 11074,
-    "battleTime": 63,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-13T11:15:49Z",
     "gold": 781436,
