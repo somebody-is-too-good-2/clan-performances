@@ -30762,6 +30762,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T21:30:03Z",
+    "gold": 1816584,
+    "elixir": 2137447,
+    "darkElixir": 12348,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -163115,7 +163126,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "",
+  "clan": "Smoke N Glory",
   "th": 18,
   "entries": [
    {
