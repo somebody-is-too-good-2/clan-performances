@@ -11344,20 +11344,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T10:27:12Z",
-    "gold": 937395,
-    "elixir": 1037996,
-    "darkElixir": 6425,
-    "battleTime": 29
-   },
-   {
-    "time": "2026-11-11T10:28:18Z",
-    "gold": 1059894,
-    "elixir": 1206249,
-    "darkElixir": 10786,
-    "battleTime": 48
-   },
-   {
     "time": "2026-11-11T19:43:22Z",
     "gold": 1761701,
     "elixir": 1767175,
@@ -118017,6 +118003,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:28:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -137406,6 +137403,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T10:29:18Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 128,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -231337,7 +231345,7 @@
  {
   "tag": "#LG9P28G9U",
   "name": "TN__ASUURAÑ",
-  "clan": "TN__ASURAÑ",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -243497,27 +243505,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T10:27:42Z",
-    "gold": 705715,
-    "elixir": 640299,
-    "darkElixir": 3703,
-    "battleTime": 57
-   },
-   {
-    "time": "2026-11-11T10:29:06Z",
-    "gold": 346989,
-    "elixir": 397767,
-    "darkElixir": 4918,
-    "battleTime": 56
-   },
-   {
-    "time": "2026-11-11T10:30:31Z",
-    "gold": 316192,
-    "elixir": 392716,
-    "darkElixir": 12420,
-    "battleTime": 57
-   },
    {
     "time": "2026-11-11T10:31:56Z",
     "gold": 106290,
