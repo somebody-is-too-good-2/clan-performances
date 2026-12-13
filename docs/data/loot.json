@@ -6688,6 +6688,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-13T03:53:09Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T03:56:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -15705,7 +15727,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "アバタケダブラ",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -96716,13 +96738,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T03:56:21Z",
-    "gold": 480373,
-    "elixir": 449594,
-    "darkElixir": 4621,
-    "battleTime": 57
-   },
-   {
     "time": "2026-11-11T03:57:46Z",
     "gold": 938147,
     "elixir": 389885,
@@ -131059,27 +131074,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T03:54:30Z",
-    "gold": 373063,
-    "elixir": 803610,
-    "darkElixir": 9363,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-11T03:55:12Z",
-    "gold": 525776,
-    "elixir": 880188,
-    "darkElixir": 11007,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-11T03:55:50Z",
-    "gold": 28478,
-    "elixir": 31172,
-    "darkElixir": 10725,
-    "battleTime": 10
-   },
    {
     "time": "2026-11-11T03:57:32Z",
     "gold": 389042,
