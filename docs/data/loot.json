@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "سوريا",
   "th": 19,
   "entries": [
    {
@@ -18930,6 +18930,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-13T19:17:26Z",
+    "gold": 270834,
+    "elixir": 449109,
+    "darkElixir": 2906,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -42675,7 +42686,7 @@
  {
   "tag": "#8JR9YVJ0Y",
   "name": "G3 Pranav",
-  "clan": "3☆ in the ⓢⓤⓝ",
+  "clan": "G3’s Clan",
   "th": 19,
   "entries": [
    {
@@ -77404,7 +77415,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "friends forever",
+  "clan": "⚡ SOUL SOCIETY⚡",
   "th": 19,
   "entries": [
    {
@@ -83732,13 +83743,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T19:17:45Z",
-    "gold": 368582,
-    "elixir": 360006,
-    "darkElixir": 3298,
-    "battleTime": 42
-   },
    {
     "time": "2026-11-11T19:46:04Z",
     "gold": 776307,
@@ -118358,6 +118362,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-13T19:20:32Z",
+    "gold": 1429203,
+    "elixir": 1790623,
+    "darkElixir": 8987,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
    }
   ]
  },
@@ -154849,28 +154864,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T19:17:55Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 161,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-11T19:20:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-11T19:24:28Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -166304,27 +166297,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T19:19:48Z",
-    "gold": 1082663,
-    "elixir": 977070,
-    "darkElixir": 11671,
-    "battleTime": 59
-   },
-   {
-    "time": "2026-11-11T19:20:43Z",
-    "gold": 85356,
-    "elixir": 1027554,
-    "darkElixir": 6457,
-    "battleTime": 29
-   },
-   {
-    "time": "2026-11-11T19:21:39Z",
-    "gold": 726928,
-    "elixir": 726951,
-    "darkElixir": 17550,
-    "battleTime": 36
-   },
    {
     "time": "2026-11-11T19:23:24Z",
     "gold": 1148918,
@@ -236293,7 +236265,7 @@
  {
   "tag": "#2R9UYJ9UQ",
   "name": "مدريدي وافتخر",
-  "clan": "Voltage",
+  "clan": "Eternal Abyss",
   "th": 16,
   "entries": [
    {
@@ -236738,7 +236710,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "اصدقاء العمر",
+  "clan": "فوارس الرحيبة",
   "th": 16,
   "entries": [
    {
@@ -256937,17 +256909,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T19:19:47Z",
-    "gold": 930613,
-    "elixir": 862737,
-    "darkElixir": 7983,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-11T19:23:12Z",
     "gold": 220979,
