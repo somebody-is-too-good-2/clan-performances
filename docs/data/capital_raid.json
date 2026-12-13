@@ -744,6 +744,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Mochi",
+  "tag": "#PP8CLJC2G",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 33599,
+  "avgLoot": 5599.8
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "Iskimaka Dorara",
   "tag": "#R2JJ0JP9G",
@@ -1220,19 +1233,6 @@
   "missed": null,
   "loot": 27695,
   "avgLoot": 4615.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Mochi",
-  "tag": "#PP8CLJC2G",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 27649,
-  "avgLoot": 5529.8
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
