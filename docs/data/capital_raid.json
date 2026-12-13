@@ -767,6 +767,19 @@
   "avgLoot": 5366.3
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Sacred",
+  "tag": "#LQU9Q8P0U",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 31991,
+  "avgLoot": 5331.8
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1329,19 +1342,6 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Sacred",
-  "tag": "#LQU9Q8P0U",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 25613,
-  "avgLoot": 5122.6
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "ravan",
   "tag": "#YY2C2PPUG",
@@ -1862,6 +1862,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "liam",
+  "tag": "#Y2L00Y9G",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20254,
+  "avgLoot": 4050.8
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "Bondokk",
   "tag": "#2LPRVL8CY",
@@ -1961,19 +1974,6 @@
   "missed": null,
   "loot": 12390,
   "avgLoot": 3097.5
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "liam",
-  "tag": "#Y2L00Y9G",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 11740,
-  "avgLoot": 3913.3
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
