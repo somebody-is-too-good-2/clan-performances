@@ -2778,6 +2778,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T08:58:57Z",
+    "gold": 1714118,
+    "elixir": 1397792,
+    "darkElixir": 10034,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-13T09:01:13Z",
+    "gold": 716839,
+    "elixir": 422030,
+    "darkElixir": 5061,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -55295,17 +55317,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T08:59:14Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 4915,
-    "battleTime": 163,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 81
-   },
-   {
     "time": "2026-11-11T09:02:46Z",
     "gold": 514126,
     "elixir": 621000,
@@ -75389,7 +75400,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -113849,20 +113860,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T09:00:31Z",
-    "gold": 941157,
-    "elixir": 876068,
-    "darkElixir": 12559,
-    "battleTime": 37
-   },
-   {
-    "time": "2026-11-11T09:01:20Z",
-    "gold": 887513,
-    "elixir": 2439200,
-    "darkElixir": 17623,
-    "battleTime": 39
-   },
-   {
     "time": "2026-11-11T09:02:34Z",
     "gold": 1074695,
     "elixir": 281624,
@@ -144178,27 +144175,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T08:58:02Z",
-    "gold": 2086196,
-    "elixir": 1945812,
-    "darkElixir": 10811,
-    "battleTime": 36
-   },
-   {
-    "time": "2026-11-11T08:59:50Z",
-    "gold": 2204802,
-    "elixir": 1288154,
-    "darkElixir": 14111,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-11T09:01:22Z",
-    "gold": 80633,
-    "elixir": 36314,
-    "darkElixir": 7440,
-    "battleTime": 28
-   },
    {
     "time": "2026-11-11T09:05:02Z",
     "gold": 214553,
@@ -175334,7 +175310,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "",
+  "clan": "بچه های با مرام",
   "th": 17,
   "entries": [
    {
@@ -236420,7 +236396,7 @@
  {
   "tag": "#YUV2GQC0G",
   "name": "ᴡᴏʟғ",
-  "clan": "REQ",
+  "clan": "دهکدی جهانی",
   "th": 16,
   "entries": [
    {
@@ -261958,6 +261934,17 @@
     "elixir": 1859577,
     "darkElixir": 13245,
     "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T08:59:30Z",
+    "gold": 406271,
+    "elixir": 503888,
+    "darkElixir": 5996,
+    "battleTime": 149,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
