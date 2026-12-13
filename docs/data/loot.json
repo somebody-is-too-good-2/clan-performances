@@ -123443,6 +123443,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-13T20:31:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -166325,34 +166336,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T20:26:54Z",
-    "gold": 320000,
-    "elixir": 360000,
-    "darkElixir": 15467,
-    "battleTime": 43
-   },
-   {
-    "time": "2026-11-11T20:28:39Z",
-    "gold": 134763,
-    "elixir": 211963,
-    "darkElixir": 8152,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-11T20:29:39Z",
-    "gold": 277192,
-    "elixir": 198277,
-    "darkElixir": 13098,
-    "battleTime": 32
-   },
-   {
-    "time": "2026-11-11T20:31:36Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 15216,
-    "battleTime": 5
-   },
-   {
     "time": "2026-11-11T22:16:13Z",
     "gold": 710004,
     "elixir": 735718,
@@ -174005,6 +173988,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-13T20:27:19Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 97
    }
   ]
  },
@@ -235630,7 +235624,7 @@
  {
   "tag": "#GRQRYLUYV",
   "name": "حيدر البديري",
-  "clan": "ابناء التكتك",
+  "clan": "الابطال",
   "th": 16,
   "entries": [
    {
@@ -257314,6 +257308,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-13T20:27:44Z",
+    "gold": 915941,
+    "elixir": 818400,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-13T20:30:36Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
