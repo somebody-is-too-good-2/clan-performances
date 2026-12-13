@@ -54756,6 +54756,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T15:36:02Z",
+    "gold": 934915,
+    "elixir": 902557,
+    "darkElixir": 14824,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -83575,34 +83586,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T15:32:15Z",
-    "gold": 454287,
-    "elixir": 506348,
-    "darkElixir": 7776,
-    "battleTime": 17
-   },
-   {
-    "time": "2026-11-11T15:33:05Z",
-    "gold": 200968,
-    "elixir": 157514,
-    "darkElixir": 2270,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-11T15:33:55Z",
-    "gold": 635983,
-    "elixir": 398448,
-    "darkElixir": 8354,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T15:36:01Z",
-    "gold": 409222,
-    "elixir": 280724,
-    "darkElixir": 11090,
-    "battleTime": 29
-   },
-   {
     "time": "2026-11-11T15:38:16Z",
     "gold": 670521,
     "elixir": 730328,
@@ -90501,7 +90484,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "3 star in sun 4",
+  "clan": "3☆ on the ⓜⓞⓞⓝ",
   "th": 19,
   "entries": [
    {
@@ -90782,7 +90765,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "THE WARRIOR",
+  "clan": "⚡ Vinashak ⚡",
   "th": 19,
   "entries": [
    {
@@ -106375,27 +106358,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T15:33:13Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 9591,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-11T15:34:06Z",
-    "gold": 506629,
-    "elixir": 408455,
-    "darkElixir": 11243,
-    "battleTime": 42
-   },
-   {
-    "time": "2026-11-11T15:34:54Z",
-    "gold": 0,
-    "elixir": 329067,
-    "darkElixir": 17225,
-    "battleTime": 18
-   },
    {
     "time": "2026-11-11T20:38:40Z",
     "gold": 0,
@@ -262525,7 +262487,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "CWL Mester",
+  "clan": "Silent Assassin",
   "th": 14,
   "entries": [
    {
