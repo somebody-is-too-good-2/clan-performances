@@ -29029,6 +29029,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-13T14:57:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -70711,27 +70722,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T14:58:40Z",
-    "gold": 864007,
-    "elixir": 1014157,
-    "darkElixir": 7778,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-11T14:59:54Z",
-    "gold": 868500,
-    "elixir": 950928,
-    "darkElixir": 13541,
-    "battleTime": 48
-   },
-   {
-    "time": "2026-11-11T15:00:56Z",
-    "gold": 1079901,
-    "elixir": 1172116,
-    "darkElixir": 16406,
-    "battleTime": 40
-   },
    {
     "time": "2026-11-11T15:02:24Z",
     "gold": 978195,
@@ -164018,7 +164008,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "Angel",
+  "clan": "سلطان",
   "th": 18,
   "entries": [
    {
@@ -166516,27 +166506,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T14:58:06Z",
-    "gold": 724239,
-    "elixir": 795198,
-    "darkElixir": 2690,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T15:00:33Z",
-    "gold": 895968,
-    "elixir": 787590,
-    "darkElixir": 11339,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-11T15:01:45Z",
-    "gold": 1642460,
-    "elixir": 1557314,
-    "darkElixir": 15978,
-    "battleTime": 47
-   },
    {
     "time": "2026-11-11T15:03:27Z",
     "gold": 920697,
@@ -215060,7 +215029,7 @@
  {
   "tag": "#L9CL9PQ9L",
   "name": "hihi^me",
-  "clan": "درمانسرا",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
@@ -258639,7 +258608,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "THE PUNISHER",
+  "clan": "",
   "th": 15,
   "entries": [
    {
