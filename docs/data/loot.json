@@ -131566,13 +131566,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T14:10:25Z",
-    "gold": 2424470,
-    "elixir": 1938810,
-    "darkElixir": 14687,
-    "battleTime": 68
-   },
-   {
     "time": "2026-11-11T14:13:01Z",
     "gold": 907966,
     "elixir": 1799896,
@@ -135100,20 +135093,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T14:07:40Z",
-    "gold": 504623,
-    "elixir": 594130,
-    "darkElixir": 15171,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-11T14:08:29Z",
-    "gold": 705913,
-    "elixir": 556659,
-    "darkElixir": 11284,
-    "battleTime": 16
-   },
    {
     "time": "2026-11-11T22:55:45Z",
     "gold": 12210,
@@ -146934,20 +146913,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T14:08:26Z",
-    "gold": 797271,
-    "elixir": 866054,
-    "darkElixir": 16674,
-    "battleTime": 115
-   },
-   {
-    "time": "2026-11-11T14:11:23Z",
-    "gold": 1359727,
-    "elixir": 372266,
-    "darkElixir": 9367,
-    "battleTime": 122
-   },
    {
     "time": "2026-11-11T14:16:11Z",
     "gold": 1098522,
@@ -179131,7 +179096,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "☠ÀFĞ TÌTÄÑ♤™️",
+  "clan": "شورسیتی",
   "th": 17,
   "entries": [
    {
@@ -193242,7 +193207,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "القيصرالحرب",
+  "clan": "ابناء الوطن",
   "th": 17,
   "entries": [
    {
@@ -232510,6 +232475,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-13T14:10:07Z",
+    "gold": 881771,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -268675,7 +268651,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "SchizoMaxxing",
+  "clan": "Weaker Crew",
   "th": 12,
   "entries": [
    {
