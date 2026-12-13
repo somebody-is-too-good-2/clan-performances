@@ -2084,6 +2084,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "[SPP] Stephan",
+  "tag": "#Q882U0V8L",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 19857,
+  "avgLoot": 4964.2
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Bondokk",
   "tag": "#2LPRVL8CY",
   "attacks": 6,
@@ -2221,19 +2234,6 @@
   "missed": null,
   "loot": 11691,
   "avgLoot": 3897.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "[SPP] Stephan",
-  "tag": "#Q882U0V8L",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10262,
-  "avgLoot": 5131.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
