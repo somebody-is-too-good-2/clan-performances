@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "The SavORES",
   "th": 19,
   "entries": [
    {
@@ -29189,7 +29189,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -48048,20 +48048,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-11T17:22:27Z",
-    "gold": 238376,
-    "elixir": 201195,
-    "darkElixir": 10381,
-    "battleTime": 52
-   },
-   {
-    "time": "2026-11-11T17:23:54Z",
-    "gold": 820384,
-    "elixir": 1198130,
-    "darkElixir": 6410,
-    "battleTime": 65
-   },
    {
     "time": "2026-11-11T17:34:43Z",
     "gold": 587454,
@@ -77248,7 +77234,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "TH19 KOTH",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -118333,6 +118319,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-13T17:22:14Z",
+    "gold": 1240915,
+    "elixir": 967932,
+    "darkElixir": 4323,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-13T17:23:18Z",
+    "gold": 621776,
+    "elixir": 537557,
+    "darkElixir": 7402,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-13T17:24:45Z",
+    "gold": 1822065,
+    "elixir": 1857060,
+    "darkElixir": 11259,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -128022,7 +128041,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "REQ",
+  "clan": "Lightborn",
   "th": 18,
   "entries": [
    {
@@ -137915,6 +137934,17 @@
     "battleTime": 79,
     "league": "",
     "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:24:32Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
     "stars": 3,
     "destruction": 100
    }
@@ -186097,17 +186127,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-11T17:23:33Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-11T17:27:05Z",
     "gold": 751963,
     "elixir": 621000,
@@ -227319,6 +227338,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T17:25:15Z",
+    "gold": 1241936,
+    "elixir": 637464,
+    "darkElixir": 8657,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -237208,7 +237238,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "درمانسرا",
+  "clan": "یگانه",
   "th": 16,
   "entries": [
    {
@@ -253189,7 +253219,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "CONQUEROR",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -259853,17 +259883,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T17:23:34Z",
-    "gold": 1023000,
-    "elixir": 568446,
-    "darkElixir": 10300,
-    "battleTime": 177,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 93
-   },
    {
     "time": "2026-11-12T14:23:19Z",
     "gold": 1023000,

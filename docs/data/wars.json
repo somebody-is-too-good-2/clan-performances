@@ -9530,12 +9530,12 @@
   "tag": "#2R9JLPL9Y",
   "th": 17,
   "pos": 19,
-  "attacksUsed": 0,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 3,
+  "avgDestruction": 80.0,
+  "attackDetail": "1★ 71%, 2★ 89%"
  },
  {
   "date": "2026-12-12T23:46:35Z",
