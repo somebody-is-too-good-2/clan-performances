@@ -6742,20 +6742,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T05:55:37Z",
-    "gold": 75169,
-    "elixir": 132192,
-    "darkElixir": 9669,
-    "battleTime": 4
-   },
-   {
-    "time": "2026-11-11T05:56:49Z",
-    "gold": 1034561,
-    "elixir": 580528,
-    "darkElixir": 10728,
-    "battleTime": 36
-   },
-   {
     "time": "2026-11-11T05:58:15Z",
     "gold": 715568,
     "elixir": 555478,
@@ -166700,27 +166686,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T05:53:26Z",
-    "gold": 755220,
-    "elixir": 537886,
-    "darkElixir": 9385,
-    "battleTime": 49
-   },
-   {
-    "time": "2026-11-11T05:55:05Z",
-    "gold": 883782,
-    "elixir": 826159,
-    "darkElixir": 6868,
-    "battleTime": 76
-   },
-   {
-    "time": "2026-11-11T05:57:01Z",
-    "gold": 1021974,
-    "elixir": 1405962,
-    "darkElixir": 5193,
-    "battleTime": 88
-   },
-   {
     "time": "2026-11-11T05:58:56Z",
     "gold": 685260,
     "elixir": 614988,
@@ -176805,6 +176770,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T05:54:17Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 147,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -239653,7 +239629,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN",
+  "clan": "...",
   "th": 16,
   "entries": [
    {
