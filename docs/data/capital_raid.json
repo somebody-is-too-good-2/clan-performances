@@ -975,6 +975,19 @@
   "avgLoot": 5079.7
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Arc'Zen",
+  "tag": "#G808UVU92",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 29936,
+  "avgLoot": 4989.3
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2123,13 +2136,13 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
-  "name": "Arc'Zen",
-  "tag": "#G808UVU92",
-  "attacks": 3,
+  "name": "Azrael",
+  "tag": "#GPYYJV0CG",
+  "attacks": 6,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 15638,
-  "avgLoot": 5212.7
+  "loot": 14531,
+  "avgLoot": 2421.8
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -2162,6 +2175,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Toasty",
+  "tag": "#28GQU9V0",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 11691,
+  "avgLoot": 3897.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "[SPP] Stephan",
   "tag": "#Q882U0V8L",
   "attacks": 2,
@@ -2169,19 +2195,6 @@
   "missed": null,
   "loot": 10262,
   "avgLoot": 5131.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Azrael",
-  "tag": "#GPYYJV0CG",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10106,
-  "avgLoot": 2021.2
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
