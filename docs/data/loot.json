@@ -15438,6 +15438,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:03:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -47917,27 +47928,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-11T16:03:01Z",
-    "gold": 515688,
-    "elixir": 716329,
-    "darkElixir": 13293,
-    "battleTime": 59
-   },
-   {
-    "time": "2026-11-11T16:04:36Z",
-    "gold": 1536206,
-    "elixir": 972063,
-    "darkElixir": 8940,
-    "battleTime": 66
-   },
-   {
-    "time": "2026-11-11T16:05:59Z",
-    "gold": 2139585,
-    "elixir": 2098083,
-    "darkElixir": 15225,
-    "battleTime": 36
-   },
-   {
     "time": "2026-11-11T16:36:04Z",
     "gold": 91381,
     "elixir": 241935,
@@ -77207,7 +77197,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "friends forever",
+  "clan": "CTG Friend club",
   "th": 19,
   "entries": [
    {
@@ -90504,7 +90494,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "3☆ on the ⓜⓞⓞⓝ",
+  "clan": "SL Kingdom ×͜×™",
   "th": 19,
   "entries": [
    {
@@ -126797,6 +126787,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:03:40Z",
+    "gold": 394601,
+    "elixir": 2056726,
+    "darkElixir": 7498,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -154888,7 +154889,7 @@
  {
   "tag": "#8CRU8Q0V0",
   "name": "MiNuTka",
-  "clan": "TH18 KOTH",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -170871,6 +170872,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-13T16:01:50Z",
+    "gold": 1614777,
+    "elixir": 471803,
+    "darkElixir": 5162,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -214382,6 +214394,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-13T16:06:09Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -240625,7 +240648,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "...",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -251550,31 +251573,9 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "KlausfromBD",
-  "clan": "FREEDOM BOY'S",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-11T12:37:30Z",
-    "gold": 1024000,
-    "elixir": 614400,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-11T12:41:23Z",
-    "gold": 819200,
-    "elixir": 819200,
-    "darkElixir": 8248,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 99
-   },
    {
     "time": "2026-11-11T20:54:19Z",
     "gold": 1078863,
@@ -262735,6 +262736,28 @@
     "elixir": 975000,
     "darkElixir": 10020,
     "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:03:55Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T16:06:36Z",
+    "gold": 975000,
+    "elixir": 975000,
+    "darkElixir": 10020,
+    "battleTime": 142,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
