@@ -1863,6 +1863,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "CLAY",
+  "tag": "#GG9UPV2UV",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21739,
+  "avgLoot": 5434.8
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "EK THA PRO",
   "tag": "#LC9LLVCRJ",
   "attacks": 6,
@@ -1948,19 +1961,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "CLAY",
-  "tag": "#GG9UPV2UV",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14901,
-  "avgLoot": 4967.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
