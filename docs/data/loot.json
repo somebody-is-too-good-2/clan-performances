@@ -75594,7 +75594,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -135101,34 +135101,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-11T14:01:53Z",
-    "gold": 3650554,
-    "elixir": 3291280,
-    "darkElixir": 17625,
-    "battleTime": 37
-   },
-   {
-    "time": "2026-11-11T14:03:30Z",
-    "gold": 360000,
-    "elixir": 361260,
-    "darkElixir": 10165,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-11T14:04:56Z",
-    "gold": 385513,
-    "elixir": 517257,
-    "darkElixir": 11613,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-11T14:06:43Z",
-    "gold": 1717493,
-    "elixir": 315900,
-    "darkElixir": 13840,
-    "battleTime": 84
-   },
-   {
     "time": "2026-11-11T14:07:40Z",
     "gold": 504623,
     "elixir": 594130,
@@ -138058,6 +138030,17 @@
     "battleTime": 123,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T14:01:46Z",
+    "gold": 2208845,
+    "elixir": 2448189,
+    "darkElixir": 15865,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -146951,13 +146934,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-11T14:06:02Z",
-    "gold": 1618669,
-    "elixir": 1429947,
-    "darkElixir": 7461,
-    "battleTime": 87
-   },
    {
     "time": "2026-11-11T14:08:26Z",
     "gold": 797271,
@@ -163652,7 +163628,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "DRAEKMONT",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -193266,7 +193242,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "ابطال العراق",
+  "clan": "القيصرالحرب",
   "th": 17,
   "entries": [
    {
@@ -196696,6 +196672,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-13T14:03:13Z",
+    "gold": 2024948,
+    "elixir": 906563,
+    "darkElixir": 11015,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-13T14:06:20Z",
+    "gold": 238936,
+    "elixir": 244018,
+    "darkElixir": 3802,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -221396,7 +221394,7 @@
  {
   "tag": "#82CGYU22R",
   "name": "krkic",
-  "clan": "Reaper Crew",
+  "clan": "ELITE SPEC OPS",
   "th": 16,
   "entries": [
    {
@@ -232479,6 +232477,39 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-13T14:03:05Z",
+    "gold": 1011000,
+    "elixir": 880293,
+    "darkElixir": 10230,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-13T14:04:49Z",
+    "gold": 986077,
+    "elixir": 1011000,
+    "darkElixir": 10230,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-13T14:06:56Z",
+    "gold": 955296,
+    "elixir": 1011000,
+    "darkElixir": 4859,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
