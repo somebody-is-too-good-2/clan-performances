@@ -114136,27 +114136,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T15:53:43Z",
-    "gold": 977200,
-    "elixir": 1481993,
-    "darkElixir": 12657,
-    "battleTime": 39
-   },
-   {
-    "time": "2026-11-12T15:54:54Z",
-    "gold": 1518758,
-    "elixir": 2169031,
-    "darkElixir": 13651,
-    "battleTime": 60
-   },
-   {
-    "time": "2026-11-12T15:56:21Z",
-    "gold": 869292,
-    "elixir": 870008,
-    "darkElixir": 9125,
-    "battleTime": 74
-   },
-   {
     "time": "2026-11-12T15:57:19Z",
     "gold": 1136057,
     "elixir": 57105,
@@ -127442,6 +127421,17 @@
     "elixir": 2212383,
     "darkElixir": 17611,
     "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T15:55:20Z",
+    "gold": 1338379,
+    "elixir": 1293524,
+    "darkElixir": 7888,
+    "battleTime": 62,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -259944,7 +259934,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "",
+  "clan": "tiger",
   "th": 15,
   "entries": [
    {
