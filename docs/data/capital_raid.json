@@ -2175,6 +2175,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Levantine",
+  "tag": "#2R0GQ99CV",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20149,
+  "avgLoot": 3358.2
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Bondokk",
   "tag": "#2LPRVL8CY",
   "attacks": 6,
@@ -2286,19 +2299,6 @@
   "missed": null,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Levantine",
-  "tag": "#2R0GQ99CV",
-  "attacks": 4,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 12390,
-  "avgLoot": 3097.5
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
