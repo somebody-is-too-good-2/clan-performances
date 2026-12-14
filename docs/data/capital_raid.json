@@ -1096,6 +1096,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Amoo",
+  "tag": "#Y8RLVRJR",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 29875,
+  "avgLoot": 4979.2
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "MiNuTka",
   "tag": "#8CRU8Q0V0",
   "attacks": 6,
@@ -1246,6 +1259,19 @@
   "missed": 0,
   "loot": 28194,
   "avgLoot": 4699.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "RohanVirus",
+  "tag": "#CLG88L0C",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28155,
+  "avgLoot": 4692.5
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -2200,19 +2226,6 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Amoo",
-  "tag": "#Y8RLVRJR",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22235,
-  "avgLoot": 4447.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "Adam",
   "tag": "#90PCYCLY",
@@ -2260,19 +2273,6 @@
   "missed": 0,
   "loot": 21925,
   "avgLoot": 3654.2
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "RohanVirus",
-  "tag": "#CLG88L0C",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 21270,
-  "avgLoot": 4254.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -2460,6 +2460,19 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "AGENT~FuRiOuS",
+  "tag": "#LVYGJQGRP",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 4881,
+  "avgLoot": 2440.5
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "KlausfromBD",
   "tag": "#QGJP2L0CQ",
@@ -2520,19 +2533,6 @@
   "missed": null,
   "loot": 2252,
   "avgLoot": 2252.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "AGENT~FuRiOuS",
-  "tag": "#LVYGJQGRP",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 1025,
-  "avgLoot": 1025.0
  },
  {
   "seasonId": "2025-12-05T07:00:00Z",
