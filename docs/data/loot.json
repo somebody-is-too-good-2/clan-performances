@@ -76974,13 +76974,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T19:54:46Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145
-   },
-   {
     "time": "2026-11-12T19:57:57Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -108333,17 +108326,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T19:53:46Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T20:31:40Z",
     "gold": 1035000,
@@ -144411,17 +144393,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T19:56:27Z",
-    "gold": 1823418,
-    "elixir": 1983404,
-    "darkElixir": 13115,
-    "battleTime": 122,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T20:00:18Z",
     "gold": 3225317,
     "elixir": 2252706,
@@ -163731,27 +163702,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T19:55:21Z",
-    "gold": 32466,
-    "elixir": 34628,
-    "darkElixir": 9261,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-12T19:56:22Z",
-    "gold": 47761,
-    "elixir": 129381,
-    "darkElixir": 7960,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-12T19:57:13Z",
-    "gold": 159231,
-    "elixir": 176317,
-    "darkElixir": 9719,
-    "battleTime": 34
-   },
    {
     "time": "2026-11-12T19:58:53Z",
     "gold": 43267,
@@ -242309,7 +242259,7 @@
  {
   "tag": "#GUVG8U2JR",
   "name": "Bang Luxy",
-  "clan": "INDONESIA",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -254461,7 +254411,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "Mount Pegasus",
   "th": 15,
   "entries": [
    {
