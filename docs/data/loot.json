@@ -68141,13 +68141,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T06:22:33Z",
-    "gold": 89481,
-    "elixir": 360956,
-    "darkElixir": 3944,
-    "battleTime": 44
-   },
-   {
     "time": "2026-11-12T07:57:18Z",
     "gold": 593354,
     "elixir": 616055,
@@ -132576,27 +132569,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T06:24:11Z",
-    "gold": 0,
-    "elixir": 86328,
-    "darkElixir": 9576,
-    "battleTime": 5
-   },
-   {
-    "time": "2026-11-12T06:24:56Z",
-    "gold": 423517,
-    "elixir": 409918,
-    "darkElixir": 21350,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-12T06:25:48Z",
-    "gold": 665841,
-    "elixir": 452600,
-    "darkElixir": 16485,
-    "battleTime": 31
-   },
    {
     "time": "2026-11-12T06:28:25Z",
     "gold": 104872,
@@ -208764,13 +208736,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T06:26:02Z",
-    "gold": 811083,
-    "elixir": 497726,
-    "darkElixir": 13313,
-    "battleTime": 14
-   },
-   {
     "time": "2026-11-12T06:26:54Z",
     "gold": 597280,
     "elixir": 578867,
@@ -237118,7 +237083,7 @@
  {
   "tag": "#G22P2VVCR",
   "name": "قـيـس",
-  "clan": "عالم المافيا ☠️",
+  "clan": "الفاتح",
   "th": 16,
   "entries": [
    {
@@ -239365,7 +239330,7 @@
  {
   "tag": "#GYJJ920GC",
   "name": "ᴀ ꜱ ᴏ ᴍ",
-  "clan": "Syndicate",
+  "clan": "INDOFIGHTER",
   "th": 16,
   "entries": [
    {
@@ -255586,6 +255551,17 @@
     "elixir": 605282,
     "darkElixir": 6218,
     "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T06:23:52Z",
+    "gold": 1406721,
+    "elixir": 1406727,
+    "darkElixir": 10458,
+    "battleTime": 72,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
