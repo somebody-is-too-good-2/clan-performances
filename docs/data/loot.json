@@ -6755,6 +6755,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 11
+   },
+   {
+    "time": "2026-12-14T02:24:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -91905,6 +91916,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-14T02:22:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -165662,27 +165684,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T02:23:24Z",
-    "gold": 521013,
-    "elixir": 947667,
-    "darkElixir": 9066,
-    "battleTime": 35
-   },
-   {
-    "time": "2026-11-12T02:24:26Z",
-    "gold": 510408,
-    "elixir": 598884,
-    "darkElixir": 12963,
-    "battleTime": 45
-   },
-   {
-    "time": "2026-11-12T02:25:20Z",
-    "gold": 201547,
-    "elixir": 251375,
-    "darkElixir": 10635,
-    "battleTime": 24
-   },
-   {
     "time": "2026-11-12T02:28:17Z",
     "gold": 860464,
     "elixir": 1279815,
@@ -180959,6 +180960,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T02:22:44Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T02:26:36Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -214877,17 +214900,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T02:24:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 167,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T02:27:19Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -237919,7 +237931,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "✨.",
+  "clan": "وحوش",
   "th": 16,
   "entries": [
    {
@@ -273098,7 +273110,7 @@
  {
   "tag": "#RPPY92V0P",
   "name": "Prazy",
-  "clan": "THE WARRIOR",
+  "clan": "",
   "th": 6,
   "entries": [
    {
