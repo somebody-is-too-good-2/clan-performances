@@ -15426,17 +15426,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T02:12:55Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 123,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T00:54:51Z",
     "gold": 828000,
     "elixir": 1035000,
@@ -41614,7 +41603,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "Avengers™",
+  "clan": "Clash of clans",
   "th": 19,
   "entries": [
    {
@@ -91894,6 +91883,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T02:12:35Z",
+    "gold": 621000,
+    "elixir": 828000,
+    "darkElixir": 8365,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -165640,27 +165640,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T02:13:01Z",
-    "gold": 1583610,
-    "elixir": 1357997,
-    "darkElixir": 18216,
-    "battleTime": 33
-   },
-   {
-    "time": "2026-11-12T02:14:12Z",
-    "gold": 879736,
-    "elixir": 1009877,
-    "darkElixir": 13875,
-    "battleTime": 50
-   },
-   {
-    "time": "2026-11-12T02:15:54Z",
-    "gold": 520278,
-    "elixir": 186817,
-    "darkElixir": 15426,
-    "battleTime": 66
-   },
-   {
     "time": "2026-11-12T02:20:03Z",
     "gold": 1507167,
     "elixir": 1382747,
@@ -198490,7 +198469,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 16,
   "entries": [
    {
@@ -201155,6 +201134,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T02:12:11Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 149,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -230535,7 +230525,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "angeli e demoni",
+  "clan": "kz",
   "th": 16,
   "entries": [
    {
@@ -262854,7 +262844,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "CWL Mester",
+  "clan": "BEZ NAZWY",
   "th": 14,
   "entries": [
    {
