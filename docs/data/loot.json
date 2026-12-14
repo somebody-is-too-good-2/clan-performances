@@ -10931,17 +10931,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T18:48:46Z",
-    "gold": 972418,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 179,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
-   {
     "time": "2026-11-12T18:53:32Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -27522,17 +27511,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T18:47:44Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T11:29:05Z",
     "gold": 882333,
@@ -67106,17 +67084,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T18:49:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 131,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T18:52:00Z",
     "gold": 1035000,
@@ -110054,34 +110021,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T18:47:06Z",
-    "gold": 543742,
-    "elixir": 448320,
-    "darkElixir": 14922,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-12T18:47:24Z",
-    "gold": 818050,
-    "elixir": 808432,
-    "darkElixir": 9860,
-    "battleTime": 10
-   },
-   {
-    "time": "2026-11-12T18:47:52Z",
-    "gold": 884698,
-    "elixir": 832861,
-    "darkElixir": 18706,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-12T18:48:38Z",
-    "gold": 1205910,
-    "elixir": 1023799,
-    "darkElixir": 12593,
-    "battleTime": 29
-   },
-   {
     "time": "2026-11-12T18:59:22Z",
     "gold": 351656,
     "elixir": 785865,
@@ -145346,17 +145285,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T18:49:23Z",
-    "gold": 1113224,
-    "elixir": 1221915,
-    "darkElixir": 12665,
-    "battleTime": 86,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T19:34:54Z",
     "gold": 1289369,
@@ -251709,7 +251637,7 @@
  {
   "tag": "#R20JPGL9R",
   "name": "Legend⚡ABIR 2.0",
-  "clan": "",
+  "clan": "base",
   "th": 15,
   "entries": [
    {
@@ -252151,6 +252079,17 @@
     "elixir": 4026604,
     "darkElixir": 20759,
     "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T18:50:49Z",
+    "gold": 2290541,
+    "elixir": 2700220,
+    "darkElixir": 35210,
+    "battleTime": 180,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
