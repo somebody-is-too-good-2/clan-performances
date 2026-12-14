@@ -80859,27 +80859,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T15:49:02Z",
-    "gold": 405324,
-    "elixir": 458671,
-    "darkElixir": 6526,
-    "battleTime": 39
-   },
-   {
-    "time": "2026-11-12T15:50:36Z",
-    "gold": 884036,
-    "elixir": 1172137,
-    "darkElixir": 10424,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-12T15:51:22Z",
-    "gold": 231989,
-    "elixir": 176225,
-    "darkElixir": 3580,
-    "battleTime": 28
-   },
-   {
     "time": "2026-11-12T16:44:06Z",
     "gold": 438957,
     "elixir": 519811,
@@ -114157,27 +114136,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T15:49:06Z",
-    "gold": 599291,
-    "elixir": 717851,
-    "darkElixir": 8239,
-    "battleTime": 57
-   },
-   {
-    "time": "2026-11-12T15:51:16Z",
-    "gold": 1944401,
-    "elixir": 750659,
-    "darkElixir": 5299,
-    "battleTime": 77
-   },
-   {
-    "time": "2026-11-12T15:52:15Z",
-    "gold": 572749,
-    "elixir": 754612,
-    "darkElixir": 10396,
-    "battleTime": 44
-   },
-   {
     "time": "2026-11-12T15:53:43Z",
     "gold": 977200,
     "elixir": 1481993,
@@ -127473,6 +127431,17 @@
     "elixir": 180328,
     "darkElixir": 3129,
     "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T15:52:40Z",
+    "gold": 2207462,
+    "elixir": 2212383,
+    "darkElixir": 17611,
+    "battleTime": 100,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -174924,7 +174893,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "",
+  "clan": "persian 023",
   "th": 17,
   "entries": [
    {
@@ -237255,7 +237224,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "تنانين كلاش",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -260845,17 +260814,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-12T15:48:57Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 127,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-13T08:35:02Z",
     "gold": 1023000,
