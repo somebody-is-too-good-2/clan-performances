@@ -95628,6 +95628,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T15:13:44Z",
+    "gold": 1712504,
+    "elixir": 1671108,
+    "darkElixir": 11097,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-14T15:17:19Z",
+    "gold": 798942,
+    "elixir": 609953,
+    "darkElixir": 5940,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -165848,34 +165870,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T15:13:18Z",
-    "gold": 119168,
-    "elixir": 85938,
-    "darkElixir": 10113,
-    "battleTime": 21
-   },
-   {
-    "time": "2026-11-12T15:14:34Z",
-    "gold": 771458,
-    "elixir": 937195,
-    "darkElixir": 12000,
-    "battleTime": 27
-   },
-   {
-    "time": "2026-11-12T15:15:56Z",
-    "gold": 0,
-    "elixir": 79661,
-    "darkElixir": 9240,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-12T15:17:11Z",
-    "gold": 329745,
-    "elixir": 393049,
-    "darkElixir": 8700,
-    "battleTime": 51
-   },
-   {
     "time": "2026-11-12T15:18:29Z",
     "gold": 794465,
     "elixir": 596577,
@@ -226600,28 +226594,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T15:13:33Z",
-    "gold": 421123,
-    "elixir": 885974,
-    "darkElixir": 15192,
-    "battleTime": 76,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-12T15:15:59Z",
-    "gold": 629297,
-    "elixir": 1812068,
-    "darkElixir": 11737,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T05:58:57Z",
     "gold": 824289,
     "elixir": 881544,
@@ -245456,7 +245428,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "将进酒.君莫笑",
+  "clan": "# REQ AND LEAVE",
   "th": 15,
   "entries": [
    {
