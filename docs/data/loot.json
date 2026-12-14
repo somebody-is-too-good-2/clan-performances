@@ -15426,28 +15426,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T02:07:20Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 105,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-12T02:09:48Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 96,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T02:12:55Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -75678,6 +75656,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-14T02:07:50Z",
+    "gold": 1537676,
+    "elixir": 918897,
+    "darkElixir": 11565,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -77674,7 +77663,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -91890,6 +91879,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T02:08:14Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -158358,7 +158358,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -165639,41 +165639,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T02:07:21Z",
-    "gold": 694391,
-    "elixir": 532495,
-    "darkElixir": 12003,
-    "battleTime": 13
-   },
-   {
-    "time": "2026-11-12T02:08:45Z",
-    "gold": 1733666,
-    "elixir": 1211289,
-    "darkElixir": 7795,
-    "battleTime": 61
-   },
-   {
-    "time": "2026-11-12T02:09:54Z",
-    "gold": 843481,
-    "elixir": 962845,
-    "darkElixir": 10535,
-    "battleTime": 49
-   },
-   {
-    "time": "2026-11-12T02:10:35Z",
-    "gold": 500196,
-    "elixir": 283902,
-    "darkElixir": 11729,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-12T02:11:31Z",
-    "gold": 1037977,
-    "elixir": 926222,
-    "darkElixir": 9144,
-    "battleTime": 37
-   },
    {
     "time": "2026-11-12T02:13:01Z",
     "gold": 1583610,
@@ -198525,7 +198490,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "# REQ AND LEAVE",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -230570,7 +230535,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "INDOFIGHTER",
+  "clan": "angeli e demoni",
   "th": 16,
   "entries": [
    {
@@ -262889,7 +262854,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "PIRATES OF COC",
+  "clan": "CWL Mester",
   "th": 14,
   "entries": [
    {
@@ -273128,14 +273093,14 @@
  {
   "tag": "#GL9UC9LL2",
   "name": "Lil Prazy",
-  "clan": "Syndicate",
+  "clan": "Reaper crew",
   "th": 6,
   "entries": []
  },
  {
   "tag": "#RPPY92V0P",
   "name": "Prazy",
-  "clan": "Reaper crew",
+  "clan": "THE WARRIOR",
   "th": 6,
   "entries": [
    {
