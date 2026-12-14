@@ -11100,6 +11100,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-14T10:14:10Z",
+    "gold": 888259,
+    "elixir": 1926938,
+    "darkElixir": 2741,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -127887,6 +127898,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T10:15:42Z",
+    "gold": 1669729,
+    "elixir": 1688532,
+    "darkElixir": 8832,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
    }
   ]
  },
@@ -146582,6 +146604,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-14T10:12:12Z",
+    "gold": 441593,
+    "elixir": 408047,
+    "darkElixir": 13888,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-14T10:13:46Z",
+    "gold": 1770966,
+    "elixir": 152445,
+    "darkElixir": 6113,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-14T10:14:46Z",
+    "gold": 806263,
+    "elixir": 682022,
+    "darkElixir": 4313,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-14T10:16:40Z",
+    "gold": 1521777,
+    "elixir": 1489062,
+    "darkElixir": 916,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
@@ -215519,7 +215585,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "fc",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -260274,7 +260340,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "الكهف المظلم",
+  "clan": "the red devils",
   "th": 15,
   "entries": [
    {
