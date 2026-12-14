@@ -23051,6 +23051,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T08:45:27Z",
+    "gold": 1897396,
+    "elixir": 1897223,
+    "darkElixir": 10574,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -68038,34 +68049,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T08:41:41Z",
-    "gold": 293923,
-    "elixir": 414974,
-    "darkElixir": 655,
-    "battleTime": 26
-   },
-   {
-    "time": "2026-11-12T08:44:38Z",
-    "gold": 1264248,
-    "elixir": 1229595,
-    "darkElixir": 9097,
-    "battleTime": 36
-   },
-   {
-    "time": "2026-11-12T08:45:30Z",
-    "gold": 1813713,
-    "elixir": 1732498,
-    "darkElixir": 4385,
-    "battleTime": 32
-   },
-   {
-    "time": "2026-11-12T08:46:29Z",
-    "gold": 247425,
-    "elixir": 250074,
-    "darkElixir": 1410,
-    "battleTime": 42
-   },
-   {
     "time": "2026-11-12T08:48:17Z",
     "gold": 756338,
     "elixir": 271492,
@@ -76385,7 +76368,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -114624,13 +114607,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T08:45:40Z",
-    "gold": 535510,
-    "elixir": 546727,
-    "darkElixir": 4086,
-    "battleTime": 45
-   },
    {
     "time": "2026-11-12T15:49:06Z",
     "gold": 599291,
