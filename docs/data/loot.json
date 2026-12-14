@@ -6806,20 +6806,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T17:31:08Z",
-    "gold": 994123,
-    "elixir": 899026,
-    "darkElixir": 14275,
-    "battleTime": 27
-   },
-   {
-    "time": "2026-11-12T17:31:55Z",
-    "gold": 757222,
-    "elixir": 1450286,
-    "darkElixir": 11558,
-    "battleTime": 32
-   },
-   {
     "time": "2026-11-12T17:32:48Z",
     "gold": 862012,
     "elixir": 821995,
@@ -10986,20 +10972,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T17:27:57Z",
-    "gold": 1117188,
-    "elixir": 1444103,
-    "darkElixir": 13932,
-    "battleTime": 53
-   },
-   {
-    "time": "2026-11-12T17:31:00Z",
-    "gold": 1646198,
-    "elixir": 1710852,
-    "darkElixir": 5491,
-    "battleTime": 50
-   },
    {
     "time": "2026-11-12T17:32:46Z",
     "gold": 1221232,
@@ -27691,13 +27663,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T17:28:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152
-   },
    {
     "time": "2026-11-12T17:32:37Z",
     "gold": 414000,
@@ -48061,7 +48026,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "",
+  "clan": "Elite kings",
   "th": 19,
   "entries": [
    {
@@ -207163,50 +207128,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T17:27:28Z",
-    "gold": 926096,
-    "elixir": 972951,
-    "darkElixir": 9806,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-12T17:29:56Z",
-    "gold": 618446,
-    "elixir": 544748,
-    "darkElixir": 8315,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-12T17:31:13Z",
-    "gold": 803389,
-    "elixir": 809562,
-    "darkElixir": 17790,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
-   {
-    "time": "2026-11-12T17:32:05Z",
-    "gold": 1020940,
-    "elixir": 890099,
-    "darkElixir": 10597,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
     "time": "2026-11-12T17:33:27Z",
     "gold": 577075,
     "elixir": 626583,
@@ -233157,7 +233078,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "اميرة 124",
+  "clan": "الهواشم313",
   "th": 16,
   "entries": [
    {
@@ -243784,7 +243705,7 @@
  {
   "tag": "#GUVG8U2JR",
   "name": "Bang Luxy",
-  "clan": "Auto DC",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -252209,6 +252130,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T17:31:05Z",
+    "gold": 819200,
+    "elixir": 819200,
+    "darkElixir": 8248,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 99
    }
   ]
  },
@@ -259189,7 +259121,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "",
+  "clan": "الكهف المظلم",
   "th": 15,
   "entries": [
    {
