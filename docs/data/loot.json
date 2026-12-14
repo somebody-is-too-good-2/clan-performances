@@ -3838,7 +3838,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -56590,17 +56590,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T05:14:34Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T05:19:24Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -78677,7 +78666,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "INDIAN ARMY",
+  "clan": "⚡ SOUL SOCIETY⚡",
   "th": 19,
   "entries": [
    {
@@ -110773,6 +110762,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-14T05:13:21Z",
+    "gold": 264564,
+    "elixir": 220982,
+    "darkElixir": 3275,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -132494,62 +132494,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T05:11:55Z",
-    "gold": 631198,
-    "elixir": 0,
-    "darkElixir": 10060,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-12T05:12:40Z",
-    "gold": 132709,
-    "elixir": 74244,
-    "darkElixir": 10781,
-    "battleTime": 23
-   },
-   {
-    "time": "2026-11-12T05:13:32Z",
-    "gold": 571957,
-    "elixir": 619154,
-    "darkElixir": 10456,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-12T05:13:59Z",
-    "gold": 33582,
-    "elixir": 64146,
-    "darkElixir": 11571,
-    "battleTime": 5
-   },
-   {
-    "time": "2026-11-12T05:14:39Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 8476,
-    "battleTime": 5
-   },
-   {
-    "time": "2026-11-12T05:15:24Z",
-    "gold": 30000,
-    "elixir": 50000,
-    "darkElixir": 8518,
-    "battleTime": 21
-   },
-   {
-    "time": "2026-11-12T05:15:57Z",
-    "gold": 264144,
-    "elixir": 423643,
-    "darkElixir": 10878,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-12T05:16:36Z",
-    "gold": 247964,
-    "elixir": 309204,
-    "darkElixir": 11516,
-    "battleTime": 13
-   },
-   {
     "time": "2026-11-12T05:18:27Z",
     "gold": 272583,
     "elixir": 467508,
@@ -145306,6 +145250,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-14T05:15:36Z",
+    "gold": 1990443,
+    "elixir": 1991210,
+    "darkElixir": 12485,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -177574,7 +177529,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "WaR-KiiNGz",
   "th": 17,
   "entries": [
    {
@@ -199784,7 +199739,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -202497,6 +202452,50 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-14T02:53:51Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-14T03:50:01Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T03:53:06Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T04:13:38Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 2062,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
