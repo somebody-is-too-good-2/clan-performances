@@ -27650,6 +27650,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-14T04:12:18Z",
+    "gold": 1536669,
+    "elixir": 187207,
+    "darkElixir": 10432,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-14T04:12:44Z",
+    "gold": 567358,
+    "elixir": 163427,
+    "darkElixir": 6515,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-14T04:13:06Z",
+    "gold": 548519,
+    "elixir": 272930,
+    "darkElixir": 1466,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -35783,6 +35816,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T04:13:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -97384,20 +97428,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T04:12:14Z",
-    "gold": 1021372,
-    "elixir": 819555,
-    "darkElixir": 9653,
-    "battleTime": 56
-   },
-   {
-    "time": "2026-11-12T04:13:40Z",
-    "gold": 268279,
-    "elixir": 138654,
-    "darkElixir": 1161,
-    "battleTime": 57
-   },
    {
     "time": "2026-11-12T16:15:33Z",
     "gold": 786792,
@@ -164150,17 +164180,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T04:16:24Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T04:19:07Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -199156,7 +199175,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {

@@ -797,6 +797,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "TEGH THE GREAT",
+  "tag": "#2R9JLPL9Y",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 33078,
+  "avgLoot": 5513.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Chief Kugo",
   "tag": "#Y9JPGRURQ",
   "attacks": 6,
@@ -2299,19 +2312,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "TEGH THE GREAT",
-  "tag": "#2R9JLPL9Y",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 15383,
-  "avgLoot": 5127.7
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
