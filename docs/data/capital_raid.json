@@ -1326,6 +1326,19 @@
   "avgLoot": 4551.3
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "[SPP] Stephan",
+  "tag": "#Q882U0V8L",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27007,
+  "avgLoot": 4501.2
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2078,19 +2091,6 @@
   "missed": null,
   "loot": 20522,
   "avgLoot": 3420.3
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "[SPP] Stephan",
-  "tag": "#Q882U0V8L",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 19857,
-  "avgLoot": 4964.2
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
