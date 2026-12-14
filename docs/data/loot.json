@@ -32407,20 +32407,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T22:20:05Z",
-    "gold": 818135,
-    "elixir": 780475,
-    "darkElixir": 7845,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-12T22:21:00Z",
-    "gold": 896041,
-    "elixir": 1815155,
-    "darkElixir": 25224,
-    "battleTime": 39
-   },
-   {
     "time": "2026-11-12T22:22:14Z",
     "gold": 1615181,
     "elixir": 2214247,
@@ -128716,34 +128702,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T22:18:10Z",
-    "gold": 2229593,
-    "elixir": 1569746,
-    "darkElixir": 12924,
-    "battleTime": 57
-   },
-   {
-    "time": "2026-11-12T22:19:01Z",
-    "gold": 107008,
-    "elixir": 124306,
-    "darkElixir": 11110,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-12T22:20:10Z",
-    "gold": 471753,
-    "elixir": 1595107,
-    "darkElixir": 11024,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-12T22:21:03Z",
-    "gold": 148940,
-    "elixir": 193400,
-    "darkElixir": 8166,
-    "battleTime": 29
-   },
-   {
     "time": "2026-11-12T22:23:54Z",
     "gold": 928884,
     "elixir": 255897,
@@ -143370,28 +143328,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T22:19:15Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 116,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-12T22:21:53Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 116,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T22:24:32Z",
     "gold": 1025000,
@@ -218430,6 +218366,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-14T22:20:26Z",
+    "gold": 1025000,
+    "elixir": 851464,
+    "darkElixir": 10320,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
