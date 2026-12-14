@@ -55558,7 +55558,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "Master Kingz",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -60793,13 +60793,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T05:08:42Z",
-    "gold": 1204475,
-    "elixir": 1266597,
-    "darkElixir": 12972,
-    "battleTime": 165
-   },
    {
     "time": "2026-11-12T05:44:18Z",
     "gold": 1602547,
@@ -67424,6 +67417,39 @@
     "elixir": 1812907,
     "darkElixir": 10225,
     "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:06:49Z",
+    "gold": 1809618,
+    "elixir": 1710650,
+    "darkElixir": 7262,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-14T05:08:35Z",
+    "gold": 863969,
+    "elixir": 1379498,
+    "darkElixir": 1101,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-14T05:11:39Z",
+    "gold": 1002909,
+    "elixir": 1782335,
+    "darkElixir": 12654,
+    "battleTime": 100,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -78651,7 +78677,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "BEG FOR MERCY 2",
+  "clan": "INDIAN ARMY",
   "th": 19,
   "entries": [
    {
@@ -110736,6 +110762,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:09:53Z",
+    "gold": 727230,
+    "elixir": 641016,
+    "darkElixir": 13381,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -184686,7 +184723,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Noble Chaos",
+  "clan": "CWL",
   "th": 17,
   "entries": [
    {
@@ -196556,6 +196593,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:07:54Z",
+    "gold": 911306,
+    "elixir": 890807,
+    "darkElixir": 9901,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:11:27Z",
+    "gold": 880946,
+    "elixir": 1462677,
+    "darkElixir": 6284,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 93
    }
   ]
  },
@@ -273178,7 +273237,7 @@
  {
   "tag": "#LGGQR0YRL",
   "name": "JeRRy3",
-  "clan": "Syndicate",
+  "clan": "",
   "th": 10,
   "entries": [
    {
