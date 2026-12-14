@@ -76974,13 +76974,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T19:31:09Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 146
-   },
-   {
     "time": "2026-11-12T19:33:45Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -254857,7 +254850,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "~ДРЕВНИЕ РУСЫ~",
+  "clan": "req and..",
   "th": 15,
   "entries": [
    {
@@ -255940,7 +255933,7 @@
  {
   "tag": "#9P9GRLCPJ",
   "name": "WE MD. NAHIDUL",
-  "clan": "KING WITH BD",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -256646,6 +256639,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T18:36:30Z",
+    "gold": 506741,
+    "elixir": 613800,
+    "darkElixir": 10300,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-14T19:30:07Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
