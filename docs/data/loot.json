@@ -6849,7 +6849,7 @@
  {
   "tag": "#U0J88QLL",
   "name": "asianmaster8",
-  "clan": "Band of Reapers",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -67604,7 +67604,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "ALPHA EMPIRE",
+  "clan": "4EVR",
   "th": 19,
   "entries": [
    {
@@ -199801,20 +199801,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T07:06:58Z",
-    "gold": 790721,
-    "elixir": 682248,
-    "darkElixir": 9423,
-    "battleTime": 16
-   },
-   {
-    "time": "2026-11-12T07:09:34Z",
-    "gold": 856348,
-    "elixir": 979809,
-    "darkElixir": 3872,
-    "battleTime": 106
-   },
-   {
     "time": "2026-11-12T07:20:18Z",
     "gold": 12117,
     "elixir": 68244,
@@ -211471,6 +211457,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-14T07:09:15Z",
+    "gold": 1271055,
+    "elixir": 1065352,
+    "darkElixir": 11537,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -255615,6 +255612,28 @@
     "elixir": 954396,
     "darkElixir": 16329,
     "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:08:35Z",
+    "gold": 828838,
+    "elixir": 711609,
+    "darkElixir": 7698,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:10:27Z",
+    "gold": 758090,
+    "elixir": 1112406,
+    "darkElixir": 3304,
+    "battleTime": 64,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
