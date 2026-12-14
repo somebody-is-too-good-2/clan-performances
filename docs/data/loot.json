@@ -91106,20 +91106,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T22:47:14Z",
-    "gold": 310449,
-    "elixir": 175241,
-    "darkElixir": 8572,
-    "battleTime": 65
-   },
-   {
-    "time": "2026-11-12T22:48:07Z",
-    "gold": 113612,
-    "elixir": 184336,
-    "darkElixir": 15972,
-    "battleTime": 39
-   },
-   {
     "time": "2026-11-13T00:09:12Z",
     "gold": 541311,
     "elixir": 1329409,
@@ -107791,6 +107777,17 @@
     "elixir": 2065933,
     "darkElixir": 14301,
     "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T22:46:54Z",
+    "gold": 1947384,
+    "elixir": 1973623,
+    "darkElixir": 5984,
+    "battleTime": 143,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -131419,27 +131416,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T22:46:53Z",
-    "gold": 1823033,
-    "elixir": 1315625,
-    "darkElixir": 8291,
-    "battleTime": 57
-   },
-   {
-    "time": "2026-11-12T22:47:41Z",
-    "gold": 482964,
-    "elixir": 313944,
-    "darkElixir": 7819,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-12T22:48:57Z",
-    "gold": 1868928,
-    "elixir": 1057088,
-    "darkElixir": 10874,
-    "battleTime": 57
-   },
    {
     "time": "2026-11-12T22:56:47Z",
     "gold": 361835,
@@ -226733,7 +226709,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "",
+  "clan": "Mugen無限",
   "th": 16,
   "entries": [
    {
