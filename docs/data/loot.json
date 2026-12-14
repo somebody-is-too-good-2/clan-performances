@@ -6853,20 +6853,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T08:23:20Z",
-    "gold": 338810,
-    "elixir": 369131,
-    "darkElixir": 11557,
-    "battleTime": 60
-   },
-   {
-    "time": "2026-11-12T08:23:43Z",
-    "gold": 177863,
-    "elixir": 162848,
-    "darkElixir": 9879,
-    "battleTime": 3
-   },
-   {
     "time": "2026-11-12T09:59:42Z",
     "gold": 188905,
     "elixir": 503700,
@@ -192336,7 +192322,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "FAMILY LASKAR",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -211203,6 +211189,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-14T08:21:54Z",
+    "gold": 179689,
+    "elixir": 130102,
+    "darkElixir": 1310,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-14T08:23:07Z",
+    "gold": 717747,
+    "elixir": 681653,
+    "darkElixir": 5973,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-14T08:23:43Z",
+    "gold": 264525,
+    "elixir": 176804,
+    "darkElixir": 4233,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-14T08:24:10Z",
+    "gold": 360611,
+    "elixir": 402310,
+    "darkElixir": 4967,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-14T08:25:00Z",
+    "gold": 843799,
+    "elixir": 940991,
+    "darkElixir": 5397,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-14T08:25:22Z",
+    "gold": 418569,
+    "elixir": 290207,
+    "darkElixir": 1687,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
