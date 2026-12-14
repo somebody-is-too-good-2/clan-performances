@@ -15278,7 +15278,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Dragon King",
+  "clan": "Hacha Salvaje",
   "th": 19,
   "entries": [
    {
@@ -23058,6 +23058,28 @@
     "elixir": 1897223,
     "darkElixir": 10574,
     "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:17:09Z",
+    "gold": 2090127,
+    "elixir": 2045400,
+    "darkElixir": 11402,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:19:57Z",
+    "gold": 1900239,
+    "elixir": 1904425,
+    "darkElixir": 8487,
+    "battleTime": 95,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -163955,17 +163977,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T09:20:10Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
     "time": "2026-11-12T09:23:06Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -220686,6 +220697,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:21:19Z",
+    "gold": 654727,
+    "elixir": 1018361,
+    "darkElixir": 7512,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -245543,7 +245565,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "# REQ AND LEAVE",
+  "clan": "MAHAKALL",
   "th": 15,
   "entries": [
    {
@@ -257603,6 +257625,17 @@
     "elixir": 1948614,
     "darkElixir": 14430,
     "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:17:15Z",
+    "gold": 1400933,
+    "elixir": 2323929,
+    "darkElixir": 12398,
+    "battleTime": 120,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
