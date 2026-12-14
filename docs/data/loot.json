@@ -33229,13 +33229,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T14:32:03Z",
-    "gold": 1006800,
-    "elixir": 926020,
-    "darkElixir": 15263,
-    "battleTime": 34
-   },
-   {
     "time": "2026-11-12T14:44:21Z",
     "gold": 711774,
     "elixir": 736395,
@@ -91359,7 +91352,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "soul ❤️",
+  "clan": "War Rangers",
   "th": 19,
   "entries": [
    {
@@ -95773,6 +95766,17 @@
     "elixir": 1952810,
     "darkElixir": 13145,
     "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T14:33:35Z",
+    "gold": 2051144,
+    "elixir": 2044584,
+    "darkElixir": 13463,
+    "battleTime": 164,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -166051,13 +166055,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T14:36:18Z",
-    "gold": 864413,
-    "elixir": 1063762,
-    "darkElixir": 8630,
-    "battleTime": 36
-   },
-   {
     "time": "2026-11-12T14:38:12Z",
     "gold": 980843,
     "elixir": 777677,
@@ -223265,17 +223262,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-12T14:35:25Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 149,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-13T13:39:46Z",
     "gold": 1024000,
