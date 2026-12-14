@@ -60706,13 +60706,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T05:44:18Z",
-    "gold": 1602547,
-    "elixir": 791958,
-    "darkElixir": 8009,
-    "battleTime": 149
-   },
-   {
     "time": "2026-11-12T05:48:45Z",
     "gold": 886955,
     "elixir": 1004802,
@@ -110872,6 +110865,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 7
+   },
+   {
+    "time": "2026-12-14T05:44:12Z",
+    "gold": 688479,
+    "elixir": 832446,
+    "darkElixir": 13553,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -128286,7 +128290,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "KOTH BY JUICY",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -135644,48 +135648,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T05:42:39Z",
-    "gold": 82340,
-    "elixir": 92452,
-    "darkElixir": 12046,
-    "battleTime": 10
-   },
-   {
-    "time": "2026-11-12T05:43:16Z",
-    "gold": 760000,
-    "elixir": 480000,
-    "darkElixir": 10000,
-    "battleTime": 13
-   },
-   {
-    "time": "2026-11-12T05:44:15Z",
-    "gold": 954960,
-    "elixir": 389002,
-    "darkElixir": 11689,
-    "battleTime": 30
-   },
-   {
-    "time": "2026-11-12T05:44:58Z",
-    "gold": 46242,
-    "elixir": 0,
-    "darkElixir": 11166,
-    "battleTime": 13
-   },
-   {
-    "time": "2026-11-12T05:45:33Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 12149,
-    "battleTime": 4
-   },
-   {
-    "time": "2026-11-12T05:46:22Z",
-    "gold": 98335,
-    "elixir": 23315,
-    "darkElixir": 10260,
-    "battleTime": 13
-   },
    {
     "time": "2026-11-12T05:47:01Z",
     "gold": 245639,
@@ -218519,6 +218481,17 @@
     "elixir": 762586,
     "darkElixir": 2153,
     "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:44:25Z",
+    "gold": 1405456,
+    "elixir": 1444399,
+    "darkElixir": 10919,
+    "battleTime": 107,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
