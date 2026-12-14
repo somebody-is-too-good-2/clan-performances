@@ -69953,6 +69953,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-14T20:14:01Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -117538,13 +117549,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T20:13:32Z",
-    "gold": 548487,
-    "elixir": 703878,
-    "darkElixir": 10749,
-    "battleTime": 19
-   },
-   {
     "time": "2026-11-12T21:24:04Z",
     "gold": 2765949,
     "elixir": 1701874,
@@ -129601,13 +129605,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T20:14:01Z",
-    "gold": 2939980,
-    "elixir": 2080901,
-    "darkElixir": 21012,
-    "battleTime": 89
-   },
    {
     "time": "2026-11-12T21:28:30Z",
     "gold": 0,
@@ -163708,27 +163705,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T20:15:01Z",
-    "gold": 815013,
-    "elixir": 321482,
-    "darkElixir": 18120,
-    "battleTime": 16
-   },
-   {
-    "time": "2026-11-12T20:16:39Z",
-    "gold": 181627,
-    "elixir": 0,
-    "darkElixir": 9652,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-12T20:17:22Z",
-    "gold": 298,
-    "elixir": 120780,
-    "darkElixir": 9220,
-    "battleTime": 18
-   },
    {
     "time": "2026-11-12T20:19:03Z",
     "gold": 138109,
@@ -227309,7 +227285,7 @@
  {
   "tag": "#8RRLJ8Y9U",
   "name": "sahil 2.o",
-  "clan": "IYI Kabila",
+  "clan": "ملوك الحروب ☠️",
   "th": 16,
   "entries": [
    {
@@ -232863,7 +232839,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "عشيرة الشهين",
+  "clan": "The war",
   "th": 16,
   "entries": [
    {
@@ -234791,7 +234767,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "CLANالوحوش",
   "th": 16,
   "entries": [
    {
@@ -254244,7 +254220,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "клан НАШ",
+  "clan": "Hunter Force ||",
   "th": 15,
   "entries": [
    {
