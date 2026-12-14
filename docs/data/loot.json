@@ -35655,6 +35655,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T03:53:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -67103,7 +67114,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "USA warriors",
+  "clan": "TEAM FBI",
   "th": 19,
   "entries": [
    {
@@ -187132,20 +187143,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-12T03:52:03Z",
-    "gold": 531618,
-    "elixir": 1291883,
-    "darkElixir": 16079,
-    "battleTime": 180
-   },
-   {
-    "time": "2026-11-12T03:56:05Z",
-    "gold": 165213,
-    "elixir": 245893,
-    "darkElixir": 8748,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-12T03:59:48Z",
     "gold": 650407,
     "elixir": 663968,
@@ -199061,7 +199058,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
