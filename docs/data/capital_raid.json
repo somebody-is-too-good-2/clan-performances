@@ -1057,6 +1057,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "MiNuTka",
+  "tag": "#8CRU8Q0V0",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 29732,
+  "avgLoot": 4955.3
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "CHAPO GUZHMAN",
   "tag": "#992CCVJPY",
   "attacks": 6,
@@ -2273,19 +2286,6 @@
   "missed": null,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "MiNuTka",
-  "tag": "#8CRU8Q0V0",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14261,
-  "avgLoot": 4753.7
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
