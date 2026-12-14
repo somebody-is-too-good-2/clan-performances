@@ -67611,7 +67611,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "ZOOK",
+  "clan": "HARVESTER ANTS",
   "th": 19,
   "entries": [
    {
@@ -253197,7 +253197,7 @@
  {
   "tag": "#R20JPGL9R",
   "name": "Legend⚡ABIR 2.0",
-  "clan": "",
+  "clan": "Evil Windows 7",
   "th": 15,
   "entries": [
    {
@@ -255351,6 +255351,28 @@
     "elixir": 1433574,
     "darkElixir": 1476,
     "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:46:55Z",
+    "gold": 1125033,
+    "elixir": 328386,
+    "darkElixir": 13440,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:49:49Z",
+    "gold": 1638625,
+    "elixir": 1519500,
+    "darkElixir": 9737,
+    "battleTime": 53,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
