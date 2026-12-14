@@ -67372,6 +67372,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-14T04:47:56Z",
+    "gold": 1587918,
+    "elixir": 1511310,
+    "darkElixir": 9966,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T04:50:04Z",
+    "gold": 2176851,
+    "elixir": 2296628,
+    "darkElixir": 9368,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -110625,6 +110647,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 37
+   },
+   {
+    "time": "2026-12-14T04:49:55Z",
+    "gold": 664872,
+    "elixir": 764241,
+    "darkElixir": 5962,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -132345,20 +132378,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T04:47:50Z",
-    "gold": 55460,
-    "elixir": 321291,
-    "darkElixir": 17394,
-    "battleTime": 8
-   },
-   {
-    "time": "2026-11-12T04:49:36Z",
-    "gold": 1209978,
-    "elixir": 1010866,
-    "darkElixir": 11218,
-    "battleTime": 32
-   },
    {
     "time": "2026-11-12T04:56:19Z",
     "gold": 650416,
@@ -259772,7 +259791,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "انت عمري",
+  "clan": "",
   "th": 15,
   "entries": [
    {
