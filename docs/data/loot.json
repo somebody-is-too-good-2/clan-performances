@@ -10931,20 +10931,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T18:17:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 161
-   },
-   {
-    "time": "2026-11-12T18:20:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 133
-   },
-   {
     "time": "2026-11-12T18:28:13Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -27576,28 +27562,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T18:17:28Z",
-    "gold": 828000,
-    "elixir": 621000,
-    "darkElixir": 8280,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 88
-   },
-   {
-    "time": "2026-11-12T18:20:12Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 83
-   },
    {
     "time": "2026-11-12T18:22:56Z",
     "gold": 621000,
@@ -67238,28 +67202,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T18:16:53Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-12T18:20:09Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 168,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T18:23:51Z",
     "gold": 828000,
     "elixir": 828000,
@@ -75481,7 +75423,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -76355,7 +76297,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "THE WARRIOR",
+  "clan": "50Stars",
   "th": 19,
   "entries": [
    {
@@ -109318,17 +109260,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T18:16:53Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T18:24:54Z",
     "gold": 1035000,
@@ -145419,6 +145350,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-14T18:20:31Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -157734,6 +157676,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-14T18:17:29Z",
+    "gold": 850236,
+    "elixir": 887297,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-14T18:20:53Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -203193,7 +203157,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "ارباب رک",
+  "clan": "اساطیر ایران",
   "th": 16,
   "entries": [
    {
@@ -243434,7 +243398,7 @@
  {
   "tag": "#GUVG8U2JR",
   "name": "Bang Luxy",
-  "clan": "JAVA OF CLANS",
+  "clan": "INDONESIA",
   "th": 15,
   "entries": [
    {
@@ -244327,7 +244291,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "Stear legions",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -251932,6 +251896,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T18:19:16Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 167,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -268727,7 +268702,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "TH12 FC GLOBAL",
+  "clan": "SchizoMaxxing",
   "th": 12,
   "entries": [
    {
