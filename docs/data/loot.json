@@ -10931,13 +10931,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T17:56:54Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173
-   },
-   {
     "time": "2026-11-12T18:12:54Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -38975,50 +38968,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T17:57:23Z",
-    "gold": 973239,
-    "elixir": 1917697,
-    "darkElixir": 11530,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-12T17:58:08Z",
-    "gold": 1215204,
-    "elixir": 1197481,
-    "darkElixir": 26682,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-12T17:59:16Z",
-    "gold": 947149,
-    "elixir": 969477,
-    "darkElixir": 8446,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 27
-   },
-   {
-    "time": "2026-11-12T17:59:56Z",
-    "gold": 107277,
-    "elixir": 114544,
-    "darkElixir": 5511,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
     "time": "2026-11-13T17:00:15Z",
     "gold": 683608,
     "elixir": 518741,
@@ -47910,7 +47859,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "***CRAZY BOYS",
+  "clan": "rezvan",
   "th": 19,
   "entries": [
    {
@@ -54696,6 +54645,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T17:57:55Z",
+    "gold": 962884,
+    "elixir": 1587998,
+    "darkElixir": 2600,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -66770,7 +66730,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "TEAM FBI",
+  "clan": "BROTHER'S",
   "th": 19,
   "entries": [
    {
@@ -67295,13 +67255,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T17:58:51Z",
-    "gold": 828000,
-    "elixir": 661918,
-    "darkElixir": 8280,
-    "battleTime": 161
-   },
    {
     "time": "2026-11-12T18:02:35Z",
     "gold": 1035000,
@@ -77538,7 +77491,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "Child Crush",
   "th": 19,
   "entries": [
    {
@@ -118014,6 +117967,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-14T18:00:13Z",
+    "gold": 1035000,
+    "elixir": 626923,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -143873,28 +143837,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T18:01:21Z",
-    "gold": 510624,
-    "elixir": 374066,
-    "darkElixir": 10847,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 45
-   },
-   {
-    "time": "2026-11-12T18:01:52Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 10099,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 5
-   },
-   {
     "time": "2026-11-12T18:02:53Z",
     "gold": 462580,
     "elixir": 894746,
@@ -145693,6 +145635,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T17:59:01Z",
+    "gold": 1011795,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-14T18:01:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 137,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -190065,6 +190029,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-14T17:57:15Z",
+    "gold": 482495,
+    "elixir": 779315,
+    "darkElixir": 6754,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-14T17:59:28Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -203397,7 +203383,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "BD CLASHER…§…",
+  "clan": "KING AHWAZ",
   "th": 16,
   "entries": [
    {
@@ -244531,7 +244517,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "CoC Fighters",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -252107,6 +252093,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T17:59:48Z",
+    "gold": 1024000,
+    "elixir": 819200,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -255691,7 +255688,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "IR.IRINN",
+  "clan": "",
   "th": 15,
   "entries": [
    {
