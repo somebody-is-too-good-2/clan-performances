@@ -1193,17 +1193,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T20:43:44Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
     "time": "2026-11-12T20:48:26Z",
     "gold": 828000,
     "elixir": 630627,
@@ -52194,6 +52183,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T20:45:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -109393,34 +109393,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T20:44:05Z",
-    "gold": 1479979,
-    "elixir": 906622,
-    "darkElixir": 18603,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-12T20:45:22Z",
-    "gold": 395601,
-    "elixir": 753596,
-    "darkElixir": 7609,
-    "battleTime": 20
-   },
-   {
-    "time": "2026-11-12T20:45:47Z",
-    "gold": 892929,
-    "elixir": 889325,
-    "darkElixir": 9837,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-12T20:46:40Z",
-    "gold": 1685272,
-    "elixir": 2359531,
-    "darkElixir": 9935,
-    "battleTime": 27
-   },
-   {
     "time": "2026-11-12T20:47:28Z",
     "gold": 769766,
     "elixir": 962066,
@@ -144451,13 +144423,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T20:44:08Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 177
-   },
-   {
     "time": "2026-11-12T20:48:10Z",
     "gold": 820000,
     "elixir": 820000,
@@ -163753,41 +163718,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T20:43:12Z",
-    "gold": 561222,
-    "elixir": 0,
-    "darkElixir": 15547,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-12T20:44:28Z",
-    "gold": 136488,
-    "elixir": 312457,
-    "darkElixir": 13385,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-12T20:45:10Z",
-    "gold": 0,
-    "elixir": 426573,
-    "darkElixir": 8366,
-    "battleTime": 16
-   },
-   {
-    "time": "2026-11-12T20:45:36Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 9531,
-    "battleTime": 12
-   },
-   {
-    "time": "2026-11-12T20:46:30Z",
-    "gold": 6846,
-    "elixir": 0,
-    "darkElixir": 10584,
-    "battleTime": 9
-   },
    {
     "time": "2026-11-12T20:47:21Z",
     "gold": 285808,
@@ -184583,13 +184513,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-12T20:46:35Z",
-    "gold": 891511,
-    "elixir": 820000,
-    "darkElixir": 2064,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-12T21:04:44Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -201882,7 +201805,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "یخ فروش جهنم",
+  "clan": "D R A G O N",
   "th": 16,
   "entries": [
    {
@@ -232843,7 +232766,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "The war",
+  "clan": "أساطير العالم",
   "th": 16,
   "entries": [
    {
@@ -254235,7 +254158,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Dog Squad V2",
+  "clan": "☪️NUSANTARA☣️",
   "th": 15,
   "entries": [
    {
@@ -254587,13 +254510,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-12T20:44:30Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 151
-   },
    {
     "time": "2026-11-12T20:53:30Z",
     "gold": 988048,
