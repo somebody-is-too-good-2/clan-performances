@@ -89388,6 +89388,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T20:27:02Z",
+    "gold": 871324,
+    "elixir": 934516,
+    "darkElixir": 10350,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-14T20:30:02Z",
+    "gold": 1035000,
+    "elixir": 621000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
@@ -108405,17 +108427,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T20:31:40Z",
-    "gold": 1035000,
-    "elixir": 562479,
-    "darkElixir": 4657,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 81
-   },
    {
     "time": "2026-11-14T02:29:42Z",
     "gold": 2089291,
@@ -163695,41 +163706,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T20:26:57Z",
-    "gold": 576262,
-    "elixir": 800567,
-    "darkElixir": 8395,
-    "battleTime": 55
-   },
-   {
-    "time": "2026-11-12T20:29:30Z",
-    "gold": 254632,
-    "elixir": 381907,
-    "darkElixir": 8599,
-    "battleTime": 32
-   },
-   {
-    "time": "2026-11-12T20:30:03Z",
-    "gold": 0,
-    "elixir": 315877,
-    "darkElixir": 8480,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-12T20:30:24Z",
-    "gold": 0,
-    "elixir": 2588,
-    "darkElixir": 9168,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-12T20:31:14Z",
-    "gold": 100310,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 16
-   },
-   {
     "time": "2026-11-12T20:32:28Z",
     "gold": 196752,
     "elixir": 224930,
@@ -167424,6 +167400,17 @@
     "elixir": 1580059,
     "darkElixir": 11287,
     "battleTime": 151,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T20:28:55Z",
+    "gold": 944479,
+    "elixir": 989166,
+    "darkElixir": 9497,
+    "battleTime": 140,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -175533,6 +175520,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T20:28:03Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 139,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -254203,7 +254201,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "AFG Bagram",
+  "clan": "",
   "th": 15,
   "entries": [
    {
