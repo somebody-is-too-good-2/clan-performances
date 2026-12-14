@@ -6766,6 +6766,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T02:28:04Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -165684,27 +165695,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T02:28:17Z",
-    "gold": 860464,
-    "elixir": 1279815,
-    "darkElixir": 4788,
-    "battleTime": 47
-   },
-   {
-    "time": "2026-11-12T02:28:47Z",
-    "gold": 793014,
-    "elixir": 642876,
-    "darkElixir": 8181,
-    "battleTime": 16
-   },
-   {
-    "time": "2026-11-12T02:30:02Z",
-    "gold": 651714,
-    "elixir": 583646,
-    "darkElixir": 10084,
-    "battleTime": 27
-   },
-   {
     "time": "2026-11-12T07:52:50Z",
     "gold": 295653,
     "elixir": 392830,
@@ -180982,6 +180972,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-14T02:31:54Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -201202,6 +201203,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-14T02:29:13Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -214899,28 +214911,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-12T02:27:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 151,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-12T02:30:15Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T02:33:07Z",
     "gold": 1035000,
@@ -230545,7 +230535,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "DRAGON EMPIRE",
+  "clan": "Neo Egoísta",
   "th": 16,
   "entries": [
    {
