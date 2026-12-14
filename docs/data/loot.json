@@ -27551,6 +27551,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-14T03:47:03Z",
+    "gold": 912657,
+    "elixir": 834333,
+    "darkElixir": 6642,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 92
    }
   ]
  },
@@ -35618,6 +35629,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T03:46:32Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-14T03:49:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -67070,7 +67103,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "TEAM FBI",
+  "clan": "USA warriors",
   "th": 19,
   "entries": [
    {
@@ -92356,6 +92389,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T03:46:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T03:50:38Z",
+    "gold": 708126,
+    "elixir": 621000,
+    "darkElixir": 6243,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -93313,20 +93368,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T03:46:55Z",
-    "gold": 1000013,
-    "elixir": 860117,
-    "darkElixir": 12187,
-    "battleTime": 37
-   },
-   {
-    "time": "2026-11-12T03:48:01Z",
-    "gold": 1145405,
-    "elixir": 1021410,
-    "darkElixir": 6566,
-    "battleTime": 57
-   },
    {
     "time": "2026-11-12T19:45:35Z",
     "gold": 461929,
@@ -199020,7 +199061,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "",
+  "clan": "Req N Leave",
   "th": 16,
   "entries": [
    {
