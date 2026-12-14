@@ -897,6 +897,19 @@
   "avgLoot": 5331.8
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Dark God 2",
+  "tag": "#GCY8JPU8L",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 31896,
+  "avgLoot": 5316.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2330,14 +2343,14 @@
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Dark God 2",
-  "tag": "#GCY8JPU8L",
-  "attacks": 2,
+  "clanTag": "#2G9J22R0P",
+  "name": "MD. NAHIDUL",
+  "tag": "#8JQR80YVV",
+  "attacks": 4,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 12504,
-  "avgLoot": 6252.0
+  "loot": 13906,
+  "avgLoot": 3476.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -2409,19 +2422,6 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
-  "name": "MD. NAHIDUL",
-  "tag": "#8JQR80YVV",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 3885,
-  "avgLoot": 3885.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
   "name": "Dash",
   "tag": "#J2JJLYYY",
   "attacks": 1,
@@ -2455,6 +2455,19 @@
   "missed": null,
   "loot": 2252,
   "avgLoot": 2252.0
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Adam",
+  "tag": "#90PCYCLY",
+  "attacks": 1,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 1965,
+  "avgLoot": 1965.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
