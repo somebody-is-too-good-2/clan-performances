@@ -199757,41 +199757,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T06:37:03Z",
-    "gold": 671504,
-    "elixir": 692758,
-    "darkElixir": 6785,
-    "battleTime": 33
-   },
-   {
-    "time": "2026-11-12T06:37:34Z",
-    "gold": 837225,
-    "elixir": 839469,
-    "darkElixir": 9855,
-    "battleTime": 15
-   },
-   {
-    "time": "2026-11-12T06:38:47Z",
-    "gold": 1235580,
-    "elixir": 1190703,
-    "darkElixir": 16002,
-    "battleTime": 17
-   },
-   {
-    "time": "2026-11-12T06:39:22Z",
-    "gold": 140966,
-    "elixir": 337459,
-    "darkElixir": 4512,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-12T06:39:42Z",
-    "gold": 68718,
-    "elixir": 157276,
-    "darkElixir": 628,
-    "battleTime": 7
-   },
-   {
     "time": "2026-11-12T07:03:35Z",
     "gold": 1180646,
     "elixir": 82359,
@@ -208680,24 +208645,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T06:38:21Z",
-    "gold": 834618,
-    "elixir": 770437,
-    "darkElixir": 8642,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-12T06:39:19Z",
-    "gold": 397234,
-    "elixir": 582777,
-    "darkElixir": 7067,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 67
-   },
-   {
     "time": "2026-11-12T17:25:40Z",
     "gold": 885450,
     "elixir": 885471,
@@ -211680,7 +211627,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Lemon Choy ссср",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -255495,6 +255442,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T06:38:47Z",
+    "gold": 980229,
+    "elixir": 1045121,
+    "darkElixir": 13415,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T06:40:12Z",
+    "gold": 760607,
+    "elixir": 180477,
+    "darkElixir": 9378,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -274074,7 +274043,7 @@
  {
   "tag": "#GU9LV9PY2",
   "name": "Too Toasty",
-  "clan": "Pancake Platoon",
+  "clan": "Reapore Crew",
   "th": 10,
   "entries": [
    {
