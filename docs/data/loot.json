@@ -67523,7 +67523,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "☢️THE◉⁠‿⁠◉BOYS™",
+  "clan": "ZOOK",
   "th": 19,
   "entries": [
    {
@@ -68048,13 +68048,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T09:14:12Z",
-    "gold": 1698537,
-    "elixir": 2153465,
-    "darkElixir": 15193,
-    "battleTime": 47
-   },
    {
     "time": "2026-11-12T12:38:57Z",
     "gold": 549531,
@@ -163962,28 +163955,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T09:12:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 134,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-12T09:16:10Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T09:20:10Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -257621,6 +257592,17 @@
     "elixir": 1291485,
     "darkElixir": 10516,
     "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:14:19Z",
+    "gold": 1908600,
+    "elixir": 1948614,
+    "darkElixir": 14430,
+    "battleTime": 147,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
