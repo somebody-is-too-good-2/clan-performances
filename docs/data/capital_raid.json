@@ -2327,6 +2327,19 @@
   "avgLoot": 4718.2
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "AGENT~FuRiOuS",
+  "tag": "#LVYGJQGRP",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18506,
+  "avgLoot": 3701.2
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2455,19 +2468,6 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "AGENT~FuRiOuS",
-  "tag": "#LVYGJQGRP",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 4881,
-  "avgLoot": 2440.5
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -3033,6 +3033,19 @@
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
   "clanTag": "#2JR2Y8G0V",
+  "name": "Archived season total (member details unavailable)",
+  "tag": "",
+  "attacks": 0,
+  "attacksAvailable": null,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ended",
+  "clanTag": "#22VU0GV8L",
   "name": "Archived season total (member details unavailable)",
   "tag": "",
   "attacks": 0,

@@ -29493,17 +29493,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T07:00:09Z",
-    "gold": 135184,
-    "elixir": 112100,
-    "darkElixir": 2969,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T17:38:32Z",
     "gold": 955872,
     "elixir": 1105140,
@@ -67615,7 +67604,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "where King 2",
+  "clan": "ALPHA EMPIRE",
   "th": 19,
   "entries": [
    {
@@ -128279,6 +128268,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-14T07:00:19Z",
+    "gold": 1166703,
+    "elixir": 1913015,
+    "darkElixir": 11872,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-14T07:01:12Z",
+    "gold": 792031,
+    "elixir": 1167939,
+    "darkElixir": 1302,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
    }
   ]
  },
@@ -193507,7 +193518,7 @@
  {
   "tag": "#9RY9YC9G8",
   "name": "⚡REX⚡",
-  "clan": "",
+  "clan": "Rite of Passage",
   "th": 17,
   "entries": [
    {
@@ -211448,6 +211459,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-14T06:58:43Z",
+    "gold": 930344,
+    "elixir": 848449,
+    "darkElixir": 8390,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-14T06:59:25Z",
+    "gold": 866358,
+    "elixir": 469325,
+    "darkElixir": 10118,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -225629,7 +225662,7 @@
  {
   "tag": "#L822YGQUV",
   "name": "Mostafa",
-  "clan": "VOLCANO",
+  "clan": "tataky",
   "th": 16,
   "entries": [
    {
@@ -255548,6 +255581,17 @@
     "elixir": 1170319,
     "darkElixir": 7754,
     "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:00:01Z",
+    "gold": 740518,
+    "elixir": 179769,
+    "darkElixir": 7579,
+    "battleTime": 51,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
