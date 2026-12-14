@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "Olympus",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -6852,27 +6852,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T07:55:24Z",
-    "gold": 9038,
-    "elixir": 4515,
-    "darkElixir": 11200,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-12T07:55:59Z",
-    "gold": 550547,
-    "elixir": 425784,
-    "darkElixir": 17799,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-12T07:56:32Z",
-    "gold": 282025,
-    "elixir": 50190,
-    "darkElixir": 13514,
-    "battleTime": 11
-   },
    {
     "time": "2026-11-12T07:57:27Z",
     "gold": 137956,
@@ -23172,6 +23151,17 @@
     "elixir": 2264268,
     "darkElixir": 15676,
     "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:53:15Z",
+    "gold": 2224949,
+    "elixir": 2178617,
+    "darkElixir": 15146,
+    "battleTime": 121,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -67648,7 +67638,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "Time2getswifty",
+  "clan": "fw time 2",
   "th": 19,
   "entries": [
    {
@@ -166678,27 +166668,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T07:52:50Z",
-    "gold": 295653,
-    "elixir": 392830,
-    "darkElixir": 7798,
-    "battleTime": 24
-   },
-   {
-    "time": "2026-11-12T07:54:01Z",
-    "gold": 130074,
-    "elixir": 130074,
-    "darkElixir": 13039,
-    "battleTime": 49
-   },
-   {
-    "time": "2026-11-12T07:55:10Z",
-    "gold": 14210,
-    "elixir": 224306,
-    "darkElixir": 9578,
-    "battleTime": 40
-   },
-   {
     "time": "2026-11-12T07:56:38Z",
     "gold": 389519,
     "elixir": 259590,
@@ -255793,6 +255762,17 @@
     "elixir": 1183725,
     "darkElixir": 3087,
     "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:54:12Z",
+    "gold": 585967,
+    "elixir": 630834,
+    "darkElixir": 7743,
+    "battleTime": 83,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
