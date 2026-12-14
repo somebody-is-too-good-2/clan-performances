@@ -23143,6 +23143,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:40:51Z",
+    "gold": 2042366,
+    "elixir": 2042366,
+    "darkElixir": 11956,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -67615,7 +67626,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "Esports Nepal",
+  "clan": "End Of The ____",
   "th": 19,
   "entries": [
    {
@@ -114979,27 +114990,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T07:39:34Z",
-    "gold": 629987,
-    "elixir": 411513,
-    "darkElixir": 5176,
-    "battleTime": 28
-   },
-   {
-    "time": "2026-11-12T07:40:25Z",
-    "gold": 540108,
-    "elixir": 469727,
-    "darkElixir": 6555,
-    "battleTime": 42
-   },
-   {
-    "time": "2026-11-12T07:41:01Z",
-    "gold": 503693,
-    "elixir": 467490,
-    "darkElixir": 5022,
-    "battleTime": 26
-   },
    {
     "time": "2026-11-12T07:42:00Z",
     "gold": 1077883,
@@ -255778,6 +255768,17 @@
     "elixir": 710181,
     "darkElixir": 13939,
     "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:38:41Z",
+    "gold": 626690,
+    "elixir": 1715011,
+    "darkElixir": 5507,
+    "battleTime": 97,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
