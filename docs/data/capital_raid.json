@@ -2097,6 +2097,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "mini Praz",
+  "tag": "#R0LUUG9Y2",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21726,
+  "avgLoot": 4345.2
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "EK THA PRO",
   "tag": "#LC9LLVCRJ",
   "attacks": 6,
@@ -2234,19 +2247,6 @@
   "missed": null,
   "loot": 12390,
   "avgLoot": 3097.5
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "mini Praz",
-  "tag": "#R0LUUG9Y2",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12000,
-  "avgLoot": 4000.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
