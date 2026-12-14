@@ -60016,20 +60016,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T01:33:32Z",
-    "gold": 603614,
-    "elixir": 764831,
-    "darkElixir": 19135,
-    "battleTime": 156
-   },
-   {
-    "time": "2026-11-12T01:35:59Z",
-    "gold": 476761,
-    "elixir": 1037368,
-    "darkElixir": 11380,
-    "battleTime": 97
-   },
-   {
     "time": "2026-11-12T01:39:00Z",
     "gold": 2706266,
     "elixir": 2732230,
@@ -180892,6 +180878,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T01:33:49Z",
+    "gold": 1362199,
+    "elixir": 934818,
+    "darkElixir": 8509,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T01:35:20Z",
+    "gold": 648428,
+    "elixir": 698088,
+    "darkElixir": 12131,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -238253,7 +238261,7 @@
  {
   "tag": "#QUQY9QY08",
   "name": "╾━╤خـطـاب╤デ︻",
-  "clan": "Syndicate",
+  "clan": "شعبه الجن",
   "th": 16,
   "entries": [
    {
