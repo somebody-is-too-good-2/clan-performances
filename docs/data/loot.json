@@ -55455,7 +55455,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "",
+  "clan": "TwentyWarSeven",
   "th": 19,
   "entries": [
    {
@@ -67523,7 +67523,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "TEAM FBI",
+  "clan": "☢️THE◉⁠‿⁠◉BOYS™",
   "th": 19,
   "entries": [
    {
@@ -78206,7 +78206,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "DARK SKULL",
+  "clan": "One piece",
   "th": 19,
   "entries": [
    {
@@ -91550,7 +91550,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "soul ❤️",
+  "clan": "BURNING FLAMES",
   "th": 19,
   "entries": [
    {
@@ -106867,20 +106867,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T09:06:26Z",
-    "gold": 454864,
-    "elixir": 436349,
-    "darkElixir": 10418,
-    "battleTime": 130
-   },
-   {
-    "time": "2026-11-12T09:08:57Z",
-    "gold": 587834,
-    "elixir": 214400,
-    "darkElixir": 1355,
-    "battleTime": 106
-   },
    {
     "time": "2026-11-12T18:06:35Z",
     "gold": 1969,
@@ -163976,28 +163962,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T09:06:59Z",
-    "gold": 1035000,
-    "elixir": 1026878,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
-    "time": "2026-11-12T09:10:08Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T09:12:52Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -165998,13 +165962,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T09:10:54Z",
-    "gold": 196342,
-    "elixir": 58779,
-    "darkElixir": 8596,
-    "battleTime": 25
-   },
    {
     "time": "2026-11-12T10:30:32Z",
     "gold": 2104283,
@@ -220736,6 +220693,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-14T09:06:33Z",
+    "gold": 1469185,
+    "elixir": 1263227,
+    "darkElixir": 9495,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:09:27Z",
+    "gold": 1790061,
+    "elixir": 1412333,
+    "darkElixir": 12709,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
