@@ -60706,20 +60706,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T06:03:07Z",
-    "gold": 1006934,
-    "elixir": 381272,
-    "darkElixir": 2652,
-    "battleTime": 32
-   },
-   {
-    "time": "2026-11-12T06:05:07Z",
-    "gold": 903069,
-    "elixir": 914927,
-    "darkElixir": 6375,
-    "battleTime": 84
-   },
-   {
     "time": "2026-11-12T06:07:08Z",
     "gold": 988083,
     "elixir": 1074060,
@@ -78554,7 +78540,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "THE SHIELD",
+  "clan": "Avengers",
   "th": 19,
   "entries": [
    {
@@ -110892,6 +110878,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T06:02:42Z",
+    "gold": 1479062,
+    "elixir": 1390072,
+    "darkElixir": 4752,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -135664,13 +135661,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T06:01:35Z",
-    "gold": 1092595,
-    "elixir": 2195416,
-    "darkElixir": 12041,
-    "battleTime": 17
-   },
    {
     "time": "2026-11-12T06:10:10Z",
     "gold": 0,
