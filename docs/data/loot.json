@@ -11113,7 +11113,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -23091,6 +23091,17 @@
     "elixir": 1410865,
     "darkElixir": 10840,
     "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:30:05Z",
+    "gold": 2060921,
+    "elixir": 2060582,
+    "darkElixir": 11034,
+    "battleTime": 92,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -231364,7 +231375,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "",
+  "clan": "REQ AND GO",
   "th": 16,
   "entries": [
    {
