@@ -55387,7 +55387,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "TwentyWarSeven",
+  "clan": "Psilocybe",
   "th": 19,
   "entries": [
    {
@@ -141568,6 +141568,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-14T12:09:24Z",
+    "gold": 904879,
+    "elixir": 544415,
+    "darkElixir": 2554,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
