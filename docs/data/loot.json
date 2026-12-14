@@ -56590,17 +56590,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T05:19:24Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
     "time": "2026-11-12T05:23:14Z",
     "gold": 621000,
     "elixir": 477544,
@@ -92010,7 +91999,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "⚡ Vinashak ⚡",
+  "clan": "Dead Desty",
   "th": 19,
   "entries": [
    {
@@ -110773,6 +110762,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:17:11Z",
+    "gold": 1926240,
+    "elixir": 1794865,
+    "darkElixir": 9214,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:19:14Z",
+    "gold": 182182,
+    "elixir": 182182,
+    "darkElixir": 3227,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-12-14T05:20:19Z",
+    "gold": 1456135,
+    "elixir": 1452079,
+    "darkElixir": 0,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 45
    }
   ]
  },
@@ -132493,34 +132515,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T05:18:27Z",
-    "gold": 272583,
-    "elixir": 467508,
-    "darkElixir": 11547,
-    "battleTime": 74
-   },
-   {
-    "time": "2026-11-12T05:19:03Z",
-    "gold": 41382,
-    "elixir": 2334,
-    "darkElixir": 12286,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-12T05:20:22Z",
-    "gold": 62448,
-    "elixir": 66942,
-    "darkElixir": 10521,
-    "battleTime": 34
-   },
-   {
-    "time": "2026-11-12T05:21:30Z",
-    "gold": 113660,
-    "elixir": 60666,
-    "darkElixir": 17462,
-    "battleTime": 49
-   },
    {
     "time": "2026-11-12T05:22:30Z",
     "gold": 20769,
