@@ -6806,13 +6806,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T16:30:15Z",
-    "gold": 641240,
-    "elixir": 549595,
-    "darkElixir": 13447,
-    "battleTime": 24
-   },
-   {
     "time": "2026-11-12T16:32:00Z",
     "gold": 438166,
     "elixir": 1402952,
@@ -11081,16 +11074,9 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T10:35:30Z",
-    "gold": 3551063,
-    "elixir": 3394021,
-    "darkElixir": 14844,
-    "battleTime": 24
-   },
    {
     "time": "2026-11-12T16:42:51Z",
     "gold": 2519708,
@@ -15240,13 +15226,90 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:27:56Z",
+    "gold": 1848645,
+    "elixir": 1670634,
+    "darkElixir": 13540,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-14T09:29:22Z",
+    "gold": 2317942,
+    "elixir": 1729239,
+    "darkElixir": 14238,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-14T09:33:07Z",
+    "gold": 650990,
+    "elixir": 843309,
+    "darkElixir": 2857,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-14T13:59:10Z",
+    "gold": 678468,
+    "elixir": 457108,
+    "darkElixir": 2024,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-14T13:59:49Z",
+    "gold": 171808,
+    "elixir": 146995,
+    "darkElixir": 765,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-14T14:01:10Z",
+    "gold": 350035,
+    "elixir": 285883,
+    "darkElixir": 4224,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T14:04:33Z",
+    "gold": 236032,
+    "elixir": 76217,
+    "darkElixir": 3164,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Hacha Salvaje",
+  "clan": "TEAM C-VA",
   "th": 19,
   "entries": [
    {
@@ -75896,6 +75959,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-14T16:27:12Z",
+    "gold": 2077898,
+    "elixir": 2071335,
+    "darkElixir": 16910,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T16:28:36Z",
+    "gold": 1621827,
+    "elixir": 2043514,
+    "darkElixir": 9612,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-14T16:30:07Z",
+    "gold": 579476,
+    "elixir": 970710,
+    "darkElixir": 7602,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-14T16:31:15Z",
+    "gold": 776256,
+    "elixir": 1375482,
+    "darkElixir": 3711,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
@@ -78090,50 +78197,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T16:27:31Z",
-    "gold": 1152670,
-    "elixir": 1083464,
-    "darkElixir": 5416,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 91
-   },
-   {
-    "time": "2026-11-12T16:27:57Z",
-    "gold": 850279,
-    "elixir": 654783,
-    "darkElixir": 9790,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-12T16:29:32Z",
-    "gold": 1495388,
-    "elixir": 1399402,
-    "darkElixir": 9180,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 83
-   },
-   {
-    "time": "2026-11-12T16:30:40Z",
-    "gold": 490291,
-    "elixir": 772724,
-    "darkElixir": 6066,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
    {
     "time": "2026-11-12T16:32:08Z",
     "gold": 1158019,
@@ -97207,27 +97270,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T16:28:00Z",
-    "gold": 653996,
-    "elixir": 1603206,
-    "darkElixir": 7240,
-    "battleTime": 56
-   },
-   {
-    "time": "2026-11-12T16:29:24Z",
-    "gold": 1320786,
-    "elixir": 554370,
-    "darkElixir": 9000,
-    "battleTime": 56
-   },
-   {
-    "time": "2026-11-12T16:30:47Z",
-    "gold": 1283414,
-    "elixir": 1098956,
-    "darkElixir": 1877,
-    "battleTime": 56
-   },
    {
     "time": "2026-11-12T16:32:13Z",
     "gold": 510825,
@@ -174952,7 +174994,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "persian 023",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -202312,34 +202354,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-12T16:27:55Z",
-    "gold": 983808,
-    "elixir": 952110,
-    "darkElixir": 10447,
-    "battleTime": 25
-   },
-   {
-    "time": "2026-11-12T16:28:34Z",
-    "gold": 1090719,
-    "elixir": 1053782,
-    "darkElixir": 11340,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-12T16:29:32Z",
-    "gold": 1434043,
-    "elixir": 1305065,
-    "darkElixir": 15319,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-12T16:30:55Z",
-    "gold": 251545,
-    "elixir": 148212,
-    "darkElixir": 6192,
-    "battleTime": 26
-   },
    {
     "time": "2026-11-12T16:32:02Z",
     "gold": 96095,
@@ -259992,7 +260006,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "tiger",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -260220,7 +260234,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "نـفـسي ❤️.",
+  "clan": "أسود الحروب",
   "th": 15,
   "entries": [
    {
@@ -262173,7 +262187,7 @@
  {
   "tag": "#GPR08YYYR",
   "name": "『ᴛᴊ』乂ᴇꜱᴋᴏʙᴀʀ♛",
-  "clan": "Tajikistan 1",
+  "clan": "Tajikistan",
   "th": 15,
   "entries": [
    {
