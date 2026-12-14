@@ -23132,6 +23132,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:32:29Z",
+    "gold": 1384361,
+    "elixir": 2107881,
+    "darkElixir": 13027,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -67604,7 +67615,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "Revenant",
+  "clan": "Esports Nepal",
   "th": 19,
   "entries": [
    {
@@ -203127,13 +203138,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-12T07:32:10Z",
-    "gold": 235517,
-    "elixir": 139339,
-    "darkElixir": 5347,
-    "battleTime": 180
-   },
-   {
     "time": "2026-11-12T08:11:49Z",
     "gold": 167114,
     "elixir": 185037,
@@ -255752,6 +255756,28 @@
     "elixir": 178247,
     "darkElixir": 5974,
     "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:34:11Z",
+    "gold": 1402812,
+    "elixir": 1318328,
+    "darkElixir": 9642,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T07:36:04Z",
+    "gold": 737563,
+    "elixir": 710181,
+    "darkElixir": 13939,
+    "battleTime": 75,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
