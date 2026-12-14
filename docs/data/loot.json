@@ -67350,6 +67350,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T04:43:59Z",
+    "gold": 541155,
+    "elixir": 1060009,
+    "darkElixir": 13274,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T04:45:57Z",
+    "gold": 1448792,
+    "elixir": 1529346,
+    "darkElixir": 9127,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
    }
   ]
  },
@@ -110592,6 +110614,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 19
+   },
+   {
+    "time": "2026-12-14T04:43:13Z",
+    "gold": 473693,
+    "elixir": 1451351,
+    "darkElixir": 165,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 37
    }
   ]
  },
@@ -132312,27 +132345,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T04:42:01Z",
-    "gold": 659860,
-    "elixir": 1159167,
-    "darkElixir": 18098,
-    "battleTime": 38
-   },
-   {
-    "time": "2026-11-12T04:42:31Z",
-    "gold": 211367,
-    "elixir": 126973,
-    "darkElixir": 10141,
-    "battleTime": 9
-   },
-   {
-    "time": "2026-11-12T04:43:37Z",
-    "gold": 742969,
-    "elixir": 154753,
-    "darkElixir": 18339,
-    "battleTime": 46
-   },
    {
     "time": "2026-11-12T04:47:50Z",
     "gold": 55460,
@@ -249995,6 +250007,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-14T04:41:57Z",
+    "gold": 1330543,
+    "elixir": 1702637,
+    "darkElixir": 13683,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T04:44:52Z",
+    "gold": 1735249,
+    "elixir": 1587924,
+    "darkElixir": 13531,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 89
    }
   ]
  },
