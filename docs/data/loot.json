@@ -56590,17 +56590,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T05:39:23Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 2070,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 91
-   },
-   {
     "time": "2026-11-13T13:40:01Z",
     "gold": 621000,
     "elixir": 621000,
@@ -110828,6 +110817,61 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 33
+   },
+   {
+    "time": "2026-12-14T05:37:39Z",
+    "gold": 502460,
+    "elixir": 499041,
+    "darkElixir": 6675,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 24
+   },
+   {
+    "time": "2026-12-14T05:38:09Z",
+    "gold": 770441,
+    "elixir": 1073260,
+    "darkElixir": 6639,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 32
+   },
+   {
+    "time": "2026-12-14T05:39:48Z",
+    "gold": 992669,
+    "elixir": 879833,
+    "darkElixir": 3506,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 24
+   },
+   {
+    "time": "2026-12-14T05:40:45Z",
+    "gold": 652364,
+    "elixir": 857828,
+    "darkElixir": 337,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 28
+   },
+   {
+    "time": "2026-12-14T05:41:05Z",
+    "gold": 118259,
+    "elixir": 39424,
+    "darkElixir": 0,
+    "battleTime": 3,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
    }
   ]
  },
@@ -128242,7 +128286,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "KOTH BY JUICY",
   "th": 19,
   "entries": [
    {
@@ -135600,13 +135644,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T05:41:38Z",
-    "gold": 828892,
-    "elixir": 743211,
-    "darkElixir": 21222,
-    "battleTime": 48
-   },
    {
     "time": "2026-11-12T05:42:39Z",
     "gold": 82340,
@@ -145239,6 +145276,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:36:52Z",
+    "gold": 76140,
+    "elixir": 105633,
+    "darkElixir": 1390,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 25
    }
   ]
  },
@@ -192776,7 +192824,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Band of Reapers",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -218464,6 +218512,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 39
+   },
+   {
+    "time": "2026-12-14T05:41:20Z",
+    "gold": 857268,
+    "elixir": 762586,
+    "darkElixir": 2153,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },

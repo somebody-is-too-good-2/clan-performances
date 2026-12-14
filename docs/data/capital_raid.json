@@ -2162,6 +2162,19 @@
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Adam",
+  "tag": "#90PCYCLY",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22207,
+  "avgLoot": 3701.2
+ },
+ {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "WE MD. NAHIDUL",
   "tag": "#9P9GRLCPJ",
   "attacks": 6,
@@ -2351,19 +2364,6 @@
   "missed": null,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Adam",
-  "tag": "#90PCYCLY",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 6770,
-  "avgLoot": 3385.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
