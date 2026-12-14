@@ -10931,28 +10931,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T18:32:12Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 120,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-12T18:36:10Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 168,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T18:40:40Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -27555,28 +27533,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T18:32:05Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 153,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-12T18:34:49Z",
-    "gold": 551678,
-    "elixir": 654216,
-    "darkElixir": 8280,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 70
-   },
    {
     "time": "2026-11-12T18:39:03Z",
     "gold": 621000,
@@ -67194,17 +67150,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T18:34:58Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 151,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-12T18:38:35Z",
     "gold": 1035000,
@@ -145310,6 +145255,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T18:34:27Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -203139,7 +203095,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "اساطیر ایران",
+  "clan": "D R A G O N",
   "th": 16,
   "entries": [
    {
@@ -237381,7 +237337,7 @@
  {
   "tag": "#GYJJ920GC",
   "name": "ᴀ ꜱ ᴏ ᴍ",
-  "clan": "INDOFIGHTER",
+  "clan": "الوحووش",
   "th": 16,
   "entries": [
    {
@@ -240449,7 +240405,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "BORN To HUNTING",
+  "clan": "DĒMØÑ ÄBYSS",
   "th": 16,
   "entries": [
    {
@@ -252334,6 +252290,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-14T18:34:57Z",
+    "gold": 2784026,
+    "elixir": 4026604,
+    "darkElixir": 20759,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -256560,7 +256527,7 @@
  {
   "tag": "#9P9GRLCPJ",
   "name": "WE MD. NAHIDUL",
-  "clan": "THE WARRIOR",
+  "clan": "KING WITH BD",
   "th": 15,
   "entries": [
    {
