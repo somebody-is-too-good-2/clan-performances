@@ -35930,6 +35930,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-14T04:23:23Z",
+    "gold": 1035000,
+    "elixir": 931500,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -110232,6 +110243,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T04:23:01Z",
+    "gold": 808168,
+    "elixir": 1414196,
+    "darkElixir": 9373,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -164389,28 +164411,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T04:22:17Z",
-    "gold": 1035000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 174,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
-   {
-    "time": "2026-11-12T04:25:10Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T04:28:33Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -166029,7 +166029,7 @@
  {
   "tag": "#2C9PJPQUV",
   "name": "Tilak",
-  "clan": "TEAM PRIME",
+  "clan": "STYLISH TAMILAN",
   "th": 18,
   "entries": [
    {
