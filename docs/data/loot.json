@@ -48772,17 +48772,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T11:53:13Z",
-    "gold": 1049841,
-    "elixir": 904880,
-    "darkElixir": 3782,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
     "time": "2026-11-12T13:04:12Z",
     "gold": 514968,
     "elixir": 435198,
@@ -141546,6 +141535,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T11:52:15Z",
+    "gold": 897752,
+    "elixir": 796525,
+    "darkElixir": 13980,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -215467,7 +215467,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "fc",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -231237,7 +231237,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "fc",
+  "clan": "",
   "th": 16,
   "entries": [
    {
