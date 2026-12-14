@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "Blue Army",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -23183,6 +23183,17 @@
     "elixir": 2179954,
     "darkElixir": 15053,
     "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T10:28:57Z",
+    "gold": 1347288,
+    "elixir": 1156968,
+    "darkElixir": 5902,
+    "battleTime": 125,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -146725,6 +146736,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-14T10:26:12Z",
+    "gold": 778774,
+    "elixir": 1231292,
+    "darkElixir": 3669,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-14T10:27:24Z",
+    "gold": 488040,
+    "elixir": 600409,
+    "darkElixir": 3599,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-14T10:27:59Z",
+    "gold": 468585,
+    "elixir": 1195473,
+    "darkElixir": 6453,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -166158,20 +166202,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T10:30:32Z",
-    "gold": 2104283,
-    "elixir": 2044624,
-    "darkElixir": 10237,
-    "battleTime": 63
-   },
-   {
-    "time": "2026-11-12T10:31:37Z",
-    "gold": 146382,
-    "elixir": 68428,
-    "darkElixir": 9219,
-    "battleTime": 49
-   },
-   {
     "time": "2026-11-12T10:32:29Z",
     "gold": 8985,
     "elixir": 0,
@@ -170219,6 +170249,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T10:27:57Z",
+    "gold": 1513120,
+    "elixir": 1019334,
+    "darkElixir": 10689,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
