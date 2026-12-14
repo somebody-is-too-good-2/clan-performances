@@ -120109,62 +120109,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T08:57:51Z",
-    "gold": 182072,
-    "elixir": 57845,
-    "darkElixir": 10224,
-    "battleTime": 4
-   },
-   {
-    "time": "2026-11-12T08:58:25Z",
-    "gold": 388510,
-    "elixir": 408009,
-    "darkElixir": 15413,
-    "battleTime": 23
-   },
-   {
-    "time": "2026-11-12T08:58:40Z",
-    "gold": 5645,
-    "elixir": 15853,
-    "darkElixir": 9082,
-    "battleTime": 5
-   },
-   {
-    "time": "2026-11-12T08:59:05Z",
-    "gold": 1195401,
-    "elixir": 239687,
-    "darkElixir": 8000,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-12T08:59:57Z",
-    "gold": 526138,
-    "elixir": 207081,
-    "darkElixir": 14140,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-12T09:00:12Z",
-    "gold": 75631,
-    "elixir": 65993,
-    "darkElixir": 7196,
-    "battleTime": 7
-   },
-   {
-    "time": "2026-11-12T09:00:52Z",
-    "gold": 2588039,
-    "elixir": 2580405,
-    "darkElixir": 20281,
-    "battleTime": 35
-   },
-   {
-    "time": "2026-11-12T09:01:22Z",
-    "gold": 791199,
-    "elixir": 777264,
-    "darkElixir": 9048,
-    "battleTime": 17
-   },
-   {
     "time": "2026-11-12T09:01:43Z",
     "gold": 378309,
     "elixir": 640555,
@@ -138820,50 +138764,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T08:57:27Z",
-    "gold": 259965,
-    "elixir": 219716,
-    "darkElixir": 6928,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-12T08:58:50Z",
-    "gold": 697083,
-    "elixir": 767442,
-    "darkElixir": 6079,
-    "battleTime": 53,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
-   {
-    "time": "2026-11-12T09:00:17Z",
-    "gold": 664146,
-    "elixir": 664280,
-    "darkElixir": 7093,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 66
-   },
-   {
-    "time": "2026-11-12T09:00:44Z",
-    "gold": 88069,
-    "elixir": 99080,
-    "darkElixir": 6574,
-    "battleTime": 2,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 5
-   },
    {
     "time": "2026-11-12T09:01:31Z",
     "gold": 931750,
@@ -260299,7 +260199,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "إتحاد العرب",
+  "clan": "الكهف المظلم",
   "th": 15,
   "entries": [
    {
