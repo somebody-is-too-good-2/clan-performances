@@ -60706,13 +60706,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T05:53:53Z",
-    "gold": 1791831,
-    "elixir": 1599641,
-    "darkElixir": 13236,
-    "battleTime": 164
-   },
-   {
     "time": "2026-11-12T05:56:51Z",
     "gold": 1257755,
     "elixir": 1231964,
@@ -110880,6 +110873,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:53:08Z",
+    "gold": 700135,
+    "elixir": 2100590,
+    "darkElixir": 14124,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:56:05Z",
+    "gold": 787442,
+    "elixir": 719738,
+    "darkElixir": 5718,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -135652,20 +135667,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T05:51:58Z",
-    "gold": 511926,
-    "elixir": 449077,
-    "darkElixir": 14226,
-    "battleTime": 18
-   },
-   {
-    "time": "2026-11-12T05:52:39Z",
-    "gold": 1785067,
-    "elixir": 1124123,
-    "darkElixir": 26207,
-    "battleTime": 22
-   },
    {
     "time": "2026-11-12T06:01:35Z",
     "gold": 1092595,
@@ -192744,7 +192745,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "GoodClasher ID",
   "th": 17,
   "entries": [
    {
@@ -243625,7 +243626,7 @@
  {
   "tag": "#8JCLJLVLQ",
   "name": "Amoo 2.0",
-  "clan": "THE WARRIOR",
+  "clan": "Band of Reapers",
   "th": 15,
   "entries": [
    {
