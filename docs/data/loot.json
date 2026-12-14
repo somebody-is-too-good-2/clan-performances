@@ -56590,28 +56590,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T05:23:14Z",
-    "gold": 621000,
-    "elixir": 477544,
-    "darkElixir": 8280,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 1,
-    "destruction": 80
-   },
-   {
-    "time": "2026-11-12T05:25:47Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 170,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 82
-   },
-   {
     "time": "2026-11-12T05:29:10Z",
     "gold": 625428,
     "elixir": 1035000,
@@ -78655,7 +78633,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "friends forever",
   "th": 19,
   "entries": [
    {
@@ -84857,7 +84835,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -110795,6 +110773,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 45
+   },
+   {
+    "time": "2026-12-14T05:24:20Z",
+    "gold": 2077991,
+    "elixir": 1421203,
+    "darkElixir": 14174,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -132516,20 +132505,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T05:22:30Z",
-    "gold": 20769,
-    "elixir": 136706,
-    "darkElixir": 12036,
-    "battleTime": 11
-   },
-   {
-    "time": "2026-11-12T05:23:29Z",
-    "gold": 209345,
-    "elixir": 198030,
-    "darkElixir": 11187,
-    "battleTime": 35
-   },
-   {
     "time": "2026-11-12T06:24:11Z",
     "gold": 0,
     "elixir": 86328,
@@ -135581,13 +135556,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T05:25:59Z",
-    "gold": 702463,
-    "elixir": 1021166,
-    "darkElixir": 25754,
-    "battleTime": 83
-   },
    {
     "time": "2026-11-12T05:27:33Z",
     "gold": 831999,
@@ -202490,6 +202458,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-14T05:22:56Z",
+    "gold": 992660,
+    "elixir": 1047644,
+    "darkElixir": 7557,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T05:25:24Z",
+    "gold": 844992,
+    "elixir": 351790,
+    "darkElixir": 8260,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
