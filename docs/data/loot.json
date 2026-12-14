@@ -68038,13 +68038,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T08:31:15Z",
-    "gold": 856341,
-    "elixir": 1496026,
-    "darkElixir": 14139,
-    "battleTime": 53
-   },
-   {
     "time": "2026-11-12T08:39:24Z",
     "gold": 269117,
     "elixir": 271250,
@@ -114659,27 +114652,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T08:29:16Z",
-    "gold": 595501,
-    "elixir": 579540,
-    "darkElixir": 12049,
-    "battleTime": 46
-   },
-   {
-    "time": "2026-11-12T08:30:13Z",
-    "gold": 2054562,
-    "elixir": 1820108,
-    "darkElixir": 12249,
-    "battleTime": 43
-   },
-   {
-    "time": "2026-11-12T08:31:30Z",
-    "gold": 1627141,
-    "elixir": 1498479,
-    "darkElixir": 11606,
-    "battleTime": 64
-   },
    {
     "time": "2026-11-12T08:45:40Z",
     "gold": 535510,
@@ -211255,6 +211227,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-14T08:26:05Z",
+    "gold": 1216358,
+    "elixir": 985620,
+    "darkElixir": 9917,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-14T08:26:29Z",
+    "gold": 581366,
+    "elixir": 725141,
+    "darkElixir": 4549,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-14T08:27:37Z",
+    "gold": 792862,
+    "elixir": 686044,
+    "darkElixir": 8182,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-14T08:28:02Z",
+    "gold": 528689,
+    "elixir": 643856,
+    "darkElixir": 3870,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-14T08:28:38Z",
+    "gold": 57424,
+    "elixir": 327883,
+    "darkElixir": 3040,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -256038,7 +256065,7 @@
  {
   "tag": "#Q080U8JVL",
   "name": "SHERA.",
-  "clan": "P Defence force",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -269391,7 +269418,7 @@
  {
   "tag": "#GCQV9GC98",
   "name": "Manuel",
-  "clan": "ClashW",
+  "clan": "",
   "th": 12,
   "entries": [
    {
