@@ -6853,55 +6853,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T08:12:40Z",
-    "gold": 1285833,
-    "elixir": 1254359,
-    "darkElixir": 10933,
-    "battleTime": 31
-   },
-   {
-    "time": "2026-11-12T08:13:17Z",
-    "gold": 427410,
-    "elixir": 679377,
-    "darkElixir": 7734,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-12T08:13:32Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 10318,
-    "battleTime": 1
-   },
-   {
-    "time": "2026-11-12T08:14:04Z",
-    "gold": 45754,
-    "elixir": 68625,
-    "darkElixir": 7865,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-12T08:14:45Z",
-    "gold": 185276,
-    "elixir": 286916,
-    "darkElixir": 10224,
-    "battleTime": 14
-   },
-   {
-    "time": "2026-11-12T08:16:01Z",
-    "gold": 885020,
-    "elixir": 687288,
-    "darkElixir": 7712,
-    "battleTime": 35
-   },
-   {
-    "time": "2026-11-12T08:16:27Z",
-    "gold": 678802,
-    "elixir": 388548,
-    "darkElixir": 14011,
-    "battleTime": 13
-   },
-   {
     "time": "2026-11-12T08:18:02Z",
     "gold": 285750,
     "elixir": 166555,
@@ -67592,7 +67543,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "WWEcoc",
+  "clan": "TEAM FBI",
   "th": 19,
   "entries": [
    {
@@ -68117,13 +68068,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T08:15:59Z",
-    "gold": 1436636,
-    "elixir": 1112385,
-    "darkElixir": 17388,
-    "battleTime": 31
-   },
    {
     "time": "2026-11-12T08:16:46Z",
     "gold": 1619660,
@@ -211201,6 +211145,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-14T08:13:12Z",
+    "gold": 281868,
+    "elixir": 281249,
+    "darkElixir": 2238,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-14T08:13:36Z",
+    "gold": 448526,
+    "elixir": 284345,
+    "darkElixir": 4090,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-14T08:14:23Z",
+    "gold": 479185,
+    "elixir": 529045,
+    "darkElixir": 3217,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-14T08:14:44Z",
+    "gold": 596444,
+    "elixir": 528349,
+    "darkElixir": 2076,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-14T08:15:42Z",
+    "gold": 952254,
+    "elixir": 1436377,
+    "darkElixir": 13372,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 87
    }
   ]
  },
@@ -260613,7 +260612,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "حرب القبائل",
   "th": 15,
   "entries": [
    {
