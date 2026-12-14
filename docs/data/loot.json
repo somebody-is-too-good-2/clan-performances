@@ -78125,6 +78125,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-14T12:15:49Z",
+    "gold": 834864,
+    "elixir": 464171,
+    "darkElixir": 5092,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
    }
   ]
  },
@@ -141575,6 +141586,28 @@
     "elixir": 544415,
     "darkElixir": 2554,
     "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T12:12:50Z",
+    "gold": 1051062,
+    "elixir": 1008509,
+    "darkElixir": 11054,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T12:15:36Z",
+    "gold": 1366604,
+    "elixir": 1494611,
+    "darkElixir": 8292,
+    "battleTime": 119,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -260538,7 +260571,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "♚ RoyalStorm ♚",
+  "clan": "challenge",
   "th": 15,
   "entries": [
    {
