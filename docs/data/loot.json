@@ -92147,6 +92147,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T03:24:09Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -267334,17 +267345,6 @@
   "clan": "Reaper Crew",
   "th": 12,
   "entries": [
-   {
-    "time": "2026-11-12T03:25:20Z",
-    "gold": 785044,
-    "elixir": 987000,
-    "darkElixir": 4796,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 90
-   },
    {
     "time": "2026-11-12T03:28:35Z",
     "gold": 587495,
