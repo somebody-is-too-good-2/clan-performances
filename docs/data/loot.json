@@ -27463,6 +27463,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-14T03:37:07Z",
+    "gold": 1510166,
+    "elixir": 902405,
+    "darkElixir": 10833,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-14T03:37:58Z",
+    "gold": 292900,
+    "elixir": 452755,
+    "darkElixir": 6045,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-14T03:39:17Z",
+    "gold": 666856,
+    "elixir": 844130,
+    "darkElixir": 3901,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-14T03:39:50Z",
+    "gold": 482793,
+    "elixir": 397895,
+    "darkElixir": 2106,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
@@ -92231,6 +92275,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T03:39:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 170,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -267433,28 +267488,6 @@
   "clan": "Reaper Crew",
   "th": 12,
   "entries": [
-   {
-    "time": "2026-11-12T03:36:49Z",
-    "gold": 863757,
-    "elixir": 667257,
-    "darkElixir": 10090,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 80
-   },
-   {
-    "time": "2026-11-12T03:39:28Z",
-    "gold": 592200,
-    "elixir": 592200,
-    "darkElixir": 2018,
-    "battleTime": 139,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 59
-   },
    {
     "time": "2026-11-12T03:42:21Z",
     "gold": 778342,
