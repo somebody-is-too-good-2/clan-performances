@@ -92649,7 +92649,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "ROCK EMPIRE",
   "th": 19,
   "entries": [
    {
@@ -134939,13 +134939,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T14:40:10Z",
-    "gold": 2453023,
-    "elixir": 1889447,
-    "darkElixir": 10855,
-    "battleTime": 22
-   },
-   {
     "time": "2026-11-12T20:10:33Z",
     "gold": 3487681,
     "elixir": 3193913,
@@ -152632,17 +152625,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T14:40:55Z",
-    "gold": 554186,
-    "elixir": 861624,
-    "darkElixir": 10579,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-12T14:43:53Z",
     "gold": 731461,
     "elixir": 641645,
@@ -166054,27 +166036,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-12T14:38:12Z",
-    "gold": 980843,
-    "elixir": 777677,
-    "darkElixir": 19187,
-    "battleTime": 100
-   },
-   {
-    "time": "2026-11-12T14:38:46Z",
-    "gold": 0,
-    "elixir": 249964,
-    "darkElixir": 9394,
-    "battleTime": 10
-   },
-   {
-    "time": "2026-11-12T14:40:21Z",
-    "gold": 443983,
-    "elixir": 454530,
-    "darkElixir": 7027,
-    "battleTime": 56
-   },
    {
     "time": "2026-11-12T14:41:50Z",
     "gold": 189942,
@@ -273067,6 +273028,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-14T14:37:55Z",
+    "gold": 152165,
+    "elixir": 216105,
+    "darkElixir": 825,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-14T14:40:07Z",
+    "gold": 452147,
+    "elixir": 193910,
+    "darkElixir": 3014,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
