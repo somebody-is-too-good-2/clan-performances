@@ -2210,6 +2210,19 @@
   "avgLoot": 3033.2
  },
  {
+  "seasonId": "2026-12-11T07:00:00Z",
+  "seasonStart": "2026-12-11T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Utkarsh",
+  "tag": "#9YULCURQ8",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 17805,
+  "avgLoot": 3561.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2234,19 +2247,6 @@
   "missed": null,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2026-12-11T07:00:00Z",
-  "seasonStart": "2026-12-11T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Utkarsh",
-  "tag": "#9YULCURQ8",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14340,
-  "avgLoot": 3585.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
