@@ -49358,17 +49358,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-12T19:11:45Z",
-    "gold": 81110,
-    "elixir": 220340,
-    "darkElixir": 15500,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 33
-   },
-   {
     "time": "2026-11-12T19:11:57Z",
     "gold": 5693,
     "elixir": 8160,
@@ -109898,27 +109887,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-12T19:07:32Z",
-    "gold": 43668,
-    "elixir": 26095,
-    "darkElixir": 12294,
-    "battleTime": 22
-   },
-   {
-    "time": "2026-11-12T19:07:48Z",
-    "gold": 475359,
-    "elixir": 391323,
-    "darkElixir": 13590,
-    "battleTime": 6
-   },
-   {
-    "time": "2026-11-12T19:08:12Z",
-    "gold": 1132223,
-    "elixir": 468227,
-    "darkElixir": 10680,
-    "battleTime": 14
-   },
    {
     "time": "2026-11-12T20:44:05Z",
     "gold": 1479979,
@@ -222244,6 +222212,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T19:11:28Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -232259,7 +232238,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "اميرة 124",
+  "clan": "الهواشم313",
   "th": 16,
   "entries": [
    {
@@ -235648,7 +235627,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "FreeDoM FiGHTER",
+  "clan": "اسود العراق ♥",
   "th": 16,
   "entries": [
    {
@@ -251873,6 +251852,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-14T19:07:17Z",
+    "gold": 965000,
+    "elixir": 965000,
+    "darkElixir": 9970,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-14T19:11:02Z",
+    "gold": 3651572,
+    "elixir": 3721597,
+    "darkElixir": 48046,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -255016,7 +255017,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "A Bad Ending",
+  "clan": "",
   "th": 15,
   "entries": [
    {
