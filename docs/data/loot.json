@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "TEAM⚡KGF",
+  "clan": "The SavORES",
   "th": 19,
   "entries": [
    {
@@ -3838,7 +3838,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -23080,6 +23080,17 @@
     "elixir": 1904425,
     "darkElixir": 8487,
     "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:22:52Z",
+    "gold": 1511765,
+    "elixir": 1410865,
+    "darkElixir": 10840,
+    "battleTime": 117,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -163977,17 +163988,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-12T09:23:06Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T13:07:49Z",
     "gold": 535187,
     "elixir": 406404,
@@ -220704,6 +220704,17 @@
     "elixir": 1018361,
     "darkElixir": 7512,
     "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-14T09:24:38Z",
+    "gold": 1673037,
+    "elixir": 1701192,
+    "darkElixir": 5968,
+    "battleTime": 113,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
