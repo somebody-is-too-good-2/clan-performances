@@ -65824,7 +65824,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "BROTHER'S",
+  "clan": "USA warriors",
   "th": 19,
   "entries": [
    {
@@ -76426,7 +76426,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -133072,6 +133072,17 @@
     "elixir": 2048818,
     "darkElixir": 23114,
     "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:00:11Z",
+    "gold": 2134522,
+    "elixir": 1411073,
+    "darkElixir": 13681,
+    "battleTime": 121,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
