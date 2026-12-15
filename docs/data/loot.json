@@ -74315,7 +74315,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "VALHEIM",
+  "clan": "最强部落",
   "th": 19,
   "entries": [
    {
@@ -76372,6 +76372,28 @@
     "elixir": 2386720,
     "darkElixir": 16086,
     "battleTime": 163,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T12:06:32Z",
+    "gold": 1435019,
+    "elixir": 832931,
+    "darkElixir": 2444,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T12:10:28Z",
+    "gold": 1627185,
+    "elixir": 1647022,
+    "darkElixir": 10722,
+    "battleTime": 151,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -168625,6 +168647,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-15T12:06:40Z",
+    "gold": 656141,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-15T12:09:44Z",
+    "gold": 1035000,
+    "elixir": 942598,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -169156,7 +169200,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "GoRoD GRehoV",
   "th": 17,
   "entries": [
    {
@@ -249373,7 +249417,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Orhales",
+  "clan": "Beamz Academy",
   "th": 15,
   "entries": [
    {
