@@ -122234,13 +122234,24 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T11:12:53Z",
+    "gold": 1408692,
+    "elixir": 1440896,
+    "darkElixir": 1836,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "COC MADNESS",
   "th": 19,
   "entries": [
    {
@@ -134827,6 +134838,17 @@
     "elixir": 2033806,
     "darkElixir": 12967,
     "battleTime": 170,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T11:11:50Z",
+    "gold": 2032989,
+    "elixir": 2047227,
+    "darkElixir": 11472,
+    "battleTime": 168,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -170547,6 +170569,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-15T11:14:35Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -212337,28 +212370,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-13T11:13:44Z",
-    "gold": 1848350,
-    "elixir": 1760043,
-    "darkElixir": 10803,
-    "battleTime": 118,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T11:16:33Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T11:21:05Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -253538,17 +253549,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-13T11:11:49Z",
-    "gold": 582318,
-    "elixir": 613800,
-    "darkElixir": 10300,
-    "battleTime": 157,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 63
-   },
-   {
     "time": "2026-11-13T12:28:12Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -255491,17 +255491,6 @@
   "clan": "Reaper Crew",
   "th": 14,
   "entries": [
-   {
-    "time": "2026-11-13T11:15:49Z",
-    "gold": 781436,
-    "elixir": 821098,
-    "darkElixir": 8988,
-    "battleTime": 85,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
    {
     "time": "2026-11-13T11:54:49Z",
     "gold": 987888,
@@ -261086,7 +261075,7 @@
  {
   "tag": "#R8Q8G298J",
   "name": "(⁠✧⁠Д⁠✧⁠)⁠→WOR",
-  "clan": "EMPIRE",
+  "clan": "Req",
   "th": 12,
   "entries": [
    {
