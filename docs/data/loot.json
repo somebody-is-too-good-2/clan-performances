@@ -10521,17 +10521,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T17:44:55Z",
-    "gold": 1195774,
-    "elixir": 1817741,
-    "darkElixir": 13409,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T18:06:22Z",
     "gold": 0,
     "elixir": 0,
@@ -51291,6 +51280,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T17:44:10Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T17:46:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -142334,17 +142345,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T17:43:55Z",
-    "gold": 621000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 89
-   },
-   {
     "time": "2026-11-13T17:47:35Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -157621,17 +157621,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T17:46:16Z",
-    "gold": 537130,
-    "elixir": 179116,
-    "darkElixir": 8163,
-    "battleTime": 76,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 42
-   },
    {
     "time": "2026-11-13T17:48:52Z",
     "gold": 54089,
@@ -227935,7 +227924,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Moon whispers",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -231882,7 +231871,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "Reaper Crew",
+  "clan": "...",
   "th": 16,
   "entries": [
    {
@@ -264294,7 +264283,7 @@
  {
   "tag": "#R9R98RJU0",
   "name": "@Legend⁷⁵²⁵",
-  "clan": "base",
+  "clan": "",
   "th": 7,
   "entries": [
    {
