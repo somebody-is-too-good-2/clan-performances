@@ -130604,6 +130604,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:29:01Z",
+    "gold": 1812845,
+    "elixir": 1888229,
+    "darkElixir": 10450,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -132918,6 +132929,17 @@
     "elixir": 2448189,
     "darkElixir": 15865,
     "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:31:35Z",
+    "gold": 3783560,
+    "elixir": 2048818,
+    "darkElixir": 23114,
+    "battleTime": 78,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -187786,39 +187808,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-13T04:27:10Z",
-    "gold": 699647,
-    "elixir": 769373,
-    "darkElixir": 18602,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T04:29:32Z",
-    "gold": 1751389,
-    "elixir": 1911389,
-    "darkElixir": 12180,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T04:31:40Z",
-    "gold": 643448,
-    "elixir": 319916,
-    "darkElixir": 6257,
-    "battleTime": 94,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T04:33:52Z",
     "gold": 652108,
     "elixir": 543399,
@@ -207177,7 +207166,7 @@
  {
   "tag": "#GVP8LLG2L",
   "name": "FBI ZEQ !",
-  "clan": "TEAM FBI",
+  "clan": "USA warriors",
   "th": 16,
   "entries": [
    {
@@ -227517,7 +227506,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "",
+  "clan": "REQ N REQ N GO",
   "th": 16,
   "entries": [
    {
@@ -255955,6 +255944,28 @@
     "elixir": 500028,
     "darkElixir": 7797,
     "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:28:29Z",
+    "gold": 1955616,
+    "elixir": 1527157,
+    "darkElixir": 10055,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:30:22Z",
+    "gold": 1500877,
+    "elixir": 1132165,
+    "darkElixir": 7396,
+    "battleTime": 81,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
