@@ -81206,28 +81206,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T22:05:47Z",
-    "gold": 535424,
-    "elixir": 698646,
-    "darkElixir": 10711,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-13T22:06:28Z",
-    "gold": 583007,
-    "elixir": 261047,
-    "darkElixir": 14189,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
     "time": "2026-11-13T22:07:13Z",
     "gold": 891994,
     "elixir": 382025,
@@ -127289,6 +127267,17 @@
     "elixir": 1759221,
     "darkElixir": 12852,
     "battleTime": 115,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T22:06:12Z",
+    "gold": 1724138,
+    "elixir": 1724138,
+    "darkElixir": 15032,
+    "battleTime": 92,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -174459,28 +174448,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-13T22:01:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 172,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T22:06:27Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 94
-   },
-   {
     "time": "2026-11-13T22:10:51Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -181785,7 +181752,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "❤️✨.",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -186763,7 +186730,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "THE WARRIOR",
+  "clan": "Band of Reapers",
   "th": 16,
   "entries": [
    {
@@ -244830,7 +244797,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "CAM",
+  "clan": "",
   "th": 15,
   "entries": [
    {
