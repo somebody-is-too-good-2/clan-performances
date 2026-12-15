@@ -88101,6 +88101,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T15:27:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -118474,17 +118485,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T15:31:22Z",
-    "gold": 2931435,
-    "elixir": 2931442,
-    "darkElixir": 19531,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T15:35:06Z",
     "gold": 158727,
     "elixir": 550286,
@@ -140966,6 +140966,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-15T15:28:45Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -145157,17 +145168,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T15:31:39Z",
-    "gold": 751769,
-    "elixir": 1745832,
-    "darkElixir": 7506,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-13T15:36:47Z",
     "gold": 909832,
@@ -246000,6 +246000,28 @@
     "elixir": 1005611,
     "darkElixir": 7139,
     "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T15:28:13Z",
+    "gold": 1204066,
+    "elixir": 1201158,
+    "darkElixir": 11759,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-15T15:31:08Z",
+    "gold": 722834,
+    "elixir": 760107,
+    "darkElixir": 8435,
+    "battleTime": 65,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
