@@ -2687,6 +2687,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-15T07:20:49Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -22199,6 +22210,28 @@
     "elixir": 2106543,
     "darkElixir": 15686,
     "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T07:16:42Z",
+    "gold": 1350490,
+    "elixir": 1603190,
+    "darkElixir": 9013,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T07:18:56Z",
+    "gold": 2012187,
+    "elixir": 2048620,
+    "darkElixir": 9414,
+    "battleTime": 96,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -120123,28 +120156,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-13T07:17:43Z",
-    "gold": 828000,
-    "elixir": 817986,
-    "darkElixir": 10350,
-    "battleTime": 118,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-13T07:21:02Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
    {
     "time": "2026-11-13T07:23:40Z",
     "gold": 860831,
@@ -232634,7 +232645,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "عميد اسيا",
+  "clan": "وحوش",
   "th": 16,
   "entries": [
    {
@@ -249653,7 +249664,7 @@
  {
   "tag": "#YRGPU220J",
   "name": "SARSILMAZ",
-  "clan": "GT Izabal",
+  "clan": "MAKINATÖRS",
   "th": 15,
   "entries": [
    {
