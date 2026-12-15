@@ -10323,17 +10323,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T22:28:14Z",
-    "gold": 1459496,
-    "elixir": 1370731,
-    "darkElixir": 16145,
-    "battleTime": 157,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T00:12:41Z",
     "gold": 2452624,
     "elixir": 2452610,
@@ -91815,6 +91804,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-15T22:26:50Z",
+    "gold": 182340,
+    "elixir": 404454,
+    "darkElixir": 10851,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-15T22:28:05Z",
+    "gold": 146740,
+    "elixir": 554471,
+    "darkElixir": 1842,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-15T22:29:18Z",
+    "gold": 762371,
+    "elixir": 548895,
+    "darkElixir": 7332,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-15T22:30:53Z",
+    "gold": 716713,
+    "elixir": 665684,
+    "darkElixir": 10177,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -210256,7 +210289,7 @@
  {
   "tag": "#GJRVQ9QC2",
   "name": "Legend⚡DRAGON",
-  "clan": "IRAN",
+  "clan": "Queen of War",
   "th": 16,
   "entries": [
    {
