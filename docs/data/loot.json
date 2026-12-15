@@ -14017,6 +14017,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T12:52:08Z",
+    "gold": 390619,
+    "elixir": 1229483,
+    "darkElixir": 5967,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -56945,7 +56956,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "ACE",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -74326,7 +74337,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "\"10 Негритят\"",
+  "clan": "VALHEIM",
   "th": 19,
   "entries": [
    {
@@ -158997,17 +159008,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T12:52:59Z",
-    "gold": 99148,
-    "elixir": 46640,
-    "darkElixir": 8290,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 44
-   },
-   {
     "time": "2026-11-13T12:59:47Z",
     "gold": 187490,
     "elixir": 672249,
@@ -162291,6 +162291,17 @@
     "elixir": 661703,
     "darkElixir": 6126,
     "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T12:52:46Z",
+    "gold": 1657557,
+    "elixir": 2113839,
+    "darkElixir": 12159,
+    "battleTime": 116,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -253548,17 +253559,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-13T12:52:42Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T14:06:38Z",
     "gold": 50295,
