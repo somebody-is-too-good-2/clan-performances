@@ -10521,17 +10521,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T17:10:31Z",
-    "gold": 2071093,
-    "elixir": 2074142,
-    "darkElixir": 14428,
-    "battleTime": 153,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T17:44:55Z",
     "gold": 1195774,
     "elixir": 1817741,
@@ -30612,7 +30601,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "REQ",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -154753,6 +154742,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T17:09:23Z",
+    "gold": 1848442,
+    "elixir": 1847736,
+    "darkElixir": 10281,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -236624,39 +236624,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-13T17:09:47Z",
-    "gold": 232047,
-    "elixir": 94979,
-    "darkElixir": 2364,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
-    "time": "2026-11-13T17:11:11Z",
-    "gold": 155091,
-    "elixir": 525862,
-    "darkElixir": 1647,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-13T17:12:38Z",
-    "gold": 225558,
-    "elixir": 174473,
-    "darkElixir": 3174,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 51
-   },
    {
     "time": "2026-11-13T17:14:02Z",
     "gold": 514401,
