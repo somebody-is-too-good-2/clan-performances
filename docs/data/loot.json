@@ -82042,61 +82042,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T04:13:46Z",
-    "gold": 1572342,
-    "elixir": 879551,
-    "darkElixir": 7970,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-13T04:14:28Z",
-    "gold": 928658,
-    "elixir": 1027479,
-    "darkElixir": 18005,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-13T04:15:16Z",
-    "gold": 911558,
-    "elixir": 606300,
-    "darkElixir": 6531,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-13T04:15:42Z",
-    "gold": 559363,
-    "elixir": 415028,
-    "darkElixir": 6709,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-13T04:16:11Z",
-    "gold": 1895872,
-    "elixir": 2072042,
-    "darkElixir": 15082,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
     "time": "2026-11-13T04:17:13Z",
     "gold": 893896,
     "elixir": 1457526,
@@ -254427,7 +254372,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "I follow you on",
+  "clan": "truthsocial",
   "th": 15,
   "entries": [
    {
@@ -266935,6 +266880,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-15T04:13:11Z",
+    "gold": 227633,
+    "elixir": 174971,
+    "darkElixir": 819,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 46
+   },
+   {
+    "time": "2026-12-15T04:15:58Z",
+    "gold": 401053,
+    "elixir": 420871,
+    "darkElixir": 6473,
+    "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 85
    }
   ]
  },
