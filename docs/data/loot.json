@@ -1193,17 +1193,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T19:25:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T06:01:45Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -3714,7 +3703,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "DeaTHreatForce",
   "th": 19,
   "entries": [
    {
@@ -92101,6 +92090,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-15T19:26:05Z",
+    "gold": 1024116,
+    "elixir": 1801709,
+    "darkElixir": 12484,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -102381,39 +102381,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-13T19:23:22Z",
-    "gold": 24132,
-    "elixir": 0,
-    "darkElixir": 5066,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 10
-   },
-   {
-    "time": "2026-11-13T19:24:20Z",
-    "gold": 12744,
-    "elixir": 13668,
-    "darkElixir": 7816,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 33
-   },
-   {
-    "time": "2026-11-13T19:25:12Z",
-    "gold": 120242,
-    "elixir": 206509,
-    "darkElixir": 3414,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 33
-   },
    {
     "time": "2026-11-13T19:27:00Z",
     "gold": 856920,
@@ -219335,7 +219302,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "lương/sơn bac",
+  "clan": "بی مرام",
   "th": 16,
   "entries": [
    {
