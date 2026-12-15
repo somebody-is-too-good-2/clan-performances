@@ -94677,39 +94677,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T08:23:06Z",
-    "gold": 574607,
-    "elixir": 462097,
-    "darkElixir": 12378,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-13T08:24:31Z",
-    "gold": 298191,
-    "elixir": 113326,
-    "darkElixir": 1892,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-13T08:25:55Z",
-    "gold": 302513,
-    "elixir": 413948,
-    "darkElixir": 3010,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 86
-   },
-   {
     "time": "2026-11-13T08:27:20Z",
     "gold": 463189,
     "elixir": 453579,
@@ -123714,7 +123681,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "THE PIRATES",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -127998,28 +127965,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T08:22:10Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T08:24:57Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 123,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-13T08:28:05Z",
     "gold": 1035000,
@@ -168373,6 +168318,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-15T08:24:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -172684,7 +172640,7 @@
  {
   "tag": "#QJVQCQ9UL",
   "name": "J Hk",
-  "clan": "Indian Army",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -219889,6 +219845,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T08:24:08Z",
+    "gold": 1013000,
+    "elixir": 810400,
+    "darkElixir": 10250,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
