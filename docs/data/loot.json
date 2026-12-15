@@ -118071,6 +118071,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T18:53:00Z",
+    "gold": 2009651,
+    "elixir": 2033093,
+    "darkElixir": 12728,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -157676,50 +157687,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T18:52:55Z",
-    "gold": 165380,
-    "elixir": 205419,
-    "darkElixir": 8724,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 7
-   },
-   {
-    "time": "2026-11-13T18:55:04Z",
-    "gold": 904285,
-    "elixir": 184285,
-    "darkElixir": 9150,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 25
-   },
-   {
-    "time": "2026-11-13T18:55:53Z",
-    "gold": 101186,
-    "elixir": 407466,
-    "darkElixir": 7827,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 9
-   },
-   {
-    "time": "2026-11-13T18:56:51Z",
-    "gold": 318721,
-    "elixir": 240912,
-    "darkElixir": 7864,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 16
-   },
    {
     "time": "2026-11-13T19:01:56Z",
     "gold": 627160,
@@ -201863,7 +201830,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Lemon Choy ссср",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
