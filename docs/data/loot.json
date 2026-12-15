@@ -10543,17 +10543,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T10:08:11Z",
-    "gold": 789055,
-    "elixir": 590696,
-    "darkElixir": 10532,
-    "battleTime": 164,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T10:12:06Z",
     "gold": 1430314,
     "elixir": 1598945,
@@ -48911,6 +48900,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-15T10:11:17Z",
+    "gold": 1971101,
+    "elixir": 2011101,
+    "darkElixir": 13887,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
    }
   ]
  },
@@ -129437,28 +129437,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T10:08:11Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T10:11:43Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
     "time": "2026-11-13T10:15:13Z",
     "gold": 828000,
     "elixir": 1035000,
@@ -185311,7 +185289,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "French Army",
   "th": 17,
   "entries": [
    {
@@ -189099,7 +189077,7 @@
  {
   "tag": "#R0PVPVU80",
   "name": "亗HAMID亗",
-  "clan": "Lampa",
+  "clan": "Never Give Up",
   "th": 17,
   "entries": [
    {
@@ -205956,7 +205934,7 @@
  {
   "tag": "#GVP8LLG2L",
   "name": "FBI ZEQ !",
-  "clan": "CLAN DE GUERRA",
+  "clan": "JUJUTSU HIGH",
   "th": 16,
   "entries": [
    {
@@ -207558,7 +207536,7 @@
  {
   "tag": "#QRL8YVLYP",
   "name": "God of War",
-  "clan": "GIM",
+  "clan": "KING",
   "th": 16,
   "entries": [
    {
@@ -234959,7 +234937,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "DĒMØÑ ÄBYSS",
+  "clan": "Warriors",
   "th": 16,
   "entries": [
    {
