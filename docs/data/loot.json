@@ -74276,6 +74276,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 28
+   },
+   {
+    "time": "2026-12-15T04:38:55Z",
+    "gold": 2090377,
+    "elixir": 2090375,
+    "darkElixir": 14237,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 44
+   },
+   {
+    "time": "2026-12-15T04:39:47Z",
+    "gold": 391425,
+    "elixir": 1742372,
+    "darkElixir": 5276,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-15T04:41:22Z",
+    "gold": 1189530,
+    "elixir": 1710843,
+    "darkElixir": 12728,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
    }
   ]
  },
@@ -123642,6 +123675,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:41:25Z",
+    "gold": 1921536,
+    "elixir": 1938402,
+    "darkElixir": 5191,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
    }
   ]
  },
@@ -130611,6 +130655,17 @@
     "elixir": 1888229,
     "darkElixir": 10450,
     "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:40:13Z",
+    "gold": 2467009,
+    "elixir": 2216403,
+    "darkElixir": 17750,
+    "battleTime": 135,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -212109,7 +212164,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "موتوروفلر 3",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -266825,6 +266880,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:38:20Z",
+    "gold": 895996,
+    "elixir": 494720,
+    "darkElixir": 6467,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-15T04:41:35Z",
+    "gold": 572355,
+    "elixir": 330750,
+    "darkElixir": 5261,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
