@@ -122251,7 +122251,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "COC MADNESS",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -141413,6 +141413,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T12:03:02Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 126,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -168603,6 +168614,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-15T12:03:46Z",
+    "gold": 1035000,
+    "elixir": 615345,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -212458,39 +212480,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-13T12:00:57Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T12:03:48Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
-    "time": "2026-11-13T12:06:28Z",
-    "gold": 553933,
-    "elixir": 820000,
-    "darkElixir": 8256,
-    "battleTime": 153,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
     "time": "2026-11-14T12:32:01Z",
     "gold": 2788635,
     "elixir": 2855760,
@@ -249384,7 +249373,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "S.",
+  "clan": "Orhales",
   "th": 15,
   "entries": [
    {
@@ -261031,7 +261020,7 @@
  {
   "tag": "#R8Q8G298J",
   "name": "(⁠✧⁠Д⁠✧⁠)⁠→WOR",
-  "clan": "ANEW BAZAR",
+  "clan": "DASHOGUZ",
   "th": 12,
   "entries": [
    {
