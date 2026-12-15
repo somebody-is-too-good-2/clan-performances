@@ -3718,17 +3718,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T19:13:50Z",
-    "gold": 1035000,
-    "elixir": 1031853,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
     "time": "2026-11-13T19:17:42Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -118060,6 +118049,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T19:11:16Z",
+    "gold": 1629704,
+    "elixir": 1886973,
+    "darkElixir": 15277,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -150488,6 +150488,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-15T19:14:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -161370,17 +161381,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T19:16:02Z",
-    "gold": 1223590,
-    "elixir": 1004215,
-    "darkElixir": 12185,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 89
-   },
    {
     "time": "2026-11-14T15:09:50Z",
     "gold": 1479633,
@@ -246722,7 +246722,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "فرسان سوريا",
+  "clan": "",
   "th": 15,
   "entries": [
    {
