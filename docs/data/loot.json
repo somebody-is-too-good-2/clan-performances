@@ -107986,17 +107986,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T09:02:00Z",
-    "gold": 515770,
-    "elixir": 635045,
-    "darkElixir": 7921,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 20
-   },
-   {
     "time": "2026-11-13T09:31:18Z",
     "gold": 576175,
     "elixir": 1032426,
@@ -144645,6 +144634,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T09:02:09Z",
+    "gold": 1155993,
+    "elixir": 1102036,
+    "darkElixir": 6310,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T09:05:28Z",
+    "gold": 541322,
+    "elixir": 2008662,
+    "darkElixir": 6428,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -172167,7 +172178,7 @@
  {
   "tag": "#QJVQCQ9UL",
   "name": "J Hk",
-  "clan": "MAHARASHTRA",
+  "clan": "",
   "th": 17,
   "entries": [
    {
