@@ -100427,17 +100427,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T11:59:57Z",
-    "gold": 932885,
-    "elixir": 1407897,
-    "darkElixir": 10147,
-    "battleTime": 98,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T23:32:19Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -168592,6 +168581,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-15T11:56:47Z",
+    "gold": 1035000,
+    "elixir": 823294,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-15T12:00:15Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -184739,7 +184750,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "FAMILY LASKAR",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -212446,17 +212457,6 @@
   "clan": "Reaper Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-13T11:58:04Z",
-    "gold": 820000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 81
-   },
    {
     "time": "2026-11-13T12:00:57Z",
     "gold": 1025000,
@@ -245734,6 +245734,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-15T11:56:55Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -249373,7 +249384,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "XxEssencexX",
+  "clan": "S.",
   "th": 15,
   "entries": [
    {
@@ -255459,17 +255470,6 @@
   "th": 14,
   "entries": [
    {
-    "time": "2026-11-13T11:58:15Z",
-    "gold": 978349,
-    "elixir": 970471,
-    "darkElixir": 6614,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T12:16:43Z",
     "gold": 952000,
     "elixir": 952000,
@@ -261031,7 +261031,7 @@
  {
   "tag": "#R8Q8G298J",
   "name": "(⁠✧⁠Д⁠✧⁠)⁠→WOR",
-  "clan": "Req",
+  "clan": "ANEW BAZAR",
   "th": 12,
   "entries": [
    {
