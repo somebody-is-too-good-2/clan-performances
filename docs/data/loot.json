@@ -3626,7 +3626,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -65824,7 +65824,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "USA warriors",
+  "clan": "BROTHER'S",
   "th": 19,
   "entries": [
    {
@@ -90166,7 +90166,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "Lost Souls",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -130736,6 +130736,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:55:56Z",
+    "gold": 2163403,
+    "elixir": 2128082,
+    "darkElixir": 7825,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -171224,7 +171235,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "BEASTS",
+  "clan": "DHAKA clan",
   "th": 17,
   "entries": [
    {
