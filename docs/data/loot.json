@@ -2764,6 +2764,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-15T07:44:06Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -47119,7 +47130,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "C. O. C BOGOR",
+  "clan": "Ice War",
   "th": 19,
   "entries": [
    {
@@ -58989,6 +59000,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T07:42:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T07:45:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 121,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -127900,28 +127933,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T07:42:22Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 179,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T07:45:22Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T07:48:37Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -187282,7 +187293,7 @@
  {
   "tag": "#QJLPJ29JL",
   "name": "ليث جواد",
-  "clan": "خوة العرب.",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -206496,7 +206507,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "INNOCENT's",
+  "clan": "VΛNGUΛRD",
   "th": 16,
   "entries": [
    {
@@ -267001,6 +267012,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-15T07:43:24Z",
+    "gold": 1350,
+    "elixir": 509250,
+    "darkElixir": 5248,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 0,
+    "destruction": 46
    }
   ]
  },
