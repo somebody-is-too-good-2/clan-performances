@@ -6641,28 +6641,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T01:17:47Z",
-    "gold": 1137200,
-    "elixir": 176707,
-    "darkElixir": 2515,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 40
-   },
-   {
-    "time": "2026-11-13T01:19:45Z",
-    "gold": 1215576,
-    "elixir": 200235,
-    "darkElixir": 4622,
-    "battleTime": 108,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
-   {
     "time": "2026-11-13T01:21:52Z",
     "gold": 2079229,
     "elixir": 798276,
@@ -26974,6 +26952,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T01:19:17Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -89079,17 +89068,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T01:17:50Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 164,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T00:00:21Z",
     "gold": 1162052,
     "elixir": 873634,
@@ -150094,27 +150072,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T01:17:33Z",
-    "gold": 199315,
-    "elixir": 207008,
-    "darkElixir": 6162,
-    "battleTime": 17
-   },
-   {
-    "time": "2026-11-13T01:18:02Z",
-    "gold": 596347,
-    "elixir": 417836,
-    "darkElixir": 2841,
-    "battleTime": 19
-   },
-   {
-    "time": "2026-11-13T01:19:08Z",
-    "gold": 423030,
-    "elixir": 701306,
-    "darkElixir": 4838,
-    "battleTime": 19
-   },
-   {
     "time": "2026-11-13T01:23:48Z",
     "gold": 26653,
     "elixir": 60088,
@@ -183768,6 +183725,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T01:17:14Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 174,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -258292,7 +258260,7 @@
  {
   "tag": "#GJVUPJLYY",
   "name": "Farhan q",
-  "clan": "TheAchievers",
+  "clan": "Paradise",
   "th": 14,
   "entries": [
    {
