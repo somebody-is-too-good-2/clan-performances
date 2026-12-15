@@ -65681,7 +65681,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "BROTHER'S",
+  "clan": "USA warriors",
   "th": 19,
   "entries": [
    {
@@ -69313,7 +69313,7 @@
  {
   "tag": "#PP8CLJC2G",
   "name": "Mochi",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -120124,28 +120124,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T06:41:53Z",
-    "gold": 833290,
-    "elixir": 1035000,
-    "darkElixir": 9571,
-    "battleTime": 163,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-13T06:45:18Z",
-    "gold": 596832,
-    "elixir": 1035000,
-    "darkElixir": 5546,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-13T06:48:07Z",
     "gold": 828000,
     "elixir": 1035000,
@@ -127900,39 +127878,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T06:42:06Z",
-    "gold": 486863,
-    "elixir": 407504,
-    "darkElixir": 16853,
-    "battleTime": 47,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 16
-   },
-   {
-    "time": "2026-11-13T06:42:51Z",
-    "gold": 173630,
-    "elixir": 852961,
-    "darkElixir": 9032,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-13T06:44:01Z",
-    "gold": 818816,
-    "elixir": 793498,
-    "darkElixir": 14739,
-    "battleTime": 48,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 19
-   },
-   {
     "time": "2026-11-13T07:29:06Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -130635,17 +130580,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T06:45:34Z",
-    "gold": 1528213,
-    "elixir": 2369729,
-    "darkElixir": 3656,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 35
-   },
    {
     "time": "2026-11-13T06:47:14Z",
     "gold": 1873778,
@@ -202430,7 +202364,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "G3’s Clan",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -205578,6 +205512,182 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-15T05:20:16Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:23:07Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:25:54Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:28:24Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:31:20Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:34:32Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-15T05:37:20Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:40:30Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-15T05:43:19Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:46:20Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:49:30Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:52:43Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T06:03:34Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T06:10:12Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T06:20:08Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T06:34:54Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
