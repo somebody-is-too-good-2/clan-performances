@@ -89207,17 +89207,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T00:48:46Z",
-    "gold": 740790,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
     "time": "2026-11-13T00:52:37Z",
     "gold": 1035000,
     "elixir": 1008474,
@@ -182080,7 +182069,7 @@
  {
   "tag": "#GQUL8P0LR",
   "name": "Toast3r",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
@@ -184157,6 +184146,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T00:47:01Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T00:51:19Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 143,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
