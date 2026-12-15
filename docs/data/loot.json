@@ -90100,7 +90100,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "santa",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -252625,6 +252625,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-15T06:23:05Z",
+    "gold": 747423,
+    "elixir": 735340,
+    "darkElixir": 2060,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
