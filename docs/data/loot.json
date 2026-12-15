@@ -1193,17 +1193,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T13:19:28Z",
-    "gold": 895394,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
-   {
     "time": "2026-11-13T14:16:18Z",
     "gold": 828000,
     "elixir": 828000,
@@ -122289,6 +122278,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T13:18:43Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -158986,28 +158986,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T13:17:56Z",
-    "gold": 493723,
-    "elixir": 461953,
-    "darkElixir": 10277,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
-   },
-   {
-    "time": "2026-11-13T13:20:53Z",
-    "gold": 1734145,
-    "elixir": 1617989,
-    "darkElixir": 13624,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 38
-   },
-   {
     "time": "2026-11-13T13:40:32Z",
     "gold": 2500230,
     "elixir": 2330683,
@@ -194959,17 +194937,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-13T13:19:28Z",
-    "gold": 1524964,
-    "elixir": 1529080,
-    "darkElixir": 9205,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 90
-   },
    {
     "time": "2026-11-13T13:33:51Z",
     "gold": 209253,
@@ -233601,7 +233568,7 @@
  {
   "tag": "#Q8LQQYCY",
   "name": "やまだ",
-  "clan": "★くらくら愛好家★",
+  "clan": "Little Garden2",
   "th": 16,
   "entries": [
    {
@@ -233873,7 +233840,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "...",
+  "clan": "KING & QUEEN",
   "th": 16,
   "entries": [
    {
@@ -252884,7 +252851,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "♛T.H.E 乂 E.N.D♛",
+  "clan": "KSA",
   "th": 15,
   "entries": [
    {
@@ -265545,7 +265512,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "SchizoMaxxing",
+  "clan": "Reaper Crew",
   "th": 11,
   "entries": []
  },
