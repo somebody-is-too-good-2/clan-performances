@@ -187808,28 +187808,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-13T04:33:52Z",
-    "gold": 652108,
-    "elixir": 543399,
-    "darkElixir": 10906,
-    "battleTime": 108,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T04:35:55Z",
-    "gold": 845972,
-    "elixir": 918325,
-    "darkElixir": 16193,
-    "battleTime": 85,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T09:38:34Z",
     "gold": 826680,
     "elixir": 854746,
@@ -207166,7 +207144,7 @@
  {
   "tag": "#GVP8LLG2L",
   "name": "FBI ZEQ !",
-  "clan": "USA warriors",
+  "clan": "TEAM FBI",
   "th": 16,
   "entries": [
    {
@@ -227506,7 +227484,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "REQ N REQ N GO",
+  "clan": "# Req n Leave",
   "th": 16,
   "entries": [
    {
@@ -254273,7 +254251,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "Rising Rain",
   "th": 15,
   "entries": [
    {
@@ -266832,6 +266810,17 @@
     "elixir": 270178,
     "darkElixir": 4511,
     "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T04:36:14Z",
+    "gold": 262134,
+    "elixir": 258311,
+    "darkElixir": 2310,
+    "battleTime": 104,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
