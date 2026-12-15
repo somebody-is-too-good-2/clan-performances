@@ -53547,7 +53547,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "Severance™",
+  "clan": "Severance",
   "th": 19,
   "entries": [
    {
@@ -56662,7 +56662,7 @@
  {
   "tag": "#GPUP2GY9Y",
   "name": "K͟͟IN₲❤️M͟͟2™️",
-  "clan": "iran king",
+  "clan": "سلطان جنگل",
   "th": 19,
   "entries": [
    {
@@ -100405,28 +100405,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T11:39:50Z",
-    "gold": 773843,
-    "elixir": 888220,
-    "darkElixir": 19204,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T11:41:53Z",
-    "gold": 1269577,
-    "elixir": 809213,
-    "darkElixir": 10189,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T11:56:25Z",
     "gold": 804416,
     "elixir": 826672,
@@ -140132,17 +140110,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T11:45:15Z",
-    "gold": 2192014,
-    "elixir": 2123126,
-    "darkElixir": 10931,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T11:50:14Z",
     "gold": 1067847,
     "elixir": 1078933,
@@ -162368,6 +162335,17 @@
     "elixir": 1415732,
     "darkElixir": 10507,
     "battleTime": 141,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T11:38:22Z",
+    "gold": 623121,
+    "elixir": 774315,
+    "darkElixir": 11100,
+    "battleTime": 149,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -212414,61 +212392,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-13T11:36:48Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 129,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T11:38:43Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 100,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T11:41:20Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T11:43:52Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T11:46:28Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 131,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T11:49:43Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -221689,7 +221612,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "REQ",
+  "clan": "lương/sơn bac",
   "th": 16,
   "entries": [
    {
@@ -227990,7 +227913,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "قبيلة الاساطير",
+  "clan": "ملوك تعز",
   "th": 16,
   "entries": [
    {
@@ -245778,6 +245701,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T11:38:53Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
