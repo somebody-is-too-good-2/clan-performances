@@ -79020,17 +79020,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T04:07:47Z",
-    "gold": 846285,
-    "elixir": 788601,
-    "darkElixir": 8187,
-    "battleTime": 79,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T15:07:26Z",
     "gold": 729322,
     "elixir": 883359,
@@ -199105,7 +199094,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "STRIKING SWORD",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -254438,7 +254427,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "I follow you on",
   "th": 15,
   "entries": [
    {
@@ -266935,6 +266924,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 36
+   },
+   {
+    "time": "2026-12-15T04:11:25Z",
+    "gold": 277802,
+    "elixir": 96562,
+    "darkElixir": 1195,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
