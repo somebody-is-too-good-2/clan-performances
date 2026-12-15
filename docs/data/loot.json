@@ -69240,17 +69240,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T14:21:39Z",
-    "gold": 305505,
-    "elixir": 304080,
-    "darkElixir": 8575,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 35
-   },
-   {
     "time": "2026-11-13T14:24:11Z",
     "gold": 1329208,
     "elixir": 716494,
@@ -122245,6 +122234,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-15T14:18:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -156915,7 +156915,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Reaper Crew",
+  "clan": "Band of Reapers",
   "th": 18,
   "entries": [
    {
@@ -162103,7 +162103,7 @@
  {
   "tag": "#QR8VY2LYJ",
   "name": "V E N O M",
-  "clan": "Dm★Legend",
+  "clan": "CoC Fighters",
   "th": 18,
   "entries": [
    {
@@ -194630,17 +194630,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-13T14:21:44Z",
-    "gold": 1546080,
-    "elixir": 1620097,
-    "darkElixir": 15205,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
     "time": "2026-11-13T14:22:34Z",
     "gold": 861935,
     "elixir": 753791,
@@ -214894,28 +214883,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-13T14:17:02Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 126,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T14:20:09Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
    {
     "time": "2026-11-13T15:24:59Z",
     "gold": 546360,
