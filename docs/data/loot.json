@@ -88437,7 +88437,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "3 Star in SUN",
+  "clan": "3☆ on the ⓜⓞⓞⓝ",
   "th": 19,
   "entries": [
    {
@@ -117116,17 +117116,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T13:35:49Z",
-    "gold": 220577,
-    "elixir": 193839,
-    "darkElixir": 2964,
-    "battleTime": 99,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T13:37:38Z",
     "gold": 1884576,
     "elixir": 1048330,
@@ -122298,6 +122287,17 @@
     "battleTime": 85,
     "league": "",
     "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T13:32:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
     "stars": 3,
     "destruction": 100
    }
@@ -194938,17 +194938,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-13T13:33:51Z",
-    "gold": 209253,
-    "elixir": 154842,
-    "darkElixir": 8151,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
-   {
     "time": "2026-11-13T14:21:44Z",
     "gold": 1546080,
     "elixir": 1620097,
@@ -230937,7 +230926,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "وحوش",
+  "clan": "هاريكو",
   "th": 16,
   "entries": [
    {
@@ -233840,7 +233829,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN",
+  "clan": "Reaper Crew",
   "th": 16,
   "entries": [
    {
@@ -252623,7 +252612,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "Orhales",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -265512,7 +265501,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 11,
   "entries": []
  },
