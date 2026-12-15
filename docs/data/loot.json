@@ -156566,50 +156566,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T21:37:17Z",
-    "gold": 61269,
-    "elixir": 104462,
-    "darkElixir": 10857,
-    "battleTime": 81,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 25
-   },
-   {
-    "time": "2026-11-13T21:38:05Z",
-    "gold": 90704,
-    "elixir": 138389,
-    "darkElixir": 5577,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 9
-   },
-   {
-    "time": "2026-11-13T21:40:34Z",
-    "gold": 140977,
-    "elixir": 8712,
-    "darkElixir": 9346,
-    "battleTime": 93,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 22
-   },
-   {
-    "time": "2026-11-13T21:41:22Z",
-    "gold": 121310,
-    "elixir": 35955,
-    "darkElixir": 10249,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 6
-   },
-   {
     "time": "2026-11-13T21:43:12Z",
     "gold": 113703,
     "elixir": 741490,
@@ -174656,28 +174612,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-13T21:37:34Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 9142,
-    "battleTime": 171,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
-    "time": "2026-11-13T21:39:53Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 108,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-13T21:43:02Z",
     "gold": 828000,
@@ -245116,7 +245050,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "AK-ORDA",
   "th": 15,
   "entries": [
    {
