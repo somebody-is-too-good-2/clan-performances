@@ -87661,6 +87661,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T19:27:50Z",
+    "gold": 1055524,
+    "elixir": 360906,
+    "darkElixir": 8158,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -102381,50 +102392,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-13T19:27:00Z",
-    "gold": 856920,
-    "elixir": 891245,
-    "darkElixir": 11325,
-    "battleTime": 94,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 68
-   },
-   {
-    "time": "2026-11-13T19:27:57Z",
-    "gold": 0,
-    "elixir": 125988,
-    "darkElixir": 5679,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 22
-   },
-   {
-    "time": "2026-11-13T19:30:08Z",
-    "gold": 1053343,
-    "elixir": 1358621,
-    "darkElixir": 16681,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
-   {
-    "time": "2026-11-13T19:31:01Z",
-    "gold": 743080,
-    "elixir": 117885,
-    "darkElixir": 10058,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 32
-   },
    {
     "time": "2026-11-13T19:32:31Z",
     "gold": 716324,
@@ -123680,50 +123647,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T19:27:53Z",
-    "gold": 1376739,
-    "elixir": 468219,
-    "darkElixir": 8630,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-13T19:29:04Z",
-    "gold": 849663,
-    "elixir": 800943,
-    "darkElixir": 9596,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-13T19:29:48Z",
-    "gold": 600352,
-    "elixir": 680171,
-    "darkElixir": 4300,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-13T19:31:22Z",
-    "gold": 2145598,
-    "elixir": 1484637,
-    "darkElixir": 11025,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
    {
     "time": "2026-11-13T19:32:30Z",
     "gold": 902377,
@@ -157644,61 +157567,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T19:28:05Z",
-    "gold": 4998,
-    "elixir": 70536,
-    "darkElixir": 6031,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 18
-   },
-   {
-    "time": "2026-11-13T19:29:10Z",
-    "gold": 438638,
-    "elixir": 537991,
-    "darkElixir": 16291,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-13T19:29:49Z",
-    "gold": 325713,
-    "elixir": 21212,
-    "darkElixir": 6399,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 13
-   },
-   {
-    "time": "2026-11-13T19:30:22Z",
-    "gold": 210056,
-    "elixir": 246865,
-    "darkElixir": 9598,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 7
-   },
-   {
-    "time": "2026-11-13T19:31:07Z",
-    "gold": 84048,
-    "elixir": 302890,
-    "darkElixir": 10914,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 8
-   },
-   {
     "time": "2026-11-13T19:31:51Z",
     "gold": 9712,
     "elixir": 148525,
@@ -168936,7 +168804,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "5Kings",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
@@ -263953,7 +263821,7 @@
  {
   "tag": "#R9R98RJU0",
   "name": "@Legend⁷⁵²⁵",
-  "clan": "Encrypted Seven",
+  "clan": "luigis",
   "th": 7,
   "entries": [
    {
