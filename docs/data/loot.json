@@ -88068,6 +88068,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-15T15:18:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -107062,39 +107073,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T15:20:56Z",
-    "gold": 1180086,
-    "elixir": 1502490,
-    "darkElixir": 12913,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 30
-   },
-   {
-    "time": "2026-11-13T15:21:10Z",
-    "gold": 250556,
-    "elixir": 183745,
-    "darkElixir": 1141,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 24
-   },
-   {
-    "time": "2026-11-13T15:21:31Z",
-    "gold": 574005,
-    "elixir": 466100,
-    "darkElixir": 6276,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 24
-   },
-   {
     "time": "2026-11-13T15:22:06Z",
     "gold": 900492,
     "elixir": 889418,
@@ -122014,6 +121992,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T15:18:23Z",
+    "gold": 483898,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 62
    }
   ]
  },
@@ -198122,6 +198111,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-15T15:17:16Z",
+    "gold": 1215942,
+    "elixir": 399761,
+    "darkElixir": 10206,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -248394,7 +248394,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "فرسان سوريا",
+  "clan": "",
   "th": 15,
   "entries": [
    {
