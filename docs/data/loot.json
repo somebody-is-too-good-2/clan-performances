@@ -10543,39 +10543,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T10:54:57Z",
-    "gold": 1021630,
-    "elixir": 918865,
-    "darkElixir": 7695,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-13T10:55:37Z",
-    "gold": 906504,
-    "elixir": 921475,
-    "darkElixir": 9926,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 91
-   },
-   {
-    "time": "2026-11-13T10:56:35Z",
-    "gold": 866378,
-    "elixir": 891530,
-    "darkElixir": 6651,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 83
-   },
-   {
     "time": "2026-11-13T10:58:09Z",
     "gold": 881799,
     "elixir": 273622,
@@ -22265,6 +22232,17 @@
     "elixir": 2137245,
     "darkElixir": 6392,
     "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T10:55:26Z",
+    "gold": 1450840,
+    "elixir": 1232319,
+    "darkElixir": 11569,
+    "battleTime": 107,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -134952,6 +134930,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T10:52:46Z",
+    "gold": 540868,
+    "elixir": 1331250,
+    "darkElixir": 4704,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -204670,7 +204659,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "VΛNGUΛRD",
+  "clan": "req and leave",
   "th": 16,
   "entries": [
    {
