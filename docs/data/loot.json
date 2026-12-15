@@ -58926,28 +58926,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T03:24:30Z",
-    "gold": 2141484,
-    "elixir": 2101484,
-    "darkElixir": 14885,
-    "battleTime": 170,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-13T03:26:57Z",
-    "gold": 1688873,
-    "elixir": 1634754,
-    "darkElixir": 9289,
-    "battleTime": 118,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
     "time": "2026-11-13T03:30:25Z",
     "gold": 664602,
     "elixir": 587418,
@@ -123752,6 +123730,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 35
+   },
+   {
+    "time": "2026-12-15T03:24:10Z",
+    "gold": 2232569,
+    "elixir": 2013890,
+    "darkElixir": 14540,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -249631,7 +249620,7 @@
  {
   "tag": "#YRGPU220J",
   "name": "SARSILMAZ",
-  "clan": "BOJONEGORO UTD",
+  "clan": "GT Izabal",
   "th": 15,
   "entries": [
    {
