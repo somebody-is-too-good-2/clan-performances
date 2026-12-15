@@ -51306,6 +51306,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T17:48:55Z",
+    "gold": 828000,
+    "elixir": 715794,
+    "darkElixir": 10350,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-15T17:51:36Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -78700,28 +78722,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-13T17:50:31Z",
-    "gold": 931257,
-    "elixir": 129580,
-    "darkElixir": 3956,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 38
-   },
-   {
-    "time": "2026-11-13T17:51:18Z",
-    "gold": 684824,
-    "elixir": 675525,
-    "darkElixir": 8916,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
    {
     "time": "2026-11-13T17:51:54Z",
     "gold": 413387,
@@ -142345,17 +142345,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T17:47:35Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
     "time": "2026-11-15T17:43:17Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -157621,17 +157610,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T17:48:52Z",
-    "gold": 54089,
-    "elixir": 504522,
-    "darkElixir": 8066,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 40
-   },
    {
     "time": "2026-11-13T18:42:48Z",
     "gold": 1010911,
@@ -205682,7 +205660,7 @@
  {
   "tag": "#L9CL9PQ9L",
   "name": "hihi^me",
-  "clan": "ایران کلش",
+  "clan": "",
   "th": 16,
   "entries": [
    {
