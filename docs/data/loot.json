@@ -6620,6 +6620,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T03:13:09Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -58914,28 +58925,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-13T03:12:55Z",
-    "gold": 1718467,
-    "elixir": 969038,
-    "darkElixir": 6144,
-    "battleTime": 129,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-13T03:16:22Z",
-    "gold": 2277979,
-    "elixir": 1554030,
-    "darkElixir": 17589,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 44
-   },
    {
     "time": "2026-11-13T03:17:42Z",
     "gold": 1325389,
@@ -227594,7 +227583,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "ULER KERES",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -254449,7 +254438,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "نسمات هادئة",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -258282,7 +258271,7 @@
  {
   "tag": "#GJVUPJLYY",
   "name": "Farhan q",
-  "clan": "DÊVÎL BÔYS",
+  "clan": "CLASHER",
   "th": 14,
   "entries": [
    {
