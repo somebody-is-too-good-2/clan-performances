@@ -2698,6 +2698,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-15T07:23:55Z",
+    "gold": 580175,
+    "elixir": 828000,
+    "darkElixir": 0,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 84
    }
   ]
  },
@@ -22232,6 +22243,28 @@
     "elixir": 2048620,
     "darkElixir": 9414,
     "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T07:23:43Z",
+    "gold": 951733,
+    "elixir": 2062898,
+    "darkElixir": 14867,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T07:25:49Z",
+    "gold": 2298656,
+    "elixir": 2040253,
+    "darkElixir": 15899,
+    "battleTime": 81,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -88382,7 +88415,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "",
+  "clan": "SL Kingdom ×͜×™",
   "th": 19,
   "entries": [
    {
@@ -120157,17 +120190,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T07:23:40Z",
-    "gold": 860831,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-13T07:27:00Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -123538,7 +123560,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "indian scochers",
+  "clan": "THE PIRATES",
   "th": 19,
   "entries": [
    {
