@@ -89861,7 +89861,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "SADNESS",
+  "clan": "req n leave",
   "th": 19,
   "entries": [
    {
@@ -262450,6 +262450,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-15T02:02:36Z",
+    "gold": 189181,
+    "elixir": 244528,
+    "darkElixir": 4820,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-15T02:05:56Z",
+    "gold": 90269,
+    "elixir": 410027,
+    "darkElixir": 5834,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
