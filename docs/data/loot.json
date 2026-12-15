@@ -102339,6 +102339,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-15T18:23:36Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T18:26:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -134182,50 +134204,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T18:22:31Z",
-    "gold": 777985,
-    "elixir": 422589,
-    "darkElixir": 2331,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 28
-   },
-   {
-    "time": "2026-11-13T18:23:00Z",
-    "gold": 0,
-    "elixir": 500238,
-    "darkElixir": 0,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 8
-   },
-   {
-    "time": "2026-11-13T18:23:16Z",
-    "gold": 419055,
-    "elixir": 316751,
-    "darkElixir": 837,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 24
-   },
-   {
-    "time": "2026-11-13T18:24:04Z",
-    "gold": 1288242,
-    "elixir": 1944634,
-    "darkElixir": 16633,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 30
-   },
-   {
     "time": "2026-11-14T05:49:00Z",
     "gold": 756248,
     "elixir": 880271,
@@ -155288,7 +155266,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "INFERNO✨",
+  "clan": "سلطان",
   "th": 18,
   "entries": [
    {
@@ -167657,7 +167635,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "星云",
   "th": 17,
   "entries": [
    {
@@ -169296,7 +169274,7 @@
  {
   "tag": "#QJVQCQ9UL",
   "name": "J Hk",
-  "clan": "CnWd France",
+  "clan": "NORTHEAST TRIBE",
   "th": 17,
   "entries": [
    {
@@ -246942,7 +246920,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "PERSIA",
+  "clan": "",
   "th": 15,
   "entries": [
    {
