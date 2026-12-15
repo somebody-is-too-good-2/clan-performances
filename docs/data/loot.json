@@ -69313,7 +69313,7 @@
  {
   "tag": "#PP8CLJC2G",
   "name": "Mochi",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -120124,17 +120124,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T06:48:07Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 87
-   },
-   {
     "time": "2026-11-13T07:01:52Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -130580,50 +130569,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-13T06:47:14Z",
-    "gold": 1873778,
-    "elixir": 2064053,
-    "darkElixir": 10369,
-    "battleTime": 85,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-13T06:48:09Z",
-    "gold": 96489,
-    "elixir": 18519,
-    "darkElixir": 9716,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 13
-   },
-   {
-    "time": "2026-11-13T06:48:39Z",
-    "gold": 699001,
-    "elixir": 856314,
-    "darkElixir": 8757,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 26
-   },
-   {
-    "time": "2026-11-13T06:49:47Z",
-    "gold": 984602,
-    "elixir": 2216543,
-    "darkElixir": 20972,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 35
-   },
    {
     "time": "2026-11-13T09:15:51Z",
     "gold": 1035000,
@@ -205688,6 +205633,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T06:48:19Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
