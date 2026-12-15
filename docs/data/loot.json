@@ -159063,28 +159063,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-13T12:28:46Z",
-    "gold": 1060585,
-    "elixir": 612903,
-    "darkElixir": 9146,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-13T12:30:10Z",
-    "gold": 423958,
-    "elixir": 536776,
-    "darkElixir": 4675,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 25
-   },
-   {
     "time": "2026-11-13T12:46:52Z",
     "gold": 307454,
     "elixir": 253115,
@@ -168768,6 +168746,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-15T12:28:55Z",
+    "gold": 1035000,
+    "elixir": 1029475,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -171262,7 +171251,7 @@
  {
   "tag": "#R9LU8VU89",
   "name": "KR DRAGON",
-  "clan": "КЫРГЫЗ ХАНДЫГЫ",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -253016,7 +253005,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Rise & Grind",
+  "clan": "تجمع ليالينا",
   "th": 15,
   "entries": [
    {
@@ -253658,28 +253647,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-13T12:28:12Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-13T12:31:23Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-13T12:34:40Z",
     "gold": 1023000,
