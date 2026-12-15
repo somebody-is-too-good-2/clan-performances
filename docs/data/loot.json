@@ -6641,28 +6641,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T05:51:58Z",
-    "gold": 1035000,
-    "elixir": 816466,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 89
-   },
-   {
-    "time": "2026-11-13T05:54:26Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T05:57:23Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -69230,6 +69208,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-15T05:54:26Z",
+    "gold": 935830,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -88272,7 +88261,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "3☆ on the ⓜⓞⓞⓝ",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -190567,6 +190556,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-15T05:53:23Z",
+    "gold": 1727057,
+    "elixir": 1070133,
+    "darkElixir": 8307,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -243868,6 +243868,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-15T05:55:16Z",
+    "gold": 1235752,
+    "elixir": 1916046,
+    "darkElixir": 13548,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 95
    }
   ]
  },
