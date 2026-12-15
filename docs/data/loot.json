@@ -10323,28 +10323,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-13T22:22:05Z",
-    "gold": 1076625,
-    "elixir": 1247144,
-    "darkElixir": 12323,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
-    "time": "2026-11-13T22:25:08Z",
-    "gold": 1946812,
-    "elixir": 1684643,
-    "darkElixir": 21518,
-    "battleTime": 128,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-13T22:28:14Z",
     "gold": 1459496,
     "elixir": 1370731,
@@ -91792,6 +91770,50 @@
     "league": "",
     "battleType": "homeVillage",
     "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-15T22:22:12Z",
+    "gold": 1806094,
+    "elixir": 1809947,
+    "darkElixir": 1190,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-15T22:24:02Z",
+    "gold": 1690544,
+    "elixir": 856837,
+    "darkElixir": 4179,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-15T22:25:06Z",
+    "gold": 551136,
+    "elixir": 596704,
+    "darkElixir": 3067,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-15T22:25:51Z",
+    "gold": 687720,
+    "elixir": 697172,
+    "darkElixir": 7436,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
     "destruction": 73
    }
   ]
@@ -181664,7 +181686,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "The Legends",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -210234,7 +210256,7 @@
  {
   "tag": "#GJRVQ9QC2",
   "name": "Legend⚡DRAGON",
-  "clan": "ارتش بی مرز",
+  "clan": "IRAN",
   "th": 16,
   "entries": [
    {
