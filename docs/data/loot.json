@@ -52518,6 +52518,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-16T09:22:22Z",
+    "gold": 183113,
+    "elixir": 684555,
+    "darkElixir": 9616,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-16T09:23:21Z",
+    "gold": 635340,
+    "elixir": 647143,
+    "darkElixir": 6762,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T09:25:04Z",
+    "gold": 711766,
+    "elixir": 218920,
+    "darkElixir": 10025,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -105004,17 +105037,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T09:23:24Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T09:27:09Z",
     "gold": 1035000,
@@ -199313,7 +199335,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "КАНАРЫ",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
@@ -230057,28 +230079,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-14T09:22:49Z",
-    "gold": 245868,
-    "elixir": 245018,
-    "darkElixir": 6330,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-14T09:24:16Z",
-    "gold": 235710,
-    "elixir": 253144,
-    "darkElixir": 857,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
    {
     "time": "2026-11-14T09:27:46Z",
     "gold": 155211,
