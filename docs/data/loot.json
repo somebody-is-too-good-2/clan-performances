@@ -10213,28 +10213,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T15:37:33Z",
-    "gold": 763838,
-    "elixir": 1213979,
-    "darkElixir": 10817,
-    "battleTime": 42,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 83
-   },
-   {
-    "time": "2026-11-14T15:40:57Z",
-    "gold": 1830901,
-    "elixir": 1470873,
-    "darkElixir": 4678,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 72
-   },
-   {
     "time": "2026-11-14T15:42:18Z",
     "gold": 587319,
     "elixir": 978326,
@@ -46733,6 +46711,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T15:41:21Z",
+    "gold": 693464,
+    "elixir": 771056,
+    "darkElixir": 8101,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -54764,6 +54753,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-16T15:38:38Z",
+    "gold": 953352,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -90403,6 +90403,17 @@
     "elixir": 757627,
     "darkElixir": 6753,
     "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T15:37:19Z",
+    "gold": 2205970,
+    "elixir": 2205944,
+    "darkElixir": 14295,
+    "battleTime": 138,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -222099,7 +222110,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "Req",
+  "clan": "⚡ UNBEATABLE ⚡",
   "th": 16,
   "entries": [
    {
