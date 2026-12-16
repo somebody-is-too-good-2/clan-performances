@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-16T04:31:51Z",
+ "updatedAt": "2026-12-16T04:36:29Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
    "name": "Reaper Crew",
-   "members": 46,
+   "members": 47,
    "level": 25,
    "warLeague": "Champion League I",
    "warWins": 250,
@@ -22,7 +22,7 @@
   {
    "tag": "#QQR8892U",
    "name": "THE WARRIOR",
-   "members": 46,
+   "members": 45,
    "level": 29,
    "warLeague": "Champion League II",
    "warWins": 643,
@@ -62,11 +62,16 @@
   "500 unknownException on /leaguegroup/%23880JGR2/1795410000",
   "500 unknownException on /leaguegroup/%2388QGQQG/1782709200",
   "500 unknownException on /leaguegroup/%2388UGC28/1795410000",
-  "500 unknownException on /leaguegroup/%238CVCJV2/1795410000",
   "500 unknownException on /leaguegroup/%238GQPC2C/1795410000",
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "500 unknownException on /leaguegroup/%238VUUY2R/1795410000"
+  "500 unknownException on /leaguegroup/%238VUUY2R/1795410000",
+  "520  on /leaguegroup/%239PC9JC8/1797224400",
+  "520  on /leaguegroup/%239PJPQ2U/1797224400",
+  "520  on /leaguegroup/%239Y0UUP0/1797224400",
+  "525  on /leaguegroup/%238CVCJV2/1795410000",
+  "525  on /leaguegroup/%239PUU0QG/1797224400",
+  "525  on /leaguegroup/%239Y2QGVJ/1797224400"
  ]
 }
