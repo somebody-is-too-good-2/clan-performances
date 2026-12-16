@@ -25819,6 +25819,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-16T18:08:28Z",
+    "gold": 371767,
+    "elixir": 406749,
+    "darkElixir": 10492,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-16T18:09:05Z",
+    "gold": 132764,
+    "elixir": 143209,
+    "darkElixir": 7177,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-16T18:09:53Z",
+    "gold": 688325,
+    "elixir": 669603,
+    "darkElixir": 4482,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-16T18:10:22Z",
+    "gold": 508563,
+    "elixir": 643085,
+    "darkElixir": 1941,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-16T18:11:00Z",
+    "gold": 684269,
+    "elixir": 1122088,
+    "darkElixir": 8238,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-16T18:11:44Z",
+    "gold": 332663,
+    "elixir": 1706705,
+    "darkElixir": 9343,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
@@ -45205,7 +45271,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "THE CHAMPIONS",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -52826,7 +52892,7 @@
  {
   "tag": "#PRCJVPUPJ",
   "name": "King siddharth",
-  "clan": "西瓜比巴卜之战营",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -55116,6 +55182,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T17:46:46Z",
+    "gold": 1035000,
+    "elixir": 730831,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-16T17:50:05Z",
+    "gold": 839977,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-16T17:52:27Z",
+    "gold": 828000,
+    "elixir": 685987,
+    "darkElixir": 8280,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 85
    }
   ]
  },
@@ -88846,17 +88945,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T18:11:49Z",
-    "gold": 1190478,
-    "elixir": 1174568,
-    "darkElixir": 12807,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T18:13:38Z",
     "gold": 1080731,
@@ -237856,7 +237944,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "req and..",
+  "clan": "",
   "th": 15,
   "entries": [
    {
