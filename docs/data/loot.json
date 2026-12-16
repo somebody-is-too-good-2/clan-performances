@@ -16573,28 +16573,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T14:43:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 127,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-14T14:45:08Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 87,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T14:47:38Z",
     "gold": 937371,
     "elixir": 1035000,
@@ -38831,6 +38809,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-16T14:43:20Z",
+    "gold": 958070,
+    "elixir": 936185,
+    "darkElixir": 11536,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-16T14:44:04Z",
+    "gold": 791448,
+    "elixir": 679809,
+    "darkElixir": 12575,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -86375,7 +86375,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "1105 kingz",
+  "clan": "3 Star in SUN",
   "th": 19,
   "entries": [
    {
@@ -117614,6 +117614,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-16T14:44:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -126131,61 +126142,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T14:44:17Z",
-    "gold": 75533,
-    "elixir": 15178,
-    "darkElixir": 10892,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 13
-   },
-   {
-    "time": "2026-11-14T14:45:20Z",
-    "gold": 589730,
-    "elixir": 606033,
-    "darkElixir": 11636,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-14T14:46:10Z",
-    "gold": 35642,
-    "elixir": 65277,
-    "darkElixir": 4994,
-    "battleTime": 7,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-14T14:46:25Z",
-    "gold": 10536,
-    "elixir": 6017,
-    "darkElixir": 5856,
-    "battleTime": 5,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 10
-   },
-   {
-    "time": "2026-11-14T14:46:54Z",
-    "gold": 67645,
-    "elixir": 455328,
-    "darkElixir": 5388,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 30
-   },
    {
     "time": "2026-11-14T14:47:49Z",
     "gold": 911114,
@@ -174480,6 +174436,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-16T14:43:48Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -238252,7 +238219,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Os Incríveis 2",
+  "clan": "Kỉ Niệm Cũ",
   "th": 15,
   "entries": [
    {
