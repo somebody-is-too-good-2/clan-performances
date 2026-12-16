@@ -16573,28 +16573,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T13:38:12Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 91,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-14T13:41:19Z",
-    "gold": 1035000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 86
-   },
-   {
     "time": "2026-11-14T13:45:12Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -92268,39 +92246,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T13:37:47Z",
-    "gold": 234120,
-    "elixir": 843970,
-    "darkElixir": 1135,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
-    "time": "2026-11-14T13:39:13Z",
-    "gold": 796472,
-    "elixir": 706912,
-    "darkElixir": 8113,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 66
-   },
-   {
-    "time": "2026-11-14T13:40:36Z",
-    "gold": 801631,
-    "elixir": 231558,
-    "darkElixir": 10446,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 63
-   },
-   {
     "time": "2026-11-14T13:42:00Z",
     "gold": 259594,
     "elixir": 442542,
@@ -111101,17 +111046,6 @@
   "clan": "Syndicate",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T13:39:59Z",
-    "gold": 324671,
-    "elixir": 338364,
-    "darkElixir": 17549,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 21
-   },
    {
     "time": "2026-11-14T15:04:46Z",
     "gold": 175394,
@@ -135411,6 +135345,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-16T13:36:50Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -176890,7 +176835,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "البصره",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -185727,17 +185672,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-14T13:38:33Z",
-    "gold": 689408,
-    "elixir": 989982,
-    "darkElixir": 69,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
    {
     "time": "2026-11-15T05:02:13Z",
     "gold": 317407,
@@ -202615,7 +202549,7 @@
  {
   "tag": "#82PL82QQ0",
   "name": "khamees864",
-  "clan": "ملوك الحروب ☠️",
+  "clan": "《AL-THREIA》",
   "th": 16,
   "entries": [
    {
@@ -212292,7 +212226,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "lương/sơn bac",
   "th": 16,
   "entries": [
    {
