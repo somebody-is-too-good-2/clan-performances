@@ -64702,7 +64702,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "Quantum_World",
+  "clan": "Death of Purity",
   "th": 19,
   "entries": [
    {
@@ -143330,6 +143330,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-16T07:38:16Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-16T07:40:55Z",
+    "gold": 464545,
+    "elixir": 901170,
+    "darkElixir": 2070,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 55
    }
   ]
  },
@@ -154134,50 +154156,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T07:37:19Z",
-    "gold": 131319,
-    "elixir": 260007,
-    "darkElixir": 10053,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 8
-   },
-   {
-    "time": "2026-11-14T07:38:08Z",
-    "gold": 239872,
-    "elixir": 42,
-    "darkElixir": 7583,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 7
-   },
-   {
-    "time": "2026-11-14T07:39:34Z",
-    "gold": 446203,
-    "elixir": 845425,
-    "darkElixir": 14180,
-    "battleTime": 69,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 22
-   },
-   {
-    "time": "2026-11-14T07:40:14Z",
-    "gold": 122029,
-    "elixir": 140691,
-    "darkElixir": 9734,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 8
-   },
    {
     "time": "2026-11-14T07:41:40Z",
     "gold": 459997,
@@ -241662,7 +241640,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Little Kiddies",
+  "clan": "",
   "th": 15,
   "entries": [
    {
