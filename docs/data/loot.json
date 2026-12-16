@@ -16573,17 +16573,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T13:45:12Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 102,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T13:47:19Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -73437,7 +73426,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "The Grenadier",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -92245,50 +92234,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T13:42:00Z",
-    "gold": 259594,
-    "elixir": 442542,
-    "darkElixir": 588,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-14T13:43:24Z",
-    "gold": 190329,
-    "elixir": 206739,
-    "darkElixir": 8261,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-14T13:44:50Z",
-    "gold": 1230401,
-    "elixir": 1138374,
-    "darkElixir": 10908,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 47
-   },
-   {
-    "time": "2026-11-14T13:46:15Z",
-    "gold": 42466,
-    "elixir": 19983,
-    "darkElixir": 353,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
    {
     "time": "2026-11-14T13:51:54Z",
     "gold": 1257723,
@@ -176835,7 +176780,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "Kings and Quens",
   "th": 17,
   "entries": [
    {
@@ -177651,28 +177596,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-14T13:43:07Z",
-    "gold": 154998,
-    "elixir": 194226,
-    "darkElixir": 2634,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-14T13:46:13Z",
-    "gold": 391202,
-    "elixir": 345870,
-    "darkElixir": 8888,
-    "battleTime": 132,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T13:49:24Z",
     "gold": 340483,
@@ -202549,7 +202472,7 @@
  {
   "tag": "#82PL82QQ0",
   "name": "khamees864",
-  "clan": "《AL-THREIA》",
+  "clan": "كول",
   "th": 16,
   "entries": [
    {
@@ -206827,6 +206750,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-16T13:42:06Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
