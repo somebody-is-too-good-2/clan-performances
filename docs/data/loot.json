@@ -30184,28 +30184,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T11:39:10Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
-   {
-    "time": "2026-11-14T11:41:31Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 82
-   },
-   {
     "time": "2026-11-14T11:44:57Z",
     "gold": 767344,
     "elixir": 1035000,
@@ -122986,6 +122964,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T11:38:40Z",
+    "gold": 661773,
+    "elixir": 911266,
+    "darkElixir": 9198,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 46
    }
   ]
  },
@@ -133163,28 +133152,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T11:38:41Z",
-    "gold": 296101,
-    "elixir": 595586,
-    "darkElixir": 16961,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 14
-   },
-   {
-    "time": "2026-11-14T11:39:34Z",
-    "gold": 913529,
-    "elixir": 1322616,
-    "darkElixir": 9316,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 21
-   },
    {
     "time": "2026-11-14T14:09:21Z",
     "gold": 953250,
@@ -163502,7 +163469,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "جنگجویان",
+  "clan": "Generals",
   "th": 17,
   "entries": [
    {
@@ -206144,7 +206111,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "TNT",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -239737,7 +239704,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "єχ¢єℓℓєηт",
+  "clan": "",
   "th": 15,
   "entries": [
    {
