@@ -112433,28 +112433,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T07:47:04Z",
-    "gold": 206696,
-    "elixir": 228054,
-    "darkElixir": 4118,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-14T07:47:25Z",
-    "gold": 166564,
-    "elixir": 366156,
-    "darkElixir": 1938,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-14T07:57:28Z",
     "gold": 0,
     "elixir": 0,
@@ -125586,17 +125564,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T07:49:25Z",
-    "gold": 61995,
-    "elixir": 256000,
-    "darkElixir": 9810,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 8
-   },
    {
     "time": "2026-11-14T12:21:25Z",
     "gold": 3193258,
@@ -196467,6 +196434,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T07:51:43Z",
+    "gold": 464678,
+    "elixir": 399826,
+    "darkElixir": 8262,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
@@ -243869,7 +243847,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "Ayam Tampan",
+  "clan": "Super Queen",
   "th": 15,
   "entries": [
    {
