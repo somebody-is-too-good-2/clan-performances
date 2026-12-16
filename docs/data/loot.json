@@ -37249,28 +37249,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T08:52:10Z",
-    "gold": 232049,
-    "elixir": 183405,
-    "darkElixir": 10230,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 27
-   },
-   {
-    "time": "2026-11-14T08:52:52Z",
-    "gold": 184329,
-    "elixir": 561600,
-    "darkElixir": 7054,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
     "time": "2026-11-14T10:48:32Z",
     "gold": 229548,
     "elixir": 230817,
@@ -151661,17 +151639,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-14T08:52:56Z",
-    "gold": 943150,
-    "elixir": 475441,
-    "darkElixir": 7861,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T06:42:00Z",
     "gold": 260045,
     "elixir": 721751,
@@ -162622,7 +162589,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "Aunty lover",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -230113,39 +230080,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-14T08:52:37Z",
-    "gold": 925984,
-    "elixir": 1109443,
-    "darkElixir": 5226,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-14T08:54:03Z",
-    "gold": 1665991,
-    "elixir": 1138838,
-    "darkElixir": 10991,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 68
-   },
-   {
-    "time": "2026-11-14T08:55:29Z",
-    "gold": 606020,
-    "elixir": 726525,
-    "darkElixir": 10025,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
-   {
     "time": "2026-11-14T08:56:55Z",
     "gold": 632162,
     "elixir": 407552,
@@ -240782,7 +240716,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Req",
+  "clan": "FreeDoM FiGHTER",
   "th": 15,
   "entries": [
    {
@@ -256713,6 +256647,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-16T08:55:20Z",
+    "gold": 384343,
+    "elixir": 379173,
+    "darkElixir": 7669,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
