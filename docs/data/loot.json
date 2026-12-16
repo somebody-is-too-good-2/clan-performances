@@ -25946,7 +25946,7 @@
  {
   "tag": "#992CCVJPY",
   "name": "CHAPO GUZHMAN",
-  "clan": "Reaper Crew",
+  "clan": "POKEWORLD",
   "th": 19,
   "entries": [
    {
@@ -122057,7 +122057,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "KERALA",
+  "clan": "OTTO’s Warriors",
   "th": 18,
   "entries": [
    {
@@ -199989,6 +199989,17 @@
     "elixir": 988000,
     "darkElixir": 10100,
     "battleTime": 102,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T18:20:55Z",
+    "gold": 988000,
+    "elixir": 988000,
+    "darkElixir": 10100,
+    "battleTime": 138,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
