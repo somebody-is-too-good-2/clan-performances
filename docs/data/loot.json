@@ -92422,17 +92422,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T13:06:34Z",
-    "gold": 441097,
-    "elixir": 295174,
-    "darkElixir": 5241,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 66
-   },
-   {
     "time": "2026-11-14T13:07:58Z",
     "gold": 133517,
     "elixir": 98514,
@@ -161263,6 +161252,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-16T13:04:09Z",
+    "gold": 866859,
+    "elixir": 942186,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -239407,7 +239407,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "ELDER KNIGHTS",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -241072,6 +241072,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T13:02:12Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T13:05:20Z",
+    "gold": 939299,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
