@@ -10213,17 +10213,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T16:07:42Z",
-    "gold": 1103464,
-    "elixir": 1034934,
-    "darkElixir": 11997,
-    "battleTime": 54,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 84
-   },
-   {
     "time": "2026-11-14T19:54:51Z",
     "gold": 953300,
     "elixir": 951722,
@@ -72054,6 +72043,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-16T16:10:58Z",
+    "gold": 1058798,
+    "elixir": 717989,
+    "darkElixir": 1930,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
    }
   ]
  },
@@ -144290,7 +144290,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Herts Chaw 2",
+  "clan": "Oh My Banana",
   "th": 18,
   "entries": [
    {
