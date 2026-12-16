@@ -3703,7 +3703,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -6693,6 +6693,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T04:56:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -64691,7 +64702,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "# Req n Leave",
+  "clan": "TIME 2 CLASHING",
   "th": 19,
   "entries": [
    {
@@ -75216,7 +75227,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "3 star in sun 4",
+  "clan": "3☆ in the ⓢⓤⓝ",
   "th": 19,
   "entries": [
    {
@@ -87299,7 +87310,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "LOVE BIRD",
+  "clan": "Bhai Bhai",
   "th": 19,
   "entries": [
    {
@@ -92905,17 +92916,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T05:35:33Z",
-    "gold": 610330,
-    "elixir": 212764,
-    "darkElixir": 4093,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
    {
     "time": "2026-11-14T05:36:59Z",
     "gold": 859656,
@@ -124027,72 +124027,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T05:31:55Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 2,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 2
-   },
-   {
-    "time": "2026-11-14T05:32:09Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 2
-   },
-   {
-    "time": "2026-11-14T05:32:24Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 3,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 3
-   },
-   {
-    "time": "2026-11-14T05:32:35Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 2
-   },
-   {
-    "time": "2026-11-14T05:32:48Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 3
-   },
-   {
-    "time": "2026-11-14T05:32:59Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 3
-   },
    {
     "time": "2026-11-14T05:45:32Z",
     "gold": 0,
@@ -164212,17 +164146,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-14T05:33:40Z",
-    "gold": 2665535,
-    "elixir": 2426226,
-    "darkElixir": 24602,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 99
-   },
    {
     "time": "2026-11-14T17:53:41Z",
     "gold": 730577,
@@ -242399,7 +242322,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "DON BADSHA",
+  "clan": "Орхалесь",
   "th": 15,
   "entries": [
    {
