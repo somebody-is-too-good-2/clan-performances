@@ -6686,6 +6686,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T04:53:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -27741,6 +27752,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-16T04:53:49Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -180042,17 +180064,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-14T04:52:30Z",
-    "gold": 756830,
-    "elixir": 730789,
-    "darkElixir": 7275,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 99
-   },
-   {
     "time": "2026-11-14T06:32:37Z",
     "gold": 734563,
     "elixir": 913467,
@@ -242399,7 +242410,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Бешеные Клэшеры",
+  "clan": "",
   "th": 15,
   "entries": [
    {
