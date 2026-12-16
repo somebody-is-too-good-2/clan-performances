@@ -10213,28 +10213,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T15:52:40Z",
-    "gold": 806452,
-    "elixir": 1465186,
-    "darkElixir": 8603,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-14T15:55:12Z",
-    "gold": 1192015,
-    "elixir": 1632062,
-    "darkElixir": 17650,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 90
-   },
-   {
     "time": "2026-11-14T15:58:27Z",
     "gold": 1908505,
     "elixir": 2470708,
@@ -28673,6 +28651,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T15:54:13Z",
+    "gold": 458338,
+    "elixir": 1795474,
+    "darkElixir": 12110,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-16T15:55:47Z",
+    "gold": 846785,
+    "elixir": 1569558,
+    "darkElixir": 8603,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -38672,7 +38672,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "Clash of clans",
+  "clan": "X-CaLiBeR™",
   "th": 19,
   "entries": [
    {
@@ -52651,6 +52651,17 @@
     "elixir": 812166,
     "darkElixir": 6259,
     "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T15:53:08Z",
+    "gold": 715116,
+    "elixir": 682948,
+    "darkElixir": 6222,
+    "battleTime": 57,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
