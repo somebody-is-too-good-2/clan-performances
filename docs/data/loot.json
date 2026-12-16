@@ -27829,6 +27829,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T09:15:07Z",
+    "gold": 229143,
+    "elixir": 463292,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
@@ -45887,7 +45898,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "no elder",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -52513,7 +52524,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "Severance",
+  "clan": "shadow masters",
   "th": 19,
   "entries": [
    {
@@ -75106,7 +75117,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "no elder",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -104993,17 +105004,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T09:13:40Z",
-    "gold": 621000,
-    "elixir": 414000,
-    "darkElixir": 8280,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 80
-   },
    {
     "time": "2026-11-14T09:16:52Z",
     "gold": 828000,
@@ -177710,7 +177710,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Silent Howl",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -230079,39 +230079,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-14T09:12:50Z",
-    "gold": 532961,
-    "elixir": 510154,
-    "darkElixir": 736,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-14T09:14:14Z",
-    "gold": 105509,
-    "elixir": 244261,
-    "darkElixir": 4499,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-14T09:15:41Z",
-    "gold": 506135,
-    "elixir": 666745,
-    "darkElixir": 7931,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 68
-   },
    {
     "time": "2026-11-14T09:17:08Z",
     "gold": 318849,
