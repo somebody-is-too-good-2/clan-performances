@@ -27818,6 +27818,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-16T08:37:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -47633,50 +47644,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T08:39:15Z",
-    "gold": 485354,
-    "elixir": 565549,
-    "darkElixir": 4629,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-14T08:39:59Z",
-    "gold": 397706,
-    "elixir": 1650772,
-    "darkElixir": 6532,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
-   {
-    "time": "2026-11-14T08:40:51Z",
-    "gold": 834465,
-    "elixir": 1341315,
-    "darkElixir": 16618,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-14T08:41:30Z",
-    "gold": 460685,
-    "elixir": 1893662,
-    "darkElixir": 15519,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
    {
     "time": "2026-11-14T08:42:08Z",
     "gold": 811744,
@@ -230332,28 +230299,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-14T08:39:40Z",
-    "gold": 522477,
-    "elixir": 472942,
-    "darkElixir": 7354,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-14T08:41:08Z",
-    "gold": 763564,
-    "elixir": 1071993,
-    "darkElixir": 1500,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 76
-   },
    {
     "time": "2026-11-14T08:42:33Z",
     "gold": 785905,
