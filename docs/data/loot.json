@@ -3703,7 +3703,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -178165,7 +178165,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Strangе War™️",
+  "clan": "Everdraco™",
   "th": 17,
   "entries": [
    {
@@ -182548,6 +182548,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T04:57:07Z",
+    "gold": 853178,
+    "elixir": 638231,
+    "darkElixir": 10310,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-16T05:00:07Z",
+    "gold": 337823,
+    "elixir": 819200,
+    "darkElixir": 8248,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
