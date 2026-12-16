@@ -86616,6 +86616,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T03:58:40Z",
+    "gold": 453595,
+    "elixir": 363679,
+    "darkElixir": 4040,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-16T03:59:08Z",
+    "gold": 527566,
+    "elixir": 644277,
+    "darkElixir": 6875,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-16T03:59:28Z",
+    "gold": 78458,
+    "elixir": 90383,
+    "darkElixir": 1904,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-16T03:59:51Z",
+    "gold": 331521,
+    "elixir": 340691,
+    "darkElixir": 1752,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-16T04:01:03Z",
+    "gold": 317215,
+    "elixir": 1225115,
+    "darkElixir": 6327,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
@@ -119374,6 +119429,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T03:56:57Z",
+    "gold": 1035000,
+    "elixir": 766792,
+    "darkElixir": 10350,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -179134,7 +179200,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "كلان السلام",
   "th": 17,
   "entries": [
    {
