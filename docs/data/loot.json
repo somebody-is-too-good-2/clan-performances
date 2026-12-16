@@ -143242,6 +143242,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-16T07:18:33Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -154046,39 +154057,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T07:17:58Z",
-    "gold": 531255,
-    "elixir": 721503,
-    "darkElixir": 13329,
-    "battleTime": 61,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 16
-   },
-   {
-    "time": "2026-11-14T07:19:43Z",
-    "gold": 745917,
-    "elixir": 786425,
-    "darkElixir": 6811,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
-   },
-   {
-    "time": "2026-11-14T07:21:32Z",
-    "gold": 99762,
-    "elixir": 116243,
-    "darkElixir": 15074,
-    "battleTime": 92,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 44
-   },
    {
     "time": "2026-11-14T07:22:37Z",
     "gold": 892523,
@@ -241629,7 +241607,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "#coc worior",
   "th": 15,
   "entries": [
    {
