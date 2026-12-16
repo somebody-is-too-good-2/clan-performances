@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "The SavORES",
   "th": 19,
   "entries": [
    {
@@ -92444,28 +92444,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T12:46:49Z",
-    "gold": 527039,
-    "elixir": 437528,
-    "darkElixir": 4260,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
-    "time": "2026-11-14T12:51:02Z",
-    "gold": 581465,
-    "elixir": 933637,
-    "darkElixir": 5196,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
     "time": "2026-11-14T12:52:28Z",
     "gold": 1009764,
     "elixir": 986877,
@@ -118637,6 +118615,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-16T12:49:47Z",
+    "gold": 1035000,
+    "elixir": 903272,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -161318,6 +161307,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-16T12:47:25Z",
+    "gold": 863141,
+    "elixir": 621000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-16T12:50:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -161945,7 +161956,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "الملوك",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -187635,7 +187646,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "اسطوره وار",
+  "clan": "دورهمی کلش",
   "th": 16,
   "entries": [
    {
@@ -239440,7 +239451,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "AK-ORDA",
+  "clan": "B.I.C CISURU",
   "th": 15,
   "entries": [
    {
@@ -241072,6 +241083,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-16T12:49:53Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
