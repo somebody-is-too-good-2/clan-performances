@@ -27785,6 +27785,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T07:56:22Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -64702,7 +64713,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "Death of Purity",
+  "clan": "Fist Blister",
   "th": 19,
   "entries": [
    {
@@ -107036,28 +107047,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T07:55:33Z",
-    "gold": 364418,
-    "elixir": 744710,
-    "darkElixir": 2503,
-    "battleTime": 49,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-14T07:56:30Z",
-    "gold": 1446136,
-    "elixir": 1382068,
-    "darkElixir": 8138,
-    "battleTime": 47,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T08:19:48Z",
     "gold": 1112384,
@@ -154058,39 +154047,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-14T07:53:01Z",
-    "gold": 73754,
-    "elixir": 47472,
-    "darkElixir": 10000,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 5
-   },
-   {
-    "time": "2026-11-14T07:54:09Z",
-    "gold": 7915,
-    "elixir": 8506,
-    "darkElixir": 9279,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 11
-   },
-   {
-    "time": "2026-11-14T07:55:37Z",
-    "gold": 604137,
-    "elixir": 551855,
-    "darkElixir": 11720,
-    "battleTime": 68,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 47
-   },
-   {
     "time": "2026-11-14T07:57:22Z",
     "gold": 784493,
     "elixir": 341398,
@@ -196445,6 +196401,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-16T07:52:11Z",
+    "gold": 615213,
+    "elixir": 401816,
+    "darkElixir": 6821,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
@@ -228583,6 +228550,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-16T07:56:17Z",
+    "gold": 1212064,
+    "elixir": 1154740,
+    "darkElixir": 8884,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -243847,7 +243825,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "Super Queen",
+  "clan": "MALAYALI STREET",
   "th": 15,
   "entries": [
    {
