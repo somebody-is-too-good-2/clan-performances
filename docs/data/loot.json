@@ -87255,7 +87255,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "⚡ Vinashak ⚡",
+  "clan": "Arbeitsamt",
   "th": 19,
   "entries": [
    {
@@ -221412,7 +221412,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "بالدوزر",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -253228,39 +253228,6 @@
   "th": 11,
   "entries": [
    {
-    "time": "2026-11-14T10:31:33Z",
-    "gold": 200148,
-    "elixir": 147842,
-    "darkElixir": 355,
-    "battleTime": 74,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-14T10:33:29Z",
-    "gold": 777171,
-    "elixir": 537095,
-    "darkElixir": 2268,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-14T10:36:28Z",
-    "gold": 55868,
-    "elixir": 38449,
-    "darkElixir": 3330,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 90
-   },
-   {
     "time": "2026-11-15T12:09:27Z",
     "gold": 624837,
     "elixir": 497398,
@@ -256196,6 +256163,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-16T10:35:53Z",
+    "gold": 126170,
+    "elixir": 355279,
+    "darkElixir": 5860,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
