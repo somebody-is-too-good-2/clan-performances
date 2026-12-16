@@ -26137,17 +26137,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T13:23:29Z",
-    "gold": 916960,
-    "elixir": 940152,
-    "darkElixir": 10660,
-    "battleTime": 75,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T14:20:46Z",
     "gold": 265276,
     "elixir": 250866,
@@ -92323,50 +92312,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T13:22:09Z",
-    "gold": 452634,
-    "elixir": 647485,
-    "darkElixir": 6352,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-14T13:23:36Z",
-    "gold": 111952,
-    "elixir": 121899,
-    "darkElixir": 2650,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 86
-   },
-   {
-    "time": "2026-11-14T13:25:01Z",
-    "gold": 1365425,
-    "elixir": 1144856,
-    "darkElixir": 14697,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
-   {
-    "time": "2026-11-14T13:26:23Z",
-    "gold": 770121,
-    "elixir": 442695,
-    "darkElixir": 3751,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
     "time": "2026-11-14T13:27:52Z",
     "gold": 755552,
     "elixir": 1113630,
@@ -118351,6 +118296,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-16T13:23:01Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -149703,7 +149659,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Indian claSherS",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
@@ -164731,28 +164687,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-14T13:24:09Z",
-    "gold": 2048219,
-    "elixir": 3371840,
-    "darkElixir": 33776,
-    "battleTime": 115,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
-    "time": "2026-11-14T13:26:41Z",
-    "gold": 1721623,
-    "elixir": 2947973,
-    "darkElixir": 28245,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T13:28:15Z",
     "gold": 536192,
@@ -246837,7 +246771,7 @@
  {
   "tag": "#LQU9Q8P0U",
   "name": "Sacred",
-  "clan": "SchizoMaxxing",
+  "clan": "",
   "th": 14,
   "entries": [
    {
