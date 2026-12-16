@@ -115706,6 +115706,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T08:32:45Z",
+    "gold": 1955897,
+    "elixir": 1959223,
+    "darkElixir": 11171,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -121590,50 +121601,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T08:32:50Z",
-    "gold": 829150,
-    "elixir": 725099,
-    "darkElixir": 9014,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 28
-   },
-   {
-    "time": "2026-11-14T08:34:38Z",
-    "gold": 2603460,
-    "elixir": 2642470,
-    "darkElixir": 11354,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
-    "time": "2026-11-14T08:35:49Z",
-    "gold": 405394,
-    "elixir": 1122696,
-    "darkElixir": 9000,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-14T08:36:40Z",
-    "gold": 611113,
-    "elixir": 485163,
-    "darkElixir": 3054,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
    {
     "time": "2026-11-15T12:23:36Z",
     "gold": 987833,
@@ -171868,6 +171835,28 @@
     "elixir": 771594,
     "darkElixir": 4362,
     "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T08:32:32Z",
+    "gold": 557389,
+    "elixir": 1753517,
+    "darkElixir": 2790,
+    "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T08:36:03Z",
+    "gold": 1781859,
+    "elixir": 505548,
+    "darkElixir": 10346,
+    "battleTime": 73,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -230344,28 +230333,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-14T08:35:24Z",
-    "gold": 1238705,
-    "elixir": 971747,
-    "darkElixir": 8920,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
-    "time": "2026-11-14T08:36:51Z",
-    "gold": 782785,
-    "elixir": 833195,
-    "darkElixir": 5501,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
-   {
     "time": "2026-11-14T08:39:40Z",
     "gold": 522477,
     "elixir": 472942,
@@ -237418,6 +237385,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T08:34:14Z",
+    "gold": 1246163,
+    "elixir": 1023578,
+    "darkElixir": 11594,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -243429,7 +243407,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "Super Queen",
+  "clan": "Ayam Tampan",
   "th": 15,
   "entries": [
    {
