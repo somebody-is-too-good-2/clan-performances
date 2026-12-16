@@ -10224,17 +10224,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T11:54:48Z",
-    "gold": 4195900,
-    "elixir": 4132614,
-    "darkElixir": 34020,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T11:57:22Z",
     "gold": 477253,
     "elixir": 343255,
@@ -122942,6 +122931,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T11:52:10Z",
+    "gold": 825981,
+    "elixir": 1971452,
+    "darkElixir": 5736,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T11:53:51Z",
+    "gold": 85582,
+    "elixir": 140848,
+    "darkElixir": 620,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 28
+   },
+   {
+    "time": "2026-12-16T11:55:44Z",
+    "gold": 639138,
+    "elixir": 684978,
+    "darkElixir": 9525,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
@@ -178399,17 +178421,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-14T11:55:31Z",
-    "gold": 378120,
-    "elixir": 487453,
-    "darkElixir": 2115,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T13:31:34Z",
     "gold": 419515,
@@ -239704,7 +239715,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "TEAM.KOREA",
   "th": 15,
   "entries": [
    {
