@@ -30184,28 +30184,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T11:32:26Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-14T11:36:36Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T11:39:10Z",
     "gold": 828000,
     "elixir": 1035000,
@@ -106388,28 +106366,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T11:32:56Z",
-    "gold": 1111153,
-    "elixir": 1450124,
-    "darkElixir": 12244,
-    "battleTime": 81,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 86
-   },
-   {
-    "time": "2026-11-14T11:34:50Z",
-    "gold": 1172245,
-    "elixir": 1152259,
-    "darkElixir": 7620,
-    "battleTime": 100,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T16:36:42Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -123019,6 +122975,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-16T11:36:57Z",
+    "gold": 908782,
+    "elixir": 883159,
+    "darkElixir": 8910,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -212941,7 +212908,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "lương/sơn bac",
   "th": 16,
   "entries": [
    {
