@@ -10224,28 +10224,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T13:32:35Z",
-    "gold": 1773731,
-    "elixir": 1389806,
-    "darkElixir": 16627,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-14T13:35:33Z",
-    "gold": 1501806,
-    "elixir": 1006636,
-    "darkElixir": 15711,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 83
-   },
-   {
     "time": "2026-11-14T15:31:12Z",
     "gold": 706610,
     "elixir": 942129,
@@ -16594,17 +16572,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T13:34:25Z",
-    "gold": 918637,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 94
-   },
    {
     "time": "2026-11-14T13:38:12Z",
     "gold": 1035000,
@@ -63781,7 +63748,7 @@
  {
   "tag": "#GPRRPYG08",
   "name": "m@¥@ñk 2.0",
-  "clan": "unknown",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -74633,7 +74600,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "Real Class!",
   "th": 19,
   "entries": [
    {
@@ -92300,17 +92267,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T13:36:21Z",
-    "gold": 384038,
-    "elixir": 150574,
-    "darkElixir": 2833,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
    {
     "time": "2026-11-14T13:37:47Z",
     "gold": 234120,
@@ -118274,6 +118230,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-16T13:33:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -173888,17 +173855,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-14T13:36:27Z",
-    "gold": 281932,
-    "elixir": 1275201,
-    "darkElixir": 7304,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
     "time": "2026-11-15T07:00:06Z",
     "gold": 758672,
     "elixir": 1760742,
@@ -176934,7 +176890,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "البصره",
   "th": 17,
   "entries": [
    {
@@ -205204,7 +205160,7 @@
  {
   "tag": "#GJRVQ9QC2",
   "name": "Legend⚡DRAGON",
-  "clan": "REQ or LEAVE",
+  "clan": "هم قبیله",
   "th": 16,
   "entries": [
    {
@@ -206926,6 +206882,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T13:32:11Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -218626,7 +218593,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "قبيلة الاساطير",
+  "clan": "FreeDoM FiGHTER",
   "th": 16,
   "entries": [
    {
@@ -239077,7 +239044,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Орхалесь II",
+  "clan": "",
   "th": 15,
   "entries": [
    {
