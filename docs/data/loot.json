@@ -55688,6 +55688,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-16T09:48:07Z",
+    "gold": 443315,
+    "elixir": 671063,
+    "darkElixir": 8280,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
@@ -105081,17 +105092,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T09:49:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T09:53:10Z",
     "gold": 1035000,
@@ -212785,7 +212785,7 @@
  {
   "tag": "#Y8PRJUCJR",
   "name": "queen warrior ☺",
-  "clan": "[REQ__&__GO]",
+  "clan": "",
   "th": 16,
   "entries": [
    {
