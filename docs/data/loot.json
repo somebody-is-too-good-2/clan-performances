@@ -55699,6 +55699,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-16T05:18:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -64680,7 +64691,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "# Req n Leave",
+  "clan": "USA warriors",
   "th": 19,
   "entries": [
    {
@@ -124017,50 +124028,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-14T05:16:44Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 2
-   },
-   {
-    "time": "2026-11-14T05:16:58Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 2
-   },
-   {
-    "time": "2026-11-14T05:17:10Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 3
-   },
-   {
-    "time": "2026-11-14T05:17:23Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 1,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 2
-   },
-   {
     "time": "2026-11-14T05:31:08Z",
     "gold": 0,
     "elixir": 0,
@@ -182636,6 +182603,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-16T05:19:05Z",
+    "gold": 48306,
+    "elixir": 997512,
+    "darkElixir": 371,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 46
    }
   ]
  },
