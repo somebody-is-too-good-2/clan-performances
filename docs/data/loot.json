@@ -1193,17 +1193,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T06:01:45Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T06:06:34Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -30150,17 +30139,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T05:59:36Z",
-    "gold": 587278,
-    "elixir": 536384,
-    "darkElixir": 6009,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
    {
     "time": "2026-11-14T10:43:12Z",
     "gold": 207000,
@@ -87257,7 +87235,7 @@
  {
   "tag": "#8PPRV9RP",
   "name": "Rana",
-  "clan": "Indian legends",
+  "clan": "ELITE. INDIANS",
   "th": 19,
   "entries": [
    {
@@ -119759,6 +119737,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-16T05:58:34Z",
+    "gold": 1102417,
+    "elixir": 2199987,
+    "darkElixir": 14510,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T06:00:35Z",
+    "gold": 1127298,
+    "elixir": 1910047,
+    "darkElixir": 6813,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -163370,7 +163370,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "Aunty lover",
   "th": 17,
   "entries": [
    {
@@ -241937,7 +241937,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "SANKT LEGION",
   "th": 15,
   "entries": [
    {
