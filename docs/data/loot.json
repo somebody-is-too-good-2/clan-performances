@@ -27796,6 +27796,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-16T12:38:18Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T12:41:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -92410,39 +92432,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T12:37:06Z",
-    "gold": 465282,
-    "elixir": 390975,
-    "darkElixir": 6070,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 81
-   },
-   {
-    "time": "2026-11-14T12:38:29Z",
-    "gold": 1207595,
-    "elixir": 876135,
-    "darkElixir": 7859,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-14T12:41:13Z",
-    "gold": 325890,
-    "elixir": 526977,
-    "darkElixir": 3757,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
    {
     "time": "2026-11-14T12:42:39Z",
     "gold": 69658,
@@ -212699,7 +212688,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "lương/sơn bac",
+  "clan": "بی مرام",
   "th": 16,
   "entries": [
    {
@@ -245426,28 +245415,6 @@
   "clan": "Reaper Crew",
   "th": 14,
   "entries": [
-   {
-    "time": "2026-11-14T12:37:14Z",
-    "gold": 951000,
-    "elixir": 951000,
-    "darkElixir": 9950,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-14T12:40:43Z",
-    "gold": 863886,
-    "elixir": 955000,
-    "darkElixir": 9950,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 75
-   },
    {
     "time": "2026-11-14T12:43:20Z",
     "gold": 955000,
