@@ -27818,6 +27818,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T12:45:27Z",
+    "gold": 907223,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -92433,39 +92444,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T12:42:39Z",
-    "gold": 69658,
-    "elixir": 59500,
-    "darkElixir": 8112,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-14T12:44:03Z",
-    "gold": 380737,
-    "elixir": 454345,
-    "darkElixir": 1242,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 72
-   },
-   {
-    "time": "2026-11-14T12:45:26Z",
-    "gold": 125596,
-    "elixir": 136746,
-    "darkElixir": 414,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-14T12:46:49Z",
     "gold": 527039,
     "elixir": 437528,
@@ -118648,6 +118626,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-16T12:45:20Z",
+    "gold": 489529,
+    "elixir": 414000,
+    "darkElixir": 8280,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -161318,6 +161307,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-16T12:44:40Z",
+    "gold": 931500,
+    "elixir": 811892,
+    "darkElixir": 8365,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -187635,7 +187635,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "D R A G O N",
+  "clan": "اسطوره وار",
   "th": 16,
   "entries": [
    {
@@ -239440,7 +239440,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "AK-ORDA",
   "th": 15,
   "entries": [
    {
@@ -245415,17 +245415,6 @@
   "clan": "Reaper Crew",
   "th": 14,
   "entries": [
-   {
-    "time": "2026-11-14T12:43:20Z",
-    "gold": 955000,
-    "elixir": 955000,
-    "darkElixir": 9950,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 97
-   },
    {
     "time": "2026-11-16T20:49:03Z",
     "gold": 876945,
