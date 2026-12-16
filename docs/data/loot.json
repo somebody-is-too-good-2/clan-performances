@@ -1193,17 +1193,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T06:06:34Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T06:44:00Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -87235,7 +87224,7 @@
  {
   "tag": "#8PPRV9RP",
   "name": "Rana",
-  "clan": "ELITE. INDIANS",
+  "clan": "Avenger ways",
   "th": 19,
   "entries": [
    {
@@ -119755,6 +119744,28 @@
     "elixir": 1910047,
     "darkElixir": 6813,
     "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T06:03:06Z",
+    "gold": 1360594,
+    "elixir": 1969044,
+    "darkElixir": 9317,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T06:04:49Z",
+    "gold": 1999911,
+    "elixir": 2398464,
+    "darkElixir": 19079,
+    "battleTime": 63,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -241937,7 +241948,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "SANKT LEGION",
+  "clan": "NIFLHEIM",
   "th": 15,
   "entries": [
    {
