@@ -16573,28 +16573,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T14:47:38Z",
-    "gold": 937371,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 90
-   },
-   {
-    "time": "2026-11-14T14:50:14Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T14:52:41Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -38831,6 +38809,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-16T14:47:28Z",
+    "gold": 1761274,
+    "elixir": 1594570,
+    "darkElixir": 13253,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -117625,6 +117614,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T14:47:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -126142,39 +126142,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T14:47:49Z",
-    "gold": 911114,
-    "elixir": 1337067,
-    "darkElixir": 13684,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-14T14:49:01Z",
-    "gold": 48057,
-    "elixir": 31989,
-    "darkElixir": 7228,
-    "battleTime": 7,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 10
-   },
-   {
-    "time": "2026-11-14T14:49:55Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 5205,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 7
-   },
    {
     "time": "2026-11-14T15:52:00Z",
     "gold": 1340157,
@@ -174447,6 +174414,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T14:50:56Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -211467,7 +211445,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "lương/sơn bac",
   "th": 16,
   "entries": [
    {
@@ -238219,7 +238197,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Kỉ Niệm Cũ",
+  "clan": "PHOENIX'S",
   "th": 15,
   "entries": [
    {
