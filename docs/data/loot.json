@@ -20394,7 +20394,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "",
+  "clan": "Kol Kids Klub 2",
   "th": 19,
   "entries": [
    {
@@ -174467,7 +174467,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "KA❗ EMPIRE",
+  "clan": "تعال",
   "th": 17,
   "entries": [
    {
@@ -193607,6 +193607,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-16T23:44:12Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
