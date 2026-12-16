@@ -10224,17 +10224,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T12:57:52Z",
-    "gold": 856778,
-    "elixir": 1189855,
-    "darkElixir": 12119,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
     "time": "2026-11-14T13:10:49Z",
     "gold": 706373,
     "elixir": 1779917,
@@ -92433,39 +92422,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T12:58:03Z",
-    "gold": 181717,
-    "elixir": 1196390,
-    "darkElixir": 5377,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 45
-   },
-   {
-    "time": "2026-11-14T12:59:28Z",
-    "gold": 194610,
-    "elixir": 481036,
-    "darkElixir": 1921,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-14T13:00:55Z",
-    "gold": 246012,
-    "elixir": 298827,
-    "darkElixir": 6878,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
     "time": "2026-11-14T13:06:34Z",
     "gold": 441097,
     "elixir": 295174,
@@ -119217,7 +119173,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "\"BLACK WORLD\"",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -161285,6 +161241,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-16T12:57:34Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-16T13:00:51Z",
+    "gold": 693209,
+    "elixir": 888462,
+    "darkElixir": 2070,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 65
    }
   ]
  },
@@ -201555,6 +201533,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T12:58:32Z",
+    "gold": 988000,
+    "elixir": 988000,
+    "darkElixir": 10100,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -239418,7 +239407,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "URKA",
+  "clan": "ELDER KNIGHTS",
   "th": 15,
   "entries": [
    {
@@ -241068,6 +241057,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T12:59:02Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 150,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
