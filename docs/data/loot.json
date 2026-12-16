@@ -54643,6 +54643,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-16T16:34:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -88374,17 +88385,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T16:36:25Z",
-    "gold": 2229834,
-    "elixir": 2055989,
-    "darkElixir": 18510,
-    "battleTime": 85,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
-   {
     "time": "2026-11-14T16:38:47Z",
     "gold": 1800999,
     "elixir": 302008,
@@ -105211,17 +105211,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T16:36:42Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 5778,
-    "battleTime": 172,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
     "time": "2026-11-14T16:41:04Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -110540,28 +110529,6 @@
   "clan": "Syndicate",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T16:33:18Z",
-    "gold": 415090,
-    "elixir": 331145,
-    "darkElixir": 2366,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-14T16:33:39Z",
-    "gold": 150951,
-    "elixir": 22913,
-    "darkElixir": 225,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 51
-   },
    {
     "time": "2026-11-14T18:39:42Z",
     "gold": 273334,
@@ -190100,17 +190067,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-14T16:32:56Z",
-    "gold": 944675,
-    "elixir": 848012,
-    "darkElixir": 10853,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-14T16:41:42Z",
     "gold": 395741,
     "elixir": 1294747,
@@ -201809,7 +201765,7 @@
  {
   "tag": "#RQ80CU00",
   "name": "Kil",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -239774,6 +239730,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-16T16:33:10Z",
+    "gold": 603854,
+    "elixir": 987313,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
