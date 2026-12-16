@@ -77085,6 +77085,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T18:34:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -131470,28 +131481,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-14T18:34:45Z",
-    "gold": 813534,
-    "elixir": 1564042,
-    "darkElixir": 20233,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 24
-   },
-   {
-    "time": "2026-11-14T18:35:35Z",
-    "gold": 780842,
-    "elixir": 465631,
-    "darkElixir": 18567,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 19
-   },
-   {
     "time": "2026-11-14T18:37:03Z",
     "gold": 733599,
     "elixir": 664680,
@@ -156944,6 +156933,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T18:35:26Z",
+    "gold": 1449653,
+    "elixir": 1183346,
+    "darkElixir": 5661,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -215501,7 +215501,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "متة وبزر",
+  "clan": "",
   "th": 16,
   "entries": [
    {
