@@ -36710,39 +36710,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T18:55:04Z",
-    "gold": 485663,
-    "elixir": 553092,
-    "darkElixir": 9521,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 28
-   },
-   {
-    "time": "2026-11-14T18:56:19Z",
-    "gold": 76300,
-    "elixir": 5354,
-    "darkElixir": 8718,
-    "battleTime": 4,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 14
-   },
-   {
-    "time": "2026-11-14T18:56:33Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 282,
-    "battleTime": 2,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
     "time": "2026-11-14T18:57:20Z",
     "gold": 460320,
     "elixir": 568191,
@@ -77085,6 +77052,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T18:52:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T18:55:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -105276,17 +105265,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T18:53:13Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T18:57:39Z",
     "gold": 1035000,
@@ -210334,7 +210312,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "lương/sơn bac",
   "th": 16,
   "entries": [
    {
@@ -230198,17 +230176,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-14T18:52:58Z",
-    "gold": 327076,
-    "elixir": 458132,
-    "darkElixir": 8751,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 23
-   },
-   {
     "time": "2026-11-15T05:44:03Z",
     "gold": 895132,
     "elixir": 949259,
@@ -237042,7 +237009,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "VEL0US RAIDERS",
+  "clan": "",
   "th": 15,
   "entries": [
    {
