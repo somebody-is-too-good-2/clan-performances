@@ -21411,6 +21411,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T06:39:24Z",
+    "gold": 1803878,
+    "elixir": 1957366,
+    "darkElixir": 10009,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -179720,28 +179731,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-14T06:38:06Z",
-    "gold": 942516,
-    "elixir": 1089138,
-    "darkElixir": 8169,
-    "battleTime": 112,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-14T06:41:07Z",
-    "gold": 129483,
-    "elixir": 195385,
-    "darkElixir": 2254,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T06:45:07Z",
     "gold": 735889,
     "elixir": 760922,
@@ -241838,7 +241827,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "best friends",
+  "clan": "",
   "th": 15,
   "entries": [
    {
