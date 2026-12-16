@@ -6664,6 +6664,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-16T04:46:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-16T04:49:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -27697,6 +27719,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-16T04:47:59Z",
+    "gold": 828000,
+    "elixir": 714100,
+    "darkElixir": 8280,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-16T04:50:38Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -172836,28 +172880,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-14T04:47:14Z",
-    "gold": 558144,
-    "elixir": 691182,
-    "darkElixir": 6545,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 26
-   },
-   {
-    "time": "2026-11-14T04:48:16Z",
-    "gold": 120356,
-    "elixir": 527264,
-    "darkElixir": 2588,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 31
-   },
-   {
     "time": "2026-11-14T05:27:41Z",
     "gold": 503760,
     "elixir": 904203,
@@ -180019,17 +180041,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-14T04:48:47Z",
-    "gold": 914592,
-    "elixir": 544865,
-    "darkElixir": 17585,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T04:52:30Z",
     "gold": 756830,
