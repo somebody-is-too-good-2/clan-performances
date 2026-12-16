@@ -13154,7 +13154,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Dragon King",
+  "clan": "SNOW MOON",
   "th": 19,
   "entries": [
    {
@@ -52551,7 +52551,7 @@
  {
   "tag": "#PRCJVPUPJ",
   "name": "King siddharth",
-  "clan": "Reaper Crew",
+  "clan": "KIIT CLASHERS",
   "th": 19,
   "entries": [
    {
@@ -74204,7 +74204,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "ECLIPSE ELITES",
   "th": 19,
   "entries": [
    {
@@ -88384,28 +88384,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T16:38:47Z",
-    "gold": 1800999,
-    "elixir": 302008,
-    "darkElixir": 12992,
-    "battleTime": 108,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 68
-   },
-   {
-    "time": "2026-11-14T16:40:39Z",
-    "gold": 330680,
-    "elixir": 303149,
-    "darkElixir": 9826,
-    "battleTime": 94,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
    {
     "time": "2026-11-14T16:43:43Z",
     "gold": 1035000,
@@ -105210,17 +105188,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-14T16:41:04Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T16:45:06Z",
     "gold": 855435,
@@ -190067,17 +190034,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-14T16:41:42Z",
-    "gold": 395741,
-    "elixir": 1294747,
-    "darkElixir": 12162,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
     "time": "2026-11-14T16:43:35Z",
     "gold": 1583842,
     "elixir": 1170852,
@@ -219292,7 +219248,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "مملكه الابداع✅",
   "th": 16,
   "entries": [
    {
@@ -229786,7 +229742,7 @@
  {
   "tag": "#9LYVV8Q29",
   "name": "dimas GT",
-  "clan": "Squad Indo",
+  "clan": "Gmailpedia",
   "th": 15,
   "entries": [
    {
@@ -239741,6 +239697,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-16T16:38:39Z",
+    "gold": 818400,
+    "elixir": 818400,
+    "darkElixir": 2060,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
