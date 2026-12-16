@@ -51288,17 +51288,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T01:11:42Z",
-    "gold": 819087,
-    "elixir": 527573,
-    "darkElixir": 12361,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
     "time": "2026-11-14T01:12:19Z",
     "gold": 145565,
     "elixir": 288733,
@@ -89254,17 +89243,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T01:07:47Z",
-    "gold": 756689,
-    "elixir": 621000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-14T16:36:25Z",
     "gold": 2229834,
     "elixir": 2055989,
@@ -123972,39 +123950,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-14T01:08:11Z",
-    "gold": 2352612,
-    "elixir": 1505786,
-    "darkElixir": 9989,
-    "battleTime": 61,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 44
-   },
-   {
-    "time": "2026-11-14T01:09:02Z",
-    "gold": 2102370,
-    "elixir": 1516980,
-    "darkElixir": 8723,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 42
-   },
-   {
-    "time": "2026-11-14T01:10:21Z",
-    "gold": 2615810,
-    "elixir": 988391,
-    "darkElixir": 18314,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 43
-   },
    {
     "time": "2026-11-14T05:15:33Z",
     "gold": 0,
@@ -164078,7 +164023,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "MASTER FORCE",
+  "clan": "",
   "th": 17,
   "entries": []
  },
