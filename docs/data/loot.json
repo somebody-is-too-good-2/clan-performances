@@ -75106,7 +75106,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "no elder",
   "th": 19,
   "entries": [
    {
@@ -87189,7 +87189,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BURNING FLAMES",
+  "clan": "⚡ Vinashak ⚡",
   "th": 19,
   "entries": [
    {
@@ -177699,7 +177699,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "FAMILY LASKAR",
+  "clan": "Silent Howl",
   "th": 17,
   "entries": [
    {
@@ -200382,17 +200382,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-14T08:57:55Z",
-    "gold": 790249,
-    "elixir": 440062,
-    "darkElixir": 6727,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-14T17:30:35Z",
     "gold": 500932,
@@ -230080,50 +230069,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-14T08:56:55Z",
-    "gold": 632162,
-    "elixir": 407552,
-    "darkElixir": 1874,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 67
-   },
-   {
-    "time": "2026-11-14T08:58:24Z",
-    "gold": 858198,
-    "elixir": 1010875,
-    "darkElixir": 7580,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-14T08:59:49Z",
-    "gold": 292916,
-    "elixir": 347686,
-    "darkElixir": 5353,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
-   {
-    "time": "2026-11-14T09:01:14Z",
-    "gold": 1686548,
-    "elixir": 1237666,
-    "darkElixir": 387,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
     "time": "2026-11-14T09:02:42Z",
     "gold": 943145,
     "elixir": 768075,
@@ -240716,7 +240661,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "FreeDoM FiGHTER",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -256658,6 +256603,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-16T08:57:48Z",
+    "gold": 156830,
+    "elixir": 302933,
+    "darkElixir": 116,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
