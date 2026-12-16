@@ -57683,28 +57683,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-14T02:07:41Z",
-    "gold": 931308,
-    "elixir": 1046195,
-    "darkElixir": 9076,
-    "battleTime": 86,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-14T02:10:38Z",
-    "gold": 1226926,
-    "elixir": 1209627,
-    "darkElixir": 16861,
-    "battleTime": 164,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-14T02:13:41Z",
     "gold": 1158997,
     "elixir": 1041658,
@@ -75018,7 +74996,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "willyz clan",
   "th": 19,
   "entries": [
    {
@@ -237036,6 +237014,17 @@
     "battleTime": 78,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-16T02:10:11Z",
+    "gold": 551395,
+    "elixir": 667066,
+    "darkElixir": 7324,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
