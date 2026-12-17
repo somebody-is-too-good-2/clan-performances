@@ -372,12 +372,12 @@
   "tag": "#20QUCQRQY",
   "th": 19,
   "pos": 10,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 1,
+  "avgDestruction": 59.0,
+  "attackDetail": "1★ 59%"
  },
  {
   "date": "2026-12-16T20:37:15Z",
