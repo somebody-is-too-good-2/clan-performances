@@ -3615,7 +3615,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "",
+  "clan": "Where’s LS?",
   "th": 19,
   "entries": [
    {
@@ -24507,6 +24507,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-17T19:49:20Z",
+    "gold": 339012,
+    "elixir": 742414,
+    "darkElixir": 6934,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-17T19:49:42Z",
+    "gold": 20135,
+    "elixir": 156952,
+    "darkElixir": 105,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-17T19:50:28Z",
+    "gold": 1648626,
+    "elixir": 832654,
+    "darkElixir": 10341,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -65185,7 +65218,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "ELITE SPEC OPS",
+  "clan": "Where’s LS?",
   "th": 19,
   "entries": [
    {
@@ -96766,17 +96799,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T19:48:17Z",
-    "gold": 149309,
-    "elixir": 419892,
-    "darkElixir": 4214,
-    "battleTime": 60,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 38
-   },
-   {
     "time": "2026-11-15T20:48:19Z",
     "gold": 198377,
     "elixir": 96708,
@@ -121762,17 +121784,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T19:47:43Z",
-    "gold": 103973,
-    "elixir": 180702,
-    "darkElixir": 7302,
-    "battleTime": 46,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 43
-   },
-   {
     "time": "2026-11-21T08:56:03Z",
     "gold": 358657,
     "elixir": 286537,
@@ -133195,28 +133206,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-15T19:47:16Z",
-    "gold": 933602,
-    "elixir": 984771,
-    "darkElixir": 12242,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 96
-   },
-   {
-    "time": "2026-11-15T19:51:05Z",
-    "gold": 1575289,
-    "elixir": 1858151,
-    "darkElixir": 9957,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 74
-   },
    {
     "time": "2026-11-16T03:15:23Z",
     "gold": 2932534,
@@ -171754,6 +171743,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-17T19:49:15Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 7848,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -189904,6 +189904,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T19:50:34Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -190722,6 +190733,17 @@
     "elixir": 988000,
     "darkElixir": 10100,
     "battleTime": 116,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T19:47:51Z",
+    "gold": 988000,
+    "elixir": 988000,
+    "darkElixir": 10100,
+    "battleTime": 139,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -215530,7 +215552,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "GANGO",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -220354,28 +220376,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-15T19:48:48Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-15T19:51:35Z",
-    "gold": 942963,
-    "elixir": 751111,
-    "darkElixir": 10300,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 86
-   },
    {
     "time": "2026-11-15T19:52:36Z",
     "gold": 164867,
@@ -228047,7 +228047,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "~ДРЕВНИЕ РУСЫ~",
+  "clan": "B.I.C CISURU",
   "th": 15,
   "entries": [
    {
