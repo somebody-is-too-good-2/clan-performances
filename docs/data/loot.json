@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The SavORES",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -3615,7 +3615,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -8867,20 +8867,9 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Clash Coliseum",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T17:29:05Z",
-    "gold": 98374,
-    "elixir": 801623,
-    "darkElixir": 0,
-    "battleTime": 7,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 9
-   },
    {
     "time": "2026-11-15T18:47:53Z",
     "gold": 2518717,
@@ -11061,7 +11050,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Brazilian Storm",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -13901,6 +13890,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-17T16:54:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T16:58:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 7461,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-17T17:01:02Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-17T17:04:09Z",
+    "gold": 898041,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-17T17:07:33Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T17:10:32Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T17:13:23Z",
+    "gold": 673879,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-17T17:16:10Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -23704,6 +23781,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-17T17:40:55Z",
+    "gold": 410908,
+    "elixir": 519255,
+    "darkElixir": 4719,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-17T17:41:52Z",
+    "gold": 1832284,
+    "elixir": 433582,
+    "darkElixir": 15176,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -234236,7 +234335,7 @@
  {
   "tag": "#GJVUPJLYY",
   "name": "Farhan q",
-  "clan": "REQ N LEAVE",
+  "clan": "TheAchievers",
   "th": 14,
   "entries": [
    {
