@@ -54479,28 +54479,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T14:47:18Z",
-    "gold": 1732652,
-    "elixir": 1424697,
-    "darkElixir": 5646,
-    "battleTime": 92,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-15T14:51:07Z",
-    "gold": 649173,
-    "elixir": 661564,
-    "darkElixir": 6983,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T14:53:33Z",
     "gold": 2025054,
     "elixir": 1552449,
@@ -77132,50 +77110,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T14:49:26Z",
-    "gold": 997280,
-    "elixir": 56210,
-    "darkElixir": 228,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 73
-   },
-   {
-    "time": "2026-11-15T14:49:56Z",
-    "gold": 204600,
-    "elixir": 378657,
-    "darkElixir": 2340,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-15T14:50:32Z",
-    "gold": 448085,
-    "elixir": 428230,
-    "darkElixir": 5360,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-15T14:51:16Z",
-    "gold": 208174,
-    "elixir": 241538,
-    "darkElixir": 15408,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
    {
     "time": "2026-11-15T14:53:06Z",
     "gold": 763464,
@@ -162711,6 +162645,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-17T14:47:38Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -212434,7 +212379,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "HooD",
+  "clan": "BALOOCH",
   "th": 16,
   "entries": [
    {
@@ -214642,7 +214587,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN",
+  "clan": "Reaper crew",
   "th": 16,
   "entries": [
    {
@@ -244782,7 +244727,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "SchizoMaxxing",
+  "clan": "Reaper crew",
   "th": 11,
   "entries": []
  },
