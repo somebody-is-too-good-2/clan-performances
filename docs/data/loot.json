@@ -48918,6 +48918,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T11:48:08Z",
+    "gold": 2052007,
+    "elixir": 1339499,
+    "darkElixir": 13990,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T11:50:47Z",
+    "gold": 2122912,
+    "elixir": 1763255,
+    "darkElixir": 14507,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -139341,17 +139363,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T11:51:24Z",
-    "gold": 268745,
-    "elixir": 246280,
-    "darkElixir": 1286,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 33
-   },
-   {
     "time": "2026-11-15T11:52:44Z",
     "gold": 355421,
     "elixir": 376514,
@@ -152362,6 +152373,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 0
+   },
+   {
+    "time": "2026-12-17T11:49:56Z",
+    "gold": 108324,
+    "elixir": 56436,
+    "darkElixir": 826,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 34
    }
   ]
  },
@@ -166998,39 +167020,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-15T11:47:36Z",
-    "gold": 1511100,
-    "elixir": 1496581,
-    "darkElixir": 17917,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-15T11:49:47Z",
-    "gold": 1957080,
-    "elixir": 1556164,
-    "darkElixir": 11321,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-15T11:51:15Z",
-    "gold": 973954,
-    "elixir": 1135070,
-    "darkElixir": 20118,
-    "battleTime": 72,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T06:47:09Z",
     "gold": 567164,
@@ -209294,7 +209283,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "متة وبزر",
+  "clan": "الهواشم313",
   "th": 16,
   "entries": [
    {
