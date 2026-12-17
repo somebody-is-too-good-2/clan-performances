@@ -147269,7 +147269,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Blood TRILOGY",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
@@ -158898,7 +158898,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "BARUD",
   "th": 17,
   "entries": [
    {
@@ -181947,6 +181947,28 @@
     "elixir": 768311,
     "darkElixir": 11882,
     "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T03:56:22Z",
+    "gold": 1545734,
+    "elixir": 1669098,
+    "darkElixir": 13953,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T03:58:31Z",
+    "gold": 534855,
+    "elixir": 974067,
+    "darkElixir": 9716,
+    "battleTime": 72,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -246902,17 +246924,6 @@
   "clan": "Band of Reapers",
   "th": 13,
   "entries": [
-   {
-    "time": "2026-11-15T03:57:18Z",
-    "gold": 518782,
-    "elixir": 251701,
-    "darkElixir": 3600,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
    {
     "time": "2026-12-15T02:02:36Z",
     "gold": 189181,
