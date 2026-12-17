@@ -74008,6 +74008,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-17T03:35:00Z",
+    "gold": 1848892,
+    "elixir": 1850230,
+    "darkElixir": 11502,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -102586,6 +102597,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T03:35:38Z",
+    "gold": 84717,
+    "elixir": 190142,
+    "darkElixir": 1137,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
    }
   ]
  },
@@ -213304,7 +213326,7 @@
  {
   "tag": "#YVGGCRQPY",
   "name": "wow",
-  "clan": "WAR CLAN",
+  "clan": "Ahad",
   "th": 16,
   "entries": [
    {
