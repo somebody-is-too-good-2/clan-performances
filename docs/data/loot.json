@@ -121796,6 +121796,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T21:47:11Z",
+    "gold": 2456005,
+    "elixir": 2376096,
+    "darkElixir": 16022,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -144732,28 +144743,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-15T21:47:54Z",
-    "gold": 2598182,
-    "elixir": 2364594,
-    "darkElixir": 22820,
-    "battleTime": 179,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-15T21:51:07Z",
-    "gold": 299472,
-    "elixir": 529148,
-    "darkElixir": 8049,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 47
-   },
    {
     "time": "2026-11-15T22:15:41Z",
     "gold": 27384,
@@ -206498,7 +206487,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "متة وبزر",
+  "clan": "الدولة الإسلام",
   "th": 16,
   "entries": [
    {
@@ -209629,7 +209618,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "وديه //",
+  "clan": "اساطير",
   "th": 16,
   "entries": [
    {
@@ -222979,17 +222968,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-15T21:48:06Z",
-    "gold": 1759196,
-    "elixir": 1719210,
-    "darkElixir": 16246,
-    "battleTime": 72,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T17:38:44Z",
     "gold": 1024000,
