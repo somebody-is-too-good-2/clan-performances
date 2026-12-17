@@ -65405,7 +65405,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "Waiting4LS",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -83508,6 +83508,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-17T20:33:06Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T20:36:28Z",
+    "gold": 931499,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -100015,7 +100037,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
@@ -147129,28 +147151,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T20:32:10Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
-    "time": "2026-11-15T20:34:58Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T20:37:35Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -167447,7 +167447,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "شَجَن.",
+  "clan": "تعالل",
   "th": 17,
   "entries": [
    {
@@ -230797,17 +230797,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-15T20:32:32Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 167,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T20:38:59Z",
     "gold": 1012000,
