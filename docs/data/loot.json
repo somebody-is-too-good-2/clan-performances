@@ -865,7 +865,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The SavORES",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -54589,28 +54589,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T15:27:28Z",
-    "gold": 1419566,
-    "elixir": 1515987,
-    "darkElixir": 8594,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-15T15:29:48Z",
-    "gold": 855390,
-    "elixir": 823494,
-    "darkElixir": 9196,
-    "battleTime": 105,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 60
-   },
-   {
     "time": "2026-11-15T15:32:25Z",
     "gold": 533870,
     "elixir": 495934,
@@ -82774,6 +82752,50 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-17T15:27:17Z",
+    "gold": 582053,
+    "elixir": 161565,
+    "darkElixir": 1273,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-17T15:27:49Z",
+    "gold": 213105,
+    "elixir": 141936,
+    "darkElixir": 3499,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-17T15:28:44Z",
+    "gold": 1710864,
+    "elixir": 1863619,
+    "darkElixir": 8993,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-17T15:29:32Z",
+    "gold": 1612509,
+    "elixir": 1938892,
+    "darkElixir": 7198,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
    }
   ]
  },
@@ -162227,6 +162249,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-17T15:28:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 3920,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-17T15:31:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -206852,7 +206896,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "lebanon",
+  "clan": "",
   "th": 16,
   "entries": [
    {
