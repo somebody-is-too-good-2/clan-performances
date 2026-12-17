@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:36:53Z",
+ "updatedAt": "2026-12-17T11:42:08Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -31,7 +31,7 @@
   {
    "tag": "#2R0R982RC",
    "name": "Band of Reapers",
-   "members": 10,
+   "members": 11,
    "level": 9,
    "warLeague": "Champion League III",
    "warWins": 0,
@@ -67,7 +67,6 @@
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "500 unknownException on /leaguegroup/%238VUUY2R/1795410000",
-  "525  on /leaguegroup/%239PV0RLJ/1797224400"
+  "500 unknownException on /leaguegroup/%238VUUY2R/1795410000"
  ]
 }
