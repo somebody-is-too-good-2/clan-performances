@@ -6674,17 +6674,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T09:32:43Z",
-    "gold": 420570,
-    "elixir": 1043257,
-    "darkElixir": 9437,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
-   {
     "time": "2026-11-15T09:38:25Z",
     "gold": 2372287,
     "elixir": 2464041,
@@ -8870,39 +8859,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T09:31:50Z",
-    "gold": 916603,
-    "elixir": 905484,
-    "darkElixir": 10671,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-15T09:32:37Z",
-    "gold": 708618,
-    "elixir": 639265,
-    "darkElixir": 8842,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 61
-   },
-   {
-    "time": "2026-11-15T09:35:32Z",
-    "gold": 261930,
-    "elixir": 738225,
-    "darkElixir": 5359,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 61
-   },
    {
     "time": "2026-11-15T09:36:59Z",
     "gold": 1239960,
@@ -147562,17 +147518,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T09:36:08Z",
-    "gold": 48495,
-    "elixir": 0,
-    "darkElixir": 8583,
-    "battleTime": 7,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 8
-   },
-   {
     "time": "2026-11-15T09:38:39Z",
     "gold": 2764290,
     "elixir": 2700087,
@@ -159338,17 +159283,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-15T09:33:16Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 172,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T09:36:46Z",
     "gold": 1024000,
@@ -218211,7 +218145,7 @@
  {
   "tag": "#GY2Y09UCP",
   "name": "她说给一次",
-  "clan": "星火Spark",
+  "clan": "",
   "th": 16,
   "entries": [
    {
