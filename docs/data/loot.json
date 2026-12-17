@@ -3615,7 +3615,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper crew",
+  "clan": "CelebratoryKOTH",
   "th": 19,
   "entries": [
    {
@@ -8870,17 +8870,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T19:14:49Z",
-    "gold": 1720453,
-    "elixir": 1791618,
-    "darkElixir": 15526,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 74
-   },
    {
     "time": "2026-11-15T19:17:21Z",
     "gold": 2173710,
@@ -43761,7 +43750,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "Kawa⚡Cult",
+  "clan": "War Rangers",
   "th": 19,
   "entries": [
    {
@@ -65273,7 +65262,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "ELITE SPEC OPS",
+  "clan": "CelebratoryKOTH",
   "th": 19,
   "entries": [
    {
@@ -70434,7 +70423,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -78094,7 +78083,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper crew",
+  "clan": "CelebratoryKOTH",
   "th": 19,
   "entries": [
    {
@@ -133372,17 +133361,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T19:14:34Z",
-    "gold": 2331341,
-    "elixir": 2326252,
-    "darkElixir": 17165,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
     "time": "2026-11-15T19:17:25Z",
     "gold": 907575,
     "elixir": 824943,
@@ -150193,6 +150171,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 34
+   },
+   {
+    "time": "2026-12-17T19:15:24Z",
+    "gold": 471370,
+    "elixir": 1933227,
+    "darkElixir": 14086,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T19:16:53Z",
+    "gold": 540910,
+    "elixir": 1431552,
+    "darkElixir": 4760,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
    }
   ]
  },
@@ -171864,6 +171864,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-17T19:13:41Z",
+    "gold": 960816,
+    "elixir": 767438,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-17T19:16:18Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -175642,6 +175664,28 @@
     "elixir": 974067,
     "darkElixir": 9716,
     "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T19:11:28Z",
+    "gold": 434503,
+    "elixir": 511803,
+    "darkElixir": 7873,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T19:14:05Z",
+    "gold": 1271553,
+    "elixir": 1219563,
+    "darkElixir": 12857,
+    "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -206905,7 +206949,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "دكتورة",
+  "clan": "..",
   "th": 16,
   "entries": [
    {
