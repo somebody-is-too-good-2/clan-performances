@@ -6674,28 +6674,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T09:12:02Z",
-    "gold": 1180429,
-    "elixir": 681376,
-    "darkElixir": 2224,
-    "battleTime": 40,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-15T09:14:42Z",
-    "gold": 1130816,
-    "elixir": 1056765,
-    "darkElixir": 16612,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-15T09:20:34Z",
     "gold": 1449841,
     "elixir": 1449786,
@@ -70470,7 +70448,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "Unfazed Reapers",
   "th": 19,
   "entries": [
    {
@@ -121236,6 +121214,17 @@
     "elixir": 2318603,
     "darkElixir": 15502,
     "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T09:16:05Z",
+    "gold": 2025898,
+    "elixir": 2026126,
+    "darkElixir": 14225,
+    "battleTime": 139,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -216722,7 +216711,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "بيت مراد",
+  "clan": "سنعود بعد قليل",
   "th": 16,
   "entries": [
    {
@@ -235347,7 +235336,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "Rise & Grind",
   "th": 15,
   "entries": [
    {
@@ -238941,6 +238930,28 @@
     "battleTime": 123,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T09:13:09Z",
+    "gold": 636770,
+    "elixir": 632776,
+    "darkElixir": 7071,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-17T09:15:41Z",
+    "gold": 962037,
+    "elixir": 1016184,
+    "darkElixir": 6621,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
