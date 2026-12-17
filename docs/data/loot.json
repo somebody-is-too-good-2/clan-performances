@@ -44598,17 +44598,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T23:04:03Z",
-    "gold": 860769,
-    "elixir": 789962,
-    "darkElixir": 9884,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 44
-   },
-   {
     "time": "2026-11-16T18:14:33Z",
     "gold": 1780263,
     "elixir": 1080471,
@@ -65702,7 +65691,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "#LaisSoggyToys",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -65944,28 +65933,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T23:03:05Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-15T23:06:35Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 141,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T23:10:04Z",
     "gold": 1035000,
@@ -72883,6 +72850,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T23:05:02Z",
+    "gold": 1335000,
+    "elixir": 833555,
+    "darkElixir": 8072,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-17T23:05:57Z",
+    "gold": 1263845,
+    "elixir": 891356,
+    "darkElixir": 2581,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-17T23:06:45Z",
+    "gold": 938503,
+    "elixir": 224918,
+    "darkElixir": 3618,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
@@ -78369,7 +78369,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -130097,17 +130097,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T23:04:17Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T23:07:32Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -152692,7 +152681,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "IRAVEX",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
