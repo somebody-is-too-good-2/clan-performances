@@ -107863,28 +107863,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T18:57:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-15T19:00:53Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T19:18:45Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -168616,28 +168594,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-15T18:57:25Z",
-    "gold": 1638337,
-    "elixir": 2490803,
-    "darkElixir": 13329,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-15T19:00:31Z",
-    "gold": 1045261,
-    "elixir": 59291,
-    "darkElixir": 9861,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-16T05:36:30Z",
     "gold": 33864,
     "elixir": 21948,
@@ -171886,6 +171842,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-17T19:02:08Z",
+    "gold": 1017829,
+    "elixir": 677487,
+    "darkElixir": 11799,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -244271,7 +244238,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "Reaper crew",
+  "clan": "",
   "th": 11,
   "entries": []
  },
