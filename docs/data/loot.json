@@ -6674,39 +6674,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T06:31:38Z",
-    "gold": 1941294,
-    "elixir": 2111917,
-    "darkElixir": 7990,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-15T06:36:04Z",
-    "gold": 396929,
-    "elixir": 915231,
-    "darkElixir": 6751,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-15T06:36:50Z",
-    "gold": 890565,
-    "elixir": 1010772,
-    "darkElixir": 10152,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 59
-   },
-   {
     "time": "2026-11-15T06:37:52Z",
     "gold": 1271263,
     "elixir": 1810877,
@@ -63299,6 +63266,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T06:30:53Z",
+    "gold": 1479610,
+    "elixir": 1511617,
+    "darkElixir": 9420,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T06:33:48Z",
+    "gold": 1902485,
+    "elixir": 476806,
+    "darkElixir": 3975,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T06:36:14Z",
+    "gold": 808835,
+    "elixir": 896573,
+    "darkElixir": 9240,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -71823,7 +71823,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "BIT-SHO",
   "th": 19,
   "entries": [
    {
