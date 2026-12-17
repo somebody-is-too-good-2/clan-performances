@@ -76814,17 +76814,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T16:14:38Z",
-    "gold": 1216246,
-    "elixir": 828214,
-    "darkElixir": 12119,
-    "battleTime": 73,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 64
-   },
-   {
     "time": "2026-11-15T16:25:19Z",
     "gold": 317644,
     "elixir": 1109996,
@@ -93182,7 +93171,7 @@
  {
   "tag": "#LLV2JP2CP",
   "name": "sq",
-  "clan": "Reaper Crew",
+  "clan": "Megadraft",
   "th": 19,
   "entries": [
    {
@@ -161762,6 +161751,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T16:16:32Z",
+    "gold": 1035000,
+    "elixir": 946552,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -173282,17 +173282,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-15T16:16:36Z",
-    "gold": 433157,
-    "elixir": 471192,
-    "darkElixir": 13076,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 21
-   },
-   {
     "time": "2026-11-15T16:16:58Z",
     "gold": 35336,
     "elixir": 7656,
@@ -180545,28 +180534,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-15T16:15:49Z",
-    "gold": 267875,
-    "elixir": 254541,
-    "darkElixir": 342,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-15T16:16:40Z",
-    "gold": 539146,
-    "elixir": 378164,
-    "darkElixir": 1053,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
    {
     "time": "2026-11-15T16:18:33Z",
     "gold": 533126,
@@ -217874,7 +217841,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "# REQ AND LEAVE",
+  "clan": "CLASH_OF_QUEEN4",
   "th": 15,
   "entries": [
    {
