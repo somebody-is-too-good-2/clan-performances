@@ -20394,7 +20394,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "Blazed Barbs",
+  "clan": "OCEAN 99",
   "th": 19,
   "entries": [
    {
@@ -33572,6 +33572,28 @@
     "battleType": "legend",
     "stars": 1,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-17T00:27:17Z",
+    "gold": 828000,
+    "elixir": 729313,
+    "darkElixir": 8280,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-17T00:29:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -150730,17 +150752,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T00:27:21Z",
-    "gold": 371484,
-    "elixir": 464453,
-    "darkElixir": 18131,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 44
-   },
-   {
     "time": "2026-11-15T01:15:00Z",
     "gold": 547903,
     "elixir": 679757,
@@ -207287,6 +207298,28 @@
     "elixir": 1614035,
     "darkElixir": 9738,
     "battleTime": 118,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T00:26:56Z",
+    "gold": 1502214,
+    "elixir": 1085003,
+    "darkElixir": 6517,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T00:29:00Z",
+    "gold": 401955,
+    "elixir": 1700841,
+    "darkElixir": 11365,
+    "battleTime": 77,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
