@@ -107577,17 +107577,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T22:32:28Z",
-    "gold": 233164,
-    "elixir": 216593,
-    "darkElixir": 12250,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 13
-   },
-   {
     "time": "2026-11-15T22:40:41Z",
     "gold": 0,
     "elixir": 0,
@@ -145644,6 +145633,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-17T22:34:08Z",
+    "gold": 926051,
+    "elixir": 1942351,
+    "darkElixir": 6095,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -176256,7 +176256,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "",
+  "clan": "D R A G O N",
   "th": 16,
   "entries": [
    {
@@ -205827,7 +205827,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "بـ تهون",
+  "clan": "متة وبزر",
   "th": 16,
   "entries": [
    {
@@ -217619,39 +217619,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-15T22:33:03Z",
-    "gold": 1080712,
-    "elixir": 1266048,
-    "darkElixir": 6989,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-15T22:34:28Z",
-    "gold": 761067,
-    "elixir": 620730,
-    "darkElixir": 1909,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-15T22:35:55Z",
-    "gold": 146091,
-    "elixir": 218465,
-    "darkElixir": 6511,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 48
-   },
    {
     "time": "2026-11-15T22:37:23Z",
     "gold": 139542,
