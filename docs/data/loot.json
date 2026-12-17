@@ -18199,6 +18199,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T20:57:05Z",
+    "gold": 2045084,
+    "elixir": 2072574,
+    "darkElixir": 3018,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -25057,6 +25068,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-17T21:02:02Z",
+    "gold": 404971,
+    "elixir": 617550,
+    "darkElixir": 9492,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -75769,17 +75791,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T20:59:42Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T21:04:41Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -89632,50 +89643,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T20:57:10Z",
-    "gold": 33196,
-    "elixir": 51024,
-    "darkElixir": 2154,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-15T20:58:35Z",
-    "gold": 114009,
-    "elixir": 69914,
-    "darkElixir": 3649,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-15T20:59:57Z",
-    "gold": 1122262,
-    "elixir": 1557832,
-    "darkElixir": 10980,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 67
-   },
-   {
-    "time": "2026-11-15T21:01:20Z",
-    "gold": 696481,
-    "elixir": 806039,
-    "darkElixir": 9758,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
    {
     "time": "2026-11-15T21:05:35Z",
     "gold": 343747,
@@ -147107,17 +147074,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T20:59:13Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 164,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T21:06:20Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -177213,7 +177169,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "خلیج فارس",
+  "clan": "D R A G O N",
   "th": 16,
   "entries": [
    {
