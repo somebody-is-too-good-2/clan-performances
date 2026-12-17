@@ -25145,6 +25145,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-17T21:06:43Z",
+    "gold": 115123,
+    "elixir": 568031,
+    "darkElixir": 4895,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-17T21:07:07Z",
+    "gold": 540419,
+    "elixir": 461746,
+    "darkElixir": 5782,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -75857,17 +75879,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T21:08:18Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 149,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T21:30:17Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -89698,39 +89709,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T21:08:27Z",
-    "gold": 458632,
-    "elixir": 346128,
-    "darkElixir": 7918,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 63
-   },
-   {
-    "time": "2026-11-15T21:09:54Z",
-    "gold": 623317,
-    "elixir": 820987,
-    "darkElixir": 9096,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-15T21:11:17Z",
-    "gold": 1283808,
-    "elixir": 583380,
-    "darkElixir": 5796,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
    {
     "time": "2026-11-15T21:12:43Z",
     "gold": 534935,
@@ -147106,17 +147084,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-15T21:09:18Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T21:12:18Z",
     "gold": 1035000,
