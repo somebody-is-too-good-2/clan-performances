@@ -16046,6 +16046,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-17T01:08:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -138049,39 +138060,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T01:07:09Z",
-    "gold": 747535,
-    "elixir": 730535,
-    "darkElixir": 1566,
-    "battleTime": 141,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 89
-   },
-   {
-    "time": "2026-11-15T01:09:11Z",
-    "gold": 1186437,
-    "elixir": 1442516,
-    "darkElixir": 9387,
-    "battleTime": 73,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
-    "time": "2026-11-15T01:11:44Z",
-    "gold": 1056695,
-    "elixir": 912321,
-    "darkElixir": 11063,
-    "battleTime": 97,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T01:14:20Z",
     "gold": 1756521,
     "elixir": 1764889,
@@ -174522,7 +174500,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "البصره",
+  "clan": "دجلة",
   "th": 17,
   "entries": [
    {
