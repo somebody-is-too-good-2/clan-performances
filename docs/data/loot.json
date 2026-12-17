@@ -6642,6 +6642,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-17T04:31:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-17T04:35:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -161968,17 +161990,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-15T04:34:57Z",
-    "gold": 973990,
-    "elixir": 995422,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 89
-   },
-   {
     "time": "2026-11-15T04:38:02Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -218943,7 +218954,7 @@
  {
   "tag": "#QUQY9QY08",
   "name": "╾━╤خـطـاب╤デ︻",
-  "clan": "أسود الوغا",
+  "clan": "ألبـيت",
   "th": 16,
   "entries": [
    {
@@ -225379,39 +225390,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-15T04:31:53Z",
-    "gold": 965000,
-    "elixir": 965000,
-    "darkElixir": 9970,
-    "battleTime": 115,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-15T04:33:50Z",
-    "gold": 965000,
-    "elixir": 965000,
-    "darkElixir": 9970,
-    "battleTime": 74,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-15T04:36:05Z",
-    "gold": 965000,
-    "elixir": 965000,
-    "darkElixir": 9970,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T04:38:26Z",
     "gold": 575055,
