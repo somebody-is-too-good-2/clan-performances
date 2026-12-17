@@ -6674,17 +6674,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T09:20:34Z",
-    "gold": 1449841,
-    "elixir": 1449786,
-    "darkElixir": 10291,
-    "battleTime": 53,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 61
-   },
-   {
     "time": "2026-11-15T09:23:57Z",
     "gold": 1010922,
     "elixir": 994937,
@@ -70448,7 +70437,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "Unfazed Reapers",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -122751,6 +122740,17 @@
     "elixir": 2309726,
     "darkElixir": 15291,
     "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T09:19:55Z",
+    "gold": 1903197,
+    "elixir": 1903507,
+    "darkElixir": 12869,
+    "battleTime": 136,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -238954,6 +238954,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T09:18:45Z",
+    "gold": 1013401,
+    "elixir": 1615611,
+    "darkElixir": 5857,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
    }
   ]
  },
