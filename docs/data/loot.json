@@ -49105,6 +49105,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-17T12:06:47Z",
+    "gold": 655612,
+    "elixir": 546873,
+    "darkElixir": 1059,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-17T12:07:36Z",
+    "gold": 509016,
+    "elixir": 547523,
+    "darkElixir": 5306,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-17T12:08:03Z",
+    "gold": 224479,
+    "elixir": 590476,
+    "darkElixir": 651,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-17T12:08:36Z",
+    "gold": 1359897,
+    "elixir": 1558573,
+    "darkElixir": 8021,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-17T12:09:32Z",
+    "gold": 422660,
+    "elixir": 403143,
+    "darkElixir": 4401,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
@@ -74825,50 +74880,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T12:07:14Z",
-    "gold": 1033911,
-    "elixir": 1025717,
-    "darkElixir": 12531,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-15T12:08:35Z",
-    "gold": 710032,
-    "elixir": 822717,
-    "darkElixir": 7980,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 81
-   },
-   {
-    "time": "2026-11-15T12:09:46Z",
-    "gold": 893154,
-    "elixir": 765418,
-    "darkElixir": 3264,
-    "battleTime": 48,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 78
-   },
-   {
-    "time": "2026-11-15T12:10:45Z",
-    "gold": 1870692,
-    "elixir": 534666,
-    "darkElixir": 4114,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 65
-   },
    {
     "time": "2026-11-15T15:53:15Z",
     "gold": 239597,
@@ -188613,6 +188624,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T12:07:19Z",
+    "gold": 1808419,
+    "elixir": 1850996,
+    "darkElixir": 10620,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T12:09:46Z",
+    "gold": 469206,
+    "elixir": 396696,
+    "darkElixir": 6006,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -220674,7 +220707,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "# REQ AND LEAVE",
+  "clan": "winterfell ❄️",
   "th": 15,
   "entries": [
    {
@@ -235642,7 +235675,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "BH NO. 1",
+  "clan": "Kurdstan is 2",
   "th": 15,
   "entries": [
    {
@@ -243630,17 +243663,6 @@
   "th": 11,
   "entries": [
    {
-    "time": "2026-11-15T12:09:27Z",
-    "gold": 624837,
-    "elixir": 497398,
-    "darkElixir": 2015,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 84
-   },
-   {
     "time": "2026-11-15T12:12:02Z",
     "gold": 172885,
     "elixir": 170685,
@@ -246576,6 +246598,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T12:07:37Z",
+    "gold": 39366,
+    "elixir": 144345,
+    "darkElixir": 3,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
