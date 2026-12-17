@@ -10871,6 +10871,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T14:52:50Z",
+    "gold": 1769795,
+    "elixir": 2025216,
+    "darkElixir": 10508,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -54479,39 +54490,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T14:53:33Z",
-    "gold": 2025054,
-    "elixir": 1552449,
-    "darkElixir": 3825,
-    "battleTime": 103,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
-    "time": "2026-11-15T14:57:13Z",
-    "gold": 1880830,
-    "elixir": 2251916,
-    "darkElixir": 10252,
-    "battleTime": 132,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-15T14:58:12Z",
-    "gold": 509006,
-    "elixir": 434487,
-    "darkElixir": 5213,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
-   },
-   {
     "time": "2026-11-15T15:00:44Z",
     "gold": 591581,
     "elixir": 585192,
@@ -77110,17 +77088,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-15T14:53:06Z",
-    "gold": 763464,
-    "elixir": 1403791,
-    "darkElixir": 12176,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
    {
     "time": "2026-11-15T15:01:16Z",
     "gold": 710974,
@@ -132846,17 +132813,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T14:55:48Z",
-    "gold": 0,
-    "elixir": 148223,
-    "darkElixir": 0,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
-   {
     "time": "2026-11-15T19:08:46Z",
     "gold": 925731,
     "elixir": 871179,
@@ -145076,17 +145032,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T14:55:07Z",
-    "gold": 1890742,
-    "elixir": 1890742,
-    "darkElixir": 10552,
-    "battleTime": 66,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 55
-   },
-   {
     "time": "2026-11-15T15:08:27Z",
     "gold": 979080,
     "elixir": 1265377,
@@ -147405,50 +147350,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-15T14:54:33Z",
-    "gold": 1774469,
-    "elixir": 2015456,
-    "darkElixir": 18022,
-    "battleTime": 76,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 27
-   },
-   {
-    "time": "2026-11-15T14:55:29Z",
-    "gold": 1205845,
-    "elixir": 1257912,
-    "darkElixir": 11270,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
-   {
-    "time": "2026-11-15T14:57:04Z",
-    "gold": 1195242,
-    "elixir": 1564905,
-    "darkElixir": 5443,
-    "battleTime": 65,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-15T14:58:17Z",
-    "gold": 745214,
-    "elixir": 1450627,
-    "darkElixir": 6899,
-    "battleTime": 62,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 52
-   },
    {
     "time": "2026-11-15T15:00:53Z",
     "gold": 1285225,
@@ -162656,6 +162557,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-17T14:52:35Z",
+    "gold": 828000,
+    "elixir": 390818,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-17T14:56:19Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -181302,7 +181225,7 @@
  {
   "tag": "#QLCG0RQGP",
   "name": "COBRA",
-  "clan": "أني عراقي وفتخر",
+  "clan": "# Req n Leave",
   "th": 16,
   "entries": [
    {
@@ -204776,7 +204699,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "CORONA",
+  "clan": "ggbhb",
   "th": 16,
   "entries": [
    {
