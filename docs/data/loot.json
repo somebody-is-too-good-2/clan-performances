@@ -16101,6 +16101,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T01:23:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 4194,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -138104,17 +138115,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T01:24:07Z",
-    "gold": 948792,
-    "elixir": 1099405,
-    "darkElixir": 12775,
-    "battleTime": 76,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 59
-   },
-   {
     "time": "2026-11-15T01:36:40Z",
     "gold": 1528104,
     "elixir": 1324570,
@@ -147775,7 +147775,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "CWL",
+  "clan": "Blood TRILOGY",
   "th": 18,
   "entries": [
    {
