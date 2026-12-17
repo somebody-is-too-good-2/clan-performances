@@ -25317,17 +25317,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T17:14:43Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 151,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T17:15:42Z",
     "gold": 522783,
     "elixir": 158673,
@@ -137336,28 +137325,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T17:12:19Z",
-    "gold": 796676,
-    "elixir": 676482,
-    "darkElixir": 9130,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 28
-   },
-   {
-    "time": "2026-11-15T17:13:26Z",
-    "gold": 698817,
-    "elixir": 713927,
-    "darkElixir": 0,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 28
-   },
-   {
     "time": "2026-11-15T18:37:04Z",
     "gold": 432059,
     "elixir": 771183,
@@ -158223,17 +158190,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-15T17:17:03Z",
-    "gold": 1099006,
-    "elixir": 1090010,
-    "darkElixir": 3850,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T17:25:53Z",
     "gold": 1646452,
@@ -204774,7 +204730,7 @@
  {
   "tag": "#QCVR892RL",
   "name": "TITAN-KING",
-  "clan": "CHAMPION",
+  "clan": "",
   "th": 16,
   "entries": [
    {
