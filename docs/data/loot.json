@@ -6829,6 +6829,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T20:28:54Z",
+    "gold": 1035000,
+    "elixir": 938239,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -55832,17 +55843,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T20:31:42Z",
-    "gold": 346502,
-    "elixir": 451823,
-    "darkElixir": 12843,
-    "battleTime": 126,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 52
-   },
-   {
     "time": "2026-11-16T01:49:09Z",
     "gold": 670394,
     "elixir": 435924,
@@ -89380,39 +89380,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T20:27:36Z",
-    "gold": 679313,
-    "elixir": 870887,
-    "darkElixir": 9409,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-15T20:29:12Z",
-    "gold": 68137,
-    "elixir": 93644,
-    "darkElixir": 1099,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-15T20:31:56Z",
-    "gold": 435577,
-    "elixir": 896240,
-    "darkElixir": 7041,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 83
-   },
-   {
     "time": "2026-11-15T20:37:30Z",
     "gold": 362226,
     "elixir": 478336,
@@ -114568,7 +114535,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "Waiting4LS",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -147161,17 +147128,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-15T20:29:06Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 127,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T20:32:10Z",
     "gold": 1035000,
