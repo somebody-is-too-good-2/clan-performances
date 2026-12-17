@@ -74019,6 +74019,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T03:39:26Z",
+    "gold": 2064350,
+    "elixir": 1998941,
+    "darkElixir": 12033,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -213326,7 +213337,7 @@
  {
   "tag": "#YVGGCRQPY",
   "name": "wow",
-  "clan": "Ahad",
+  "clan": "Grind",
   "th": 16,
   "entries": [
    {
