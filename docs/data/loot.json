@@ -54490,28 +54490,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T14:02:43Z",
-    "gold": 2049910,
-    "elixir": 2093942,
-    "darkElixir": 15861,
-    "battleTime": 123,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 58
-   },
-   {
-    "time": "2026-11-15T14:05:35Z",
-    "gold": 1261343,
-    "elixir": 1111041,
-    "darkElixir": 11106,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-15T14:07:47Z",
     "gold": 1034665,
     "elixir": 795049,
@@ -110371,7 +110349,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "3☆ in the ⓢⓤⓝ",
+  "clan": "БРЯНСКИЕ ВОЛКИ",
   "th": 19,
   "entries": [
    {
@@ -192070,6 +192048,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-17T14:03:10Z",
+    "gold": 988000,
+    "elixir": 988000,
+    "darkElixir": 10100,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -233459,17 +233448,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-15T14:06:38Z",
-    "gold": 50295,
-    "elixir": 802040,
-    "darkElixir": 803,
-    "battleTime": 126,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-15T14:08:26Z",
     "gold": 935862,
