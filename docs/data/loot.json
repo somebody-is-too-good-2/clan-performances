@@ -75956,17 +75956,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-15T21:34:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
     "time": "2026-11-16T00:15:06Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -85859,7 +85848,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "",
+  "clan": "Kurdistan is 1",
   "th": 19,
   "entries": [
    {
@@ -100125,7 +100114,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Wonky Donkeys",
+  "clan": "Aurora",
   "th": 19,
   "entries": [
    {
@@ -135118,28 +135107,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-15T21:32:09Z",
-    "gold": 428935,
-    "elixir": 288258,
-    "darkElixir": 5934,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-15T21:32:28Z",
-    "gold": 747964,
-    "elixir": 297733,
-    "darkElixir": 6982,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
     "time": "2026-11-15T21:42:20Z",
     "gold": 175526,
     "elixir": 151731,
@@ -138038,6 +138005,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-17T21:32:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-17T21:36:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
