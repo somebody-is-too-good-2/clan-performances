@@ -1326,6 +1326,19 @@
   "avgLoot": 4692.5
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Mochi",
+  "tag": "#PP8CLJC2G",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27952,
+  "avgLoot": 5590.4
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -2470,19 +2483,6 @@
   "avgLoot": 3358.2
  },
  {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Mochi",
-  "tag": "#PP8CLJC2G",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 20124,
-  "avgLoot": 5031.0
- },
- {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -2604,6 +2604,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Mini Mochi",
+  "tag": "#R00P99LC9",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 10968,
+  "avgLoot": 3656.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "MD. NAHIDUL",
   "tag": "#8JQR80YVV",
   "attacks": 3,
@@ -2624,19 +2637,6 @@
   "missed": null,
   "loot": 7662,
   "avgLoot": 3831.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Mini Mochi",
-  "tag": "#R00P99LC9",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 7073,
-  "avgLoot": 3536.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
