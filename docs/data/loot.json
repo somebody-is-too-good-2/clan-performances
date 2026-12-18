@@ -90199,17 +90199,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T21:59:11Z",
-    "gold": 1591290,
-    "elixir": 1531267,
-    "darkElixir": 1623,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-16T22:26:36Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -111474,6 +111463,17 @@
     "elixir": 1999172,
     "darkElixir": 12664,
     "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T21:58:30Z",
+    "gold": 2040420,
+    "elixir": 2098442,
+    "darkElixir": 14466,
+    "battleTime": 134,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -195133,7 +195133,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "ألبـيت",
+  "clan": "Ur",
   "th": 16,
   "entries": [
    {
