@@ -115130,6 +115130,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T08:54:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -116193,28 +116204,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-16T08:52:06Z",
-    "gold": 452766,
-    "elixir": 394395,
-    "darkElixir": 4808,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 31
-   },
-   {
-    "time": "2026-11-16T08:53:47Z",
-    "gold": 536992,
-    "elixir": 359881,
-    "darkElixir": 5942,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 49
-   },
    {
     "time": "2026-11-16T14:53:48Z",
     "gold": 515523,
@@ -177316,7 +177305,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "LaureTole OGs",
+  "clan": "RAIJIN",
   "th": 16,
   "entries": [
    {
@@ -196562,7 +196551,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "COC Superstars",
+  "clan": "GRAFT1X",
   "th": 16,
   "entries": [
    {
