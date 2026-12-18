@@ -55260,28 +55260,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T15:38:58Z",
-    "gold": 417795,
-    "elixir": 674863,
-    "darkElixir": 11843,
-    "battleTime": 159,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 45
-   },
-   {
-    "time": "2026-11-16T15:41:52Z",
-    "gold": 1592536,
-    "elixir": 1592326,
-    "darkElixir": 4191,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-16T15:48:21Z",
     "gold": 1411285,
     "elixir": 224616,
@@ -60648,7 +60626,7 @@
  {
   "tag": "#GGGYYYQ2",
   "name": "Mir The Meerkat",
-  "clan": "Cynic",
+  "clan": "Happy Birthday",
   "th": 19,
   "entries": [
    {
@@ -66977,7 +66955,7 @@
  {
   "tag": "#QQCJJ8U2V",
   "name": "Mr.Timefail",
-  "clan": "1v1",
+  "clan": "BENCH GANG COC",
   "th": 19,
   "entries": [
    {
@@ -216864,6 +216842,17 @@
     "battleTime": 175,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T15:40:47Z",
+    "gold": 504209,
+    "elixir": 432671,
+    "darkElixir": 941,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
