@@ -80264,7 +80264,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "⚡ Vinashak ⚡",
+  "clan": ":-{champions}-:",
   "th": 19,
   "entries": [
    {
@@ -213321,6 +213321,17 @@
     "elixir": 1023578,
     "darkElixir": 11594,
     "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T10:20:04Z",
+    "gold": 644082,
+    "elixir": 907688,
+    "darkElixir": 13166,
+    "battleTime": 103,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
