@@ -8564,6 +8564,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T08:26:39Z",
+    "gold": 2269777,
+    "elixir": 671363,
+    "darkElixir": 16288,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -113753,7 +113764,7 @@
  {
   "tag": "#GPYYJV0CG",
   "name": "Azrael",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -156674,7 +156685,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Everdraco™",
+  "clan": "Overload",
   "th": 17,
   "entries": [
    {
@@ -221570,6 +221581,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-18T08:23:28Z",
+    "gold": 1023000,
+    "elixir": 741508,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
