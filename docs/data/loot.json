@@ -196595,7 +196595,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "",
+  "clan": "الدولة الإسلام",
   "th": 16,
   "entries": [
    {
@@ -205274,7 +205274,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "Payitaht",
+  "clan": "fc",
   "th": 15,
   "entries": [
    {
@@ -213336,6 +213336,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T10:25:04Z",
+    "gold": 1552079,
+    "elixir": 1491350,
+    "darkElixir": 7714,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -220548,28 +220559,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-16T10:22:27Z",
-    "gold": 7719,
-    "elixir": 15456,
-    "darkElixir": 0,
-    "battleTime": 4,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 12
-   },
-   {
-    "time": "2026-11-16T10:22:51Z",
-    "gold": 99012,
-    "elixir": 27689,
-    "darkElixir": 849,
-    "battleTime": 4,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 13
-   },
    {
     "time": "2026-11-17T12:43:11Z",
     "gold": 810303,
