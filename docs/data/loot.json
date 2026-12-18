@@ -65781,7 +65781,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "dhoke bazz kukl",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -110091,6 +110091,17 @@
     "elixir": 1936495,
     "darkElixir": 17016,
     "battleTime": 150,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T21:54:21Z",
+    "gold": 2013859,
+    "elixir": 1803611,
+    "darkElixir": 14342,
+    "battleTime": 162,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
