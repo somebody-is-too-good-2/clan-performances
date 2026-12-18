@@ -64658,17 +64658,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T05:47:43Z",
-    "gold": 383299,
-    "elixir": 355659,
-    "darkElixir": 2205,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
     "time": "2026-11-16T05:56:42Z",
     "gold": 702826,
     "elixir": 702914,
@@ -164620,7 +164609,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "THE WARRIOR",
+  "clan": "testcoles",
   "th": 16,
   "entries": [
    {
@@ -220787,17 +220776,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-16T05:47:33Z",
-    "gold": 498343,
-    "elixir": 644884,
-    "darkElixir": 7532,
-    "battleTime": 112,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 63
-   },
-   {
     "time": "2026-11-16T16:50:18Z",
     "gold": 447389,
     "elixir": 503571,
@@ -223847,6 +223825,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T05:50:32Z",
+    "gold": 960245,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
