@@ -10591,7 +10591,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Dragon King",
+  "clan": "Darwin's Hut",
   "th": 19,
   "entries": [
    {
@@ -24749,6 +24749,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-18T16:37:49Z",
+    "gold": 448704,
+    "elixir": 459320,
+    "darkElixir": 5214,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-18T16:38:22Z",
+    "gold": 1105039,
+    "elixir": 785742,
+    "darkElixir": 10037,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-18T16:40:54Z",
+    "gold": 392314,
+    "elixir": 363450,
+    "darkElixir": 3861,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-18T16:41:28Z",
+    "gold": 157328,
+    "elixir": 218580,
+    "darkElixir": 4603,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -55182,28 +55226,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T16:37:42Z",
-    "gold": 715364,
-    "elixir": 454351,
-    "darkElixir": 6469,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 83
-   },
-   {
-    "time": "2026-11-16T16:39:58Z",
-    "gold": 1767224,
-    "elixir": 1804956,
-    "darkElixir": 10084,
-    "battleTime": 89,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 36
-   },
    {
     "time": "2026-11-16T16:44:02Z",
     "gold": 875293,
@@ -101524,28 +101546,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T16:37:36Z",
-    "gold": 2072203,
-    "elixir": 1487331,
-    "darkElixir": 2440,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-16T16:40:56Z",
-    "gold": 290568,
-    "elixir": 270597,
-    "darkElixir": 3905,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 30
-   },
-   {
     "time": "2026-11-16T16:44:15Z",
     "gold": 1622556,
     "elixir": 1622577,
@@ -139523,7 +139523,7 @@
  {
   "tag": "#GJU88CG9G",
   "name": "アディティア",
-  "clan": "⚡RAJPUT⚡",
+  "clan": "BoOM ShaLaLa",
   "th": 18,
   "entries": [
    {
@@ -143557,6 +143557,17 @@
     "elixir": 434423,
     "darkElixir": 10852,
     "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T16:41:23Z",
+    "gold": 1411885,
+    "elixir": 1388688,
+    "darkElixir": 13989,
+    "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -193952,7 +193963,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "الصدقا الوفيا",
+  "clan": "• ٱحۡبٱب ٱلروحۡ",
   "th": 16,
   "entries": [
    {
@@ -205774,7 +205785,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "THE REBEL",
+  "clan": "# REQ AND LEAVE",
   "th": 15,
   "entries": [
    {
