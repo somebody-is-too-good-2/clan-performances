@@ -6806,17 +6806,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T03:27:06Z",
-    "gold": 1215847,
-    "elixir": 1594424,
-    "darkElixir": 14806,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 63
-   },
-   {
     "time": "2026-11-16T03:38:53Z",
     "gold": 1086111,
     "elixir": 1017016,
@@ -65164,61 +65153,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T03:28:43Z",
-    "gold": 724823,
-    "elixir": 675676,
-    "darkElixir": 10123,
-    "battleTime": 40,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
-    "time": "2026-11-16T03:29:32Z",
-    "gold": 345366,
-    "elixir": 517991,
-    "darkElixir": 8157,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
-   },
-   {
-    "time": "2026-11-16T03:30:37Z",
-    "gold": 425635,
-    "elixir": 376907,
-    "darkElixir": 10644,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 63
-   },
-   {
-    "time": "2026-11-16T03:31:10Z",
-    "gold": 271202,
-    "elixir": 54524,
-    "darkElixir": 448,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 40
-   },
-   {
-    "time": "2026-11-16T03:31:36Z",
-    "gold": 696210,
-    "elixir": 1220397,
-    "darkElixir": 11500,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
     "time": "2026-11-16T03:42:14Z",
     "gold": 2044703,
     "elixir": 1956383,
@@ -71481,7 +71415,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "KIIT CLASHERS",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -86628,6 +86562,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-18T03:31:09Z",
+    "gold": 725642,
+    "elixir": 854055,
+    "darkElixir": 10207,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
@@ -146187,39 +146132,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-16T03:28:08Z",
-    "gold": 538644,
-    "elixir": 536571,
-    "darkElixir": 9303,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-16T03:29:20Z",
-    "gold": 695447,
-    "elixir": 665002,
-    "darkElixir": 5972,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-16T03:30:53Z",
-    "gold": 1556052,
-    "elixir": 1423747,
-    "darkElixir": 17705,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-16T03:32:18Z",
     "gold": 567399,
     "elixir": 1395771,
@@ -167417,17 +167329,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-16T03:28:53Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 171,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T03:32:35Z",
     "gold": 984453,
@@ -189839,6 +189740,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T03:28:49Z",
+    "gold": 882071,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -237889,6 +237801,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T03:28:30Z",
+    "gold": 971214,
+    "elixir": 645635,
+    "darkElixir": 6058,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
    }
   ]
  },
