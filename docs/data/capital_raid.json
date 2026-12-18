@@ -2564,6 +2564,19 @@
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "MD. NAHIDUL",
+  "tag": "#8JQR80YVV",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 10563,
+  "avgLoot": 3521.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "demon empire",
   "tag": "#L0LJP9C8C",
@@ -2637,19 +2650,6 @@
   "missed": 5,
   "loot": 4186,
   "avgLoot": 4186.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "MD. NAHIDUL",
-  "tag": "#8JQR80YVV",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 3910,
-  "avgLoot": 3910.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
