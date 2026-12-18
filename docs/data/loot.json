@@ -3619,17 +3619,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T00:29:10Z",
-    "gold": 621000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 77
-   },
-   {
     "time": "2026-11-16T00:32:35Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -75494,17 +75483,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T00:27:04Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 163,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-16T00:30:42Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -89226,28 +89204,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T00:26:47Z",
-    "gold": 47343,
-    "elixir": 44248,
-    "darkElixir": 1288,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-16T00:28:17Z",
-    "gold": 573811,
-    "elixir": 102818,
-    "darkElixir": 3121,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 68
-   },
-   {
     "time": "2026-11-16T00:29:42Z",
     "gold": 228331,
     "elixir": 252799,
@@ -99532,6 +99488,17 @@
     "elixir": 1845244,
     "darkElixir": 2033,
     "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T00:27:12Z",
+    "gold": 676367,
+    "elixir": 2041238,
+    "darkElixir": 12114,
+    "battleTime": 180,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -158301,6 +158268,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-18T00:28:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
