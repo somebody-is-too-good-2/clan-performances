@@ -43904,7 +43904,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "✨The clashers✨",
+  "clan": "Shadow Strike",
   "th": 19,
   "entries": [
    {
@@ -89791,28 +89791,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T23:02:39Z",
-    "gold": 1773010,
-    "elixir": 1773010,
-    "darkElixir": 10454,
-    "battleTime": 132,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-16T23:05:25Z",
-    "gold": 1309634,
-    "elixir": 633447,
-    "darkElixir": 2703,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 36
-   },
    {
     "time": "2026-11-16T23:08:17Z",
     "gold": 2000617,
@@ -199629,6 +199607,17 @@
     "battleTime": 161,
     "league": "",
     "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T23:02:46Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
     "stars": 3,
     "destruction": 100
    }
