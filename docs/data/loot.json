@@ -55502,50 +55502,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T07:47:02Z",
-    "gold": 1072139,
-    "elixir": 226129,
-    "darkElixir": 3270,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 35
-   },
-   {
-    "time": "2026-11-16T07:48:44Z",
-    "gold": 1623165,
-    "elixir": 962312,
-    "darkElixir": 5916,
-    "battleTime": 40,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 51
-   },
-   {
-    "time": "2026-11-16T07:49:59Z",
-    "gold": 755051,
-    "elixir": 92977,
-    "darkElixir": 8054,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 33
-   },
-   {
-    "time": "2026-11-16T07:51:23Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 9262,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 5
-   },
-   {
     "time": "2026-11-16T07:52:15Z",
     "gold": 396288,
     "elixir": 629297,
@@ -64042,6 +63998,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 179,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T07:46:51Z",
+    "gold": 644475,
+    "elixir": 652338,
+    "darkElixir": 8280,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-18T07:49:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -122822,6 +122800,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T07:46:58Z",
+    "gold": 984476,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -182562,7 +182551,7 @@
  {
   "tag": "#RQ80CU00",
   "name": "Kil",
-  "clan": "",
+  "clan": "# Req n Leave",
   "th": 16,
   "entries": [
    {
@@ -217338,7 +217327,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "єχ¢єℓℓєηт",
+  "clan": "",
   "th": 15,
   "entries": [
    {
