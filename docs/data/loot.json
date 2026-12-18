@@ -980,6 +980,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T16:26:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -55117,28 +55128,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T16:23:43Z",
-    "gold": 325219,
-    "elixir": 312404,
-    "darkElixir": 4904,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 33
-   },
-   {
-    "time": "2026-11-16T16:26:41Z",
-    "gold": 1808015,
-    "elixir": 1808036,
-    "darkElixir": 10135,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-16T16:29:33Z",
     "gold": 1569025,
     "elixir": 293449,
@@ -60634,7 +60623,7 @@
  {
   "tag": "#GCVY89CGY",
   "name": "MIRAJ",
-  "clan": "THE WARRIOR",
+  "clan": "UZBEK",
   "th": 19,
   "entries": [
    {
@@ -101524,28 +101513,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T16:22:24Z",
-    "gold": 1041352,
-    "elixir": 1739219,
-    "darkElixir": 10708,
-    "battleTime": 156,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
-    "time": "2026-11-16T16:24:34Z",
-    "gold": 1878690,
-    "elixir": 1478618,
-    "darkElixir": 7439,
-    "battleTime": 83,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-16T16:27:19Z",
     "gold": 1305525,
     "elixir": 1123154,
@@ -122228,28 +122195,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-16T16:25:44Z",
-    "gold": 499026,
-    "elixir": 501775,
-    "darkElixir": 4884,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-16T16:26:31Z",
-    "gold": 1249794,
-    "elixir": 1051588,
-    "darkElixir": 12616,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
    {
     "time": "2026-11-16T16:27:27Z",
     "gold": 244440,
@@ -194062,7 +194007,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "عمر واحد",
+  "clan": "الصدقا الوفيا",
   "th": 16,
   "entries": [
    {
