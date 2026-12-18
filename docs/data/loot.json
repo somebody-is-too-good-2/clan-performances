@@ -55502,17 +55502,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T08:17:16Z",
-    "gold": 486177,
-    "elixir": 480053,
-    "darkElixir": 2916,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
     "time": "2026-11-16T12:39:36Z",
     "gold": 2400582,
     "elixir": 2346415,
@@ -97854,17 +97843,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T08:20:35Z",
-    "gold": 1281,
-    "elixir": 19562,
-    "darkElixir": 988,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
     "time": "2026-11-16T09:38:23Z",
     "gold": 132897,
     "elixir": 858411,
@@ -113758,6 +113736,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T08:17:03Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -115051,6 +115040,17 @@
     "battleTime": 135,
     "league": "",
     "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T08:21:18Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
     "stars": 3,
     "destruction": 100
    }
@@ -196573,7 +196573,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "متة وبزر",
+  "clan": "الدولة الإسلام",
   "th": 16,
   "entries": [
    {
@@ -203942,7 +203942,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "testcoles",
+  "clan": "KING & QUEEN",
   "th": 16,
   "entries": [
    {
@@ -221559,6 +221559,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T08:17:27Z",
+    "gold": 818400,
+    "elixir": 613800,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
