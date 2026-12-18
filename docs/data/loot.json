@@ -31914,6 +31914,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T18:47:16Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-18T18:50:14Z",
+    "gold": 621000,
+    "elixir": 279209,
+    "darkElixir": 8280,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
@@ -61022,17 +61044,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T18:51:17Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T18:55:07Z",
     "gold": 1035000,
@@ -106997,7 +107008,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "LOST 3",
+  "clan": "Eiskalte Engel",
   "th": 19,
   "entries": [
    {
@@ -128156,17 +128167,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-16T18:51:44Z",
-    "gold": 277844,
-    "elixir": 278482,
-    "darkElixir": 1501,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
    {
     "time": "2026-11-16T18:52:00Z",
     "gold": 5675,
@@ -206745,6 +206745,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-18T18:48:23Z",
+    "gold": 613800,
+    "elixir": 818400,
+    "darkElixir": 8240,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 93
    }
   ]
  },
