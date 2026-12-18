@@ -26864,7 +26864,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -73523,6 +73523,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T20:41:56Z",
+    "gold": 253028,
+    "elixir": 408969,
+    "darkElixir": 12012,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-18T20:42:31Z",
+    "gold": 725667,
+    "elixir": 446296,
+    "darkElixir": 14421,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-18T20:44:35Z",
+    "gold": 1323270,
+    "elixir": 1111901,
+    "darkElixir": 11647,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-18T20:46:05Z",
+    "gold": 478995,
+    "elixir": 131527,
+    "darkElixir": 4746,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -90605,17 +90649,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T20:45:17Z",
-    "gold": 478096,
-    "elixir": 542863,
-    "darkElixir": 5136,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
    {
     "time": "2026-11-16T20:54:19Z",
     "gold": 1304170,
@@ -157222,17 +157255,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-16T20:45:16Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 167,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-16T20:48:23Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -160186,7 +160208,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "king of clan",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
