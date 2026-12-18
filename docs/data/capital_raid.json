@@ -2457,6 +2457,19 @@
   "avgLoot": 2421.8
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "demon empire",
+  "tag": "#L0LJP9C8C",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 7662,
+  "avgLoot": 3831.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
