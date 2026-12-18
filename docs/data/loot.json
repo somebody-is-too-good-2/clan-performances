@@ -25222,6 +25222,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-18T17:27:26Z",
+    "gold": 328686,
+    "elixir": 363881,
+    "darkElixir": 2503,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-18T17:27:51Z",
+    "gold": 32710,
+    "elixir": 134876,
+    "darkElixir": 450,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-18T17:28:35Z",
+    "gold": 117828,
+    "elixir": 124866,
+    "darkElixir": 3024,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-18T17:29:13Z",
+    "gold": 796448,
+    "elixir": 995903,
+    "darkElixir": 5380,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
@@ -35816,17 +35860,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T17:27:06Z",
-    "gold": 528276,
-    "elixir": 1550196,
-    "darkElixir": 2742,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
     "time": "2026-11-17T10:03:24Z",
     "gold": 1295474,
     "elixir": 347791,
@@ -43882,7 +43915,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "HINDUTVA -_-",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -63496,6 +63529,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T17:27:57Z",
+    "gold": 1486792,
+    "elixir": 1029573,
+    "darkElixir": 8440,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T17:29:09Z",
+    "gold": 271653,
+    "elixir": 443467,
+    "darkElixir": 2842,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
    }
   ]
  },
@@ -100107,6 +100162,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-18T17:28:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -197627,7 +197693,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "ألبـيت",
+  "clan": "الاساطير",
   "th": 16,
   "entries": [
    {
