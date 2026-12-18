@@ -223,17 +223,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T23:21:46Z",
-    "gold": 1559673,
-    "elixir": 1505802,
-    "darkElixir": 8936,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T09:36:04Z",
     "gold": 1957380,
     "elixir": 327594,
@@ -17820,7 +17809,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "OCEAN 99",
+  "clan": "Blazed Barbs",
   "th": 19,
   "entries": [
    {
@@ -48622,17 +48611,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T23:17:00Z",
-    "gold": 390904,
-    "elixir": 1147942,
-    "darkElixir": 6476,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 66
-   },
    {
     "time": "2026-11-17T00:55:13Z",
     "gold": 274731,
@@ -92436,7 +92414,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Wonky Donkeys",
+  "clan": "Psilocybe",
   "th": 19,
   "entries": [
    {
@@ -199543,6 +199521,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-18T23:20:26Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },

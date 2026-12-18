@@ -3235,5 +3235,18 @@
   "missed": null,
   "loot": 0,
   "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Mochi",
+  "tag": "#PP8CLJC2G",
+  "attacks": 0,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
  }
 ]
