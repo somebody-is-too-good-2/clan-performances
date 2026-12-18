@@ -64537,39 +64537,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T06:47:21Z",
-    "gold": 1107289,
-    "elixir": 1472754,
-    "darkElixir": 10604,
-    "battleTime": 42,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 61
-   },
-   {
-    "time": "2026-11-16T06:48:15Z",
-    "gold": 1670475,
-    "elixir": 856141,
-    "darkElixir": 13494,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 83
-   },
-   {
-    "time": "2026-11-16T06:50:46Z",
-    "gold": 1443101,
-    "elixir": 1363794,
-    "darkElixir": 4395,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
     "time": "2026-11-16T06:52:39Z",
     "gold": 1372619,
     "elixir": 1861988,
@@ -106241,6 +106208,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-18T06:46:25Z",
+    "gold": 1953201,
+    "elixir": 1874789,
+    "darkElixir": 7531,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -156159,28 +156137,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-16T06:47:09Z",
-    "gold": 567164,
-    "elixir": 367004,
-    "darkElixir": 4011,
-    "battleTime": 48,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 61
-   },
-   {
-    "time": "2026-11-16T06:47:56Z",
-    "gold": 606133,
-    "elixir": 617884,
-    "darkElixir": 6469,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 22
-   },
-   {
     "time": "2026-11-16T06:51:58Z",
     "gold": 2073771,
     "elixir": 1912257,
@@ -158496,7 +158452,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Ya Rasulullah ﷺ",
+  "clan": "Aceh Rameune",
   "th": 17,
   "entries": [
    {
