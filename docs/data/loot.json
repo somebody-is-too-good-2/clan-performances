@@ -8717,39 +8717,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T16:08:02Z",
-    "gold": 57823,
-    "elixir": 62445,
-    "darkElixir": 1671,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 11
-   },
-   {
-    "time": "2026-11-16T16:08:40Z",
-    "gold": 62225,
-    "elixir": 21702,
-    "darkElixir": 0,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 14
-   },
-   {
-    "time": "2026-11-16T16:09:21Z",
-    "gold": 95970,
-    "elixir": 93712,
-    "darkElixir": 2337,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
-   {
     "time": "2026-11-16T21:19:45Z",
     "gold": 1369653,
     "elixir": 729076,
@@ -10668,94 +10635,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T16:08:09Z",
-    "gold": 452965,
-    "elixir": 481283,
-    "darkElixir": 4692,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-16T16:08:31Z",
-    "gold": 51052,
-    "elixir": 116348,
-    "darkElixir": 2879,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-16T16:09:03Z",
-    "gold": 76062,
-    "elixir": 118892,
-    "darkElixir": 1368,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-16T16:09:30Z",
-    "gold": 189057,
-    "elixir": 191676,
-    "darkElixir": 942,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-16T16:09:50Z",
-    "gold": 313174,
-    "elixir": 333818,
-    "darkElixir": 3706,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-16T16:10:13Z",
-    "gold": 199779,
-    "elixir": 918751,
-    "darkElixir": 3464,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-16T16:10:31Z",
-    "gold": 62914,
-    "elixir": 109892,
-    "darkElixir": 181,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-16T16:11:23Z",
-    "gold": 1534381,
-    "elixir": 1555262,
-    "darkElixir": 3415,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 82
-   },
    {
     "time": "2026-11-16T21:10:40Z",
     "gold": 307574,
@@ -47679,7 +47558,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "MG ESPORTS",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -55237,17 +55116,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T16:09:48Z",
-    "gold": 541363,
-    "elixir": 522471,
-    "darkElixir": 10628,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 42
-   },
    {
     "time": "2026-11-16T16:19:48Z",
     "gold": 984632,
@@ -84891,17 +84759,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T16:07:38Z",
-    "gold": 458375,
-    "elixir": 358221,
-    "darkElixir": 5063,
-    "battleTime": 54,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 77
-   },
    {
     "time": "2026-11-17T02:29:31Z",
     "gold": 1663830,
@@ -175426,7 +175283,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "",
+  "clan": "Dead Locks",
   "th": 16,
   "entries": [
    {
@@ -188291,7 +188148,7 @@
  {
   "tag": "#Y8PRJUCJR",
   "name": "queen warrior ☺",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -188541,7 +188398,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "fc",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -193966,7 +193823,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "الهواشم313",
+  "clan": "عمر واحد",
   "th": 16,
   "entries": [
    {
@@ -200088,7 +199945,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "⚡ UNBEATABLE ⚡",
+  "clan": "Req",
   "th": 16,
   "entries": [
    {
