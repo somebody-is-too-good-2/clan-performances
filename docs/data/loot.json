@@ -27889,6 +27889,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-18T09:39:20Z",
+    "gold": 1452476,
+    "elixir": 1647078,
+    "darkElixir": 10864,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -69215,7 +69226,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "friends forever",
+  "clan": "ᴇʟɪᴛᴇ ᴡᴀʀʟᴏʀᴅꜱ",
   "th": 19,
   "entries": [
    {
@@ -80242,7 +80253,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "SixStarSpecial",
+  "clan": "SP.OPS.DIVISION",
   "th": 19,
   "entries": [
    {
@@ -97875,39 +97886,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T09:38:23Z",
-    "gold": 132897,
-    "elixir": 858411,
-    "darkElixir": 1000,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 63
-   },
-   {
-    "time": "2026-11-16T09:39:01Z",
-    "gold": 76548,
-    "elixir": 79521,
-    "darkElixir": 1054,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 63
-   },
-   {
-    "time": "2026-11-16T09:39:25Z",
-    "gold": 90400,
-    "elixir": 62836,
-    "darkElixir": 6994,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 17
-   },
    {
     "time": "2026-11-16T12:47:49Z",
     "gold": 1623700,
@@ -221610,6 +221588,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T09:39:43Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 151,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
