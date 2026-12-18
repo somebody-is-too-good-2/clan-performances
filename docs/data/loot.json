@@ -2748,7 +2748,7 @@
  {
   "tag": "#GPQVGYJYC",
   "name": "AL|£Ñ Z©",
-  "clan": "FW",
+  "clan": "9325先锋队",
   "th": 19,
   "entries": [
    {
@@ -89751,28 +89751,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T14:45:59Z",
-    "gold": 526518,
-    "elixir": 505451,
-    "darkElixir": 6648,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-16T14:46:20Z",
-    "gold": 132078,
-    "elixir": 172535,
-    "darkElixir": 9345,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 61
-   },
-   {
     "time": "2026-11-16T14:56:49Z",
     "gold": 88579,
     "elixir": 261085,
@@ -97204,72 +97182,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T14:42:40Z",
-    "gold": 592119,
-    "elixir": 1213146,
-    "darkElixir": 9556,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-16T14:43:07Z",
-    "gold": 546814,
-    "elixir": 928852,
-    "darkElixir": 1236,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 42
-   },
-   {
-    "time": "2026-11-16T14:43:52Z",
-    "gold": 342961,
-    "elixir": 1908915,
-    "darkElixir": 3077,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 72
-   },
-   {
-    "time": "2026-11-16T14:44:38Z",
-    "gold": 1123089,
-    "elixir": 1725136,
-    "darkElixir": 9363,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-16T14:45:26Z",
-    "gold": 252120,
-    "elixir": 690495,
-    "darkElixir": 5222,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 41
-   },
-   {
-    "time": "2026-11-16T14:46:12Z",
-    "gold": 902382,
-    "elixir": 1196087,
-    "darkElixir": 2120,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 82
-   },
    {
     "time": "2026-11-16T14:54:44Z",
     "gold": 142724,
@@ -123868,17 +123780,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-16T14:43:55Z",
-    "gold": 402271,
-    "elixir": 376370,
-    "darkElixir": 4941,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
     "time": "2026-11-16T16:25:44Z",
     "gold": 499026,
     "elixir": 501775,
@@ -133467,7 +133368,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Dragon Taco",
+  "clan": "Telugu",
   "th": 18,
   "entries": [
    {
@@ -172600,6 +172501,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-18T14:42:53Z",
+    "gold": 1741805,
+    "elixir": 1970378,
+    "darkElixir": 14075,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
