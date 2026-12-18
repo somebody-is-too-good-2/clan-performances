@@ -8575,6 +8575,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T08:29:51Z",
+    "gold": 1724349,
+    "elixir": 1167601,
+    "darkElixir": 12335,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -69193,7 +69204,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "War Odyssey",
   "th": 19,
   "entries": [
    {
@@ -113758,13 +113769,24 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T08:28:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#GPYYJV0CG",
   "name": "Azrael",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
    {
@@ -232620,6 +232642,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-18T08:28:21Z",
+    "gold": 711351,
+    "elixir": 548538,
+    "darkElixir": 6750,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
    }
   ]
  },
