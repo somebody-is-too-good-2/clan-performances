@@ -914,6 +914,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-18T13:25:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -79911,6 +79922,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T13:25:10Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -97677,39 +97699,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T13:24:27Z",
-    "gold": 1445465,
-    "elixir": 306637,
-    "darkElixir": 3556,
-    "battleTime": 61,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-16T13:25:07Z",
-    "gold": 1399416,
-    "elixir": 1439154,
-    "darkElixir": 9065,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-16T13:26:28Z",
-    "gold": 1480293,
-    "elixir": 479951,
-    "darkElixir": 6777,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
    {
     "time": "2026-11-16T13:27:45Z",
     "gold": 1585430,
@@ -131016,28 +131005,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-16T13:24:44Z",
-    "gold": 923960,
-    "elixir": 1357279,
-    "darkElixir": 888,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 33
-   },
-   {
-    "time": "2026-11-16T13:26:33Z",
-    "gold": 270604,
-    "elixir": 223366,
-    "darkElixir": 560,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
    {
     "time": "2026-11-16T13:27:17Z",
     "gold": 475343,
@@ -205021,7 +204988,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "Payitaht",
+  "clan": "Bravos",
   "th": 15,
   "entries": [
    {
@@ -223916,7 +223883,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "Naveen’s Clan",
+  "clan": "\" SAKT LONDE \"",
   "th": 14,
   "entries": [
    {
