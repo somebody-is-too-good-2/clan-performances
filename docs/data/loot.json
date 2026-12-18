@@ -881,6 +881,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-18T13:09:42Z",
+    "gold": 669336,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
    }
   ]
  },
@@ -55678,17 +55689,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T13:08:52Z",
-    "gold": 1225014,
-    "elixir": 1882274,
-    "darkElixir": 3883,
-    "battleTime": 171,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 43
-   },
-   {
     "time": "2026-11-16T13:14:49Z",
     "gold": 548828,
     "elixir": 1908455,
@@ -79889,6 +79889,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-18T13:06:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T13:09:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -90103,39 +90125,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T13:07:57Z",
-    "gold": 1920012,
-    "elixir": 1920012,
-    "darkElixir": 6540,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 70
-   },
-   {
-    "time": "2026-11-16T13:09:06Z",
-    "gold": 437505,
-    "elixir": 403628,
-    "darkElixir": 4459,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-16T13:09:52Z",
-    "gold": 489629,
-    "elixir": 409872,
-    "darkElixir": 5073,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
-   {
     "time": "2026-11-16T13:38:39Z",
     "gold": 111571,
     "elixir": 538768,
@@ -97688,17 +97677,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T13:10:08Z",
-    "gold": 494089,
-    "elixir": 213972,
-    "darkElixir": 9732,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 73
-   },
    {
     "time": "2026-11-16T13:12:39Z",
     "gold": 1541460,
@@ -128164,6 +128142,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T13:07:23Z",
+    "gold": 2212396,
+    "elixir": 814051,
+    "darkElixir": 15216,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -137466,17 +137455,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-16T13:09:59Z",
-    "gold": 621362,
-    "elixir": 670465,
-    "darkElixir": 14767,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 49
-   },
    {
     "time": "2026-11-16T13:12:07Z",
     "gold": 1360000,
@@ -152776,6 +152754,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-18T13:06:17Z",
+    "gold": 794126,
+    "elixir": 528100,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -167689,7 +167678,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "",
+  "clan": "STRIKING SWORD",
   "th": 16,
   "entries": [
    {
@@ -202843,7 +202832,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "سوري و افتخر",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
@@ -217934,7 +217923,7 @@
  {
   "tag": "#9P9GRLCPJ",
   "name": "WE MD. NAHIDUL",
-  "clan": "THE MAN",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
