@@ -55524,17 +55524,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T07:36:04Z",
-    "gold": 79339,
-    "elixir": 25266,
-    "darkElixir": 154,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 18
-   },
-   {
     "time": "2026-11-16T07:36:57Z",
     "gold": 165187,
     "elixir": 164842,
@@ -61419,39 +61408,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T07:33:57Z",
-    "gold": 673630,
-    "elixir": 603075,
-    "darkElixir": 11192,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
-   {
-    "time": "2026-11-16T07:34:53Z",
-    "gold": 669881,
-    "elixir": 509771,
-    "darkElixir": 8096,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-16T07:35:49Z",
-    "gold": 958135,
-    "elixir": 1269807,
-    "darkElixir": 11356,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 79
-   },
-   {
     "time": "2026-11-16T07:36:45Z",
     "gold": 878554,
     "elixir": 338327,
@@ -64167,6 +64123,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T07:32:06Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-18T07:35:16Z",
+    "gold": 517500,
+    "elixir": 948097,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -208967,17 +208945,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-16T07:32:29Z",
-    "gold": 869570,
-    "elixir": 745435,
-    "darkElixir": 8530,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 70
-   },
    {
     "time": "2026-11-16T07:36:45Z",
     "gold": 723852,
