@@ -97282,39 +97282,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T14:27:33Z",
-    "gold": 359096,
-    "elixir": 227856,
-    "darkElixir": 4877,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-16T14:28:22Z",
-    "gold": 703289,
-    "elixir": 520770,
-    "darkElixir": 6793,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-16T14:28:53Z",
-    "gold": 1604992,
-    "elixir": 1604929,
-    "darkElixir": 8885,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
     "time": "2026-11-16T14:40:24Z",
     "gold": 2102,
     "elixir": 803023,
@@ -101240,6 +101207,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-18T14:28:09Z",
+    "gold": 571230,
+    "elixir": 1032296,
+    "darkElixir": 6817,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-18T14:29:07Z",
+    "gold": 1754337,
+    "elixir": 1933995,
+    "darkElixir": 17997,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-18T14:29:56Z",
+    "gold": 1498136,
+    "elixir": 1764557,
+    "darkElixir": 5435,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -114600,6 +114600,17 @@
     "battleTime": 153,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T14:29:26Z",
+    "gold": 1943152,
+    "elixir": 1999172,
+    "darkElixir": 12664,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -163215,50 +163226,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-16T14:27:50Z",
-    "gold": 349939,
-    "elixir": 167875,
-    "darkElixir": 1288,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 16
-   },
-   {
-    "time": "2026-11-16T14:28:38Z",
-    "gold": 136997,
-    "elixir": 138563,
-    "darkElixir": 346,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
-   {
-    "time": "2026-11-16T14:29:12Z",
-    "gold": 375076,
-    "elixir": 235971,
-    "darkElixir": 0,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
-   {
-    "time": "2026-11-16T14:31:02Z",
-    "gold": 406820,
-    "elixir": 406838,
-    "darkElixir": 1618,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 16
-   },
-   {
     "time": "2026-11-16T14:33:05Z",
     "gold": 1370559,
     "elixir": 1370559,
@@ -189974,7 +189941,7 @@
  {
   "tag": "#Y8PRJUCJR",
   "name": "queen warrior ☺",
-  "clan": "",
+  "clan": "# REQ AND LEAVE",
   "th": 16,
   "entries": [
    {
@@ -191493,7 +191460,7 @@
  {
   "tag": "#8RRLJ8Y9U",
   "name": "sahil 2.o",
-  "clan": "IYI Kabila",
+  "clan": "ملوك الحروب ☠️",
   "th": 16,
   "entries": [
    {
