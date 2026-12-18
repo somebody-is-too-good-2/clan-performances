@@ -3615,7 +3615,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -10899,28 +10899,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T01:45:42Z",
-    "gold": 817027,
-    "elixir": 899930,
-    "darkElixir": 5225,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-16T01:46:04Z",
-    "gold": 261513,
-    "elixir": 299272,
-    "darkElixir": 3295,
-    "battleTime": 54,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T15:24:36Z",
     "gold": 222977,
@@ -30177,28 +30155,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T01:43:37Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 123,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-16T01:46:43Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T01:49:28Z",
     "gold": 1035000,
@@ -65747,72 +65703,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T01:42:16Z",
-    "gold": 259301,
-    "elixir": 262700,
-    "darkElixir": 3369,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-16T01:42:51Z",
-    "gold": 271644,
-    "elixir": 67504,
-    "darkElixir": 5212,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-16T01:43:52Z",
-    "gold": 1653500,
-    "elixir": 1778093,
-    "darkElixir": 10803,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 83
-   },
-   {
-    "time": "2026-11-16T01:44:57Z",
-    "gold": 117476,
-    "elixir": 18919,
-    "darkElixir": 0,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 14
-   },
-   {
-    "time": "2026-11-16T01:45:30Z",
-    "gold": 216734,
-    "elixir": 490106,
-    "darkElixir": 3568,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 39
-   },
-   {
-    "time": "2026-11-16T01:46:49Z",
-    "gold": 1767500,
-    "elixir": 1206592,
-    "darkElixir": 12837,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
     "time": "2026-11-16T01:47:15Z",
     "gold": 357783,
     "elixir": 73241,
@@ -71077,7 +70967,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "THE WARRIOR",
+  "clan": "The Grenadier",
   "th": 19,
   "entries": [
    {
@@ -88940,17 +88830,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T01:46:36Z",
-    "gold": 1366641,
-    "elixir": 989785,
-    "darkElixir": 16577,
-    "battleTime": 75,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
     "time": "2026-11-16T01:47:59Z",
     "gold": 135497,
     "elixir": 526353,
@@ -99180,6 +99059,17 @@
     "elixir": 1231610,
     "darkElixir": 7287,
     "battleTime": 146,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T01:45:52Z",
+    "gold": 2211242,
+    "elixir": 2170265,
+    "darkElixir": 14718,
+    "battleTime": 167,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
