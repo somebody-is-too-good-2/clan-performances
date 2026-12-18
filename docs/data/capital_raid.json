@@ -2330,6 +2330,19 @@
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Toasty",
+  "tag": "#28GQU9V0",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20786,
+  "avgLoot": 5196.5
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "Azrael",
   "tag": "#GPYYJV0CG",
@@ -2468,19 +2481,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Toasty",
-  "tag": "#28GQU9V0",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 16193,
-  "avgLoot": 5397.7
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
