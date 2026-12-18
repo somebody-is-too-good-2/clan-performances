@@ -112372,7 +112372,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "",
+  "clan": "Jasi,Janmani,PA",
   "th": 18,
   "entries": [
    {
@@ -177349,7 +177349,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "LEVEL LAND™",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
@@ -221625,6 +221625,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T10:15:15Z",
+    "gold": 1023000,
+    "elixir": 347344,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
