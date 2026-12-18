@@ -1193,17 +1193,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T07:40:18Z",
-    "gold": 1180613,
-    "elixir": 2356610,
-    "darkElixir": 17668,
-    "battleTime": 111,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
     "time": "2026-11-16T07:43:04Z",
     "gold": 382879,
     "elixir": 221202,
@@ -55524,39 +55513,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T07:36:57Z",
-    "gold": 165187,
-    "elixir": 164842,
-    "darkElixir": 12619,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-16T07:39:07Z",
-    "gold": 1302605,
-    "elixir": 1182188,
-    "darkElixir": 13776,
-    "battleTime": 86,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 42
-   },
-   {
-    "time": "2026-11-16T07:41:47Z",
-    "gold": 1091028,
-    "elixir": 1103293,
-    "darkElixir": 18678,
-    "battleTime": 63,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 42
-   },
-   {
     "time": "2026-11-16T07:44:39Z",
     "gold": 848108,
     "elixir": 813727,
@@ -61408,39 +61364,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T07:36:45Z",
-    "gold": 878554,
-    "elixir": 338327,
-    "darkElixir": 7410,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 76
-   },
-   {
-    "time": "2026-11-16T07:39:34Z",
-    "gold": 953318,
-    "elixir": 682804,
-    "darkElixir": 9491,
-    "battleTime": 42,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-16T07:41:11Z",
-    "gold": 1716818,
-    "elixir": 1805858,
-    "darkElixir": 8111,
-    "battleTime": 62,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
     "time": "2026-11-16T07:42:05Z",
     "gold": 804278,
     "elixir": 1249268,
@@ -64145,6 +64068,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-18T07:38:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -97207,39 +97141,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T07:39:03Z",
-    "gold": 699714,
-    "elixir": 798615,
-    "darkElixir": 5520,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-16T07:39:32Z",
-    "gold": 168090,
-    "elixir": 120738,
-    "darkElixir": 8373,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-16T07:39:48Z",
-    "gold": 448553,
-    "elixir": 46345,
-    "darkElixir": 1400,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
    {
     "time": "2026-11-16T07:42:59Z",
     "gold": 38276,
@@ -157770,7 +157671,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Aceh Rameune",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -171688,17 +171589,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-16T07:41:14Z",
-    "gold": 793441,
-    "elixir": 796788,
-    "darkElixir": 9471,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 38
-   },
    {
     "time": "2026-11-16T07:42:12Z",
     "gold": 481567,
@@ -194159,7 +194049,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "Mugen無限",
+  "clan": "xGOD",
   "th": 16,
   "entries": [
    {
@@ -205769,7 +205659,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "Skai",
+  "clan": "Payitaht",
   "th": 15,
   "entries": [
    {
@@ -208945,50 +208835,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-16T07:36:45Z",
-    "gold": 723852,
-    "elixir": 418748,
-    "darkElixir": 9115,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 80
-   },
-   {
-    "time": "2026-11-16T07:38:09Z",
-    "gold": 376632,
-    "elixir": 405155,
-    "darkElixir": 6880,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 39
-   },
-   {
-    "time": "2026-11-16T07:39:35Z",
-    "gold": 543756,
-    "elixir": 806818,
-    "darkElixir": 15100,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-16T07:40:58Z",
-    "gold": 416734,
-    "elixir": 416708,
-    "darkElixir": 2063,
-    "battleTime": 54,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 47
-   },
    {
     "time": "2026-11-16T07:42:22Z",
     "gold": 170025,
@@ -220415,7 +220261,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "",
+  "clan": "الكهف المظلم",
   "th": 15,
   "entries": [
    {
