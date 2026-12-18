@@ -27040,7 +27040,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -30102,6 +30102,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 48
+   },
+   {
+    "time": "2026-12-18T17:54:18Z",
+    "gold": 526782,
+    "elixir": 554348,
+    "darkElixir": 10837,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
@@ -51352,28 +51363,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T17:53:01Z",
-    "gold": 443868,
-    "elixir": 531682,
-    "darkElixir": 5452,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-16T17:54:45Z",
-    "gold": 611266,
-    "elixir": 321311,
-    "darkElixir": 8874,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 85
-   },
    {
     "time": "2026-11-16T17:58:43Z",
     "gold": 59789,
@@ -73952,6 +73941,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T17:54:38Z",
+    "gold": 1889726,
+    "elixir": 1640478,
+    "darkElixir": 14060,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -89454,17 +89454,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T17:55:53Z",
-    "gold": 569758,
-    "elixir": 592186,
-    "darkElixir": 7223,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-16T17:56:31Z",
     "gold": 677459,
     "elixir": 620397,
@@ -102073,17 +102062,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T17:54:09Z",
-    "gold": 1612730,
-    "elixir": 1809632,
-    "darkElixir": 2990,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T17:56:40Z",
     "gold": 972930,
@@ -116584,7 +116562,7 @@
  {
   "tag": "#LC9LLVCRJ",
   "name": "EK THA PRO",
-  "clan": "THE WARRIOR",
+  "clan": "LAND BABANAS",
   "th": 18,
   "entries": [
    {
@@ -139616,6 +139594,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-18T17:53:05Z",
+    "gold": 900209,
+    "elixir": 724500,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
