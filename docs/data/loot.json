@@ -27867,6 +27867,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-18T11:12:31Z",
+    "gold": 1536157,
+    "elixir": 1731482,
+    "darkElixir": 11413,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-18T11:14:44Z",
+    "gold": 1040984,
+    "elixir": 482543,
+    "darkElixir": 9182,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-18T11:16:28Z",
+    "gold": 1272887,
+    "elixir": 732938,
+    "darkElixir": 8839,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 87
    }
   ]
  },
@@ -67013,7 +67046,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "King Queen Army",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -184900,6 +184933,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-18T11:15:30Z",
+    "gold": 820000,
+    "elixir": 820000,
+    "darkElixir": 8256,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -216975,7 +217019,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "▦■▦PeRSiaN▦■▦",
   "th": 15,
   "entries": [
    {

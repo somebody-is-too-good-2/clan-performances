@@ -2343,6 +2343,19 @@
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Farhan",
+  "tag": "#99UG9LVL9",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21775,
+  "avgLoot": 5443.8
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "Toasty",
   "tag": "#28GQU9V0",
@@ -2494,19 +2507,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Farhan",
-  "tag": "#99UG9LVL9",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 16350,
-  "avgLoot": 5450.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
