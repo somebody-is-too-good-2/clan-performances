@@ -64702,61 +64702,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T04:57:10Z",
-    "gold": 1094224,
-    "elixir": 1146290,
-    "darkElixir": 9215,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
-    "time": "2026-11-16T04:58:02Z",
-    "gold": 308681,
-    "elixir": 530343,
-    "darkElixir": 19800,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 43
-   },
-   {
-    "time": "2026-11-16T04:58:52Z",
-    "gold": 886365,
-    "elixir": 878558,
-    "darkElixir": 7430,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-16T04:59:54Z",
-    "gold": 117381,
-    "elixir": 127255,
-    "darkElixir": 611,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-16T05:00:30Z",
-    "gold": 687959,
-    "elixir": 347297,
-    "darkElixir": 7905,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
     "time": "2026-11-16T05:13:39Z",
     "gold": 380079,
     "elixir": 284248,
@@ -97237,6 +97182,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T04:58:19Z",
+    "gold": 1915590,
+    "elixir": 2107768,
+    "darkElixir": 4727,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -114090,17 +114046,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-16T05:02:08Z",
-    "gold": 1975649,
-    "elixir": 2505576,
-    "darkElixir": 20114,
-    "battleTime": 81,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 43
-   },
-   {
     "time": "2026-11-16T05:03:49Z",
     "gold": 2425081,
     "elixir": 1526468,
@@ -123285,17 +123230,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-16T05:00:41Z",
-    "gold": 1892192,
-    "elixir": 1879983,
-    "darkElixir": 21026,
-    "battleTime": 95,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T05:04:12Z",
     "gold": 1712629,
@@ -154799,61 +154733,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-16T04:56:42Z",
-    "gold": 32678,
-    "elixir": 629516,
-    "darkElixir": 799,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 39
-   },
-   {
-    "time": "2026-11-16T04:57:29Z",
-    "gold": 2325713,
-    "elixir": 2497848,
-    "darkElixir": 7127,
-    "battleTime": 37,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 48
-   },
-   {
-    "time": "2026-11-16T04:58:25Z",
-    "gold": 1176472,
-    "elixir": 1236873,
-    "darkElixir": 6604,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-16T05:00:22Z",
-    "gold": 2280448,
-    "elixir": 3096450,
-    "darkElixir": 15929,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-16T05:01:49Z",
-    "gold": 691882,
-    "elixir": 1500969,
-    "darkElixir": 9734,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-16T05:08:41Z",
     "gold": 989766,
     "elixir": 1149439,
@@ -173723,17 +173602,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-16T05:01:44Z",
-    "gold": 397696,
-    "elixir": 416026,
-    "darkElixir": 4980,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
    {
     "time": "2026-11-16T05:03:58Z",
     "gold": 576814,
@@ -201715,7 +201583,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "A-S",
+  "clan": "سلطان جنگل",
   "th": 16,
   "entries": [
    {
