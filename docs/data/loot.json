@@ -27900,6 +27900,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-18T09:41:48Z",
+    "gold": 1519865,
+    "elixir": 1771592,
+    "darkElixir": 2060,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -80253,7 +80264,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "SP.OPS.DIVISION",
+  "clan": "\"UNITED\"",
   "th": 19,
   "entries": [
    {
@@ -105408,7 +105419,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "3☆ in the ⓢⓤⓝ",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -180671,7 +180682,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "",
+  "clan": "NOVIN",
   "th": 16,
   "entries": [
    {
@@ -221599,6 +221610,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-18T09:43:11Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 168,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
