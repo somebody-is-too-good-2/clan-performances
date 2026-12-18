@@ -28993,17 +28993,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-16T14:14:36Z",
-    "gold": 877180,
-    "elixir": 1727122,
-    "darkElixir": 10062,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 58
-   },
-   {
     "time": "2026-11-16T14:16:00Z",
     "gold": 381228,
     "elixir": 1546208,
@@ -61220,50 +61209,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T14:12:58Z",
-    "gold": 472448,
-    "elixir": 919304,
-    "darkElixir": 8267,
-    "battleTime": 53,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
-    "time": "2026-11-16T14:14:06Z",
-    "gold": 736417,
-    "elixir": 669888,
-    "darkElixir": 10054,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 63
-   },
-   {
-    "time": "2026-11-16T14:14:33Z",
-    "gold": 112348,
-    "elixir": 50856,
-    "darkElixir": 7669,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 12
-   },
-   {
-    "time": "2026-11-16T14:15:26Z",
-    "gold": 102662,
-    "elixir": 93699,
-    "darkElixir": 6914,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 38
-   },
    {
     "time": "2026-11-16T14:16:19Z",
     "gold": 882358,
@@ -101284,6 +101229,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-18T14:11:48Z",
+    "gold": 818595,
+    "elixir": 819788,
+    "darkElixir": 11176,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-18T14:12:59Z",
+    "gold": 1192658,
+    "elixir": 1784974,
+    "darkElixir": 10383,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-18T14:13:55Z",
+    "gold": 1253693,
+    "elixir": 1477114,
+    "darkElixir": 11697,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-18T14:14:55Z",
+    "gold": 1186166,
+    "elixir": 1295472,
+    "darkElixir": 13446,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -104828,17 +104817,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-16T14:13:50Z",
-    "gold": 1792878,
-    "elixir": 1820845,
-    "darkElixir": 4180,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-16T18:09:02Z",
     "gold": 1202669,
@@ -130752,39 +130730,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-16T14:12:17Z",
-    "gold": 155186,
-    "elixir": 310692,
-    "darkElixir": 270,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 11
-   },
-   {
-    "time": "2026-11-16T14:13:32Z",
-    "gold": 974305,
-    "elixir": 507157,
-    "darkElixir": 3834,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 23
-   },
-   {
-    "time": "2026-11-16T14:14:47Z",
-    "gold": 346341,
-    "elixir": 346331,
-    "darkElixir": 2959,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 18
-   },
    {
     "time": "2026-11-16T14:16:03Z",
     "gold": 627968,
@@ -182657,6 +182602,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-18T14:15:29Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -202150,7 +202106,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "ابلاك",
+  "clan": "barbangsa ako",
   "th": 16,
   "entries": [
    {
