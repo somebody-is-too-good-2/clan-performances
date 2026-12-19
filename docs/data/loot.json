@@ -17776,7 +17776,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "OCEAN 99",
+  "clan": "Blazed Barbs",
   "th": 19,
   "entries": [
    {
@@ -92298,6 +92298,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T00:06:30Z",
+    "gold": 1858991,
+    "elixir": 1858991,
+    "darkElixir": 14094,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 41
    }
   ]
  },
@@ -92568,28 +92579,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T00:07:49Z",
-    "gold": 1033459,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
-    "time": "2026-11-17T00:10:35Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 97
-   },
    {
     "time": "2026-11-17T00:12:53Z",
     "gold": 828000,
