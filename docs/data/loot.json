@@ -54402,39 +54402,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T08:37:16Z",
-    "gold": 150829,
-    "elixir": 1183524,
-    "darkElixir": 163,
-    "battleTime": 89,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-17T08:39:25Z",
-    "gold": 200668,
-    "elixir": 119917,
-    "darkElixir": 1021,
-    "battleTime": 66,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T08:40:49Z",
-    "gold": 401563,
-    "elixir": 454126,
-    "darkElixir": 4688,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 76
-   },
-   {
     "time": "2026-11-17T08:42:05Z",
     "gold": 718872,
     "elixir": 636171,
@@ -81779,39 +81746,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T08:37:43Z",
-    "gold": 101804,
-    "elixir": 373533,
-    "darkElixir": 1340,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-17T08:39:06Z",
-    "gold": 575426,
-    "elixir": 274015,
-    "darkElixir": 1734,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-17T08:40:30Z",
-    "gold": 288340,
-    "elixir": 309085,
-    "darkElixir": 3813,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 82
-   },
-   {
     "time": "2026-11-17T08:41:54Z",
     "gold": 431207,
     "elixir": 618148,
@@ -107339,6 +107273,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-19T08:38:45Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 96
    }
   ]
  },
@@ -116539,28 +116484,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-17T08:37:29Z",
-    "gold": 505932,
-    "elixir": 526461,
-    "darkElixir": 4199,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-17T08:39:00Z",
-    "gold": 102117,
-    "elixir": 153676,
-    "darkElixir": 4450,
-    "battleTime": 62,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-17T09:04:56Z",
     "gold": 481442,
     "elixir": 304868,
@@ -124928,7 +124851,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "",
+  "clan": "Crimson Reapers",
   "th": 18,
   "entries": [
    {
