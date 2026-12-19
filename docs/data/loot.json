@@ -61615,6 +61615,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-19T07:17:34Z",
+    "gold": 686467,
+    "elixir": 792376,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-19T07:20:42Z",
+    "gold": 828000,
+    "elixir": 412370,
+    "darkElixir": 8280,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
@@ -125206,7 +125228,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Unstoppable",
+  "clan": "",
   "th": 18,
   "entries": [
    {
