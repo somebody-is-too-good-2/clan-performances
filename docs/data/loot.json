@@ -189055,7 +189055,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "القبيلة #2LQ0QJ9C2",
+  "clan": "ملوك المجد",
   "th": 16,
   "entries": [
    {
@@ -208680,17 +208680,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-17T10:48:00Z",
-    "gold": 655143,
-    "elixir": 643535,
-    "darkElixir": 4108,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T12:02:25Z",
     "gold": 363431,
     "elixir": 547514,
@@ -209837,7 +209826,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Rise & Grind",
+  "clan": "كيوتي✨",
   "th": 15,
   "entries": [
    {
@@ -222496,6 +222485,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-19T10:48:12Z",
+    "gold": 36524,
+    "elixir": 37614,
+    "darkElixir": 612,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-19T10:51:45Z",
+    "gold": 512119,
+    "elixir": 387800,
+    "darkElixir": 6432,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
    }
   ]
  },
