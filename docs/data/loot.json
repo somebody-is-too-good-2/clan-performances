@@ -17248,7 +17248,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "OCEAN 99",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -72893,6 +72893,72 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T23:13:11Z",
+    "gold": 694240,
+    "elixir": 466183,
+    "darkElixir": 7739,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-19T23:13:56Z",
+    "gold": 340102,
+    "elixir": 331567,
+    "darkElixir": 11710,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-19T23:14:34Z",
+    "gold": 888348,
+    "elixir": 911721,
+    "darkElixir": 8788,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-19T23:15:08Z",
+    "gold": 1297424,
+    "elixir": 1658444,
+    "darkElixir": 4790,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-19T23:15:35Z",
+    "gold": 369197,
+    "elixir": 128952,
+    "darkElixir": 2580,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-19T23:16:09Z",
+    "gold": 1134930,
+    "elixir": 445564,
+    "darkElixir": 8428,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -85698,6 +85764,94 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T23:11:47Z",
+    "gold": 1602001,
+    "elixir": 908794,
+    "darkElixir": 11754,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-19T23:12:16Z",
+    "gold": 368911,
+    "elixir": 410461,
+    "darkElixir": 4363,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 49
+   },
+   {
+    "time": "2026-12-19T23:13:18Z",
+    "gold": 529772,
+    "elixir": 1035232,
+    "darkElixir": 8658,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-19T23:14:09Z",
+    "gold": 1595751,
+    "elixir": 1567347,
+    "darkElixir": 10327,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-19T23:14:25Z",
+    "gold": 45980,
+    "elixir": 33929,
+    "darkElixir": 798,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 24
+   },
+   {
+    "time": "2026-12-19T23:15:10Z",
+    "gold": 277815,
+    "elixir": 282099,
+    "darkElixir": 2931,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-19T23:15:48Z",
+    "gold": 1019633,
+    "elixir": 1462946,
+    "darkElixir": 1561,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-19T23:16:25Z",
+    "gold": 337566,
+    "elixir": 2049780,
+    "darkElixir": 14285,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 31
    }
   ]
  },
@@ -169717,7 +169871,7 @@
  {
   "tag": "#8JQUPJ0QQ",
   "name": "Little Stephan",
-  "clan": "Reaper Crewrest",
+  "clan": "Die Saarlodris",
   "th": 16,
   "entries": [
    {
