@@ -75278,17 +75278,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T21:46:23Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T21:57:03Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -101030,17 +101019,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-17T21:42:52Z",
-    "gold": 1715653,
-    "elixir": 1549252,
-    "darkElixir": 12619,
-    "battleTime": 97,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 30
-   },
-   {
     "time": "2026-11-17T21:56:19Z",
     "gold": 1537414,
     "elixir": 1537414,
@@ -124119,6 +124097,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-19T21:43:25Z",
+    "gold": 1955161,
+    "elixir": 659664,
+    "darkElixir": 6519,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -165295,7 +165284,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "بی تو هرگز",
+  "clan": "دخترونه",
   "th": 16,
   "entries": [
    {
