@@ -52414,39 +52414,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T08:49:26Z",
-    "gold": 2095862,
-    "elixir": 2166690,
-    "darkElixir": 10000,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-17T08:50:07Z",
-    "gold": 2152940,
-    "elixir": 2220422,
-    "darkElixir": 17234,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 66
-   },
-   {
-    "time": "2026-11-17T08:51:00Z",
-    "gold": 955457,
-    "elixir": 639259,
-    "darkElixir": 7382,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 66
-   },
-   {
     "time": "2026-11-17T08:52:05Z",
     "gold": 155541,
     "elixir": 533278,
@@ -54401,28 +54368,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T08:47:38Z",
-    "gold": 34184,
-    "elixir": 116300,
-    "darkElixir": 624,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-17T08:50:35Z",
-    "gold": 362746,
-    "elixir": 618408,
-    "darkElixir": 8715,
-    "battleTime": 62,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 55
-   },
    {
     "time": "2026-11-17T08:59:05Z",
     "gold": 336835,
@@ -81724,17 +81669,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T08:51:38Z",
-    "gold": 340238,
-    "elixir": 450452,
-    "darkElixir": 1703,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
     "time": "2026-11-17T08:53:04Z",
     "gold": 189196,
     "elixir": 37875,
@@ -107240,6 +107174,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-19T08:49:32Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -148045,7 +147990,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "اوليفيا♡",
+  "clan": "",
   "th": 17,
   "entries": [
    {
