@@ -76783,6 +76783,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-19T20:27:50Z",
+    "gold": 1940256,
+    "elixir": 1860012,
+    "darkElixir": 6680,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -85826,17 +85837,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T20:29:09Z",
-    "gold": 621000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 72
-   },
-   {
     "time": "2026-11-17T23:05:27Z",
     "gold": 1035000,
     "elixir": 900209,
@@ -90768,6 +90768,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T20:27:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-19T20:31:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -120247,7 +120269,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "سلطان",
+  "clan": "TheHollowWillow",
   "th": 18,
   "entries": [
    {
