@@ -43234,17 +43234,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T14:21:06Z",
-    "gold": 828000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 89
-   },
-   {
     "time": "2026-11-17T14:24:09Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -52303,39 +52292,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T14:17:55Z",
-    "gold": 437844,
-    "elixir": 2310051,
-    "darkElixir": 8261,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 61
-   },
-   {
-    "time": "2026-11-17T14:19:41Z",
-    "gold": 1600752,
-    "elixir": 1654354,
-    "darkElixir": 10756,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
-    "time": "2026-11-17T14:21:38Z",
-    "gold": 7812,
-    "elixir": 1526894,
-    "darkElixir": 1772,
-    "battleTime": 53,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 80
-   },
    {
     "time": "2026-11-18T16:45:13Z",
     "gold": 1960236,
@@ -130769,6 +130725,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-19T14:18:06Z",
+    "gold": 929147,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -159549,17 +159516,6 @@
   "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-17T14:22:17Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 155,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T14:25:46Z",
     "gold": 1024000,
@@ -189955,7 +189911,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "بچه های مقاومت",
+  "clan": "Persian Heroes",
   "th": 16,
   "entries": [
    {
@@ -191207,7 +191163,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "وآديـﮯ آلذئآب",
+  "clan": "",
   "th": 16,
   "entries": [
    {
