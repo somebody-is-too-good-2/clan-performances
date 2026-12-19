@@ -35288,28 +35288,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T13:10:49Z",
-    "gold": 437855,
-    "elixir": 466892,
-    "darkElixir": 1355,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-17T13:11:16Z",
-    "gold": 345341,
-    "elixir": 260796,
-    "darkElixir": 6506,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
     "time": "2026-11-17T13:12:13Z",
     "gold": 1444006,
     "elixir": 1444224,
@@ -65915,7 +65893,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "⚡ SOUL SOCIETY⚡",
   "th": 19,
   "entries": [
    {
@@ -84481,17 +84459,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T13:10:47Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 99,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T13:15:08Z",
     "gold": 828000,
@@ -103981,6 +103948,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-19T13:09:41Z",
+    "gold": 809731,
+    "elixir": 639144,
+    "darkElixir": 7625,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
