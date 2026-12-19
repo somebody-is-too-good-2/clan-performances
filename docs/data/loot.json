@@ -52366,7 +52366,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "ACE",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -78478,28 +78478,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T04:06:13Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T04:09:22Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T04:12:04Z",
     "gold": 1035000,
@@ -148772,7 +148750,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "CÀ PHÊ ĐÀ NẴNG",
   "th": 17,
   "entries": [
    {
@@ -221880,28 +221858,6 @@
   "th": 11,
   "entries": [
    {
-    "time": "2026-11-17T04:07:45Z",
-    "gold": 21572,
-    "elixir": 59521,
-    "darkElixir": 4142,
-    "battleTime": 115,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T04:10:56Z",
-    "gold": 504145,
-    "elixir": 507487,
-    "darkElixir": 1843,
-    "battleTime": 95,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T04:13:49Z",
     "gold": 44930,
     "elixir": 38320,
@@ -224716,6 +224672,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 0
+   },
+   {
+    "time": "2026-12-19T04:11:20Z",
+    "gold": 83714,
+    "elixir": 326632,
+    "darkElixir": 1546,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
    }
   ]
  },
