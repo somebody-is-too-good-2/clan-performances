@@ -986,7 +986,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "KOTH .gg/koths",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -63038,6 +63038,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T20:20:23Z",
+    "gold": 1986883,
+    "elixir": 2388907,
+    "darkElixir": 13575,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -82697,28 +82708,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T20:19:11Z",
-    "gold": 1997439,
-    "elixir": 1997425,
-    "darkElixir": 11069,
-    "battleTime": 132,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T20:20:37Z",
-    "gold": 213330,
-    "elixir": 226821,
-    "darkElixir": 3165,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 10
-   },
-   {
     "time": "2026-11-17T20:23:13Z",
     "gold": 1927837,
     "elixir": 1961664,
@@ -85847,17 +85836,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T20:19:12Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T20:23:00Z",
     "gold": 828000,
@@ -90786,6 +90764,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T20:20:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 156,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
