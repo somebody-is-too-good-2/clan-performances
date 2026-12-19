@@ -8553,6 +8553,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-19T15:34:50Z",
+    "gold": 2100858,
+    "elixir": 2100844,
+    "darkElixir": 14415,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -10481,17 +10492,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T15:33:30Z",
-    "gold": 1310201,
-    "elixir": 1259713,
-    "darkElixir": 3877,
-    "battleTime": 70,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T21:53:27Z",
     "gold": 634703,
@@ -159242,17 +159242,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-17T15:33:55Z",
-    "gold": 129967,
-    "elixir": 265097,
-    "darkElixir": 10503,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 33
-   },
-   {
     "time": "2026-11-18T08:48:03Z",
     "gold": 261716,
     "elixir": 668457,
@@ -165924,7 +165913,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "Dead Locks",
+  "clan": "REQ AND GO",
   "th": 16,
   "entries": [
    {
@@ -189581,7 +189570,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "BALOOCH",
+  "clan": "Persian Heroes",
   "th": 16,
   "entries": [
    {
@@ -200991,17 +200980,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-17T15:34:49Z",
-    "gold": 819200,
-    "elixir": 819200,
-    "darkElixir": 8248,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 94
-   },
    {
     "time": "2026-11-17T15:39:18Z",
     "gold": 1024000,
