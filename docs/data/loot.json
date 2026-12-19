@@ -10581,17 +10581,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T00:30:00Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 107,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T00:32:49Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -17710,7 +17699,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "",
+  "clan": "OCEAN 99",
   "th": 19,
   "entries": [
    {
@@ -92254,6 +92243,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 11
+   },
+   {
+    "time": "2026-12-19T00:30:03Z",
+    "gold": 1823380,
+    "elixir": 1823373,
+    "darkElixir": 10396,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -92524,17 +92524,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T00:31:52Z",
-    "gold": 777453,
-    "elixir": 1027008,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 83
-   },
    {
     "time": "2026-11-17T00:34:29Z",
     "gold": 667984,
