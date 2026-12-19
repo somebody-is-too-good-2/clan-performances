@@ -54017,17 +54017,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T11:39:38Z",
-    "gold": 1864291,
-    "elixir": 270766,
-    "darkElixir": 11210,
-    "battleTime": 132,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 67
-   },
-   {
     "time": "2026-11-17T13:42:24Z",
     "gold": 773635,
     "elixir": 1745279,
@@ -120982,28 +120971,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-17T11:39:27Z",
-    "gold": 422005,
-    "elixir": 399971,
-    "darkElixir": 4761,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 18
-   },
-   {
-    "time": "2026-11-17T11:41:11Z",
-    "gold": 455494,
-    "elixir": 509595,
-    "darkElixir": 5570,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 23
-   },
-   {
     "time": "2026-11-17T11:41:54Z",
     "gold": 399209,
     "elixir": 337790,
@@ -124448,7 +124415,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "DEMOLITION ARMY",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -146291,7 +146258,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "SIR KNIGHT",
   "th": 17,
   "entries": [
    {
@@ -168596,6 +168563,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T11:41:15Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -184803,7 +184781,7 @@
  {
   "tag": "#LG9P28G9U",
   "name": "TN__ASUURAÑ",
-  "clan": "TN__ASURAÑ",
+  "clan": "SORCERER",
   "th": 16,
   "entries": [
    {
