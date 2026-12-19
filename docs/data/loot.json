@@ -76048,7 +76048,7 @@
  {
   "tag": "#88Y9PY0RG",
   "name": "Reigns",
-  "clan": "BENCH GANG COC",
+  "clan": "FRIENDS",
   "th": 19,
   "entries": [
    {
@@ -166684,17 +166684,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-17T12:12:51Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
     "time": "2026-11-17T12:25:34Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -175086,7 +175075,7 @@
  {
   "tag": "#GCCVR0290",
   "name": "meysam",
-  "clan": "اژدهای خشمگین",
+  "clan": "HARD GROUP",
   "th": 16,
   "entries": [
    {
@@ -184396,7 +184385,7 @@
  {
   "tag": "#LG9P28G9U",
   "name": "TN__ASUURAÑ",
-  "clan": "",
+  "clan": "TN__ASURAÑ",
   "th": 16,
   "entries": [
    {
@@ -193568,6 +193557,28 @@
     "elixir": 1003400,
     "darkElixir": 9325,
     "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T12:13:32Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 2
+   },
+   {
+    "time": "2026-12-19T12:16:48Z",
+    "gold": 1801633,
+    "elixir": 1562671,
+    "darkElixir": 14781,
+    "battleTime": 146,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -218911,17 +218922,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-17T12:14:17Z",
-    "gold": 543093,
-    "elixir": 451131,
-    "darkElixir": 6065,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T12:18:31Z",
     "gold": 602823,
