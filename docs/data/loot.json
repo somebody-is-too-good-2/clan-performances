@@ -6345,6 +6345,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T02:56:23Z",
+    "gold": 828000,
+    "elixir": 1003709,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -71761,83 +71772,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T02:57:23Z",
-    "gold": 171089,
-    "elixir": 244647,
-    "darkElixir": 149,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 58
-   },
-   {
-    "time": "2026-11-17T02:57:47Z",
-    "gold": 556145,
-    "elixir": 348782,
-    "darkElixir": 8107,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-17T02:58:16Z",
-    "gold": 1262888,
-    "elixir": 947410,
-    "darkElixir": 6547,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 72
-   },
-   {
-    "time": "2026-11-17T03:00:17Z",
-    "gold": 338142,
-    "elixir": 152872,
-    "darkElixir": 2804,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-17T03:00:36Z",
-    "gold": 208000,
-    "elixir": 856505,
-    "darkElixir": 2695,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-17T03:00:56Z",
-    "gold": 226740,
-    "elixir": 201440,
-    "darkElixir": 1614,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 51
-   },
-   {
-    "time": "2026-11-17T03:01:16Z",
-    "gold": 461686,
-    "elixir": 358470,
-    "darkElixir": 5083,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
    {
     "time": "2026-11-17T03:09:23Z",
     "gold": 477793,
@@ -212519,7 +212453,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "Grind & Rise",
   "th": 15,
   "entries": [
    {
