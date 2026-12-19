@@ -121499,50 +121499,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-17T09:54:02Z",
-    "gold": 184639,
-    "elixir": 318504,
-    "darkElixir": 9635,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 32
-   },
-   {
-    "time": "2026-11-17T09:55:01Z",
-    "gold": 266199,
-    "elixir": 294730,
-    "darkElixir": 5544,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 23
-   },
-   {
-    "time": "2026-11-17T09:56:03Z",
-    "gold": 565048,
-    "elixir": 1756880,
-    "darkElixir": 2103,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 33
-   },
-   {
-    "time": "2026-11-17T09:56:44Z",
-    "gold": 493035,
-    "elixir": 307919,
-    "darkElixir": 9868,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 24
-   },
-   {
     "time": "2026-11-17T09:58:20Z",
     "gold": 722450,
     "elixir": 1037597,
@@ -146185,7 +146141,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Everdraco™",
+  "clan": "Strangе War™️",
   "th": 17,
   "entries": [
    {
@@ -148278,28 +148234,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-17T09:53:14Z",
-    "gold": 2154316,
-    "elixir": 1945407,
-    "darkElixir": 19202,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T09:56:15Z",
-    "gold": 536574,
-    "elixir": 932358,
-    "darkElixir": 7990,
-    "battleTime": 159,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T09:58:36Z",
     "gold": 2473,
@@ -165407,6 +165341,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T09:52:30Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 128,
     "league": "",
     "battleType": "ranked",
     "stars": 3,

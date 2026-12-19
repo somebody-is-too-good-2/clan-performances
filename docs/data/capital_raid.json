@@ -1118,6 +1118,19 @@
   "avgLoot": 5090.0
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "faraaz",
+  "tag": "#P0UCYCU2P",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 30487,
+  "avgLoot": 6097.4
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2637,19 +2650,6 @@
   "missed": null,
   "loot": 10563,
   "avgLoot": 3521.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "faraaz",
-  "tag": "#P0UCYCU2P",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10389,
-  "avgLoot": 5194.5
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
