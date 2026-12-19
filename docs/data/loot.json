@@ -84416,17 +84416,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T10:32:08Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 148,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T10:40:03Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -124811,7 +124800,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Reaper Crew",
+  "clan": "DEMOLITION ARMY",
   "th": 18,
   "entries": [
    {
@@ -145899,7 +145888,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Strangе War™️",
+  "clan": "Everdraco™",
   "th": 17,
   "entries": [
    {
@@ -146654,7 +146643,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "JUARA GALAXSYY",
+  "clan": "EMBUN pagi",
   "th": 17,
   "entries": [
    {
@@ -209653,7 +209642,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "Orhales",
+  "clan": "الكهف المظلم",
   "th": 15,
   "entries": [
    {
@@ -222474,6 +222463,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-19T10:33:24Z",
+    "gold": 114593,
+    "elixir": 19311,
+    "darkElixir": 404,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 39
+   },
+   {
+    "time": "2026-12-19T10:35:17Z",
+    "gold": 333515,
+    "elixir": 94368,
+    "darkElixir": 1765,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 34
    }
   ]
  },
