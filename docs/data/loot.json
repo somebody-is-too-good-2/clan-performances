@@ -44577,7 +44577,7 @@
  {
   "tag": "#PYLG0RPGJ",
   "name": "Jatin",
-  "clan": "Happy Birthday",
+  "clan": "DARK AVENGERS",
   "th": 19,
   "entries": [
    {
@@ -60655,7 +60655,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -90757,6 +90757,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T20:05:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -112644,28 +112655,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-17T20:05:59Z",
-    "gold": 457272,
-    "elixir": 335795,
-    "darkElixir": 5058,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-17T20:06:38Z",
-    "gold": 487309,
-    "elixir": 436146,
-    "darkElixir": 7653,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
    {
     "time": "2026-11-17T20:07:18Z",
     "gold": 486212,
@@ -198599,6 +198588,17 @@
     "elixir": 409462,
     "darkElixir": 7352,
     "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T20:05:42Z",
+    "gold": 182390,
+    "elixir": 513074,
+    "darkElixir": 7693,
+    "battleTime": 120,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
