@@ -2726,7 +2726,7 @@
  {
   "tag": "#GPQVGYJYC",
   "name": "AL|£Ñ Z©",
-  "clan": "",
+  "clan": "9325先锋队",
   "th": 19,
   "entries": [
    {
@@ -84415,17 +84415,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T10:40:03Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T12:31:35Z",
     "gold": 1035000,
@@ -186564,7 +186553,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "CMxCH",
+  "clan": "Ayam Tampan",
   "th": 16,
   "entries": [
    {
@@ -208691,17 +208680,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-17T10:40:33Z",
-    "gold": 1638478,
-    "elixir": 1474441,
-    "darkElixir": 15895,
-    "battleTime": 100,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T10:44:11Z",
     "gold": 1651158,
     "elixir": 1265044,
@@ -222485,6 +222463,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 34
+   },
+   {
+    "time": "2026-12-19T10:37:10Z",
+    "gold": 448088,
+    "elixir": 460324,
+    "darkElixir": 1490,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-19T10:39:56Z",
+    "gold": 396896,
+    "elixir": 400365,
+    "darkElixir": 6522,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
