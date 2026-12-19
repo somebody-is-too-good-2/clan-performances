@@ -17535,61 +17535,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T19:47:29Z",
-    "gold": 465518,
-    "elixir": 823221,
-    "darkElixir": 1707,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-17T19:48:24Z",
-    "gold": 256157,
-    "elixir": 205168,
-    "darkElixir": 3790,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
-    "time": "2026-11-17T19:49:21Z",
-    "gold": 1598316,
-    "elixir": 1713870,
-    "darkElixir": 3123,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-17T19:50:04Z",
-    "gold": 1058145,
-    "elixir": 39266,
-    "darkElixir": 8153,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 51
-   },
-   {
-    "time": "2026-11-17T19:51:22Z",
-    "gold": 296556,
-    "elixir": 307270,
-    "darkElixir": 3540,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
     "time": "2026-11-17T19:52:10Z",
     "gold": 297686,
     "elixir": 464316,
@@ -120412,7 +120357,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "MOON TOWN",
+  "clan": "キングクルール",
   "th": 18,
   "entries": [
    {
@@ -158561,7 +158506,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Lemon Choy ссср",
+  "clan": "☆☆GVARDIYA☆☆",
   "th": 16,
   "entries": [
    {
@@ -198863,6 +198808,17 @@
     "elixir": 1721921,
     "darkElixir": 10038,
     "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T19:48:07Z",
+    "gold": 267480,
+    "elixir": 409462,
+    "darkElixir": 7352,
+    "battleTime": 130,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
