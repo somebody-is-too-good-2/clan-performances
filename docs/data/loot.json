@@ -63148,6 +63148,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-19T23:05:16Z",
+    "gold": 1646037,
+    "elixir": 1184318,
+    "darkElixir": 5296,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-19T23:05:48Z",
+    "gold": 2229617,
+    "elixir": 2234527,
+    "darkElixir": 15608,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 32
    }
   ]
  },
@@ -85621,6 +85643,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T23:03:13Z",
+    "gold": 1167536,
+    "elixir": 1061034,
+    "darkElixir": 6103,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -85891,17 +85924,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T23:05:27Z",
-    "gold": 1035000,
-    "elixir": 900209,
-    "darkElixir": 2070,
-    "battleTime": 170,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 81
-   },
    {
     "time": "2026-11-17T23:09:40Z",
     "gold": 1035000,
@@ -184468,7 +184490,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "ملوك المعضمية",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
