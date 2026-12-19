@@ -17535,83 +17535,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T19:37:18Z",
-    "gold": 1879532,
-    "elixir": 1767846,
-    "darkElixir": 12100,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 70
-   },
-   {
-    "time": "2026-11-17T19:37:55Z",
-    "gold": 364526,
-    "elixir": 336012,
-    "darkElixir": 4197,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-17T19:38:42Z",
-    "gold": 348470,
-    "elixir": 1273774,
-    "darkElixir": 6186,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-17T19:39:40Z",
-    "gold": 377713,
-    "elixir": 429422,
-    "darkElixir": 4198,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 63
-   },
-   {
-    "time": "2026-11-17T19:40:10Z",
-    "gold": 758251,
-    "elixir": 661104,
-    "darkElixir": 3641,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 59
-   },
-   {
-    "time": "2026-11-17T19:40:54Z",
-    "gold": 47398,
-    "elixir": 1087665,
-    "darkElixir": 10553,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-17T19:41:34Z",
-    "gold": 1130999,
-    "elixir": 553040,
-    "darkElixir": 10838,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
     "time": "2026-11-17T19:42:07Z",
     "gold": 254564,
     "elixir": 224277,
@@ -35748,7 +35671,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "",
+  "clan": "REQ N GO",
   "th": 19,
   "entries": [
    {
@@ -41011,7 +40934,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "come",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -63525,31 +63448,9 @@
  {
   "tag": "#G99JUCYRJ",
   "name": "Nurbek",
-  "clan": "UZBEKISTAN",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T15:57:19Z",
-    "gold": 630332,
-    "elixir": 803181,
-    "darkElixir": 8355,
-    "battleTime": 111,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T15:59:56Z",
-    "gold": 823105,
-    "elixir": 857821,
-    "darkElixir": 7850,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 99
-   },
    {
     "time": "2026-11-18T16:33:12Z",
     "gold": 1849386,
@@ -66222,6 +66123,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T16:25:50Z",
+    "gold": 584178,
+    "elixir": 1451196,
+    "darkElixir": 7714,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-19T16:27:43Z",
+    "gold": 1304223,
+    "elixir": 963651,
+    "darkElixir": 9050,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-19T16:29:04Z",
+    "gold": 964163,
+    "elixir": 494171,
+    "darkElixir": 6300,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-19T16:33:30Z",
+    "gold": 1578402,
+    "elixir": 1347692,
+    "darkElixir": 10546,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-19T16:35:38Z",
+    "gold": 948105,
+    "elixir": 392,
+    "darkElixir": 1881,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
@@ -120566,7 +120522,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "28100",
+  "clan": "MOON TOWN",
   "th": 18,
   "entries": [
    {
@@ -187303,7 +187259,7 @@
  {
   "tag": "#LL88G8LGR",
   "name": "♧abolfazl♧",
-  "clan": "بچه های ایران",
+  "clan": "سرداران کورش",
   "th": 16,
   "entries": [
    {
@@ -187918,7 +187874,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "ابطال Clash",
+  "clan": "barbangsa ako",
   "th": 16,
   "entries": [
    {
