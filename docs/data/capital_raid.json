@@ -1265,6 +1265,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Nurbek",
+  "tag": "#G99JUCYRJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 29218,
+  "avgLoot": 4869.7
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "彡 S H E L B Y 彡",
   "tag": "#GQ9QCUYC8",
   "attacks": 6,
@@ -2494,19 +2507,6 @@
   "missed": 0,
   "loot": 21925,
   "avgLoot": 3654.2
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Nurbek",
-  "tag": "#G99JUCYRJ",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 21898,
-  "avgLoot": 4379.6
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
