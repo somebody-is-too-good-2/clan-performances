@@ -61637,6 +61637,17 @@
     "battleType": "legend",
     "stars": 1,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-19T07:24:16Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 5703,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -64167,7 +64178,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "",
+  "clan": "VALHEIM",
   "th": 19,
   "entries": [
    {
@@ -81756,17 +81767,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T07:26:36Z",
-    "gold": 483855,
-    "elixir": 379106,
-    "darkElixir": 5901,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 68
-   },
    {
     "time": "2026-11-17T07:27:59Z",
     "gold": 596272,
@@ -145958,28 +145958,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-17T07:22:09Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
-    "time": "2026-11-17T07:26:13Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T07:30:20Z",
     "gold": 1025000,
