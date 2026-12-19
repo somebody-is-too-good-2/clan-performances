@@ -54358,28 +54358,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T03:58:33Z",
-    "gold": 944310,
-    "elixir": 1074245,
-    "darkElixir": 6880,
-    "battleTime": 71,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-17T03:59:32Z",
-    "gold": 1807105,
-    "elixir": 1664606,
-    "darkElixir": 4782,
-    "battleTime": 42,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 39
-   },
-   {
     "time": "2026-11-17T04:02:14Z",
     "gold": 1752324,
     "elixir": 1306377,
@@ -76370,7 +76348,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "",
+  "clan": ":-{champions}-:",
   "th": 19,
   "entries": [
    {
@@ -78511,17 +78489,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T03:59:11Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T04:06:13Z",
     "gold": 1035000,
@@ -209880,6 +209847,28 @@
     "elixir": 698836,
     "darkElixir": 11308,
     "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T03:58:51Z",
+    "gold": 590171,
+    "elixir": 549679,
+    "darkElixir": 2676,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T04:00:44Z",
+    "gold": 1568725,
+    "elixir": 445316,
+    "darkElixir": 2518,
+    "battleTime": 56,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
