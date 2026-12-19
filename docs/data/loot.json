@@ -17248,7 +17248,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "",
+  "clan": "NEXORA",
   "th": 19,
   "entries": [
    {
@@ -40538,7 +40538,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "HOLY KNIGHT",
+  "clan": "HIND ESPORT",
   "th": 19,
   "entries": [
    {
@@ -136360,6 +136360,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T23:51:39Z",
+    "gold": 819200,
+    "elixir": 727014,
+    "darkElixir": 10310,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-19T23:55:44Z",
+    "gold": 755405,
+    "elixir": 422958,
+    "darkElixir": 10310,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
@@ -155091,6 +155113,50 @@
     "elixir": 442698,
     "darkElixir": 4799,
     "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T23:52:33Z",
+    "gold": 1083464,
+    "elixir": 661718,
+    "darkElixir": 3047,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-19T23:52:55Z",
+    "gold": 539678,
+    "elixir": 513010,
+    "darkElixir": 5030,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-19T23:53:17Z",
+    "gold": 335626,
+    "elixir": 333932,
+    "darkElixir": 4072,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-19T23:53:56Z",
+    "gold": 508310,
+    "elixir": 1833513,
+    "darkElixir": 13316,
+    "battleTime": 50,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -184765,7 +184831,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "اصدقاء الروح",
+  "clan": "клан НАШ",
   "th": 16,
   "entries": [
    {
@@ -184828,7 +184894,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "وحوش العراق",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -193827,17 +193893,6 @@
   "clan": "Syndicate",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-17T23:56:01Z",
-    "gold": 975000,
-    "elixir": 975000,
-    "darkElixir": 10020,
-    "battleTime": 66,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T05:06:37Z",
     "gold": 975000,
