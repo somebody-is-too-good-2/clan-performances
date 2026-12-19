@@ -208680,17 +208680,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-17T10:44:11Z",
-    "gold": 1651158,
-    "elixir": 1265044,
-    "darkElixir": 12205,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 63
-   },
-   {
     "time": "2026-11-17T10:48:00Z",
     "gold": 655143,
     "elixir": 643535,
@@ -209848,7 +209837,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "الابطال",
+  "clan": "Rise & Grind",
   "th": 15,
   "entries": [
    {
@@ -222485,6 +222474,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T10:42:58Z",
+    "gold": 784812,
+    "elixir": 629975,
+    "darkElixir": 6065,
+    "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-19T10:46:21Z",
+    "gold": 314400,
+    "elixir": 249425,
+    "darkElixir": 1215,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
