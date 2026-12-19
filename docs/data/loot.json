@@ -986,7 +986,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The SavORES",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -3904,17 +3904,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T16:33:56Z",
-    "gold": 857364,
-    "elixir": 984453,
-    "darkElixir": 10350,
-    "battleTime": 179,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 92
-   },
    {
     "time": "2026-11-17T16:37:20Z",
     "gold": 1035000,
@@ -8518,17 +8507,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T16:32:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
    {
     "time": "2026-11-17T16:37:58Z",
     "gold": 621000,
@@ -17600,72 +17578,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T16:32:18Z",
-    "gold": 179150,
-    "elixir": 206034,
-    "darkElixir": 940,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-17T16:33:21Z",
-    "gold": 391364,
-    "elixir": 380995,
-    "darkElixir": 3771,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-17T16:34:12Z",
-    "gold": 83033,
-    "elixir": 490184,
-    "darkElixir": 80,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-17T16:35:18Z",
-    "gold": 261963,
-    "elixir": 155554,
-    "darkElixir": 1084,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 51
-   },
-   {
-    "time": "2026-11-17T16:35:44Z",
-    "gold": 1538797,
-    "elixir": 704503,
-    "darkElixir": 9602,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
-    "time": "2026-11-17T16:36:24Z",
-    "gold": 140916,
-    "elixir": 156178,
-    "darkElixir": 1850,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
    {
     "time": "2026-11-17T16:39:42Z",
     "gold": 646646,
@@ -94462,28 +94374,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T16:32:27Z",
-    "gold": 532946,
-    "elixir": 544968,
-    "darkElixir": 5133,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T16:36:24Z",
-    "gold": 316224,
-    "elixir": 1014282,
-    "darkElixir": 9713,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T16:04:53Z",
     "gold": 2225420,
     "elixir": 1507782,
@@ -143881,7 +143771,7 @@
  {
   "tag": "#P828JUQG9",
   "name": "Yasin",
-  "clan": "Req",
+  "clan": "BENGAL TIGERS",
   "th": 17,
   "entries": [
    {
@@ -191478,7 +191368,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "Req N Leave",
+  "clan": "GLADIATORs",
   "th": 16,
   "entries": [
    {
@@ -211596,6 +211486,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T16:34:08Z",
+    "gold": 385403,
+    "elixir": 664679,
+    "darkElixir": 9349,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-19T16:36:28Z",
+    "gold": 133039,
+    "elixir": 493761,
+    "darkElixir": 2437,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
