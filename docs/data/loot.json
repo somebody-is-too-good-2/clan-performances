@@ -80226,6 +80226,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T06:07:13Z",
+    "gold": 1406836,
+    "elixir": 775376,
+    "darkElixir": 13264,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-19T06:09:01Z",
+    "gold": 287662,
+    "elixir": 2124072,
+    "darkElixir": 14028,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -125371,7 +125393,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Hindu Knights",
+  "clan": "Telugu",
   "th": 18,
   "entries": [
    {
@@ -151506,6 +151528,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-19T06:06:23Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 0,
+    "destruction": 0
    }
   ]
  },
@@ -186234,7 +186267,7 @@
  {
   "tag": "#QCVR892RL",
   "name": "TITAN-KING",
-  "clan": "req",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -219629,7 +219662,7 @@
  {
   "tag": "#R8Q8G298J",
   "name": "(⁠✧⁠Д⁠✧⁠)⁠→WOR",
-  "clan": "Shadow Legion",
+  "clan": "Req",
   "th": 12,
   "entries": [
    {
