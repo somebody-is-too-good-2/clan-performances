@@ -64105,6 +64105,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T17:50:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -77839,6 +77850,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T17:47:26Z",
+    "gold": 1914847,
+    "elixir": 1801904,
+    "darkElixir": 12510,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -98835,7 +98857,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "",
+  "clan": "↪️Pushless↩️",
   "th": 19,
   "entries": [
    {
@@ -171884,17 +171906,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-17T17:50:29Z",
-    "gold": 820000,
-    "elixir": 756592,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
     "time": "2026-11-17T17:53:10Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -196506,6 +196517,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T17:48:06Z",
+    "gold": 613800,
+    "elixir": 225688,
+    "darkElixir": 8240,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
