@@ -61648,6 +61648,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-19T07:27:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T07:30:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -81767,39 +81789,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T07:27:59Z",
-    "gold": 596272,
-    "elixir": 408495,
-    "darkElixir": 3564,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-17T07:29:23Z",
-    "gold": 346670,
-    "elixir": 245205,
-    "darkElixir": 5547,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-17T07:30:47Z",
-    "gold": 200653,
-    "elixir": 153579,
-    "darkElixir": 2731,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
    {
     "time": "2026-11-17T07:36:24Z",
     "gold": 235088,
@@ -145959,17 +145948,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-17T07:30:20Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 95
-   },
-   {
     "time": "2026-11-17T07:33:15Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -190175,7 +190153,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "محمد",
-  "clan": "NAGA KOK LUMUT",
+  "clan": "TEAM C-VA",
   "th": 16,
   "entries": [
    {
@@ -211413,7 +211391,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Grind & Rise",
+  "clan": "",
   "th": 15,
   "entries": [
    {
