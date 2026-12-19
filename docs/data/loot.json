@@ -165295,7 +165295,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "",
+  "clan": "بی تو هرگز",
   "th": 16,
   "entries": [
    {
@@ -167653,17 +167653,6 @@
   "clan": "Reaper Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-17T21:39:05Z",
-    "gold": 1069086,
-    "elixir": 1318680,
-    "darkElixir": 6812,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T14:09:52Z",
     "gold": 626598,
@@ -185608,7 +185597,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "وحوش",
+  "clan": "عميد اسيا",
   "th": 16,
   "entries": [
    {
@@ -189762,6 +189751,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T21:40:21Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 138,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
