@@ -93656,7 +93656,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "ELITE SPEC OPS",
+  "clan": "FC Dojo",
   "th": 19,
   "entries": [
    {
@@ -150109,7 +150109,7 @@
  {
   "tag": "#R0PVPVU80",
   "name": "亗HAMID亗",
-  "clan": "Lampa",
+  "clan": "Мусылмандар",
   "th": 17,
   "entries": [
    {
@@ -222507,6 +222507,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 47
+   },
+   {
+    "time": "2026-12-19T10:55:00Z",
+    "gold": 259323,
+    "elixir": 147226,
+    "darkElixir": 3835,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
    }
   ]
  },
