@@ -61604,6 +61604,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-19T07:14:25Z",
+    "gold": 908625,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -81723,28 +81734,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T07:13:14Z",
-    "gold": 269008,
-    "elixir": 236786,
-    "darkElixir": 3218,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 91
-   },
-   {
-    "time": "2026-11-17T07:14:36Z",
-    "gold": 447733,
-    "elixir": 287599,
-    "darkElixir": 4209,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
    {
     "time": "2026-11-17T07:26:36Z",
     "gold": 483855,
@@ -184591,7 +184580,7 @@
  {
   "tag": "#QG2J99J8J",
   "name": "Sonic",
-  "clan": "THE WARRIOR",
+  "clan": "BLACK♣️BULLS",
   "th": 16,
   "entries": [
    {
