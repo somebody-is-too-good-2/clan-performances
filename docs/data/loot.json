@@ -17535,17 +17535,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T17:07:43Z",
-    "gold": 531750,
-    "elixir": 322319,
-    "darkElixir": 6307,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-17T17:19:27Z",
     "gold": 235750,
     "elixir": 169320,
@@ -36727,7 +36716,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "STRIKING SWORD",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -43298,6 +43287,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-19T17:11:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -59608,7 +59608,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "",
+  "clan": "ELITE SPEC OPS",
   "th": 19,
   "entries": [
    {
@@ -99945,7 +99945,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "Request & Leave",
+  "clan": "REQ AND LEAVE",
   "th": 18,
   "entries": [
    {
@@ -115061,17 +115061,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-17T17:11:13Z",
-    "gold": 693209,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 116,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 73
-   },
    {
     "time": "2026-11-18T04:25:17Z",
     "gold": 1448225,
@@ -133323,7 +133312,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "itz77",
+  "clan": "شورسیتی",
   "th": 17,
   "entries": [
    {
@@ -148744,6 +148733,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T17:11:32Z",
+    "gold": 1031851,
+    "elixir": 769464,
+    "darkElixir": 11041,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -149044,7 +149044,7 @@
  {
   "tag": "#QYVQYG2YR",
   "name": "Abdul malik",
-  "clan": "",
+  "clan": "النخبة",
   "th": 16,
   "entries": [
    {
@@ -154263,7 +154263,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "",
+  "clan": "STRIKING SWORD",
   "th": 16,
   "entries": [
    {
