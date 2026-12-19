@@ -3681,7 +3681,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "saturn",
   "th": 19,
   "entries": [
    {
@@ -78479,17 +78479,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T05:00:14Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
     "time": "2026-11-17T14:33:33Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -81668,39 +81657,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T04:57:45Z",
-    "gold": 438652,
-    "elixir": 469703,
-    "darkElixir": 6440,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-17T04:59:07Z",
-    "gold": 535100,
-    "elixir": 568386,
-    "darkElixir": 6004,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 76
-   },
-   {
-    "time": "2026-11-17T05:00:30Z",
-    "gold": 432597,
-    "elixir": 334102,
-    "darkElixir": 5554,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
    {
     "time": "2026-11-17T05:01:55Z",
     "gold": 439102,
@@ -118574,17 +118530,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-17T05:00:06Z",
-    "gold": 1132376,
-    "elixir": 897510,
-    "darkElixir": 6968,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 77
-   },
-   {
     "time": "2026-11-17T14:46:12Z",
     "gold": 633896,
     "elixir": 533004,
@@ -144193,6 +144138,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T04:57:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-19T05:00:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -149615,17 +149582,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-17T05:00:35Z",
-    "gold": 0,
-    "elixir": 155641,
-    "darkElixir": 0,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 6
-   },
    {
     "time": "2026-11-17T05:03:09Z",
     "gold": 1249067,
@@ -199581,7 +199537,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "Black Lotus",
+  "clan": "",
   "th": 15,
   "entries": [
    {
