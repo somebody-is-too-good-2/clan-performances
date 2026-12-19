@@ -17539,6 +17539,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-19T14:33:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -43255,17 +43266,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T14:32:10Z",
-    "gold": 796709,
-    "elixir": 693209,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 87
-   },
    {
     "time": "2026-11-17T19:06:31Z",
     "gold": 1035000,
@@ -77598,17 +77598,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T14:33:33Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
    {
     "time": "2026-11-17T14:43:18Z",
     "gold": 1035000,
@@ -189790,7 +189779,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "BALOOCH",
+  "clan": "بچه های مقاومت",
   "th": 16,
   "entries": [
    {
@@ -193216,6 +193205,17 @@
     "elixir": 1562671,
     "darkElixir": 14781,
     "battleTime": 146,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T14:33:34Z",
+    "gold": 459045,
+    "elixir": 306818,
+    "darkElixir": 10060,
+    "battleTime": 125,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -222817,7 +222817,7 @@
  {
   "tag": "#R9R98RJU0",
   "name": "@Legend⁷⁵²⁵",
-  "clan": "base",
+  "clan": "",
   "th": 7,
   "entries": [
    {
