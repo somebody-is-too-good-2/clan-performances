@@ -44408,50 +44408,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T14:47:10Z",
-    "gold": 1125900,
-    "elixir": 411828,
-    "darkElixir": 3602,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2026-11-17T14:47:39Z",
-    "gold": 654938,
-    "elixir": 572996,
-    "darkElixir": 4794,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-17T14:48:12Z",
-    "gold": 40144,
-    "elixir": 59963,
-    "darkElixir": 2636,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-17T14:49:01Z",
-    "gold": 355608,
-    "elixir": 85145,
-    "darkElixir": 1206,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-19T10:59:07Z",
     "gold": 439374,
     "elixir": 447724,
@@ -46989,6 +46945,17 @@
     "battleTime": 154,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T14:51:37Z",
+    "gold": 1488721,
+    "elixir": 1262791,
+    "darkElixir": 8295,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -116558,17 +116525,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-17T14:50:13Z",
-    "gold": 817477,
-    "elixir": 776326,
-    "darkElixir": 7166,
-    "battleTime": 126,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T14:55:38Z",
     "gold": 414000,
     "elixir": 414000,
@@ -138495,17 +138451,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-17T14:49:00Z",
-    "gold": 1399385,
-    "elixir": 541036,
-    "darkElixir": 6825,
-    "battleTime": 164,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T15:56:06Z",
     "gold": 944967,
@@ -189768,7 +189713,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "the best world",
+  "clan": "IRAN KINGS 2",
   "th": 16,
   "entries": [
    {
@@ -190729,7 +190674,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "REQ AND LEAVE",
+  "clan": "Req",
   "th": 16,
   "entries": [
    {
