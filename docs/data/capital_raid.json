@@ -2695,6 +2695,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Nurbek",
+  "tag": "#G99JUCYRJ",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 9495,
+  "avgLoot": 4747.5
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "demon empire",
   "tag": "#L0LJP9C8C",
   "attacks": 2,
@@ -2754,6 +2767,19 @@
   "missed": 4,
   "loot": 4650,
   "avgLoot": 4650.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "kepin",
+  "tag": "#GLLUR8CU2",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 4360,
+  "avgLoot": 4360.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
