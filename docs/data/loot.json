@@ -6301,6 +6301,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T02:42:54Z",
+    "gold": 735957,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-19T02:46:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -71718,83 +71740,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T02:44:15Z",
-    "gold": 165909,
-    "elixir": 301953,
-    "darkElixir": 1524,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-17T02:44:35Z",
-    "gold": 115225,
-    "elixir": 541408,
-    "darkElixir": 6194,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-17T02:45:02Z",
-    "gold": 397577,
-    "elixir": 189889,
-    "darkElixir": 1234,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-17T02:45:24Z",
-    "gold": 197910,
-    "elixir": 65793,
-    "darkElixir": 601,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-17T02:45:46Z",
-    "gold": 3295,
-    "elixir": 120698,
-    "darkElixir": 1336,
-    "battleTime": 5,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 19
-   },
-   {
-    "time": "2026-11-17T02:46:05Z",
-    "gold": 303092,
-    "elixir": 363684,
-    "darkElixir": 3122,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-17T02:46:31Z",
-    "gold": 217088,
-    "elixir": 103154,
-    "darkElixir": 712,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-17T02:46:52Z",
     "gold": 105863,
     "elixir": 293123,
@@ -76606,7 +76551,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "JESUS is KING",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -82383,39 +82328,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T02:42:55Z",
-    "gold": 59104,
-    "elixir": 1138688,
-    "darkElixir": 966,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
-   {
-    "time": "2026-11-17T02:44:18Z",
-    "gold": 363504,
-    "elixir": 511097,
-    "darkElixir": 2532,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 68
-   },
-   {
-    "time": "2026-11-17T02:45:40Z",
-    "gold": 553511,
-    "elixir": 622220,
-    "darkElixir": 4823,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 63
-   },
    {
     "time": "2026-11-17T02:47:02Z",
     "gold": 171142,
@@ -90632,7 +90544,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "starboy",
+  "clan": "Aurora",
   "th": 19,
   "entries": [
    {
@@ -104909,28 +104821,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-17T02:41:56Z",
-    "gold": 828000,
-    "elixir": 621000,
-    "darkElixir": 8280,
-    "battleTime": 161,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 84
-   },
-   {
-    "time": "2026-11-17T02:44:42Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 175,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T03:40:07Z",
     "gold": 414000,
