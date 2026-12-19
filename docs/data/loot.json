@@ -6290,6 +6290,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-19T02:39:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -27282,28 +27293,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T02:38:04Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 167,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-17T02:40:54Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T03:09:38Z",
     "gold": 819823,
@@ -69400,17 +69389,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T02:37:57Z",
-    "gold": 385524,
-    "elixir": 189945,
-    "darkElixir": 9994,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 72
-   },
-   {
     "time": "2026-11-17T14:05:30Z",
     "gold": 322422,
     "elixir": 295040,
@@ -82406,50 +82384,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T02:37:22Z",
-    "gold": 306220,
-    "elixir": 127830,
-    "darkElixir": 6872,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-17T02:38:45Z",
-    "gold": 310843,
-    "elixir": 675085,
-    "darkElixir": 4693,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 73
-   },
-   {
-    "time": "2026-11-17T02:40:07Z",
-    "gold": 507863,
-    "elixir": 494616,
-    "darkElixir": 3644,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-17T02:41:31Z",
-    "gold": 735983,
-    "elixir": 903422,
-    "darkElixir": 5011,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-17T02:42:55Z",
     "gold": 59104,
     "elixir": 1138688,
@@ -90698,7 +90632,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Wonky Donkeys",
+  "clan": "starboy",
   "th": 19,
   "entries": [
    {
