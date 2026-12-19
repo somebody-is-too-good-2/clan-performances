@@ -10581,17 +10581,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T00:27:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-17T00:30:00Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -17721,7 +17710,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "Blazed Barbs",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -92254,6 +92243,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 41
+   },
+   {
+    "time": "2026-12-19T00:26:33Z",
+    "gold": 107545,
+    "elixir": 63408,
+    "darkElixir": 0,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
    }
   ]
  },
@@ -191413,7 +191413,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "Ayam Tampan",
+  "clan": "CMxCH",
   "th": 16,
   "entries": [
    {
