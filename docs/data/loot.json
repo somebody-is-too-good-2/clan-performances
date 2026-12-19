@@ -60542,6 +60542,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T21:01:20Z",
+    "gold": 1678979,
+    "elixir": 1575974,
+    "darkElixir": 12477,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -75178,17 +75189,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T20:58:27Z",
-    "gold": 486208,
-    "elixir": 414000,
-    "darkElixir": 0,
-    "battleTime": 127,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 70
-   },
    {
     "time": "2026-11-17T21:46:23Z",
     "gold": 1035000,
@@ -149015,7 +149015,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "SELTA WAR",
+  "clan": "",
   "th": 16,
   "entries": [
    {
