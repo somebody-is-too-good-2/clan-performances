@@ -24506,28 +24506,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T15:23:20Z",
-    "gold": 42747,
-    "elixir": 44127,
-    "darkElixir": 3370,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 11
-   },
-   {
-    "time": "2026-11-17T15:24:39Z",
-    "gold": 107741,
-    "elixir": 539381,
-    "darkElixir": 4503,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 45
-   },
-   {
     "time": "2026-11-17T15:30:16Z",
     "gold": 1865876,
     "elixir": 2183343,
@@ -130538,6 +130516,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-19T15:25:01Z",
+    "gold": 651087,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 91
    }
   ]
  },
@@ -133327,7 +133316,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "Roguë Bâtallion",
   "th": 17,
   "entries": []
  },
@@ -166233,17 +166222,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-17T15:24:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
     "time": "2026-11-17T15:43:08Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -187856,7 +187834,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "فخامة العرب",
   "th": 16,
   "entries": [
    {
@@ -201068,17 +201046,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-17T15:25:59Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 0,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 0,
-    "destruction": 0
-   },
    {
     "time": "2026-11-17T15:34:49Z",
     "gold": 819200,
