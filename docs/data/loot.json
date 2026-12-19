@@ -58503,6 +58503,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T06:49:34Z",
+    "gold": 1819915,
+    "elixir": 1819908,
+    "darkElixir": 10338,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -90508,17 +90519,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-17T06:49:13Z",
-    "gold": 2158902,
-    "elixir": 2198895,
-    "darkElixir": 16783,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T06:56:29Z",
     "gold": 1035000,
@@ -215511,7 +215511,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "#Bleed Blue",
+  "clan": "",
   "th": 14,
   "entries": [
    {
