@@ -54017,17 +54017,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-17T11:02:10Z",
-    "gold": 150760,
-    "elixir": 1127658,
-    "darkElixir": 8509,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
     "time": "2026-11-17T11:04:10Z",
     "gold": 964530,
     "elixir": 1154207,
@@ -150109,7 +150098,7 @@
  {
   "tag": "#R0PVPVU80",
   "name": "亗HAMID亗",
-  "clan": "Мусылмандар",
+  "clan": "Indo 4Raid 2",
   "th": 17,
   "entries": [
    {
@@ -222518,6 +222507,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-19T10:56:44Z",
+    "gold": 183285,
+    "elixir": 99361,
+    "darkElixir": 0,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 38
+   },
+   {
+    "time": "2026-12-19T10:58:11Z",
+    "gold": 46152,
+    "elixir": 56458,
+    "darkElixir": 138,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 45
    }
   ]
  },
