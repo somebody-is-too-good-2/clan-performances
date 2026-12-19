@@ -58459,6 +58459,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T05:14:19Z",
+    "gold": 671637,
+    "elixir": 814702,
+    "darkElixir": 12374,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T05:16:31Z",
+    "gold": 653903,
+    "elixir": 672613,
+    "darkElixir": 8731,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -106277,50 +106299,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-17T05:12:30Z",
-    "gold": 559460,
-    "elixir": 547695,
-    "darkElixir": 10372,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 25
-   },
-   {
-    "time": "2026-11-17T05:12:56Z",
-    "gold": 97512,
-    "elixir": 178811,
-    "darkElixir": 1356,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 3
-   },
-   {
-    "time": "2026-11-17T05:15:06Z",
-    "gold": 1904675,
-    "elixir": 1868959,
-    "darkElixir": 10594,
-    "battleTime": 72,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-17T05:16:16Z",
-    "gold": 378622,
-    "elixir": 234574,
-    "darkElixir": 6592,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 16
-   },
-   {
     "time": "2026-11-17T05:19:00Z",
     "gold": 1912039,
     "elixir": 1903956,
@@ -145895,17 +145873,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-17T05:16:17Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-17T05:24:22Z",
     "gold": 1025000,
