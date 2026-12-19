@@ -43298,6 +43298,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-19T17:14:09Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 2070,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-19T17:15:15Z",
+    "gold": 37170,
+    "elixir": 57525,
+    "darkElixir": 1647,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 3
    }
   ]
  },
@@ -133312,7 +133334,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "شورسیتی",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
@@ -149044,7 +149066,7 @@
  {
   "tag": "#QYVQYG2YR",
   "name": "Abdul malik",
-  "clan": "النخبة",
+  "clan": "اخوة للابد",
   "th": 16,
   "entries": [
    {
@@ -166108,6 +166130,17 @@
     "battleTime": 173,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-19T17:15:05Z",
+    "gold": 907933,
+    "elixir": 1370913,
+    "darkElixir": 3477,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -185632,7 +185665,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "سلطان جنگل",
+  "clan": "LIMBO",
   "th": 16,
   "entries": [
    {
@@ -206727,7 +206760,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "BD LEGEND⚡",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -219658,6 +219691,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 45
+   },
+   {
+    "time": "2026-12-19T17:16:22Z",
+    "gold": 456156,
+    "elixir": 570634,
+    "darkElixir": 6818,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
