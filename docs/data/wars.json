@@ -182,12 +182,12 @@
   "tag": "#G99JUCYRJ",
   "th": 19,
   "pos": 2,
-  "attacksUsed": 0,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 6,
+  "avgDestruction": 100.0,
+  "attackDetail": "3★ 100%, 3★ 100%"
  },
  {
   "date": "2026-12-19T10:42:29Z",
@@ -5635,12 +5635,12 @@
   "tag": "#LVU2UGCVR",
   "th": 18,
   "pos": 31,
-  "attacksUsed": 1,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 2,
-  "avgDestruction": 68.0,
-  "attackDetail": "2★ 68%"
+  "stars": 4,
+  "avgDestruction": 65.5,
+  "attackDetail": "2★ 68%, 2★ 63%"
  },
  {
   "date": "2026-12-18T20:11:12Z",
@@ -12304,12 +12304,12 @@
   "tag": "#GQUL8P0LR",
   "th": 17,
   "pos": 23,
-  "attacksUsed": 1,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 3,
+  "stars": 6,
   "avgDestruction": 100.0,
-  "attackDetail": "3★ 100%"
+  "attackDetail": "3★ 100%, 3★ 100%"
  },
  {
   "date": "2026-12-19T10:42:29Z",
