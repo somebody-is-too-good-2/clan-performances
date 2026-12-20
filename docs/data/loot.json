@@ -83399,6 +83399,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T23:02:46Z",
+    "gold": 1233248,
+    "elixir": 1863225,
+    "darkElixir": 1906,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -101506,6 +101517,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-20T23:06:49Z",
+    "gold": 1025000,
+    "elixir": 1012725,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -107549,17 +107571,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T23:03:58Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 2070,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 83
-   },
    {
     "time": "2026-11-19T14:04:00Z",
     "gold": 1035000,
@@ -129596,7 +129607,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "req",
+  "clan": "درمانسرا",
   "th": 17,
   "entries": [
    {
