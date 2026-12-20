@@ -17930,7 +17930,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "OCEAN 99 [2]",
+  "clan": "OCEAN 99",
   "th": 19,
   "entries": [
    {
@@ -26778,61 +26778,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T19:44:55Z",
-    "gold": 885258,
-    "elixir": 194146,
-    "darkElixir": 10129,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-18T19:45:13Z",
-    "gold": 449342,
-    "elixir": 451330,
-    "darkElixir": 6525,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-18T19:45:33Z",
-    "gold": 1138381,
-    "elixir": 1073114,
-    "darkElixir": 10582,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
-    "time": "2026-11-18T19:45:58Z",
-    "gold": 514392,
-    "elixir": 497421,
-    "darkElixir": 2229,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 95
-   },
-   {
-    "time": "2026-11-18T19:46:19Z",
-    "gold": 1035998,
-    "elixir": 1035179,
-    "darkElixir": 2872,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
    {
     "time": "2026-11-18T19:47:11Z",
     "gold": 265961,
@@ -145676,75 +145621,9 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "Freaky Gооns",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-18T15:10:58Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T15:13:50Z",
-    "gold": 919829,
-    "elixir": 1094790,
-    "darkElixir": 13431,
-    "battleTime": 123,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T15:17:29Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
-    "time": "2026-11-18T17:20:13Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 155,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T17:47:45Z",
-    "gold": 614400,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-18T18:58:55Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T08:53:19Z",
     "gold": 667817,
@@ -161347,6 +161226,17 @@
     "gold": 279449,
     "elixir": 370216,
     "darkElixir": 3408,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T19:44:47Z",
+    "gold": 589804,
+    "elixir": 820401,
+    "darkElixir": 11154,
     "battleTime": 127,
     "league": "",
     "battleType": "homeVillage",
@@ -179616,7 +179506,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "قبيلة الاساطير",
+  "clan": "وحوش اليمن",
   "th": 16,
   "entries": [
    {
@@ -186885,6 +186775,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T19:44:24Z",
+    "gold": 1024000,
+    "elixir": 614400,
+    "darkElixir": 2062,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 66
    }
   ]
  },
@@ -193063,7 +192964,7 @@
  {
   "tag": "#R2JJ0JP9G",
   "name": "Iskimaka Dorara",
-  "clan": "CN Esport",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -199533,7 +199434,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Derelict Co.",
+  "clan": "Cro Mignons",
   "th": 15,
   "entries": [
    {
