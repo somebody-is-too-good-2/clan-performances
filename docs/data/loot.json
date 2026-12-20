@@ -46086,7 +46086,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "",
+  "clan": "req",
   "th": 19,
   "entries": [
    {
@@ -67493,28 +67493,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T20:34:25Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 2838,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 89
-   },
-   {
-    "time": "2026-11-18T20:36:26Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 108,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T20:39:26Z",
     "gold": 1035000,
@@ -122731,6 +122709,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:32:50Z",
+    "gold": 864631,
+    "elixir": 1035000,
+    "darkElixir": 3540,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -151217,6 +151206,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:33:35Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:36:35Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -172647,7 +172658,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "lương/sơn bac",
   "th": 16,
   "entries": [
    {
@@ -180876,7 +180887,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "الشواهين",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
