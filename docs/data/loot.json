@@ -17392,28 +17392,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T05:03:14Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 2070,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 90
-   },
-   {
-    "time": "2026-11-18T05:05:52Z",
-    "gold": 613069,
-    "elixir": 955436,
-    "darkElixir": 10350,
-    "battleTime": 149,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 83
-   },
-   {
     "time": "2026-11-18T05:08:27Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -51113,17 +51091,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T05:04:16Z",
-    "gold": 70320,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 3
-   },
-   {
     "time": "2026-11-18T05:12:05Z",
     "gold": 175276,
     "elixir": 215858,
@@ -59871,6 +59838,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-20T05:03:50Z",
+    "gold": 1454434,
+    "elixir": 187082,
+    "darkElixir": 1129,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
    }
   ]
  },
@@ -77995,17 +77973,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T05:05:03Z",
-    "gold": 1112630,
-    "elixir": 880670,
-    "darkElixir": 11041,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T05:10:42Z",
     "gold": 2347480,
     "elixir": 591931,
@@ -85429,7 +85396,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "drizzy drake",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
@@ -106761,17 +106728,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T05:06:13Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 49,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T05:09:01Z",
     "gold": 1024000,
@@ -141738,7 +141694,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Everdraco™",
+  "clan": "Strangе War™️",
   "th": 17,
   "entries": [
    {
@@ -143405,7 +143361,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "persian kemps",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -213771,6 +213727,28 @@
     "elixir": 677125,
     "darkElixir": 7336,
     "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T05:04:28Z",
+    "gold": 278224,
+    "elixir": 380489,
+    "darkElixir": 7574,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T05:05:56Z",
+    "gold": 353637,
+    "elixir": 782842,
+    "darkElixir": 7391,
+    "battleTime": 39,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
