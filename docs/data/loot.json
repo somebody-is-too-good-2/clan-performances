@@ -26636,28 +26636,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T16:27:28Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 91
-   },
-   {
-    "time": "2026-11-18T16:30:21Z",
-    "gold": 644313,
-    "elixir": 656236,
-    "darkElixir": 10350,
-    "battleTime": 109,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
     "time": "2026-11-18T16:39:08Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -57728,6 +57706,72 @@
     "elixir": 525571,
     "darkElixir": 6428,
     "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-20T16:27:03Z",
+    "gold": 1125668,
+    "elixir": 317538,
+    "darkElixir": 6271,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-20T16:27:53Z",
+    "gold": 1437321,
+    "elixir": 1263081,
+    "darkElixir": 8718,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-20T16:29:10Z",
+    "gold": 329446,
+    "elixir": 256483,
+    "darkElixir": 12158,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-20T16:29:55Z",
+    "gold": 499978,
+    "elixir": 439679,
+    "darkElixir": 5913,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-20T16:30:34Z",
+    "gold": 380888,
+    "elixir": 112066,
+    "darkElixir": 7556,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-20T16:31:07Z",
+    "gold": 345049,
+    "elixir": 419729,
+    "darkElixir": 6449,
+    "battleTime": 15,
     "league": "",
     "battleType": "homeVillage",
     "stars": 1,
@@ -106307,7 +106351,7 @@
  {
   "tag": "#LC9LLVCRJ",
   "name": "EK THA PRO",
-  "clan": "THE WARRIOR",
+  "clan": "Freaky Gооns",
   "th": 18,
   "entries": [
    {
@@ -111641,17 +111685,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T16:29:10Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 88
-   },
-   {
     "time": "2026-11-18T16:33:59Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -113504,17 +113537,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T16:29:07Z",
-    "gold": 242064,
-    "elixir": 211119,
-    "darkElixir": 2976,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
    {
     "time": "2026-11-19T18:20:57Z",
     "gold": 314423,
@@ -155849,7 +155871,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Ms.Army",
+  "clan": "Lemon Choy ссср",
   "th": 16,
   "entries": [
    {
@@ -174656,7 +174678,7 @@
  {
   "tag": "#LRGPRV8UV",
   "name": "SAMARTH",
-  "clan": "Pepies baylar",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -202147,7 +202169,7 @@
  {
   "tag": "#PGLPY2V8C",
   "name": "¥ ViPeR ¥",
-  "clan": "Skull Bluster :",
+  "clan": "just vibez",
   "th": 15,
   "entries": [
    {
@@ -202658,7 +202680,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "",
+  "clan": "الأعزاء",
   "th": 15,
   "entries": [
    {
@@ -203528,17 +203550,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-18T16:30:10Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T16:36:31Z",
     "gold": 1023000,
