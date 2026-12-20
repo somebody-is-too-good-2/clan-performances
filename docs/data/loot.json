@@ -47031,6 +47031,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-20T07:34:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -62307,7 +62318,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "Dark Legends",
+  "clan": "CG TITANS",
   "th": 19,
   "entries": [
    {
@@ -103815,17 +103826,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T07:32:08Z",
-    "gold": 42736,
-    "elixir": 62097,
-    "darkElixir": 2845,
-    "battleTime": 5,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 5
-   },
    {
     "time": "2026-11-18T08:55:02Z",
     "gold": 1605038,
@@ -146645,7 +146645,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -169969,6 +169969,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T07:37:00Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 149,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
