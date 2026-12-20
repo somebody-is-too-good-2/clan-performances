@@ -51234,28 +51234,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T02:54:31Z",
-    "gold": 662589,
-    "elixir": 513816,
-    "darkElixir": 12680,
-    "battleTime": 125,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 81
-   },
-   {
-    "time": "2026-11-18T02:56:15Z",
-    "gold": 1304950,
-    "elixir": 1139069,
-    "darkElixir": 10214,
-    "battleTime": 87,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 72
-   },
-   {
     "time": "2026-11-18T03:06:41Z",
     "gold": 90549,
     "elixir": 1362933,
@@ -162322,7 +162300,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "КАНАРЫ",
+  "clan": "Indian champion",
   "th": 16,
   "entries": [
    {
@@ -219029,6 +219007,28 @@
     "elixir": 735000,
     "darkElixir": 7700,
     "battleTime": 91,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T02:52:54Z",
+    "gold": 737000,
+    "elixir": 737000,
+    "darkElixir": 7740,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T02:55:38Z",
+    "gold": 738000,
+    "elixir": 738000,
+    "darkElixir": 7760,
+    "battleTime": 129,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
