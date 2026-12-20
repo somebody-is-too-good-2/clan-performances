@@ -2873,6 +2873,19 @@
   "avgLoot": 3748.0
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Alpha Sierra",
+  "tag": "#L080P9YR0",
+  "attacks": 1,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 3405,
+  "avgLoot": 3405.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
