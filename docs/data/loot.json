@@ -10162,7 +10162,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "",
+  "clan": "Maga Ebаш1t",
   "th": 19,
   "entries": [
    {
@@ -51069,17 +51069,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T05:12:05Z",
-    "gold": 175276,
-    "elixir": 215858,
-    "darkElixir": 1204,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
     "time": "2026-11-18T06:26:58Z",
     "gold": 2255701,
     "elixir": 775946,
@@ -59838,13 +59827,46 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-20T05:13:42Z",
+    "gold": 1284814,
+    "elixir": 696916,
+    "darkElixir": 3936,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-20T05:14:57Z",
+    "gold": 1940388,
+    "elixir": 541645,
+    "darkElixir": 13418,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-20T05:16:13Z",
+    "gold": 931123,
+    "elixir": 1447720,
+    "darkElixir": 4026,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "VALHEIM",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -106696,28 +106718,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T05:13:25Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T05:14:41Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T05:16:53Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -131450,7 +131450,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "itz77",
+  "clan": "REQ",
   "th": 17,
   "entries": [
    {
@@ -136038,6 +136038,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-20T05:16:09Z",
+    "gold": 956291,
+    "elixir": 1349301,
+    "darkElixir": 17028,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -191250,6 +191261,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-20T05:16:07Z",
+    "gold": 1877602,
+    "elixir": 765763,
+    "darkElixir": 8775,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
