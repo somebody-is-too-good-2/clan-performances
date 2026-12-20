@@ -26779,94 +26779,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T19:47:11Z",
-    "gold": 265961,
-    "elixir": 311330,
-    "darkElixir": 4712,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-18T19:49:16Z",
-    "gold": 712362,
-    "elixir": 390842,
-    "darkElixir": 4708,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-18T19:49:32Z",
-    "gold": 448802,
-    "elixir": 502499,
-    "darkElixir": 5275,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-18T19:49:48Z",
-    "gold": 339269,
-    "elixir": 420470,
-    "darkElixir": 4138,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-18T19:50:03Z",
-    "gold": 322199,
-    "elixir": 410860,
-    "darkElixir": 6984,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-18T19:50:22Z",
-    "gold": 268500,
-    "elixir": 253116,
-    "darkElixir": 3775,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-18T19:50:41Z",
-    "gold": 1008000,
-    "elixir": 1378470,
-    "darkElixir": 5371,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-18T19:51:02Z",
-    "gold": 402595,
-    "elixir": 385154,
-    "darkElixir": 4262,
-    "battleTime": 17,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
     "time": "2026-11-18T19:54:05Z",
     "gold": 317010,
     "elixir": 175414,
@@ -60347,7 +60259,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "QUEEN BEE",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -75112,17 +75024,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T19:51:59Z",
-    "gold": 1226892,
-    "elixir": 1150481,
-    "darkElixir": 10680,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
    {
     "time": "2026-11-18T19:53:07Z",
     "gold": 1481586,
@@ -123116,6 +123017,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T19:51:31Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -181239,7 +181151,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "الشواهين",
   "th": 16,
   "entries": [
    {
@@ -199434,7 +199346,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Cro Mignons",
+  "clan": "",
   "th": 15,
   "entries": [
    {
