@@ -2821,6 +2821,19 @@
   "avgLoot": 4718.2
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "BEAST HUNTER",
+  "tag": "#Q0Q0VL0LV",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18823,
+  "avgLoot": 4705.8
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3001,19 +3014,6 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "BEAST HUNTER",
-  "tag": "#Q0Q0VL0LV",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 4935,
-  "avgLoot": 4935.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
