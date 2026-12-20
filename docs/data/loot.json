@@ -17403,28 +17403,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T04:41:57Z",
-    "gold": 1035000,
-    "elixir": 591960,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 86
-   },
-   {
-    "time": "2026-11-18T04:44:41Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T04:47:21Z",
     "gold": 570453,
     "elixir": 621000,
@@ -136236,6 +136214,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T04:42:39Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -143504,7 +143493,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "نگهبانان جهنم",
+  "clan": "درمانسرا",
   "th": 17,
   "entries": [
    {
