@@ -12767,17 +12767,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T08:10:01Z",
-    "gold": 862099,
-    "elixir": 839441,
-    "darkElixir": 11253,
-    "battleTime": 81,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T09:50:03Z",
     "gold": 947950,
     "elixir": 638500,
@@ -77632,50 +77621,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T08:07:00Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-18T08:08:24Z",
-    "gold": 0,
-    "elixir": 18407,
-    "darkElixir": 506,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-18T08:09:49Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-18T08:11:14Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
     "time": "2026-11-18T08:12:39Z",
     "gold": 0,
     "elixir": 0,
@@ -109553,6 +109498,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T08:06:22Z",
+    "gold": 1855622,
+    "elixir": 1219101,
+    "darkElixir": 11041,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -113443,6 +113399,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T08:05:59Z",
+    "gold": 1179405,
+    "elixir": 1039815,
+    "darkElixir": 5126,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 93
    }
   ]
  },
@@ -157334,7 +157301,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Ms.Army",
+  "clan": "Lemon Choy ссср",
   "th": 16,
   "entries": [
    {
