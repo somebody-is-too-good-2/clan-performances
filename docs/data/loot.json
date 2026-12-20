@@ -23536,6 +23536,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T15:55:39Z",
+    "gold": 1863561,
+    "elixir": 1861167,
+    "darkElixir": 4760,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -51894,17 +51905,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T15:55:32Z",
-    "gold": 2284339,
-    "elixir": 2287206,
-    "darkElixir": 8790,
-    "battleTime": 99,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T15:59:02Z",
     "gold": 808772,
     "elixir": 1824517,
@@ -57677,6 +57677,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T15:54:44Z",
+    "gold": 517801,
+    "elixir": 483056,
+    "darkElixir": 10974,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-20T15:55:30Z",
+    "gold": 620765,
+    "elixir": 643149,
+    "darkElixir": 8248,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
    }
   ]
  },
@@ -74554,7 +74576,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "Oblivion Bound",
+  "clan": "DARK SOULS",
   "th": 19,
   "entries": [
    {
@@ -117486,7 +117508,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "ANTITUM X",
+  "clan": "Palata.13",
   "th": 18,
   "entries": [
    {
@@ -181303,7 +181325,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "سلطان جنگل",
+  "clan": "قلوب مُتحدة",
   "th": 16,
   "entries": [
    {
