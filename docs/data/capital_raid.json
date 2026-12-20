@@ -1560,6 +1560,19 @@
   "avgLoot": 4620.0
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "SAFARI",
+  "tag": "#P9PQ9YGGU",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27713,
+  "avgLoot": 4618.8
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -2403,19 +2416,6 @@
   "missed": 0,
   "loot": 22843,
   "avgLoot": 3807.2
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "SAFARI",
-  "tag": "#P9PQ9YGGU",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22793,
-  "avgLoot": 4558.6
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
