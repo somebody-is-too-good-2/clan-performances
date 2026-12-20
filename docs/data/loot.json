@@ -41417,6 +41417,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T06:18:30Z",
+    "gold": 497691,
+    "elixir": 424313,
+    "darkElixir": 1829,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 39
+   },
+   {
+    "time": "2026-12-20T06:20:01Z",
+    "gold": 108678,
+    "elixir": 130841,
+    "darkElixir": 0,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
    }
   ]
  },
@@ -112466,28 +112488,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T06:18:48Z",
-    "gold": 621000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-18T06:21:52Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 2070,
-    "battleTime": 159,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-18T06:25:47Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -179622,7 +179622,7 @@
  {
   "tag": "#QCVR892RL",
   "name": "TITAN-KING",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -214343,17 +214343,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-18T06:16:58Z",
-    "gold": 366097,
-    "elixir": 224941,
-    "darkElixir": 1989,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T05:22:53Z",
     "gold": 514735,
