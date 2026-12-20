@@ -17814,6 +17814,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:52:43Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:55:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -34890,7 +34912,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "",
+  "clan": "GUARDIANS",
   "th": 19,
   "entries": [
    {
@@ -46328,7 +46350,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "Severance",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -60248,7 +60270,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -72497,6 +72519,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-20T18:52:36Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -132661,6 +132694,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:55:37Z",
+    "gold": 1393201,
+    "elixir": 1594048,
+    "darkElixir": 11968,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -172378,7 +172422,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "Zero Squad",
+  "clan": "DARK HOUNDS",
   "th": 16,
   "entries": [
    {
@@ -196375,17 +196419,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-18T18:53:04Z",
-    "gold": 544617,
-    "elixir": 664959,
-    "darkElixir": 7695,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T18:57:56Z",
     "gold": 1487058,
     "elixir": 1438837,
@@ -211857,7 +211890,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "SchizoMaxxing",
+  "clan": "legends clans",
   "th": 12,
   "entries": [
    {
