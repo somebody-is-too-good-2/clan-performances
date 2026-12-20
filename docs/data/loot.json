@@ -21591,17 +21591,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T06:15:28Z",
-    "gold": 1643223,
-    "elixir": 1637244,
-    "darkElixir": 7427,
-    "battleTime": 74,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 87
-   },
-   {
     "time": "2026-11-18T08:15:41Z",
     "gold": 234360,
     "elixir": 512780,
@@ -41417,6 +41406,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-20T06:15:14Z",
+    "gold": 1172696,
+    "elixir": 1399589,
+    "darkElixir": 6879,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -62593,7 +62593,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "WarX",
+  "clan": "ECLIPSE ELITES",
   "th": 19,
   "entries": [
    {
@@ -112465,28 +112465,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T06:11:56Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
-    "time": "2026-11-18T06:16:06Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 93
-   },
    {
     "time": "2026-11-18T06:18:48Z",
     "gold": 621000,
@@ -179644,7 +179622,7 @@
  {
   "tag": "#QCVR892RL",
   "name": "TITAN-KING",
-  "clan": "Req",
+  "clan": "Req N Leave",
   "th": 16,
   "entries": [
    {
@@ -206192,6 +206170,17 @@
     "elixir": 154411,
     "darkElixir": 830,
     "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T06:12:08Z",
+    "gold": 944502,
+    "elixir": 1700175,
+    "darkElixir": 6979,
+    "battleTime": 109,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
