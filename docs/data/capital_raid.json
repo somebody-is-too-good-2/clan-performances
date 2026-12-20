@@ -2734,6 +2734,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "demon empire",
+  "tag": "#L0LJP9C8C",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21083,
+  "avgLoot": 4216.6
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Azrael",
   "tag": "#GPYYJV0CG",
   "attacks": 6,
@@ -2951,19 +2964,6 @@
   "avgLoot": 3521.0
  },
  {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "demon empire",
-  "tag": "#L0LJP9C8C",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 9852,
-  "avgLoot": 3284.0
- },
- {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3001,6 +3001,19 @@
   "missed": 5,
   "loot": 5113,
   "avgLoot": 5113.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "BEAST HUNTER",
+  "tag": "#Q0Q0VL0LV",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 4935,
+  "avgLoot": 4935.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
