@@ -17264,6 +17264,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T08:20:53Z",
+    "gold": 585810,
+    "elixir": 2052285,
+    "darkElixir": 12678,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -47163,6 +47174,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-20T08:17:40Z",
+    "gold": 621000,
+    "elixir": 719686,
+    "darkElixir": 8280,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -62439,7 +62461,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "BENGAL TIGHER",
+  "clan": "SOUL SOCIETY",
   "th": 19,
   "entries": [
    {
@@ -77642,50 +77664,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T08:16:49Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-18T08:18:12Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-18T08:19:36Z",
-    "gold": 120753,
-    "elixir": 153971,
-    "darkElixir": 2009,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 32
-   },
-   {
-    "time": "2026-11-18T08:21:00Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
    {
     "time": "2026-11-18T08:22:23Z",
     "gold": 57525,
@@ -137559,6 +137537,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-20T08:18:31Z",
+    "gold": 469025,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-20T08:21:43Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -141324,7 +141324,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "IRANIAN SALAR 2",
+  "clan": "R THE PUBLIC",
   "th": 17,
   "entries": [
    {
@@ -171032,7 +171032,7 @@
  {
   "tag": "#R2J2QGRY0",
   "name": "MohammaD",
-  "clan": "آریایی ها",
+  "clan": "",
   "th": 16,
   "entries": [
    {
