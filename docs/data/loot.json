@@ -49946,7 +49946,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Reaper Crew",
+  "clan": "ACE",
   "th": 19,
   "entries": [
    {
@@ -126345,17 +126345,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-18T14:23:55Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T14:26:59Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -129390,7 +129379,7 @@
  {
   "tag": "#QJVQCQ9UL",
   "name": "J Hk",
-  "clan": "Clashers County",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -141540,17 +141529,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-18T14:24:43Z",
-    "gold": 906092,
-    "elixir": 940174,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 91
-   },
    {
     "time": "2026-11-20T05:23:36Z",
     "gold": 819200,
@@ -165404,28 +165382,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-18T14:22:10Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T14:24:24Z",
-    "gold": 980500,
-    "elixir": 1212495,
-    "darkElixir": 13363,
-    "battleTime": 90,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T14:27:16Z",
     "gold": 938199,
     "elixir": 1073296,
@@ -173522,7 +173478,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "DARK HOUNDS",
+  "clan": "Zero Squad",
   "th": 16,
   "entries": [
    {
@@ -216103,6 +216059,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-20T14:24:47Z",
+    "gold": 697499,
+    "elixir": 579165,
+    "darkElixir": 1890,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
