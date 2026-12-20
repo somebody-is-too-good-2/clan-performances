@@ -3050,6 +3050,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-20T13:04:51Z",
+    "gold": 1007078,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -62835,7 +62846,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "99.99%",
+  "clan": "winner",
   "th": 19,
   "entries": [
    {
@@ -149637,6 +149648,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-20T13:02:41Z",
+    "gold": 89222,
+    "elixir": 64191,
+    "darkElixir": 1041,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-20T13:04:27Z",
+    "gold": 727141,
+    "elixir": 754429,
+    "darkElixir": 2554,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T13:05:31Z",
+    "gold": 60766,
+    "elixir": 16664,
+    "darkElixir": 1312,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
