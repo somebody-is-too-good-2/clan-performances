@@ -17726,6 +17726,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T17:52:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T17:55:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -26570,94 +26592,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T17:53:20Z",
-    "gold": 246467,
-    "elixir": 270328,
-    "darkElixir": 4860,
-    "battleTime": 18,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-18T17:54:40Z",
-    "gold": 262697,
-    "elixir": 505232,
-    "darkElixir": 4137,
-    "battleTime": 15,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
-    "time": "2026-11-18T17:54:56Z",
-    "gold": 429723,
-    "elixir": 372765,
-    "darkElixir": 6788,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-18T17:55:15Z",
-    "gold": 453504,
-    "elixir": 550095,
-    "darkElixir": 1803,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-18T17:55:41Z",
-    "gold": 187257,
-    "elixir": 398551,
-    "darkElixir": 1410,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-18T17:55:59Z",
-    "gold": 267442,
-    "elixir": 154764,
-    "darkElixir": 4496,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
-   {
-    "time": "2026-11-18T17:56:17Z",
-    "gold": 1030977,
-    "elixir": 758108,
-    "darkElixir": 16115,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
-    "time": "2026-11-18T17:56:39Z",
-    "gold": 311520,
-    "elixir": 225042,
-    "darkElixir": 5037,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-18T17:57:20Z",
     "gold": 358300,
     "elixir": 400554,
@@ -34607,7 +34541,7 @@
  {
   "tag": "#8JR9YVJ0Y",
   "name": "G3 Pranav",
-  "clan": "KOTH",
+  "clan": "G3’s Clan",
   "th": 19,
   "entries": [
    {
@@ -60248,7 +60182,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "welcome",
   "th": 19,
   "entries": [
    {
@@ -108125,28 +108059,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T17:52:09Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T17:56:06Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T18:19:51Z",
     "gold": 701001,
     "elixir": 820000,
@@ -119478,17 +119390,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T17:53:10Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
    {
     "time": "2026-11-19T00:43:27Z",
     "gold": 1024000,
@@ -142994,7 +142895,7 @@
  {
   "tag": "#YC02JUPCV",
   "name": "꧁✰BŁUE✰꧂✈︎",
-  "clan": "KOTH",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -202071,7 +201972,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "Rise & Grind",
+  "clan": "Warrior of BD",
   "th": 15,
   "entries": [
    {
