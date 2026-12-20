@@ -10251,17 +10251,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T00:09:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 100,
-    "league": "",
-    "battleType": "legend",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T00:12:31Z",
     "gold": 828000,
     "elixir": 931500,
@@ -97765,6 +97754,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T00:11:15Z",
+    "gold": 2194847,
+    "elixir": 2179906,
+    "darkElixir": 14577,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -122922,28 +122922,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T00:08:09Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 163,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T00:11:37Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T00:14:48Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -136382,6 +136360,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-20T00:06:17Z",
+    "gold": 614400,
+    "elixir": 788058,
+    "darkElixir": 10310,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -184894,7 +184883,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "برلين",
+  "clan": "ألبـيت",
   "th": 16,
   "entries": [
    {
