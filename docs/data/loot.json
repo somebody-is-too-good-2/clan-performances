@@ -17836,6 +17836,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:58:30Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -72530,6 +72541,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:56:04Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:59:11Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -91392,28 +91425,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T18:58:31Z",
-    "gold": 2332259,
-    "elixir": 2260005,
-    "darkElixir": 16768,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T19:00:17Z",
-    "gold": 2065352,
-    "elixir": 2064708,
-    "darkElixir": 12295,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T21:12:18Z",
     "gold": 5191,
@@ -132701,6 +132712,17 @@
     "elixir": 1594048,
     "darkElixir": 11968,
     "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:58:27Z",
+    "gold": 1811792,
+    "elixir": 630826,
+    "darkElixir": 8714,
+    "battleTime": 132,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -182280,7 +182302,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "عميد اسيا",
+  "clan": "War Master",
   "th": 16,
   "entries": [
    {
@@ -192107,6 +192129,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-20T18:58:42Z",
+    "gold": 530238,
+    "elixir": 613800,
+    "darkElixir": 10300,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
@@ -196418,39 +196451,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-18T18:57:56Z",
-    "gold": 1487058,
-    "elixir": 1438837,
-    "darkElixir": 15135,
-    "battleTime": 49,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T18:59:32Z",
-    "gold": 871249,
-    "elixir": 446344,
-    "darkElixir": 4235,
-    "battleTime": 42,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T19:01:08Z",
-    "gold": 1813623,
-    "elixir": 1081977,
-    "darkElixir": 9799,
-    "battleTime": 77,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 83
-   },
    {
     "time": "2026-11-20T16:55:42Z",
     "gold": 1714035,
