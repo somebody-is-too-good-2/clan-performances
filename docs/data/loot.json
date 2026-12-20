@@ -46119,7 +46119,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "# REQ AND LEAVE",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -67526,17 +67526,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T21:00:13Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T21:02:58Z",
     "gold": 1035000,
@@ -122731,6 +122720,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:58:04Z",
+    "gold": 810943,
+    "elixir": 868340,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -151305,6 +151305,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:57:26Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T21:00:43Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -164215,17 +164237,6 @@
   "clan": "Reaper Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-18T21:00:01Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T21:26:33Z",
     "gold": 1025000,
@@ -186500,6 +186511,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:59:23Z",
+    "gold": 1024000,
+    "elixir": 819200,
+    "darkElixir": 10310,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
@@ -191288,6 +191310,28 @@
     "elixir": 976000,
     "darkElixir": 10030,
     "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:57:11Z",
+    "gold": 899305,
+    "elixir": 790439,
+    "darkElixir": 10030,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-20T21:00:06Z",
+    "gold": 976000,
+    "elixir": 976000,
+    "darkElixir": 10030,
+    "battleTime": 145,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -200322,7 +200366,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Vietnam Say Hi",
+  "clan": "☪️NUSANTARA☣️",
   "th": 15,
   "entries": [
    {
