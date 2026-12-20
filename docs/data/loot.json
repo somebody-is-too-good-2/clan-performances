@@ -12680,6 +12680,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T02:22:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-20T02:26:03Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -51244,39 +51266,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T02:22:29Z",
-    "gold": 244596,
-    "elixir": 256112,
-    "darkElixir": 7870,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 31
-   },
-   {
-    "time": "2026-11-18T02:24:38Z",
-    "gold": 752052,
-    "elixir": 665217,
-    "darkElixir": 15662,
-    "battleTime": 86,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-18T02:25:34Z",
-    "gold": 89741,
-    "elixir": 68646,
-    "darkElixir": 10497,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 42
-   },
    {
     "time": "2026-11-18T02:28:06Z",
     "gold": 260666,
@@ -205599,7 +205588,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "EGY",
+  "clan": "ملوك كلاش",
   "th": 15,
   "entries": [
    {
