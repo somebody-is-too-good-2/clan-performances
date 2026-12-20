@@ -47592,6 +47592,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-20T09:31:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -47601,28 +47612,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T09:32:43Z",
-    "gold": 1035000,
-    "elixir": 513167,
-    "darkElixir": 10350,
-    "battleTime": 170,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-18T09:36:31Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 157,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T09:39:38Z",
     "gold": 414000,
@@ -101424,6 +101413,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T09:34:09Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -184738,7 +184738,7 @@
  {
   "tag": "#YUV2GQC0G",
   "name": "ᴡᴏʟғ",
-  "clan": "دهکدی جهانی",
+  "clan": "ارتش کوچک",
   "th": 16,
   "entries": [
    {
