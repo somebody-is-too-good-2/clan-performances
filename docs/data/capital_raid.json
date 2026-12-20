@@ -1768,6 +1768,19 @@
   "avgLoot": 4501.2
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Chief Kugo",
+  "tag": "#Y9JPGRURQ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 26996,
+  "avgLoot": 4499.3
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3027,19 +3040,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Chief Kugo",
-  "tag": "#Y9JPGRURQ",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 17081,
-  "avgLoot": 4270.2
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
