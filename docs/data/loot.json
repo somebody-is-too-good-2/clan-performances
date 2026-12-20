@@ -10112,6 +10112,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T03:17:29Z",
+    "gold": 1035000,
+    "elixir": 1017669,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -40516,7 +40527,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "HINDUTVA -_-",
+  "clan": "Dusk Till Dawn",
   "th": 19,
   "entries": [
    {
@@ -51288,28 +51299,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T03:18:03Z",
-    "gold": 1480143,
-    "elixir": 574696,
-    "darkElixir": 5759,
-    "battleTime": 74,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T03:20:31Z",
-    "gold": 1239158,
-    "elixir": 1515162,
-    "darkElixir": 9571,
-    "battleTime": 64,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 76
-   },
    {
     "time": "2026-11-18T03:21:47Z",
     "gold": 116899,
@@ -124115,6 +124104,17 @@
     "elixir": 659664,
     "darkElixir": 6519,
     "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T03:18:53Z",
+    "gold": 1116583,
+    "elixir": 1043540,
+    "darkElixir": 11896,
+    "battleTime": 126,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -215212,17 +215212,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-18T03:20:24Z",
-    "gold": 508926,
-    "elixir": 554885,
-    "darkElixir": 3931,
-    "battleTime": 127,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 94
-   },
    {
     "time": "2026-11-18T06:16:58Z",
     "gold": 366097,
