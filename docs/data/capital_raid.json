@@ -2850,6 +2850,19 @@
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Mini Kugo",
+  "tag": "#2RY02LV8",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20632,
+  "avgLoot": 3438.7
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "Hithem V1",
   "tag": "#QPJL98L9R",
@@ -3014,6 +3027,19 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Chief Kugo",
+  "tag": "#Y9JPGRURQ",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 17081,
+  "avgLoot": 4270.2
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
@@ -3726,19 +3752,6 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
-  "missed": null,
-  "loot": 0,
-  "avgLoot": null
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Mini Kugo",
-  "tag": "#2RY02LV8",
-  "attacks": 0,
-  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
