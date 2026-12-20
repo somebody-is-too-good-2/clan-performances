@@ -150171,7 +150171,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "D R A G O N",
+  "clan": "دورهمی کلش",
   "th": 16,
   "entries": [
    {
@@ -216158,6 +216158,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T14:00:17Z",
+    "gold": 89043,
+    "elixir": 367784,
+    "darkElixir": 5712,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
