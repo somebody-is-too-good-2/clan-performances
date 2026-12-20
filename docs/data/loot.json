@@ -42231,6 +42231,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-20T17:10:19Z",
+    "gold": 621000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 94
    }
   ]
  },
@@ -75355,28 +75366,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T17:07:07Z",
-    "gold": 1639617,
-    "elixir": 1523642,
-    "darkElixir": 13271,
-    "battleTime": 49,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 72
-   },
-   {
-    "time": "2026-11-18T17:08:15Z",
-    "gold": 1401555,
-    "elixir": 991304,
-    "darkElixir": 13354,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 60
-   },
-   {
     "time": "2026-11-18T17:58:48Z",
     "gold": 829793,
     "elixir": 993003,
@@ -76827,6 +76816,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-20T17:08:08Z",
+    "gold": 677897,
+    "elixir": 626759,
+    "darkElixir": 4824,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-20T17:09:36Z",
+    "gold": 507517,
+    "elixir": 477867,
+    "darkElixir": 5676,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T17:10:43Z",
+    "gold": 1457785,
+    "elixir": 390623,
+    "darkElixir": 8425,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -85154,7 +85176,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "ASCEND",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
@@ -103464,6 +103486,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T17:08:46Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -111707,17 +111740,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T17:09:39Z",
-    "gold": 14798,
-    "elixir": 294951,
-    "darkElixir": 2319,
-    "battleTime": 157,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T17:13:22Z",
     "gold": 1849146,
     "elixir": 1533506,
@@ -119122,6 +119144,17 @@
     "elixir": 1187736,
     "darkElixir": 11236,
     "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T17:11:07Z",
+    "gold": 1932368,
+    "elixir": 782633,
+    "darkElixir": 11052,
+    "battleTime": 55,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -152213,7 +152246,7 @@
  {
   "tag": "#8RJVQUURP",
   "name": "BRUXA BRANCA ❄️",
-  "clan": "",
+  "clan": "Aurora Eterna",
   "th": 16,
   "entries": [
    {
@@ -153235,7 +153268,7 @@
  {
   "tag": "#QLCG0RQGP",
   "name": "COBRA",
-  "clan": "",
+  "clan": "لمه شرقيه",
   "th": 16,
   "entries": [
    {
@@ -181756,7 +181789,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "نسور سوريا",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
@@ -202761,7 +202794,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "كيوتي✨",
+  "clan": "WAR LEGENDS",
   "th": 15,
   "entries": [
    {
@@ -209706,7 +209739,7 @@
  {
   "tag": "#LYL090LG9",
   "name": "Miracle-",
-  "clan": "MESUA FERREA",
+  "clan": "",
   "th": 13,
   "entries": [
    {
