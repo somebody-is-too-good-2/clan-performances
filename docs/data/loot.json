@@ -10251,17 +10251,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T00:17:22Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 116,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 84
-   },
-   {
     "time": "2026-11-18T00:19:56Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -85858,7 +85847,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Wonky Donkeys",
+  "clan": "Lotus",
   "th": 19,
   "entries": [
    {
@@ -161029,6 +161018,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 113,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T00:18:32Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 156,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
