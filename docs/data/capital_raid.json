@@ -1339,6 +1339,19 @@
   "avgLoot": 4770.8
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Lucifer",
+  "tag": "#PCVP0U92U",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28539,
+  "avgLoot": 4756.5
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -2728,19 +2741,6 @@
   "missed": null,
   "loot": 12100,
   "avgLoot": 3025.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Lucifer",
-  "tag": "#PCVP0U92U",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 11139,
-  "avgLoot": 3713.0
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
