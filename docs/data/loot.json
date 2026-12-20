@@ -10085,7 +10085,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "MORTIS HOUSE",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -12647,6 +12647,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T02:13:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -40439,7 +40450,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "SKULL HUNTERS ™",
+  "clan": "HINDUTVA -_-",
   "th": 19,
   "entries": [
    {
@@ -51211,17 +51222,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T02:14:57Z",
-    "gold": 655484,
-    "elixir": 1297427,
-    "darkElixir": 15572,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 69
-   },
    {
     "time": "2026-11-18T02:17:19Z",
     "gold": 192422,
@@ -184787,7 +184787,7 @@
  {
   "tag": "#2R9UYJ9UQ",
   "name": "مدريدي وافتخر",
-  "clan": "",
+  "clan": "Eternal Abyss",
   "th": 16,
   "entries": [
    {
