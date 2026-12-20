@@ -17880,6 +17880,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T19:10:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -72629,6 +72640,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T19:09:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -111310,17 +111332,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T19:09:09Z",
-    "gold": 647733,
-    "elixir": 490491,
-    "darkElixir": 3793,
-    "battleTime": 128,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T04:45:41Z",
     "gold": 12629,
@@ -170150,7 +170161,7 @@
  {
   "tag": "#GQCGG8RP9",
   "name": "Nasser Abo jood",
-  "clan": "AIWessaM 2",
+  "clan": "مشكله بلا حل",
   "th": 16,
   "entries": [
    {
@@ -199412,7 +199423,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "Cro Mignons",
   "th": 15,
   "entries": [
    {
