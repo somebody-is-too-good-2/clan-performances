@@ -59896,7 +59896,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "STRAW HATS",
   "th": 19,
   "entries": [
    {
@@ -74125,7 +74125,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "Oblivion Bound",
   "th": 19,
   "entries": [
    {
@@ -107799,6 +107799,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-20T12:10:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -201827,17 +201838,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-18T12:10:32Z",
-    "gold": 266373,
-    "elixir": 263697,
-    "darkElixir": 11259,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 89
-   },
    {
     "time": "2026-11-18T18:42:12Z",
     "gold": 1125326,
