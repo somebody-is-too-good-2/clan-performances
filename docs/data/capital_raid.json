@@ -2340,6 +2340,19 @@
   "avgLoot": 4090.7
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Baki",
+  "tag": "#Y9VYJR8GL",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24544,
+  "avgLoot": 4090.7
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3713,6 +3726,19 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Mini Kugo",
+  "tag": "#2RY02LV8",
+  "attacks": 0,
+  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
