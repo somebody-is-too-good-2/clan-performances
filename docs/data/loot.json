@@ -2,7 +2,7 @@
  {
   "tag": "#8CUCYG9",
   "name": "/Sam\\",
-  "clan": "WAQFS",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -47049,6 +47049,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T07:41:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T07:44:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -186136,7 +186158,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "ending story",
+  "clan": "⚡ UNBEATABLE ⚡",
   "th": 16,
   "entries": [
    {
@@ -202797,6 +202819,17 @@
     "elixir": 1672137,
     "darkElixir": 11276,
     "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T07:45:15Z",
+    "gold": 1540198,
+    "elixir": 1278043,
+    "darkElixir": 4339,
+    "battleTime": 82,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
