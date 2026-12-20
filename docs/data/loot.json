@@ -3824,7 +3824,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "$bndz",
   "th": 19,
   "entries": [
    {
@@ -17391,28 +17391,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T04:53:17Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T04:55:59Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 2070,
-    "battleTime": 151,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 76
-   },
    {
     "time": "2026-11-18T04:59:02Z",
     "gold": 630627,
@@ -59882,6 +59860,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 8
+   },
+   {
+    "time": "2026-12-20T04:52:26Z",
+    "gold": 1214755,
+    "elixir": 1341738,
+    "darkElixir": 11707,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-20T04:53:37Z",
+    "gold": 993318,
+    "elixir": 1060738,
+    "darkElixir": 4346,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
@@ -85440,7 +85440,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Lotus",
+  "clan": "drizzy drake",
   "th": 19,
   "entries": [
    {
@@ -106772,17 +106772,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T04:53:13Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T04:56:50Z",
     "gold": 1024000,
@@ -143438,7 +143427,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "درمانسرا",
+  "clan": "",
   "th": 17,
   "entries": [
    {
