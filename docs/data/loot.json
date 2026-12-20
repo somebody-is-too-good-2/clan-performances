@@ -50948,17 +50948,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T23:07:11Z",
-    "gold": 618910,
-    "elixir": 244166,
-    "darkElixir": 10076,
-    "battleTime": 92,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T02:11:02Z",
     "gold": 126543,
     "elixir": 544218,
@@ -101528,6 +101517,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-20T23:09:36Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -142589,7 +142589,7 @@
  {
   "tag": "#QYVQYG2YR",
   "name": "Abdul malik",
-  "clan": "لؤلؤه الكلان",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -199629,17 +199629,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-18T23:09:46Z",
-    "gold": 1025000,
-    "elixir": 855754,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 72
-   },
    {
     "time": "2026-11-18T23:26:23Z",
     "gold": 1025000,
