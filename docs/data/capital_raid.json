@@ -2405,6 +2405,19 @@
   "avgLoot": 3901.2
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Bondokk",
+  "tag": "#2LPRVL8CY",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23395,
+  "avgLoot": 3899.2
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -2962,19 +2975,6 @@
   "missed": null,
   "loot": 4130,
   "avgLoot": 4130.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Bondokk",
-  "tag": "#2LPRVL8CY",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 4070,
-  "avgLoot": 4070.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",

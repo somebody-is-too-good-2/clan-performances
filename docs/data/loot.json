@@ -3061,6 +3061,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-20T13:09:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -10343,6 +10354,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-20T13:08:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T13:13:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -41912,6 +41945,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-20T13:09:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -139762,7 +139806,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "ICA CLASHER",
   "th": 17,
   "entries": [
    {
@@ -146204,7 +146248,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "THE WARRIOR",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -149677,6 +149721,28 @@
     "elixir": 16664,
     "darkElixir": 1312,
     "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T13:07:06Z",
+    "gold": 247674,
+    "elixir": 597608,
+    "darkElixir": 1747,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T13:09:38Z",
+    "gold": 666933,
+    "elixir": 820337,
+    "darkElixir": 9396,
+    "battleTime": 95,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -177488,7 +177554,7 @@
  {
   "tag": "#RPR0PQQLR",
   "name": "TDH-Đạt Bùi",
-  "clan": "Domo Ceos",
+  "clan": "TĐH_Hải Phòng",
   "th": 16,
   "entries": [
    {
@@ -186302,7 +186368,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "GLADIATORs",
+  "clan": "DĒMØÑ ÄBYSS",
   "th": 16,
   "entries": [
    {
@@ -192694,6 +192760,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-20T13:12:53Z",
+    "gold": 1023000,
+    "elixir": 827916,
+    "darkElixir": 10300,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
