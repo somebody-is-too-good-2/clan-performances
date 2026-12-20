@@ -2626,6 +2626,19 @@
   "avgLoot": 3670.8
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "xPICx",
+  "tag": "#LRPVYVRV2",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21992,
+  "avgLoot": 4398.4
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2806,19 +2819,6 @@
   "missed": 0,
   "loot": 17759,
   "avgLoot": 2959.8
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "xPICx",
-  "tag": "#LRPVYVRV2",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 15388,
-  "avgLoot": 3847.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
