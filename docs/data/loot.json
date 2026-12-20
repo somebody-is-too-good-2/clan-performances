@@ -74037,7 +74037,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "MESSI FANS",
   "th": 19,
   "entries": [
    {
@@ -112466,17 +112466,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T06:08:17Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 2070,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 72
-   },
-   {
     "time": "2026-11-18T06:11:56Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -123147,6 +123136,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T06:10:56Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 166,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -179644,7 +179644,7 @@
  {
   "tag": "#QCVR892RL",
   "name": "TITAN-KING",
-  "clan": "",
+  "clan": "Req",
   "th": 16,
   "entries": [
    {
@@ -206181,6 +206181,17 @@
     "elixir": 836857,
     "darkElixir": 8944,
     "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T06:09:23Z",
+    "gold": 183534,
+    "elixir": 154411,
+    "darkElixir": 830,
+    "battleTime": 82,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
