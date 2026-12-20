@@ -3456,5 +3456,18 @@
   "missed": null,
   "loot": 0,
   "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "HWD",
+  "tag": "#2LQP9082P",
+  "attacks": 0,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
  }
 ]
