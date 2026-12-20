@@ -50860,50 +50860,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T07:11:59Z",
-    "gold": 491353,
-    "elixir": 454587,
-    "darkElixir": 15269,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 79
-   },
-   {
-    "time": "2026-11-18T07:13:34Z",
-    "gold": 663994,
-    "elixir": 657848,
-    "darkElixir": 13412,
-    "battleTime": 54,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
-    "time": "2026-11-18T07:15:11Z",
-    "gold": 146233,
-    "elixir": 123917,
-    "darkElixir": 8796,
-    "battleTime": 73,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 93
-   },
-   {
-    "time": "2026-11-18T07:15:50Z",
-    "gold": 231670,
-    "elixir": 474479,
-    "darkElixir": 11608,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 58
-   },
-   {
     "time": "2026-11-18T07:18:05Z",
     "gold": 159757,
     "elixir": 419255,
@@ -122740,6 +122696,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T07:12:00Z",
+    "gold": 707154,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-20T07:15:28Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -196761,17 +196739,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-18T07:13:13Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T08:28:48Z",
     "gold": 1024000,
