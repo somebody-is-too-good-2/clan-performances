@@ -10123,6 +10123,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-20T03:22:23Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T03:25:30Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -51300,39 +51322,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T03:21:47Z",
-    "gold": 116899,
-    "elixir": 257269,
-    "darkElixir": 9865,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
-    "time": "2026-11-18T03:24:50Z",
-    "gold": 962548,
-    "elixir": 866875,
-    "darkElixir": 7636,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T03:25:32Z",
-    "gold": 52650,
-    "elixir": 63061,
-    "darkElixir": 12399,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 25
-   },
-   {
     "time": "2026-11-18T03:27:12Z",
     "gold": 1625909,
     "elixir": 1558771,
@@ -81487,6 +81476,17 @@
     "elixir": 2139360,
     "darkElixir": 6789,
     "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T03:23:08Z",
+    "gold": 1830256,
+    "elixir": 2233922,
+    "darkElixir": 15237,
+    "battleTime": 71,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -124119,6 +124119,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T03:24:22Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
