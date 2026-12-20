@@ -17392,28 +17392,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T05:08:27Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 153,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T05:11:10Z",
-    "gold": 502576,
-    "elixir": 984453,
-    "darkElixir": 10350,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 79
-   },
-   {
     "time": "2026-11-18T05:19:21Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -59849,6 +59827,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-20T05:11:28Z",
+    "gold": 2074619,
+    "elixir": 1998516,
+    "darkElixir": 9934,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -74948,17 +74937,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T05:11:29Z",
-    "gold": 828000,
-    "elixir": 447598,
-    "darkElixir": 8280,
-    "battleTime": 170,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 84
-   },
-   {
     "time": "2026-11-18T14:58:26Z",
     "gold": 1821434,
     "elixir": 1821364,
@@ -77972,17 +77950,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T05:10:42Z",
-    "gold": 2347480,
-    "elixir": 591931,
-    "darkElixir": 18244,
-    "battleTime": 108,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T07:51:41Z",
     "gold": 598354,
@@ -106728,28 +106695,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T05:09:01Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T05:10:52Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T05:13:25Z",
     "gold": 1024000,
@@ -143361,7 +143306,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "",
+  "clan": "ponel warriors",
   "th": 17,
   "entries": [
    {
@@ -213753,6 +213698,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T05:08:44Z",
+    "gold": 166361,
+    "elixir": 174182,
+    "darkElixir": 6936,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T05:10:34Z",
+    "gold": 174604,
+    "elixir": 202592,
+    "darkElixir": 2312,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
