@@ -50948,28 +50948,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T22:58:37Z",
-    "gold": 733150,
-    "elixir": 568283,
-    "darkElixir": 8779,
-    "battleTime": 79,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T23:00:44Z",
-    "gold": 260080,
-    "elixir": 418777,
-    "darkElixir": 11000,
-    "battleTime": 92,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T23:07:11Z",
     "gold": 618910,
     "elixir": 244166,
@@ -83410,6 +83388,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T22:58:56Z",
+    "gold": 1771609,
+    "elixir": 954256,
+    "darkElixir": 11204,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -107560,28 +107549,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T22:57:34Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T23:00:04Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 141,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T23:03:58Z",
     "gold": 828000,
@@ -142611,7 +142578,7 @@
  {
   "tag": "#QYVQYG2YR",
   "name": "Abdul malik",
-  "clan": "",
+  "clan": "لؤلؤه الكلان",
   "th": 16,
   "entries": [
    {
@@ -199651,17 +199618,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-18T22:57:50Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 149,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T23:09:46Z",
     "gold": 1025000,
