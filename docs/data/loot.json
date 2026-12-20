@@ -12625,6 +12625,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-20T02:07:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T02:10:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -51190,17 +51212,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T02:11:21Z",
-    "gold": 1399527,
-    "elixir": 913035,
-    "darkElixir": 10088,
-    "battleTime": 161,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 66
-   },
-   {
     "time": "2026-11-18T02:14:57Z",
     "gold": 655484,
     "elixir": 1297427,
@@ -63264,7 +63275,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "Bad Boys",
   "th": 19,
   "entries": [
    {
@@ -184776,7 +184787,7 @@
  {
   "tag": "#2R9UYJ9UQ",
   "name": "مدريدي وافتخر",
-  "clan": "Voltage",
+  "clan": "",
   "th": 16,
   "entries": [
    {
