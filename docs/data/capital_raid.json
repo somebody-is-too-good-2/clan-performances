@@ -2746,6 +2746,19 @@
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "kepin",
+  "tag": "#GLLUR8CU2",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 13518,
+  "avgLoot": 4506.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "Mini Mochi",
   "tag": "#R00P99LC9",
@@ -2832,19 +2845,6 @@
   "missed": 4,
   "loot": 4650,
   "avgLoot": 4650.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "kepin",
-  "tag": "#GLLUR8CU2",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 4360,
-  "avgLoot": 4360.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
