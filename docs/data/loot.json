@@ -47635,17 +47635,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T09:53:48Z",
-    "gold": 1035000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 163,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 93
-   },
-   {
     "time": "2026-11-18T09:57:02Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -99900,6 +99889,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-20T09:53:17Z",
+    "gold": 484706,
+    "elixir": 665647,
+    "darkElixir": 1800,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -102774,6 +102774,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T09:53:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -115822,50 +115833,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T09:52:52Z",
-    "gold": 726343,
-    "elixir": 1656948,
-    "darkElixir": 12616,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T09:53:59Z",
-    "gold": 626327,
-    "elixir": 1303585,
-    "darkElixir": 7882,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T09:55:06Z",
-    "gold": 261284,
-    "elixir": 466352,
-    "darkElixir": 16070,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-18T09:55:54Z",
-    "gold": 654071,
-    "elixir": 552439,
-    "darkElixir": 3163,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T09:57:02Z",
     "gold": 1540149,
@@ -140294,7 +140261,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "⭐ PH. United ⭐",
+  "clan": "Strangе War™️",
   "th": 17,
   "entries": [
    {
@@ -171412,6 +171379,17 @@
     "elixir": 2051150,
     "darkElixir": 14719,
     "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T09:55:17Z",
+    "gold": 685926,
+    "elixir": 643480,
+    "darkElixir": 8369,
+    "battleTime": 119,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
