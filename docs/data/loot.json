@@ -8618,17 +8618,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T15:06:31Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 93
-   },
-   {
     "time": "2026-11-19T13:06:16Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -126334,28 +126323,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-18T15:03:42Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 2734,
-    "battleTime": 174,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
-    "time": "2026-11-18T15:06:34Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T15:09:40Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -171936,6 +171903,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T15:05:30Z",
+    "gold": 837689,
+    "elixir": 916672,
+    "darkElixir": 16299,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -178911,7 +178889,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "الدولة الإسلام",
+  "clan": "نبض القلوب",
   "th": 16,
   "entries": [
    {
