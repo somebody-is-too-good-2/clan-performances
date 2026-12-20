@@ -6609,6 +6609,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T23:27:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T23:31:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -166870,39 +166892,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-18T23:27:52Z",
-    "gold": 424335,
-    "elixir": 378704,
-    "darkElixir": 4992,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
-   {
-    "time": "2026-11-18T23:28:11Z",
-    "gold": 825818,
-    "elixir": 700255,
-    "darkElixir": 9007,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-18T23:28:34Z",
-    "gold": 550158,
-    "elixir": 570813,
-    "darkElixir": 5822,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T01:18:55Z",
     "gold": 765487,
     "elixir": 285723,
@@ -179611,7 +179600,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "ساوا",
+  "clan": "دردشه",
   "th": 16,
   "entries": [
    {
