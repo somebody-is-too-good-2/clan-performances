@@ -67527,17 +67527,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T20:19:23Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T20:22:43Z",
     "gold": 685987,
     "elixir": 828000,
@@ -122775,6 +122764,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T20:18:14Z",
+    "gold": 1035000,
+    "elixir": 908831,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-20T20:21:32Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -186069,7 +186080,7 @@
  {
   "tag": "#GQ9QCUYC8",
   "name": "彡 S H E L B Y 彡",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
