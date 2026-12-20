@@ -6675,6 +6675,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T23:47:36Z",
+    "gold": 1035000,
+    "elixir": 999087,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-20T23:50:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -154204,7 +154226,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "PIDE Y VETE",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -199530,28 +199552,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-18T23:47:23Z",
-    "gold": 820000,
-    "elixir": 820000,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 89
-   },
-   {
-    "time": "2026-11-18T23:51:23Z",
-    "gold": 820000,
-    "elixir": 820000,
-    "darkElixir": 8256,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 92
-   },
    {
     "time": "2026-11-18T23:55:06Z",
     "gold": 1025000,
