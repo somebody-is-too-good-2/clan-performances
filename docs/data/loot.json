@@ -6400,6 +6400,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T00:39:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -63104,6 +63115,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 32
+   },
+   {
+    "time": "2026-12-20T00:36:55Z",
+    "gold": 937586,
+    "elixir": 770741,
+    "darkElixir": 5392,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-20T00:39:08Z",
+    "gold": 1827390,
+    "elixir": 2013050,
+    "darkElixir": 10249,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-20T00:40:35Z",
+    "gold": 503708,
+    "elixir": 503698,
+    "darkElixir": 6333,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -65989,28 +66033,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T00:38:04Z",
-    "gold": 1918090,
-    "elixir": 915043,
-    "darkElixir": 2262,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-18T00:39:22Z",
-    "gold": 895826,
-    "elixir": 336684,
-    "darkElixir": 4894,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
    {
     "time": "2026-11-18T00:48:47Z",
     "gold": 1758054,
@@ -144076,17 +144098,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-18T00:40:41Z",
-    "gold": 398739,
-    "elixir": 622964,
-    "darkElixir": 3906,
-    "battleTime": 118,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T14:18:29Z",
     "gold": 1024000,
