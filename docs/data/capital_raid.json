@@ -1547,6 +1547,19 @@
   "avgLoot": 4630.2
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "CHAPO GUZHMAN",
+  "tag": "#992CCVJPY",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27779,
+  "avgLoot": 4629.8
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2065,6 +2078,19 @@
   "missed": 0,
   "loot": 25194,
   "avgLoot": 4199.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "TEGH THE GREAT",
+  "tag": "#2R9JLPL9Y",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25109,
+  "avgLoot": 4184.8
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -2990,19 +3016,6 @@
   "avgLoot": 4186.0
  },
  {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "CHAPO GUZHMAN",
-  "tag": "#992CCVJPY",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 4130,
-  "avgLoot": 4130.0
- },
- {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -3066,6 +3079,19 @@
   "missed": null,
   "loot": 215,
   "avgLoot": 215.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "ANKARA MESSI",
+  "tag": "#2RGPY8PRQ",
+  "attacks": 0,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
  },
  {
   "seasonId": "2026-10-09T07:00:00Z",
