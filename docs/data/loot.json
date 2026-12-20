@@ -41549,6 +41549,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-20T18:26:23Z",
+    "gold": 733164,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 89
    }
   ]
  },
@@ -44237,6 +44248,28 @@
     "elixir": 2137194,
     "darkElixir": 13456,
     "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:23:54Z",
+    "gold": 274806,
+    "elixir": 296645,
+    "darkElixir": 4217,
+    "battleTime": 129,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T18:26:34Z",
+    "gold": 1892175,
+    "elixir": 1740558,
+    "darkElixir": 14651,
+    "battleTime": 113,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -65714,28 +65747,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-18T18:25:23Z",
-    "gold": 2343454,
-    "elixir": 1338239,
-    "darkElixir": 11328,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 80
-   },
-   {
-    "time": "2026-11-18T18:26:39Z",
-    "gold": 858336,
-    "elixir": 369956,
-    "darkElixir": 3046,
-    "battleTime": 63,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 79
-   },
    {
     "time": "2026-11-18T19:56:43Z",
     "gold": 704441,
@@ -111102,17 +111113,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T18:22:11Z",
-    "gold": 32536,
-    "elixir": 27580,
-    "darkElixir": 3183,
-    "battleTime": 40,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
     "time": "2026-11-18T18:49:43Z",
     "gold": 38785,
     "elixir": 42388,
@@ -115783,7 +115783,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "Smoke N Glory",
+  "clan": "जय　जगन्नाथ ⭕❗⭕",
   "th": 18,
   "entries": [
    {
@@ -158400,6 +158400,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-20T18:21:43Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-20T18:25:20Z",
+    "gold": 820000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
