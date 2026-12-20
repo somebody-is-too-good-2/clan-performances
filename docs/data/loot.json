@@ -34285,6 +34285,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-20T14:31:13Z",
+    "gold": 1035000,
+    "elixir": 908576,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -63253,7 +63264,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "Superhero",
+  "clan": "BAHUBALI'$",
   "th": 19,
   "entries": [
    {
@@ -126345,17 +126356,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-18T14:26:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T14:36:24Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -165381,17 +165381,6 @@
   "clan": "Reaper Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-18T14:27:16Z",
-    "gold": 938199,
-    "elixir": 1073296,
-    "darkElixir": 11947,
-    "battleTime": 120,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-18T14:47:40Z",
     "gold": 1025000,
@@ -216070,6 +216059,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-20T14:27:16Z",
+    "gold": 25842,
+    "elixir": 96536,
+    "darkElixir": 37,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-20T14:29:41Z",
+    "gold": 267506,
+    "elixir": 204783,
+    "darkElixir": 1915,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
