@@ -28356,7 +28356,7 @@
  {
   "tag": "#GYQ20UPQJ",
   "name": "Duudu",
-  "clan": "Brazilian Storm",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -29260,6 +29260,50 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-19T03:07:53Z",
+    "gold": 483292,
+    "elixir": 509014,
+    "darkElixir": 13356,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-19T03:08:17Z",
+    "gold": 157041,
+    "elixir": 378959,
+    "darkElixir": 7242,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-19T03:08:42Z",
+    "gold": 373688,
+    "elixir": 265569,
+    "darkElixir": 2272,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-19T03:09:19Z",
+    "gold": 2105549,
+    "elixir": 2206766,
+    "darkElixir": 14567,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
    }
   ]
  },
@@ -195966,7 +196010,7 @@
  {
   "tag": "#R2JJ0JP9G",
   "name": "Iskimaka Dorara",
-  "clan": "",
+  "clan": "CN Esport",
   "th": 15,
   "entries": [
    {
