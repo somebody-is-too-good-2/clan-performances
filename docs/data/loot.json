@@ -112488,17 +112488,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-18T06:25:47Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 179,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T14:43:37Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -123125,6 +123114,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T06:26:01Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 159,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -139880,28 +139880,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-18T06:22:22Z",
-    "gold": 1664169,
-    "elixir": 1664097,
-    "darkElixir": 2722,
-    "battleTime": 99,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
-    "time": "2026-11-18T06:23:16Z",
-    "gold": 605362,
-    "elixir": 415111,
-    "darkElixir": 8422,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 42
-   },
    {
     "time": "2026-11-18T07:24:11Z",
     "gold": 315213,
@@ -198023,7 +198001,7 @@
  {
   "tag": "#R20JPGL9R",
   "name": "Legend⚡ABIR 2.0",
-  "clan": "Evil Windows 7",
+  "clan": "",
   "th": 15,
   "entries": [
    {
