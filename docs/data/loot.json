@@ -57112,39 +57112,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T22:28:44Z",
-    "gold": 619633,
-    "elixir": 1110278,
-    "darkElixir": 15645,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 47
-   },
-   {
-    "time": "2026-11-18T22:30:11Z",
-    "gold": 680433,
-    "elixir": 904354,
-    "darkElixir": 5662,
-    "battleTime": 46,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-18T22:31:21Z",
-    "gold": 522143,
-    "elixir": 675238,
-    "darkElixir": 921,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 64
-   },
-   {
     "time": "2026-11-18T22:33:03Z",
     "gold": 21336,
     "elixir": 901839,
@@ -107692,17 +107659,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-18T22:29:33Z",
-    "gold": 263140,
-    "elixir": 393798,
-    "darkElixir": 11773,
-    "battleTime": 65,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 69
-   },
    {
     "time": "2026-11-18T22:34:06Z",
     "gold": 2093579,
@@ -177516,7 +177472,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "Ayam Tampan",
+  "clan": "клан НАШ",
   "th": 16,
   "entries": [
    {
@@ -180081,7 +180037,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "开心一族",
+  "clan": "العراق",
   "th": 16,
   "entries": [
    {
@@ -214820,6 +214776,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-20T22:27:54Z",
+    "gold": 688000,
+    "elixir": 688000,
+    "darkElixir": 6770,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T22:31:41Z",
+    "gold": 729000,
+    "elixir": 729000,
+    "darkElixir": 7580,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
