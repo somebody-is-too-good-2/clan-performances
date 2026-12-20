@@ -10068,6 +10068,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-20T03:02:55Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T03:06:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -51234,17 +51256,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-18T03:06:41Z",
-    "gold": 90549,
-    "elixir": 1362933,
-    "darkElixir": 9566,
-    "battleTime": 98,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-18T03:08:58Z",
     "gold": 2437302,
     "elixir": 2370862,
@@ -63099,7 +63110,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "INDIA",
+  "clan": "CWL REQUEST",
   "th": 19,
   "entries": [
    {
@@ -142090,7 +142101,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "TestingGround",
+  "clan": "Everdraco™",
   "th": 17,
   "entries": [
    {
@@ -193843,7 +193854,7 @@
  {
   "tag": "#GVU2JCP2Q",
   "name": "carbonfin th2",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -194567,6 +194578,17 @@
     "elixir": 644715,
     "darkElixir": 2761,
     "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-20T03:06:23Z",
+    "gold": 1916709,
+    "elixir": 1447182,
+    "darkElixir": 13648,
+    "battleTime": 94,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
