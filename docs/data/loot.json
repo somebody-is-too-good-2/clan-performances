@@ -54584,6 +54584,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-21T15:07:00Z",
+    "gold": 987192,
+    "elixir": 435440,
+    "darkElixir": 8240,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 37
+   },
+   {
+    "time": "2026-12-21T15:08:15Z",
+    "gold": 1800000,
+    "elixir": 1193298,
+    "darkElixir": 2000,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-21T15:09:45Z",
+    "gold": 1152469,
+    "elixir": 866565,
+    "darkElixir": 7573,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-21T15:11:11Z",
+    "gold": 957121,
+    "elixir": 741505,
+    "darkElixir": 8973,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -57177,17 +57221,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T15:10:38Z",
-    "gold": 310831,
-    "elixir": 922752,
-    "darkElixir": 13002,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T15:13:34Z",
     "gold": 603382,
@@ -65216,7 +65249,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "Imperial legacy",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -186097,7 +186130,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "...",
+  "clan": "KING & QUEEN",
   "th": 16,
   "entries": [
    {
