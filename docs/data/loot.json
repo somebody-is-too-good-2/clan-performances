@@ -13347,28 +13347,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T11:48:57Z",
-    "gold": 2025042,
-    "elixir": 2012289,
-    "darkElixir": 11811,
-    "battleTime": 104,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T11:50:52Z",
-    "gold": 2253352,
-    "elixir": 2072552,
-    "darkElixir": 19230,
-    "battleTime": 124,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T11:51:51Z",
     "gold": 434609,
     "elixir": 1131364,
@@ -52846,6 +52824,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-21T11:47:28Z",
+    "gold": 1375907,
+    "elixir": 1398700,
+    "darkElixir": 11827,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-21T11:49:30Z",
+    "gold": 588016,
+    "elixir": 383221,
+    "darkElixir": 4819,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-21T11:50:36Z",
+    "gold": 1029692,
+    "elixir": 525829,
+    "darkElixir": 8612,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -184062,7 +184073,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN",
+  "clan": "...",
   "th": 16,
   "entries": [
    {
@@ -202584,7 +202595,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "ياسمين الشام",
+  "clan": "ابطل مصر",
   "th": 15,
   "entries": [
    {
