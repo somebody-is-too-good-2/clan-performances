@@ -17817,7 +17817,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "OCEAN 99",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -57246,6 +57246,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-21T21:17:10Z",
+    "gold": 1544968,
+    "elixir": 1574287,
+    "darkElixir": 2000,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -81129,6 +81140,17 @@
     "elixir": 634444,
     "darkElixir": 10197,
     "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T21:19:56Z",
+    "gold": 2141165,
+    "elixir": 2144441,
+    "darkElixir": 14707,
+    "battleTime": 126,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -206760,28 +206782,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-19T21:18:44Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 177,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T21:22:09Z",
-    "gold": 1012000,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
    {
     "time": "2026-11-19T21:26:01Z",
     "gold": 1012000,
