@@ -51694,6 +51694,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-21T07:57:39Z",
+    "gold": 581024,
+    "elixir": 974602,
+    "darkElixir": 8002,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-21T07:59:21Z",
+    "gold": 568902,
+    "elixir": 765835,
+    "darkElixir": 4601,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -76660,50 +76682,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T07:56:46Z",
-    "gold": 552987,
-    "elixir": 377481,
-    "darkElixir": 5137,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
-    "time": "2026-11-19T07:58:08Z",
-    "gold": 1146767,
-    "elixir": 840690,
-    "darkElixir": 10913,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 70
-   },
-   {
-    "time": "2026-11-19T07:59:30Z",
-    "gold": 416158,
-    "elixir": 366887,
-    "darkElixir": 3316,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 92
-   },
-   {
-    "time": "2026-11-19T08:00:54Z",
-    "gold": 1806993,
-    "elixir": 1432072,
-    "darkElixir": 5985,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
    {
     "time": "2026-11-19T08:03:39Z",
     "gold": 477438,
@@ -187936,7 +187914,7 @@
  {
   "tag": "#LG22JCPJ2",
   "name": "ASL 4.0",
-  "clan": "GBSxReaperxRE",
+  "clan": "coc inspectors",
   "th": 15,
   "entries": [
    {
