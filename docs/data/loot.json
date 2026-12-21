@@ -1478,7 +1478,7 @@
  {
   "tag": "#LY9R0PCJU",
   "name": "Afas",
-  "clan": "fbsm ggs",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -54837,6 +54837,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-21T15:37:04Z",
+    "gold": 825990,
+    "elixir": 795872,
+    "darkElixir": 3360,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-21T15:38:05Z",
+    "gold": 758551,
+    "elixir": 703803,
+    "darkElixir": 7039,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-21T15:39:11Z",
+    "gold": 896756,
+    "elixir": 864086,
+    "darkElixir": 7315,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-21T15:40:25Z",
+    "gold": 783243,
+    "elixir": 1335796,
+    "darkElixir": 13568,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
    }
   ]
  },
@@ -93712,28 +93756,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T15:38:52Z",
-    "gold": 1958247,
-    "elixir": 1957723,
-    "darkElixir": 11734,
-    "battleTime": 100,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
-    "time": "2026-11-19T15:41:11Z",
-    "gold": 1901759,
-    "elixir": 1966267,
-    "darkElixir": 10477,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 86
-   },
    {
     "time": "2026-11-19T15:43:04Z",
     "gold": 1994582,
@@ -204718,7 +204740,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "نـفسي .",
   "th": 15,
   "entries": [
    {
