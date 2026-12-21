@@ -13152,50 +13152,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T09:56:48Z",
-    "gold": 466637,
-    "elixir": 456081,
-    "darkElixir": 3765,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 46
-   },
-   {
-    "time": "2026-11-19T09:58:18Z",
-    "gold": 581229,
-    "elixir": 1594327,
-    "darkElixir": 15221,
-    "battleTime": 65,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T10:00:04Z",
-    "gold": 871230,
-    "elixir": 685845,
-    "darkElixir": 13546,
-    "battleTime": 76,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 95
-   },
-   {
-    "time": "2026-11-19T10:01:05Z",
-    "gold": 1398677,
-    "elixir": 1416672,
-    "darkElixir": 8396,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T10:02:44Z",
     "gold": 2262639,
     "elixir": 1883289,
@@ -40040,7 +39996,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "WARRIOR WITHIN",
+  "clan": "Kawa⚡Cult",
   "th": 19,
   "entries": [
    {
@@ -52585,6 +52541,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-21T09:56:29Z",
+    "gold": 587323,
+    "elixir": 793390,
+    "darkElixir": 6500,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-21T09:58:25Z",
+    "gold": 1481699,
+    "elixir": 1289790,
+    "darkElixir": 9383,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-21T09:59:44Z",
+    "gold": 781085,
+    "elixir": 737374,
+    "darkElixir": 15402,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-21T10:01:28Z",
+    "gold": 953484,
+    "elixir": 1287060,
+    "darkElixir": 4399,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
