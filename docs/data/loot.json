@@ -105848,17 +105848,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-19T03:54:40Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 120,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T03:57:16Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -142893,6 +142882,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T03:53:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -165879,6 +165879,17 @@
     "battleTime": 149,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T03:52:52Z",
+    "gold": 1688648,
+    "elixir": 1691659,
+    "darkElixir": 10256,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -190939,6 +190950,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T03:52:08Z",
+    "gold": 415076,
+    "elixir": 564405,
+    "darkElixir": 9272,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-21T03:53:21Z",
+    "gold": 813811,
+    "elixir": 677087,
+    "darkElixir": 7944,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-21T03:54:07Z",
+    "gold": 338837,
+    "elixir": 64780,
+    "darkElixir": 4813,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-21T03:54:59Z",
+    "gold": 447050,
+    "elixir": 538553,
+    "darkElixir": 6301,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
