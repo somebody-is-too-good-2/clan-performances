@@ -1573,6 +1573,19 @@
   "avgLoot": 4692.5
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "CHAMPION",
+  "tag": "#LUC9LQ2CV",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28026,
+  "avgLoot": 4671.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -3176,6 +3189,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Dark God 2",
+  "tag": "#GCY8JPU8L",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 12186,
+  "avgLoot": 4062.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "asianmaster8",
   "tag": "#U0J88QLL",
   "attacks": 2,
@@ -3189,6 +3215,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "I N F E R N O",
+  "tag": "#2UY0YR2YG",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 10579,
+  "avgLoot": 5289.5
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Ishtiaq Bai",
   "tag": "#GG2RQ9UPY",
   "attacks": 2,
@@ -3196,19 +3235,6 @@
   "missed": null,
   "loot": 9162,
   "avgLoot": 4581.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "CHAMPION",
-  "tag": "#LUC9LQ2CV",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 8880,
-  "avgLoot": 4440.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
