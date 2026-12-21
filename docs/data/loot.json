@@ -23575,7 +23575,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -50641,6 +50641,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-21T05:57:42Z",
+    "gold": 657378,
+    "elixir": 820773,
+    "darkElixir": 10253,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-21T05:58:59Z",
+    "gold": 2203818,
+    "elixir": 2300074,
+    "darkElixir": 17756,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-21T06:01:10Z",
+    "gold": 194648,
+    "elixir": 201797,
+    "darkElixir": 0,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
    }
   ]
  },
@@ -70584,7 +70617,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "Friends Forever",
+  "clan": "ROYAL INDIAN'S",
   "th": 19,
   "entries": [
    {
@@ -123893,7 +123926,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "",
+  "clan": "insomniacs",
   "th": 17,
   "entries": [
    {
@@ -125235,7 +125268,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "امپراطوری",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
@@ -203073,6 +203106,28 @@
     "elixir": 1700175,
     "darkElixir": 6979,
     "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T05:57:59Z",
+    "gold": 1236209,
+    "elixir": 1525704,
+    "darkElixir": 10185,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T06:00:28Z",
+    "gold": 2008795,
+    "elixir": 1939181,
+    "darkElixir": 12871,
+    "battleTime": 101,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
