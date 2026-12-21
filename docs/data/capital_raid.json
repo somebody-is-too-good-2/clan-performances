@@ -2812,6 +2812,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "MD. NAHIDUL",
+  "tag": "#8JQR80YVV",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22670,
+  "avgLoot": 3778.3
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Blinne",
   "tag": "#GLCR9LCU2",
   "attacks": 6,
@@ -3001,19 +3014,6 @@
   "missed": 0,
   "loot": 20149,
   "avgLoot": 3358.2
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "MD. NAHIDUL",
-  "tag": "#8JQR80YVV",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 19753,
-  "avgLoot": 3950.6
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
