@@ -6598,6 +6598,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T08:48:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -52035,6 +52046,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 2
+   },
+   {
+    "time": "2026-12-21T08:47:55Z",
+    "gold": 788636,
+    "elixir": 720820,
+    "darkElixir": 14257,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-21T08:49:18Z",
+    "gold": 618178,
+    "elixir": 704185,
+    "darkElixir": 2547,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-21T08:50:27Z",
+    "gold": 383208,
+    "elixir": 1028960,
+    "darkElixir": 11811,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -71620,7 +71664,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "3 Star in SUN",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -77001,50 +77045,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T08:46:47Z",
-    "gold": 5149,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-19T08:48:11Z",
-    "gold": 0,
-    "elixir": 64765,
-    "darkElixir": 752,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-19T08:49:36Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-19T08:50:59Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
    {
     "time": "2026-11-19T08:52:24Z",
     "gold": 0,
