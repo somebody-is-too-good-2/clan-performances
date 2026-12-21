@@ -2925,6 +2925,19 @@
   "avgLoot": 3737.5
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "asianmaster8",
+  "tag": "#U0J88QLL",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22216,
+  "avgLoot": 5554.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -2988,6 +3001,19 @@
   "missed": null,
   "loot": 21555,
   "avgLoot": 3592.5
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Dark God",
+  "tag": "#G9CC8CRYJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21225,
+  "avgLoot": 3537.5
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
@@ -3196,19 +3222,6 @@
   "missed": 0,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "asianmaster8",
-  "tag": "#U0J88QLL",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10718,
-  "avgLoot": 5359.0
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
