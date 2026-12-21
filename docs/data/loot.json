@@ -4121,7 +4121,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -76037,28 +76037,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T03:38:13Z",
-    "gold": 501012,
-    "elixir": 585397,
-    "darkElixir": 7204,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T03:41:04Z",
-    "gold": 2098518,
-    "elixir": 394767,
-    "darkElixir": 11773,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T07:54:01Z",
     "gold": 347047,
     "elixir": 352136,
@@ -142904,6 +142882,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T03:40:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -190796,7 +190785,52 @@
   "name": "CHAMPION",
   "clan": "THE WARRIOR",
   "th": 15,
-  "entries": []
+  "entries": [
+   {
+    "time": "2026-12-21T03:38:02Z",
+    "gold": 640865,
+    "elixir": 451572,
+    "darkElixir": 3124,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-21T03:38:42Z",
+    "gold": 220629,
+    "elixir": 260775,
+    "darkElixir": 1152,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-21T03:39:33Z",
+    "gold": 644463,
+    "elixir": 381524,
+    "darkElixir": 3429,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-21T03:40:56Z",
+    "gold": 567142,
+    "elixir": 739034,
+    "darkElixir": 7427,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   }
+  ]
  },
  {
   "tag": "#PQPLQYPPQ",
