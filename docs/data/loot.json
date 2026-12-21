@@ -34433,6 +34433,17 @@
     "battleType": "ranked",
     "stars": 0,
     "destruction": 9
+   },
+   {
+    "time": "2026-12-21T18:37:54Z",
+    "gold": 414000,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -125482,6 +125493,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T18:37:30Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T18:41:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -128644,17 +128677,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-19T18:39:57Z",
-    "gold": 532254,
-    "elixir": 425635,
-    "darkElixir": 4119,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T11:49:10Z",
     "gold": 518551,
@@ -205685,7 +205707,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "قلب واحد1",
   "th": 15,
   "entries": [
    {
