@@ -23718,7 +23718,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -52255,6 +52255,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-21T09:06:55Z",
+    "gold": 1050988,
+    "elixir": 938946,
+    "darkElixir": 10600,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-21T09:08:07Z",
+    "gold": 1854867,
+    "elixir": 750320,
+    "darkElixir": 7547,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-21T09:09:35Z",
+    "gold": 370317,
+    "elixir": 246434,
+    "darkElixir": 10395,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
@@ -77221,39 +77254,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T09:07:48Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-19T09:09:11Z",
-    "gold": 291780,
-    "elixir": 349879,
-    "darkElixir": 8606,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 75
-   },
-   {
-    "time": "2026-11-19T09:10:34Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 238,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
    {
     "time": "2026-11-19T09:11:57Z",
     "gold": 0,
@@ -144068,17 +144068,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-19T09:09:11Z",
-    "gold": 1024000,
-    "elixir": 719238,
-    "darkElixir": 10310,
-    "battleTime": 159,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
-   {
     "time": "2026-11-19T09:25:28Z",
     "gold": 1024000,
     "elixir": 614400,
@@ -180781,7 +180770,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "عميد اسيا",
+  "clan": "وحوش",
   "th": 16,
   "entries": [
    {
@@ -184051,7 +184040,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "DĒMØÑ ÄBYSS",
+  "clan": "HAWAR",
   "th": 16,
   "entries": [
    {
