@@ -28889,7 +28889,7 @@
  {
   "tag": "#R0980PPU8",
   "name": "FanTong",
-  "clan": "",
+  "clan": "!ALASKA!",
   "th": 19,
   "entries": [
    {
@@ -132756,7 +132756,7 @@
  {
   "tag": "#PJQGUCGC2",
   "name": "SIDDHARTH",
-  "clan": "Req and leave",
+  "clan": "req",
   "th": 17,
   "entries": [
    {
@@ -156426,6 +156426,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-21T01:50:25Z",
+    "gold": 1024000,
+    "elixir": 863044,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -187334,6 +187345,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T01:48:34Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 132,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
