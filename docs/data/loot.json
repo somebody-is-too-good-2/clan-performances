@@ -4088,7 +4088,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -25002,7 +25002,7 @@
  {
   "tag": "#G9CC8CRYJ",
   "name": "Dark God",
-  "clan": "",
+  "clan": "G3’s Clan",
   "th": 19,
   "entries": [
    {
@@ -51056,6 +51056,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-21T06:38:21Z",
+    "gold": 1059512,
+    "elixir": 679530,
+    "darkElixir": 4670,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-21T06:39:48Z",
+    "gold": 1474238,
+    "elixir": 1434238,
+    "darkElixir": 10133,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-21T06:41:12Z",
+    "gold": 1030059,
+    "elixir": 829136,
+    "darkElixir": 8315,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -176136,7 +176169,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "الدولة الإسلام",
+  "clan": "فراشة",
   "th": 16,
   "entries": [
    {
@@ -213728,6 +213761,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T06:37:06Z",
+    "gold": 374053,
+    "elixir": 87966,
+    "darkElixir": 294,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },

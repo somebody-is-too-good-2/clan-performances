@@ -3393,6 +3393,19 @@
   "avgLoot": 215.0
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Amoo 2.0",
+  "tag": "#8JCLJLVLQ",
+  "attacks": 0,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
+ },
+ {
   "seasonId": "2026-10-09T07:00:00Z",
   "seasonStart": "2026-10-09T07:00:00Z",
   "state": "ended",
@@ -3895,6 +3908,19 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Utkarsh",
+  "tag": "#9YULCURQ8",
+  "attacks": 0,
+  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
