@@ -10904,7 +10904,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -58071,6 +58071,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-21T23:42:47Z",
+    "gold": 429348,
+    "elixir": 1166690,
+    "darkElixir": 3035,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-21T23:44:00Z",
+    "gold": 712735,
+    "elixir": 635430,
+    "darkElixir": 4796,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-21T23:45:41Z",
+    "gold": 1270883,
+    "elixir": 471813,
+    "darkElixir": 4648,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -114596,50 +114629,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-19T23:43:48Z",
-    "gold": 271059,
-    "elixir": 182342,
-    "darkElixir": 3431,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-19T23:44:16Z",
-    "gold": 178605,
-    "elixir": 325495,
-    "darkElixir": 5962,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-19T23:45:07Z",
-    "gold": 533212,
-    "elixir": 540532,
-    "darkElixir": 3502,
-    "battleTime": 42,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 79
-   },
-   {
-    "time": "2026-11-19T23:46:15Z",
-    "gold": 486551,
-    "elixir": 295051,
-    "darkElixir": 3361,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-19T23:47:51Z",
     "gold": 560149,
     "elixir": 503074,
@@ -143694,7 +143683,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "x.man.s",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -219509,6 +219498,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-21T23:42:29Z",
+    "gold": 423791,
+    "elixir": 190320,
+    "darkElixir": 1276,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
