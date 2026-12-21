@@ -47503,28 +47503,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T04:40:41Z",
-    "gold": 420567,
-    "elixir": 127590,
-    "darkElixir": 1174,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-19T04:41:24Z",
-    "gold": 1248682,
-    "elixir": 2040967,
-    "darkElixir": 11788,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
     "time": "2026-11-19T04:42:32Z",
     "gold": 306122,
     "elixir": 188567,
@@ -118190,6 +118168,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T04:39:26Z",
+    "gold": 497489,
+    "elixir": 878371,
+    "darkElixir": 14219,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -128787,13 +128776,24 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T04:39:35Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "درمانسرا",
+  "clan": "req",
   "th": 17,
   "entries": [
    {
@@ -143021,6 +143021,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T04:39:18Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 174,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -173447,7 +173458,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
