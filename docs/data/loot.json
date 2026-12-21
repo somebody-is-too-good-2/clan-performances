@@ -51232,6 +51232,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-21T07:02:36Z",
+    "gold": 904390,
+    "elixir": 893650,
+    "darkElixir": 5094,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-21T07:03:53Z",
+    "gold": 782115,
+    "elixir": 1162354,
+    "darkElixir": 10403,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-21T07:05:47Z",
+    "gold": 1080000,
+    "elixir": 763622,
+    "darkElixir": 14419,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -51241,39 +51274,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T07:02:59Z",
-    "gold": 547018,
-    "elixir": 373483,
-    "darkElixir": 5678,
-    "battleTime": 98,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T07:04:34Z",
-    "gold": 468405,
-    "elixir": 437463,
-    "darkElixir": 8368,
-    "battleTime": 95,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T07:05:55Z",
-    "gold": 737556,
-    "elixir": 384446,
-    "darkElixir": 11575,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 95
-   },
    {
     "time": "2026-11-19T07:06:46Z",
     "gold": 1689719,
@@ -59035,7 +59035,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -113826,7 +113826,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "CWL",
+  "clan": "Die Hard Allies",
   "th": 18,
   "entries": [
    {
@@ -142294,7 +142294,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "Syndicate",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -210913,17 +210913,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-19T07:05:00Z",
-    "gold": 178107,
-    "elixir": 116312,
-    "darkElixir": 146,
-    "battleTime": 66,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
    {
     "time": "2026-11-19T07:18:56Z",
     "gold": 40840,
