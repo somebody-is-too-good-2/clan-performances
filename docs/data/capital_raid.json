@@ -836,6 +836,19 @@
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Amoo",
+  "tag": "#Y8RLVRJR",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 33796,
+  "avgLoot": 5632.7
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Mochi",
   "tag": "#PP8CLJC2G",
   "attacks": 6,
@@ -2728,19 +2741,6 @@
   "missed": 2,
   "loot": 23309,
   "avgLoot": 5827.2
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Amoo",
-  "tag": "#Y8RLVRJR",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 23203,
-  "avgLoot": 5800.8
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",

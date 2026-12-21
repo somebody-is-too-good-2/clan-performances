@@ -4088,7 +4088,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -51001,6 +51001,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-21T06:31:24Z",
+    "gold": 1402491,
+    "elixir": 1077520,
+    "darkElixir": 5002,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-21T06:32:44Z",
+    "gold": 434478,
+    "elixir": 603531,
+    "darkElixir": 3127,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-21T06:33:42Z",
+    "gold": 2015400,
+    "elixir": 2051299,
+    "darkElixir": 12825,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-21T06:35:21Z",
+    "gold": 673319,
+    "elixir": 824433,
+    "darkElixir": 9249,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-21T06:36:29Z",
+    "gold": 2175952,
+    "elixir": 1186615,
+    "darkElixir": 7369,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
    }
   ]
  },
@@ -124246,7 +124301,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "MASTER FORCE",
+  "clan": "",
   "th": 17,
   "entries": []
  },
@@ -213658,6 +213713,17 @@
     "elixir": 509548,
     "darkElixir": 7497,
     "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T06:33:21Z",
+    "gold": 807018,
+    "elixir": 749479,
+    "darkElixir": 11173,
+    "battleTime": 103,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
