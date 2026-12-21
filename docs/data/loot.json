@@ -17855,6 +17855,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T13:32:15Z",
+    "gold": 1586043,
+    "elixir": 1216304,
+    "darkElixir": 12794,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -23683,6 +23694,17 @@
     "elixir": 2116751,
     "darkElixir": 14786,
     "battleTime": 143,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T13:34:02Z",
+    "gold": 2083947,
+    "elixir": 2212570,
+    "darkElixir": 17656,
+    "battleTime": 109,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -53836,6 +53858,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-21T13:31:55Z",
+    "gold": 1554350,
+    "elixir": 1557239,
+    "darkElixir": 6265,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-21T13:33:12Z",
+    "gold": 905003,
+    "elixir": 762906,
+    "darkElixir": 9236,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-21T13:34:18Z",
+    "gold": 1044336,
+    "elixir": 999358,
+    "darkElixir": 12623,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-21T13:35:47Z",
+    "gold": 2087077,
+    "elixir": 1542524,
+    "darkElixir": 12540,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -98609,17 +98675,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-19T13:32:47Z",
-    "gold": 414000,
-    "elixir": 621000,
-    "darkElixir": 10350,
-    "battleTime": 149,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 69
-   },
-   {
     "time": "2026-11-19T13:41:08Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -107804,6 +107859,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-21T13:33:41Z",
+    "gold": 35355,
+    "elixir": 39270,
+    "darkElixir": 10360,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T13:34:55Z",
+    "gold": 508023,
+    "elixir": 522321,
+    "darkElixir": 8002,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T13:36:26Z",
+    "gold": 1029676,
+    "elixir": 1377500,
+    "darkElixir": 3419,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -120878,39 +120966,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-19T13:32:56Z",
-    "gold": 1516055,
-    "elixir": 1852840,
-    "darkElixir": 1473,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 82
-   },
-   {
-    "time": "2026-11-19T13:33:41Z",
-    "gold": 1293165,
-    "elixir": 877172,
-    "darkElixir": 3902,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
-   {
-    "time": "2026-11-19T13:34:54Z",
-    "gold": 436017,
-    "elixir": 1467434,
-    "darkElixir": 7969,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T20:28:07Z",
     "gold": 428080,
@@ -155551,7 +155606,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "DiRtY SoUtH",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -184283,7 +184338,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "Avatar",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
