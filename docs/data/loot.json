@@ -83570,7 +83570,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "starboy",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
@@ -154325,7 +154325,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "Elevate",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -165018,6 +165018,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T01:32:59Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T01:35:45Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 133,
     "league": "",
     "battleType": "ranked",
     "stars": 3,

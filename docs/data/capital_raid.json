@@ -1131,6 +1131,19 @@
   "avgLoot": 5232.0
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Fortress",
+  "tag": "#Y2Q202JJJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 31216,
+  "avgLoot": 5202.7
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -2949,19 +2962,6 @@
   "missed": 0,
   "loot": 20149,
   "avgLoot": 3358.2
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Fortress",
-  "tag": "#Y2Q202JJJ",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 20071,
-  "avgLoot": 5017.8
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
