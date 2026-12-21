@@ -858,6 +858,19 @@
   "avgLoot": 5599.8
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "asianmaster8",
+  "tag": "#U0J88QLL",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 33590,
+  "avgLoot": 5598.3
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -1846,19 +1859,6 @@
   "avgLoot": 4499.3
  },
  {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "asianmaster8",
-  "tag": "#U0J88QLL",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 26961,
-  "avgLoot": 5392.2
- },
- {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2730,6 +2730,19 @@
   "avgLoot": 5827.2
  },
  {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Amoo",
+  "tag": "#Y8RLVRJR",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23203,
+  "avgLoot": 5800.8
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -3378,19 +3391,6 @@
   "missed": null,
   "loot": 215,
   "avgLoot": 215.0
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Amoo",
-  "tag": "#Y8RLVRJR",
-  "attacks": 0,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 0,
-  "avgLoot": null
  },
  {
   "seasonId": "2026-10-09T07:00:00Z",
