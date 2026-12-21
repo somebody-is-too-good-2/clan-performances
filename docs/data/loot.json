@@ -46083,7 +46083,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "",
+  "clan": "Severance",
   "th": 19,
   "entries": [
    {
@@ -52596,6 +52596,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-21T10:16:45Z",
+    "gold": 725772,
+    "elixir": 716137,
+    "darkElixir": 9293,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-21T10:18:31Z",
+    "gold": 1447736,
+    "elixir": 1410932,
+    "darkElixir": 2152,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-21T10:19:42Z",
+    "gold": 1247020,
+    "elixir": 1100403,
+    "darkElixir": 2915,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-21T10:21:32Z",
+    "gold": 725922,
+    "elixir": 543659,
+    "darkElixir": 370,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -72495,7 +72539,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "ROYAL INDIAN'S",
+  "clan": "HC!/ Nica 2",
   "th": 19,
   "entries": [
    {
