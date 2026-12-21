@@ -51265,6 +51265,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-21T07:07:21Z",
+    "gold": 821625,
+    "elixir": 1352052,
+    "darkElixir": 9816,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
    }
   ]
  },
@@ -51274,72 +51285,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T07:06:46Z",
-    "gold": 1689719,
-    "elixir": 698012,
-    "darkElixir": 8778,
-    "battleTime": 72,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T07:07:38Z",
-    "gold": 166756,
-    "elixir": 131356,
-    "darkElixir": 1205,
-    "battleTime": 84,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 60
-   },
-   {
-    "time": "2026-11-19T07:08:21Z",
-    "gold": 191066,
-    "elixir": 194508,
-    "darkElixir": 5253,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T07:09:14Z",
-    "gold": 477096,
-    "elixir": 506720,
-    "darkElixir": 5437,
-    "battleTime": 77,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T07:10:27Z",
-    "gold": 280231,
-    "elixir": 365027,
-    "darkElixir": 3892,
-    "battleTime": 117,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T07:11:07Z",
-    "gold": 561056,
-    "elixir": 716787,
-    "darkElixir": 8532,
-    "battleTime": 65,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T07:12:10Z",
     "gold": 1022882,
@@ -94748,7 +94693,7 @@
  {
   "tag": "#GQV8C2G0G",
   "name": "⚡Rush_SL⚡",
-  "clan": "3 Star in SUN",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -125999,7 +125944,7 @@
  {
   "tag": "#QJVQCQ9UL",
   "name": "J Hk",
-  "clan": "",
+  "clan": "Air flight 23",
   "th": 17,
   "entries": [
    {
@@ -183405,7 +183350,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "Reaper crew",
+  "clan": "",
   "th": 16,
   "entries": [
    {
