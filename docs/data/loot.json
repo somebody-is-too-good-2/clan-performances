@@ -25851,6 +25851,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-21T03:57:29Z",
+    "gold": 664903,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 91
    }
   ]
  },
@@ -105848,17 +105859,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-19T03:57:16Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T06:18:45Z",
     "gold": 593606,
     "elixir": 587010,
@@ -128743,6 +128743,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-21T03:59:30Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -142885,6 +142896,17 @@
    },
    {
     "time": "2026-12-21T03:53:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T04:01:39Z",
     "gold": 1035000,
     "elixir": 1035000,
     "darkElixir": 10350,
@@ -173315,7 +173337,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "Indra’s Realm",
+  "clan": "Req N Leave",
   "th": 16,
   "entries": [
    {
@@ -190994,6 +191016,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-21T03:59:34Z",
+    "gold": 685522,
+    "elixir": 454583,
+    "darkElixir": 5409,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-21T04:00:14Z",
+    "gold": 571578,
+    "elixir": 521306,
+    "darkElixir": 6508,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-21T04:00:57Z",
+    "gold": 319570,
+    "elixir": 386302,
+    "darkElixir": 1060,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-21T04:01:43Z",
+    "gold": 62676,
+    "elixir": 732045,
+    "darkElixir": 4276,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
