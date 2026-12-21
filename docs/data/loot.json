@@ -24265,7 +24265,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "SDIV",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -26078,6 +26078,182 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 103,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T19:39:32Z",
+    "gold": 1035000,
+    "elixir": 931980,
+    "darkElixir": 10350,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-21T19:44:54Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-21T19:47:23Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T19:50:19Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T19:53:19Z",
+    "gold": 865775,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-21T19:56:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T20:00:06Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 122,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T20:02:53Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-21T20:05:15Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-21T20:08:02Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 9371,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-21T20:11:10Z",
+    "gold": 858108,
+    "elixir": 728540,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-21T20:13:36Z",
+    "gold": 653628,
+    "elixir": 693209,
+    "darkElixir": 0,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-21T20:16:27Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T20:19:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-21T20:22:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T20:25:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -56762,6 +56938,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-21T20:23:16Z",
+    "gold": 1487333,
+    "elixir": 1133621,
+    "darkElixir": 3575,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-21T20:25:13Z",
+    "gold": 774659,
+    "elixir": 914760,
+    "darkElixir": 4492,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-21T20:26:33Z",
+    "gold": 1167571,
+    "elixir": 800407,
+    "darkElixir": 4044,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
    }
   ]
  },
@@ -64609,7 +64818,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "⚡COC LEGEND⚡",
+  "clan": "BORN TO WAR",
   "th": 19,
   "entries": [
    {
@@ -67872,6 +68081,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 38
+   },
+   {
+    "time": "2026-12-21T20:26:03Z",
+    "gold": 695160,
+    "elixir": 756185,
+    "darkElixir": 10609,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 48
+   },
+   {
+    "time": "2026-12-21T20:27:12Z",
+    "gold": 396742,
+    "elixir": 359417,
+    "darkElixir": 9662,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -98876,7 +99107,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "tabdk tabdk",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -138964,17 +139195,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-19T20:25:25Z",
-    "gold": 690413,
-    "elixir": 782671,
-    "darkElixir": 7033,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T20:27:57Z",
     "gold": 335621,
     "elixir": 344161,
@@ -167279,7 +167499,7 @@
  {
   "tag": "#82PL82QQ0",
   "name": "khamees864",
-  "clan": "ملوك الحروب ☠️",
+  "clan": "《AL-THREIA》",
   "th": 16,
   "entries": [
    {
@@ -169785,6 +170005,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-21T20:24:40Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
