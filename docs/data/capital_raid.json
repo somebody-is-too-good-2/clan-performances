@@ -2447,6 +2447,19 @@
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Dash",
+  "tag": "#J2JJLYYY",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 24504,
+  "avgLoot": 4084.0
+ },
+ {
+  "seasonId": "2026-12-18T07:00:00Z",
+  "seasonStart": "2026-12-18T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "liam",
   "tag": "#Y2L00Y9G",
@@ -3027,19 +3040,6 @@
   "missed": 0,
   "loot": 20149,
   "avgLoot": 3358.2
- },
- {
-  "seasonId": "2026-12-18T07:00:00Z",
-  "seasonStart": "2026-12-18T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Dash",
-  "tag": "#J2JJLYYY",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 19624,
-  "avgLoot": 3924.8
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",

@@ -47503,50 +47503,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T04:50:04Z",
-    "gold": 285163,
-    "elixir": 498106,
-    "darkElixir": 3361,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 83
-   },
-   {
-    "time": "2026-11-19T04:50:41Z",
-    "gold": 427045,
-    "elixir": 465997,
-    "darkElixir": 6826,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-19T04:51:25Z",
-    "gold": 498020,
-    "elixir": 488515,
-    "darkElixir": 1826,
-    "battleTime": 83,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 82
-   },
-   {
-    "time": "2026-11-19T04:51:53Z",
-    "gold": 190473,
-    "elixir": 252308,
-    "darkElixir": 15385,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-19T04:52:49Z",
     "gold": 1185859,
     "elixir": 1145765,
@@ -56539,17 +56495,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T04:51:59Z",
-    "gold": 188347,
-    "elixir": 429892,
-    "darkElixir": 2630,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
    {
     "time": "2026-11-19T04:53:05Z",
     "gold": 407285,
@@ -79682,17 +79627,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T04:50:26Z",
-    "gold": 385740,
-    "elixir": 428252,
-    "darkElixir": 4983,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
    {
     "time": "2026-11-19T04:53:16Z",
     "gold": 840591,
@@ -108759,17 +108693,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-19T04:49:44Z",
-    "gold": 674118,
-    "elixir": 619783,
-    "darkElixir": 7142,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T05:07:26Z",
     "gold": 1352858,
     "elixir": 156120,
@@ -128699,6 +128622,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T04:51:56Z",
+    "gold": 1024000,
+    "elixir": 819200,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -134642,6 +134576,17 @@
     "elixir": 576565,
     "darkElixir": 11941,
     "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T04:50:37Z",
+    "gold": 984588,
+    "elixir": 795171,
+    "darkElixir": 8489,
+    "battleTime": 132,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -154920,7 +154865,7 @@
  {
   "tag": "#GVP8LLG2L",
   "name": "FBI ZEQ !",
-  "clan": "free fire",
+  "clan": "TH12 FC GLOBAL",
   "th": 16,
   "entries": [
    {
