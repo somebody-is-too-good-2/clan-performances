@@ -13347,17 +13347,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T12:31:25Z",
-    "gold": 432605,
-    "elixir": 416761,
-    "darkElixir": 4493,
-    "battleTime": 68,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T12:33:20Z",
     "gold": 2305656,
     "elixir": 2359495,
@@ -53176,6 +53165,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-21T12:29:13Z",
+    "gold": 812910,
+    "elixir": 1216857,
+    "darkElixir": 10429,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-21T12:30:23Z",
+    "gold": 834861,
+    "elixir": 683749,
+    "darkElixir": 6898,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-21T12:31:32Z",
+    "gold": 1167552,
+    "elixir": 1627986,
+    "darkElixir": 5602,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -89244,6 +89266,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-21T12:29:49Z",
+    "gold": 1113436,
+    "elixir": 490290,
+    "darkElixir": 4027,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T12:31:18Z",
+    "gold": 1134535,
+    "elixir": 1120959,
+    "darkElixir": 13686,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -143369,7 +143413,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "THE WARRIOR",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -183425,7 +183469,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "فرسان سوريا",
+  "clan": "My {Vip}Clane",
   "th": 16,
   "entries": [
    {
@@ -214748,6 +214792,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-21T12:27:41Z",
+    "gold": 214130,
+    "elixir": 67570,
+    "darkElixir": 3878,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T12:29:38Z",
+    "gold": 268840,
+    "elixir": 365183,
+    "darkElixir": 8774,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
