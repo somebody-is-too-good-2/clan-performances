@@ -3188,7 +3188,7 @@
  {
   "tag": "#GPQVGYJYC",
   "name": "AL|£Ñ Z©",
-  "clan": "西瓜比巴卜之战营",
+  "clan": "9325先锋队",
   "th": 19,
   "entries": [
    {
@@ -53432,7 +53432,7 @@
  {
   "tag": "#GGGYYYQ2",
   "name": "Mir The Meerkat",
-  "clan": "The Great One",
+  "clan": "Cynic",
   "th": 19,
   "entries": [
    {
@@ -87826,7 +87826,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "REQ",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -128749,7 +128749,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "شب",
+  "clan": "درمانسرا",
   "th": 17,
   "entries": [
    {
@@ -190828,6 +190828,39 @@
     "league": "",
     "battleType": "homeVillage",
     "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-21T03:44:42Z",
+    "gold": 227894,
+    "elixir": 221023,
+    "darkElixir": 2719,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-21T03:45:16Z",
+    "gold": 925419,
+    "elixir": 445495,
+    "darkElixir": 6906,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-21T03:45:50Z",
+    "gold": 536943,
+    "elixir": 516438,
+    "darkElixir": 4711,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
     "destruction": 52
    }
   ]
