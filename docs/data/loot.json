@@ -10613,7 +10613,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Vatang 2.0",
+  "clan": "海底都市ルルイエ",
   "th": 19,
   "entries": [
    {
@@ -52398,6 +52398,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-21T09:29:05Z",
+    "gold": 1261743,
+    "elixir": 912919,
+    "darkElixir": 8009,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-21T09:30:09Z",
+    "gold": 1129365,
+    "elixir": 1335264,
+    "darkElixir": 9260,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-21T09:31:22Z",
+    "gold": 757720,
+    "elixir": 805212,
+    "darkElixir": 3774,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
