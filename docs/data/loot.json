@@ -25246,6 +25246,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T15:30:05Z",
+    "gold": 1659734,
+    "elixir": 2063080,
+    "darkElixir": 12129,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -54760,6 +54771,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-21T15:27:09Z",
+    "gold": 629660,
+    "elixir": 1043403,
+    "darkElixir": 8347,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-21T15:28:31Z",
+    "gold": 894972,
+    "elixir": 948004,
+    "darkElixir": 7270,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-21T15:30:00Z",
+    "gold": 637992,
+    "elixir": 847269,
+    "darkElixir": 9824,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -157115,7 +157159,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "Request",
+  "clan": "Dark Night..",
   "th": 16,
   "entries": [
    {
