@@ -1478,7 +1478,7 @@
  {
   "tag": "#LY9R0PCJU",
   "name": "Afas",
-  "clan": "Payitaht",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -25209,6 +25209,17 @@
     "elixir": 1857568,
     "darkElixir": 10951,
     "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T15:18:56Z",
+    "gold": 955285,
+    "elixir": 703543,
+    "darkElixir": 8935,
+    "battleTime": 66,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -54661,6 +54672,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-21T15:17:03Z",
+    "gold": 482971,
+    "elixir": 906331,
+    "darkElixir": 5172,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-21T15:19:36Z",
+    "gold": 1176842,
+    "elixir": 746865,
+    "darkElixir": 11283,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-21T15:20:59Z",
+    "gold": 1036753,
+    "elixir": 1173199,
+    "darkElixir": 11331,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -57254,39 +57298,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T15:20:55Z",
-    "gold": 474059,
-    "elixir": 501065,
-    "darkElixir": 5117,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 65
-   },
-   {
-    "time": "2026-11-19T15:21:23Z",
-    "gold": 362896,
-    "elixir": 492137,
-    "darkElixir": 5888,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 80
-   },
-   {
-    "time": "2026-11-19T15:21:45Z",
-    "gold": 959819,
-    "elixir": 857630,
-    "darkElixir": 11926,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 89
-   },
    {
     "time": "2026-11-19T15:22:05Z",
     "gold": 634273,
@@ -62835,7 +62846,7 @@
  {
   "tag": "#QQCJJ8U2V",
   "name": "Mr.Timefail",
-  "clan": "BENCH GANG COC",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -74389,7 +74400,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "亗 Nirvana 亗",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -182187,7 +182198,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Moon whispers",
+  "clan": "شـواࢪع بغداديه✨",
   "th": 16,
   "entries": [
    {
@@ -204652,7 +204663,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "دردشه",
+  "clan": "",
   "th": 15,
   "entries": [
    {
