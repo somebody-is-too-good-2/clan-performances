@@ -22304,6 +22304,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-21T16:10:18Z",
+    "gold": 1802460,
+    "elixir": 1763280,
+    "darkElixir": 10000,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
    }
   ]
  },
@@ -55112,6 +55123,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-21T16:06:31Z",
+    "gold": 1033251,
+    "elixir": 603340,
+    "darkElixir": 4340,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-21T16:08:47Z",
+    "gold": 953475,
+    "elixir": 690365,
+    "darkElixir": 3506,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-21T16:10:04Z",
+    "gold": 521503,
+    "elixir": 691107,
+    "darkElixir": 6801,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-21T16:11:27Z",
+    "gold": 115246,
+    "elixir": 473077,
+    "darkElixir": 621,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 21
    }
   ]
  },
@@ -86149,7 +86204,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "",
+  "clan": "Clan #2LV900YQR",
   "th": 19,
   "entries": [
    {
@@ -161274,7 +161329,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "MYM MONSTER",
+  "clan": "Gulab Jamun",
   "th": 16,
   "entries": [
    {
