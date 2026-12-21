@@ -87914,7 +87914,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "ELITE SPEC OPS",
+  "clan": "REQ",
   "th": 19,
   "entries": [
    {
@@ -112632,28 +112632,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-19T03:18:10Z",
-    "gold": 657675,
-    "elixir": 275242,
-    "darkElixir": 4549,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 68
-   },
-   {
-    "time": "2026-11-19T03:20:39Z",
-    "gold": 1067709,
-    "elixir": 1360213,
-    "darkElixir": 8515,
-    "battleTime": 98,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T04:29:34Z",
     "gold": 462444,
@@ -142970,6 +142948,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T03:19:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -153511,7 +153500,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "",
+  "clan": "DiRtY SoUtH",
   "th": 16,
   "entries": [
    {
