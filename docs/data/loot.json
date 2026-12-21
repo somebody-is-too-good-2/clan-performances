@@ -1478,7 +1478,7 @@
  {
   "tag": "#LY9R0PCJU",
   "name": "Afas",
-  "clan": "",
+  "clan": "fbsm ggs",
   "th": 19,
   "entries": [
    {
@@ -25220,6 +25220,28 @@
     "elixir": 703543,
     "darkElixir": 8935,
     "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T15:22:19Z",
+    "gold": 2111684,
+    "elixir": 1711691,
+    "darkElixir": 11953,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-21T15:24:41Z",
+    "gold": 378274,
+    "elixir": 2019561,
+    "darkElixir": 13801,
+    "battleTime": 56,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -54705,6 +54727,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-21T15:22:18Z",
+    "gold": 1456404,
+    "elixir": 1947398,
+    "darkElixir": 13338,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-21T15:23:39Z",
+    "gold": 808555,
+    "elixir": 815694,
+    "darkElixir": 1576,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-21T15:25:01Z",
+    "gold": 1021472,
+    "elixir": 1186384,
+    "darkElixir": 7881,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -57298,61 +57353,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T15:22:05Z",
-    "gold": 634273,
-    "elixir": 643347,
-    "darkElixir": 6761,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-19T15:22:27Z",
-    "gold": 956009,
-    "elixir": 399234,
-    "darkElixir": 8232,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 90
-   },
-   {
-    "time": "2026-11-19T15:22:55Z",
-    "gold": 646505,
-    "elixir": 2363788,
-    "darkElixir": 16925,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
-    "time": "2026-11-19T15:23:20Z",
-    "gold": 396554,
-    "elixir": 418359,
-    "darkElixir": 3895,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-19T15:24:14Z",
-    "gold": 407462,
-    "elixir": 771075,
-    "darkElixir": 4033,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T15:09:49Z",
     "gold": 1805993,
@@ -157115,7 +157115,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "VΛNGUΛRD",
+  "clan": "Request",
   "th": 16,
   "entries": [
    {
