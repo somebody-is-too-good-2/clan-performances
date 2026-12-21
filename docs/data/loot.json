@@ -223,17 +223,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T16:26:55Z",
-    "gold": 1441639,
-    "elixir": 1441714,
-    "darkElixir": 3264,
-    "battleTime": 83,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T16:53:22Z",
     "gold": 1985912,
     "elixir": 2022174,
@@ -13688,17 +13677,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T16:23:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 127,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T16:31:04Z",
     "gold": 1035000,
     "elixir": 914835,
@@ -22469,6 +22447,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-21T16:22:01Z",
+    "gold": 1088068,
+    "elixir": 1814096,
+    "darkElixir": 10827,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-21T16:22:30Z",
+    "gold": 150917,
+    "elixir": 129845,
+    "darkElixir": 1227,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-21T16:22:57Z",
+    "gold": 856330,
+    "elixir": 267130,
+    "darkElixir": 45,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-21T16:23:40Z",
+    "gold": 832193,
+    "elixir": 805887,
+    "darkElixir": 8015,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-21T16:25:26Z",
+    "gold": 505069,
+    "elixir": 560222,
+    "darkElixir": 7411,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -25466,6 +25499,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-21T16:21:41Z",
+    "gold": 405293,
+    "elixir": 379583,
+    "darkElixir": 3891,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-21T16:22:15Z",
+    "gold": 321347,
+    "elixir": 207103,
+    "darkElixir": 6288,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -27289,28 +27344,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T16:22:18Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 141,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T16:25:43Z",
-    "gold": 693209,
-    "elixir": 931500,
-    "darkElixir": 4657,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 91
-   },
    {
     "time": "2026-11-19T16:28:39Z",
     "gold": 1035000,
@@ -40356,7 +40389,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "HamzyGaming",
+  "clan": "Kawa⚡Cult",
   "th": 19,
   "entries": [
    {
@@ -55376,6 +55409,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-21T16:21:23Z",
+    "gold": 1878323,
+    "elixir": 1844756,
+    "darkElixir": 11332,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-21T16:23:03Z",
+    "gold": 931573,
+    "elixir": 1336980,
+    "darkElixir": 8161,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-21T16:25:19Z",
+    "gold": 839135,
+    "elixir": 1488202,
+    "darkElixir": 8282,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-21T16:26:07Z",
+    "gold": 1777505,
+    "elixir": 2189884,
+    "darkElixir": 11698,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
    }
   ]
  },
@@ -80343,50 +80420,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T16:22:12Z",
-    "gold": 0,
-    "elixir": 4464,
-    "darkElixir": 0,
-    "battleTime": 49,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-19T16:23:33Z",
-    "gold": 12304,
-    "elixir": 338901,
-    "darkElixir": 107,
-    "battleTime": 49,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-19T16:24:54Z",
-    "gold": 107087,
-    "elixir": 4718,
-    "darkElixir": 372,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 41
-   },
-   {
-    "time": "2026-11-19T16:26:16Z",
-    "gold": 550602,
-    "elixir": 411744,
-    "darkElixir": 5235,
-    "battleTime": 55,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
     "time": "2026-11-19T16:27:38Z",
     "gold": 0,
     "elixir": 0,
@@ -97578,7 +97611,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "THE CHOKERs",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -205697,20 +205730,9 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "MYM MONSTER",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-19T15:51:27Z",
-    "gold": 480572,
-    "elixir": 446466,
-    "darkElixir": 8240,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 52
-   },
    {
     "time": "2026-11-20T01:54:32Z",
     "gold": 1023000,
