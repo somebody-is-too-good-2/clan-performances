@@ -22293,6 +22293,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-21T16:02:56Z",
+    "gold": 111642,
+    "elixir": 82242,
+    "darkElixir": 63,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -55079,6 +55090,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-21T16:03:19Z",
+    "gold": 623539,
+    "elixir": 647437,
+    "darkElixir": 12989,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-21T16:05:23Z",
+    "gold": 650306,
+    "elixir": 1004867,
+    "darkElixir": 3282,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -68469,17 +68502,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T16:02:41Z",
-    "gold": 1109932,
-    "elixir": 1629976,
-    "darkElixir": 4223,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
    {
     "time": "2026-11-19T20:29:13Z",
     "gold": 1174022,
@@ -86127,7 +86149,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "CANADA ELITE",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -127494,7 +127516,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "BARUD",
   "th": 17,
   "entries": [
    {
@@ -161013,7 +161035,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "Dead Locks",
+  "clan": "Mercury Esport",
   "th": 16,
   "entries": [
    {
