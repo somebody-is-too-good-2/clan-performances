@@ -53143,6 +53143,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-21T12:22:38Z",
+    "gold": 1339369,
+    "elixir": 1213774,
+    "darkElixir": 5086,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-21T12:24:03Z",
+    "gold": 784083,
+    "elixir": 772583,
+    "darkElixir": 4974,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-21T12:25:36Z",
+    "gold": 1086494,
+    "elixir": 1290687,
+    "darkElixir": 9435,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
@@ -79907,7 +79940,7 @@
  {
   "tag": "#LLV2JP2CP",
   "name": "sq",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -156874,7 +156907,7 @@
  {
   "tag": "#9J8V2UL2Y",
   "name": "Gasai-yuno",
-  "clan": "back to back",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -214704,6 +214737,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-21T12:24:42Z",
+    "gold": 531126,
+    "elixir": 678521,
+    "darkElixir": 4229,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
    }
   ]
  },
