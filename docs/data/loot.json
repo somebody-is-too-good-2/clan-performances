@@ -26802,6 +26802,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-21T02:10:57Z",
+    "gold": 452731,
+    "elixir": 124583,
+    "darkElixir": 5535,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -51025,17 +51036,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T02:11:02Z",
-    "gold": 126543,
-    "elixir": 544218,
-    "darkElixir": 9374,
-    "battleTime": 109,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T02:16:12Z",
     "gold": 535586,
     "elixir": 529517,
@@ -60330,7 +60330,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "The Grenadier",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -154314,7 +154314,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "FiLtHy SoUtH",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -164156,6 +164156,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-21T02:08:14Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-21T02:11:39Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -186687,7 +186709,7 @@
  {
   "tag": "#8JCLJLVLQ",
   "name": "Amoo 2.0",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -205132,7 +205154,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "CWL Mester",
+  "clan": "Uprising Rivals",
   "th": 14,
   "entries": [
    {
