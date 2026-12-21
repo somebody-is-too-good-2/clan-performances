@@ -6642,6 +6642,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T09:05:37Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -52200,6 +52211,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-21T09:02:03Z",
+    "gold": 1274469,
+    "elixir": 696541,
+    "darkElixir": 6733,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-21T09:03:16Z",
+    "gold": 763775,
+    "elixir": 817537,
+    "darkElixir": 5763,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-21T09:04:39Z",
+    "gold": 847177,
+    "elixir": 784530,
+    "darkElixir": 9044,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-21T09:05:38Z",
+    "gold": 783432,
+    "elixir": 958799,
+    "darkElixir": 12968,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -77167,50 +77222,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T09:02:12Z",
-    "gold": 0,
-    "elixir": 3800,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-19T09:03:36Z",
-    "gold": 0,
-    "elixir": 115798,
-    "darkElixir": 0,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 25
-   },
-   {
-    "time": "2026-11-19T09:05:00Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 268,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
-    "time": "2026-11-19T09:06:23Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
-   {
     "time": "2026-11-19T09:07:48Z",
     "gold": 0,
     "elixir": 0,
@@ -95111,7 +95122,7 @@
  {
   "tag": "#GQV8C2G0G",
   "name": "⚡Rush_SL⚡",
-  "clan": "",
+  "clan": "Silent Demon",
   "th": 19,
   "entries": [
    {
