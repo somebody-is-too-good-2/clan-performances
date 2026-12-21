@@ -28927,6 +28927,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-21T21:00:28Z",
+    "gold": 871133,
+    "elixir": 462600,
+    "darkElixir": 2691,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-21T21:01:26Z",
+    "gold": 168287,
+    "elixir": 371087,
+    "darkElixir": 2000,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 41
    }
   ]
  },
@@ -57092,6 +57114,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-21T20:58:23Z",
+    "gold": 1150431,
+    "elixir": 721000,
+    "darkElixir": 6918,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-21T20:59:57Z",
+    "gold": 1163400,
+    "elixir": 1016818,
+    "darkElixir": 7978,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-21T21:01:20Z",
+    "gold": 1258363,
+    "elixir": 1119779,
+    "darkElixir": 9197,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -186770,7 +186825,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "BALOOCH",
+  "clan": "آریایی ها",
   "th": 16,
   "entries": [
    {
@@ -206595,28 +206650,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-19T20:57:28Z",
-    "gold": 10544,
-    "elixir": 86687,
-    "darkElixir": 7856,
-    "battleTime": 2,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 13
-   },
-   {
-    "time": "2026-11-19T21:00:43Z",
-    "gold": 809600,
-    "elixir": 1012000,
-    "darkElixir": 10240,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
    {
     "time": "2026-11-19T21:03:39Z",
     "gold": 1012000,
