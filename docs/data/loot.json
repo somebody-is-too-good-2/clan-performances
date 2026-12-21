@@ -1721,17 +1721,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T01:40:35Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 153,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T03:49:43Z",
     "gold": 175709,
     "elixir": 828000,
@@ -154325,7 +154314,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "",
+  "clan": "FiLtHy SoUtH",
   "th": 16,
   "entries": [
    {
@@ -156389,6 +156378,28 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T01:37:02Z",
+    "gold": 819200,
+    "elixir": 819200,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-21T01:39:57Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 130,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -165040,6 +165051,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T01:38:52Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 154,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -187261,6 +187283,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T01:38:44Z",
+    "gold": 820000,
+    "elixir": 1025000,
+    "darkElixir": 2064,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
