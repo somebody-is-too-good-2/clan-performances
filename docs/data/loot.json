@@ -132756,7 +132756,7 @@
  {
   "tag": "#PJQGUCGC2",
   "name": "SIDDHARTH",
-  "clan": "Req and Leave",
+  "clan": "Req N Leave",
   "th": 17,
   "entries": [
    {
@@ -137200,7 +137200,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "Strangе War™️",
+  "clan": "AlphaPerpetua™",
   "th": 17,
   "entries": [
    {
@@ -164134,6 +164134,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T02:00:34Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
