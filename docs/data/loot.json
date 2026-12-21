@@ -3361,7 +3361,7 @@
  {
   "tag": "#GPQVGYJYC",
   "name": "AL|£Ñ Z©",
-  "clan": "西瓜比巴卜之战营",
+  "clan": "9325先锋队",
   "th": 19,
   "entries": [
    {
@@ -54122,6 +54122,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-21T14:18:06Z",
+    "gold": 1247993,
+    "elixir": 240529,
+    "darkElixir": 12924,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-21T14:19:31Z",
+    "gold": 598308,
+    "elixir": 926473,
+    "darkElixir": 9263,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-21T14:21:01Z",
+    "gold": 874890,
+    "elixir": 514884,
+    "darkElixir": 11182,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -85318,6 +85351,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T14:21:23Z",
+    "gold": 1850574,
+    "elixir": 1610806,
+    "darkElixir": 9803,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -101513,6 +101557,17 @@
     "elixir": 2007030,
     "darkElixir": 13033,
     "battleTime": 138,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-21T14:21:03Z",
+    "gold": 1922005,
+    "elixir": 1969656,
+    "darkElixir": 13716,
+    "battleTime": 153,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -128729,7 +128784,7 @@
  {
   "tag": "#QQ0Q89JRG",
   "name": "L-KillerAqua",
-  "clan": "winter cup th17",
+  "clan": "",
   "th": 17,
   "entries": [
    {
