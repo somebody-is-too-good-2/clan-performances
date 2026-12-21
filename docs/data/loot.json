@@ -1478,7 +1478,7 @@
  {
   "tag": "#LY9R0PCJU",
   "name": "Afas",
-  "clan": "",
+  "clan": "Payitaht",
   "th": 19,
   "entries": [
    {
@@ -54881,6 +54881,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-21T15:41:41Z",
+    "gold": 576835,
+    "elixir": 763982,
+    "darkElixir": 2714,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-21T15:43:09Z",
+    "gold": 1715919,
+    "elixir": 1715919,
+    "darkElixir": 12683,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-21T15:44:03Z",
+    "gold": 1018925,
+    "elixir": 699811,
+    "darkElixir": 11127,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-21T15:45:44Z",
+    "gold": 470980,
+    "elixir": 1002732,
+    "darkElixir": 8393,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-21T15:46:40Z",
+    "gold": 1373397,
+    "elixir": 993960,
+    "darkElixir": 10800,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
    }
   ]
  },
@@ -93756,28 +93811,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-19T15:43:04Z",
-    "gold": 1994582,
-    "elixir": 2089268,
-    "darkElixir": 17232,
-    "battleTime": 70,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T15:44:37Z",
-    "gold": 1954407,
-    "elixir": 2582361,
-    "darkElixir": 20169,
-    "battleTime": 79,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T15:46:55Z",
     "gold": 2377248,
@@ -157192,7 +157225,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "VΛNGUΛRD",
+  "clan": "B N J CLAN",
   "th": 16,
   "entries": [
    {
