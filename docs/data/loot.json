@@ -64911,7 +64911,7 @@
  {
   "tag": "#CQ920RP2",
   "name": "Nico",
-  "clan": "REQ N REQ N GO",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -111043,6 +111043,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T19:56:20Z",
+    "gold": 820000,
+    "elixir": 410000,
+    "darkElixir": 8256,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 86
    }
   ]
  },
@@ -135005,6 +135016,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 30
+   },
+   {
+    "time": "2026-12-21T19:51:17Z",
+    "gold": 738476,
+    "elixir": 496452,
+    "darkElixir": 7332,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 49
    }
   ]
  },
@@ -157334,7 +157356,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "isp",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
@@ -180583,7 +180605,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "فراشة",
+  "clan": "الدولة الإسلام",
   "th": 16,
   "entries": [
    {
