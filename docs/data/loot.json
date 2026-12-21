@@ -117719,17 +117719,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-19T00:43:27Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T00:47:05Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -138488,7 +138477,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "لمه شرقيه",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -164824,6 +164813,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T00:45:16Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -181567,7 +181567,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "korosh kabir",
+  "clan": "oxygen",
   "th": 16,
   "entries": [
    {
