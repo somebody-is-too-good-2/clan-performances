@@ -62323,6 +62323,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-21T00:18:43Z",
+    "gold": 1542102,
+    "elixir": 1762052,
+    "darkElixir": 11970,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-21T00:20:12Z",
+    "gold": 1017515,
+    "elixir": 746126,
+    "darkElixir": 12048,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -131536,6 +131558,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 38
+   },
+   {
+    "time": "2026-12-21T00:18:18Z",
+    "gold": 1455116,
+    "elixir": 1279010,
+    "darkElixir": 11991,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 32
    }
   ]
  },
@@ -154237,7 +154270,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "DiRtY SoUtH",
+  "clan": "",
   "th": 16,
   "entries": [
    {
