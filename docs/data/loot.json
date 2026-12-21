@@ -223,17 +223,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T07:47:15Z",
-    "gold": 1080629,
-    "elixir": 1018444,
-    "darkElixir": 9663,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T16:26:55Z",
     "gold": 1441639,
     "elixir": 1441714,
@@ -10475,6 +10464,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-21T07:47:53Z",
+    "gold": 487297,
+    "elixir": 1170662,
+    "darkElixir": 10396,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-21T07:49:51Z",
+    "gold": 615202,
+    "elixir": 1202547,
+    "darkElixir": 6281,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -51584,6 +51595,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-21T07:48:16Z",
+    "gold": 956053,
+    "elixir": 1432073,
+    "darkElixir": 12958,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-21T07:49:48Z",
+    "gold": 920282,
+    "elixir": 1691598,
+    "darkElixir": 3715,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -158638,7 +158671,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "THE WARRIOR",
+  "clan": "Gulab Jamun",
   "th": 16,
   "entries": [
    {
