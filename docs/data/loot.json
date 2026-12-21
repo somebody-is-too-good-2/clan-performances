@@ -53286,6 +53286,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-21T13:07:09Z",
+    "gold": 1401925,
+    "elixir": 1441925,
+    "darkElixir": 10030,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-21T13:09:17Z",
+    "gold": 467586,
+    "elixir": 1030196,
+    "darkElixir": 7743,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -92173,28 +92195,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T13:07:09Z",
-    "gold": 2111299,
-    "elixir": 2111320,
-    "darkElixir": 12123,
-    "battleTime": 109,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T13:11:22Z",
-    "gold": 2727415,
-    "elixir": 2798472,
-    "darkElixir": 19738,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T13:15:13Z",
     "gold": 2159629,
     "elixir": 2173830,
@@ -115209,7 +115209,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "史上最強火力防守村部落衝突16",
+  "clan": "فرسان الجزيرة",
   "th": 18,
   "entries": [
    {
@@ -180639,7 +180639,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "العراق",
+  "clan": "",
   "th": 16,
   "entries": [
    {
