@@ -13152,17 +13152,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-19T10:23:18Z",
-    "gold": 522103,
-    "elixir": 1752723,
-    "darkElixir": 11073,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-19T10:24:50Z",
     "gold": 1981731,
     "elixir": 1986569,
@@ -52640,6 +52629,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-21T10:23:05Z",
+    "gold": 713918,
+    "elixir": 587240,
+    "darkElixir": 8200,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 84
    }
   ]
  },
@@ -123422,7 +123422,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "neymar Jr amir",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -157748,7 +157748,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "LaureTole OGs",
+  "clan": "",
   "th": 16,
   "entries": [
    {
