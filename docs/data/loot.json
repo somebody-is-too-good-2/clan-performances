@@ -23575,7 +23575,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -51331,6 +51331,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-21T07:18:23Z",
+    "gold": 665982,
+    "elixir": 769752,
+    "darkElixir": 4622,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-21T07:19:08Z",
+    "gold": 1336711,
+    "elixir": 1458571,
+    "darkElixir": 8099,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-21T07:20:35Z",
+    "gold": 1285908,
+    "elixir": 1331977,
+    "darkElixir": 11810,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
    }
   ]
  },
@@ -64723,6 +64756,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-21T07:17:44Z",
+    "gold": 621000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-21T07:21:08Z",
+    "gold": 765418,
+    "elixir": 398931,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
@@ -118165,6 +118220,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-21T07:16:53Z",
+    "gold": 1520213,
+    "elixir": 1505865,
+    "darkElixir": 13344,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -196914,6 +196980,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-21T07:20:38Z",
+    "gold": 699404,
+    "elixir": 1701941,
+    "darkElixir": 10883,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -210847,17 +210924,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-19T07:18:56Z",
-    "gold": 40840,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 2
-   },
    {
     "time": "2026-11-19T18:06:52Z",
     "gold": 1936,
