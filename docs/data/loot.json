@@ -52648,6 +52648,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-21T11:07:30Z",
+    "gold": 1877742,
+    "elixir": 1014110,
+    "darkElixir": 14803,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-21T11:08:48Z",
+    "gold": 875584,
+    "elixir": 825892,
+    "darkElixir": 6851,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-21T11:10:27Z",
+    "gold": 1094032,
+    "elixir": 783558,
+    "darkElixir": 86,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -179814,7 +179847,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "الرحيبة تجمعنا",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
@@ -201393,39 +201426,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-19T11:07:53Z",
-    "gold": 976000,
-    "elixir": 976000,
-    "darkElixir": 10030,
-    "battleTime": 112,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T11:09:30Z",
-    "gold": 976000,
-    "elixir": 976000,
-    "darkElixir": 10030,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T11:10:58Z",
-    "gold": 780800,
-    "elixir": 585600,
-    "darkElixir": 2006,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 50
-   },
    {
     "time": "2026-11-19T11:13:04Z",
     "gold": 976000,
