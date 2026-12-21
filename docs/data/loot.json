@@ -10687,7 +10687,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -62345,6 +62345,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-21T00:21:36Z",
+    "gold": 1445424,
+    "elixir": 2258432,
+    "darkElixir": 6173,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -129684,7 +129695,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "درمانسرا",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -134636,28 +134647,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-19T00:22:51Z",
-    "gold": 355964,
-    "elixir": 714011,
-    "darkElixir": 10380,
-    "battleTime": 139,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-19T00:24:36Z",
-    "gold": 250568,
-    "elixir": 431389,
-    "darkElixir": 3308,
-    "battleTime": 103,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-19T02:49:36Z",
     "gold": 510445,
@@ -181512,7 +181501,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "ارتش سرخ زاهدان",
+  "clan": "cokor",
   "th": 16,
   "entries": [
    {
