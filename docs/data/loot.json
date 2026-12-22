@@ -72769,6 +72769,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T06:34:16Z",
+    "gold": 685632,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 89
    }
   ]
  },
@@ -80529,7 +80540,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "",
+  "clan": "Oblivion Bound",
   "th": 19,
   "entries": [
    {
@@ -97472,39 +97483,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T06:33:32Z",
-    "gold": 1874457,
-    "elixir": 1874464,
-    "darkElixir": 1990,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T06:35:24Z",
-    "gold": 1808309,
-    "elixir": 1463561,
-    "darkElixir": 7826,
-    "battleTime": 96,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
-    "time": "2026-11-20T06:36:39Z",
-    "gold": 1923182,
-    "elixir": 1876515,
-    "darkElixir": 11997,
-    "battleTime": 89,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T06:38:56Z",
     "gold": 2010336,
     "elixir": 1645726,
@@ -113640,6 +113618,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T06:33:35Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 130,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -181854,7 +181843,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "ULER KERES",
+  "clan": "",
   "th": 16,
   "entries": [
    {
