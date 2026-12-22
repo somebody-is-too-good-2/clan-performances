@@ -72714,6 +72714,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-22T06:17:33Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T06:21:00Z",
+    "gold": 924084,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -97417,17 +97439,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T06:21:13Z",
-    "gold": 1823776,
-    "elixir": 1482852,
-    "darkElixir": 9232,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 85
-   },
-   {
     "time": "2026-11-20T06:23:03Z",
     "gold": 2599301,
     "elixir": 2647746,
@@ -112468,17 +112479,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-20T06:18:45Z",
-    "gold": 593606,
-    "elixir": 587010,
-    "darkElixir": 6050,
-    "battleTime": 90,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T12:10:21Z",
     "gold": 0,
@@ -159418,7 +159418,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "isp",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
@@ -208323,17 +208323,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-20T06:18:12Z",
-    "gold": 1023000,
-    "elixir": 843040,
-    "darkElixir": 10300,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
    {
     "time": "2026-11-20T07:36:04Z",
     "gold": 888416,
