@@ -4390,7 +4390,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "Dark Knight",
   "th": 19,
   "entries": [
    {
@@ -28707,6 +28707,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 16
+   },
+   {
+    "time": "2026-12-22T17:15:05Z",
+    "gold": 1319300,
+    "elixir": 1236181,
+    "darkElixir": 10951,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
@@ -59696,6 +59707,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-22T17:17:51Z",
+    "gold": 1293305,
+    "elixir": 739177,
+    "darkElixir": 3672,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-22T17:20:03Z",
+    "gold": 829034,
+    "elixir": 1287080,
+    "darkElixir": 12416,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -73935,6 +73968,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-22T17:16:15Z",
+    "gold": 376740,
+    "elixir": 395344,
+    "darkElixir": 4500,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-22T17:17:41Z",
+    "gold": 543053,
+    "elixir": 774657,
+    "darkElixir": 7069,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-22T17:18:13Z",
+    "gold": 701135,
+    "elixir": 678454,
+    "darkElixir": 6170,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
    }
   ]
  },
@@ -91995,28 +92061,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T17:17:16Z",
-    "gold": 1035000,
-    "elixir": 994898,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
-   {
-    "time": "2026-11-20T17:20:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T17:23:48Z",
     "gold": 1035000,
@@ -187110,7 +187154,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "عاشقين سوريه",
+  "clan": "سوري وافتخر",
   "th": 16,
   "entries": [
    {
