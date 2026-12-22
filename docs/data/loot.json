@@ -59619,6 +59619,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-22T10:47:56Z",
+    "gold": 550808,
+    "elixir": 159035,
+    "darkElixir": 1903,
+    "battleTime": 72,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-22T10:49:33Z",
+    "gold": 344766,
+    "elixir": 375705,
+    "darkElixir": 3700,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -142277,7 +142299,7 @@
  {
   "tag": "#9JVGJGL8Q",
   "name": "Who's Next ❓",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 17,
   "entries": [
    {
