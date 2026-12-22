@@ -91102,17 +91102,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T08:19:48Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 156,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T08:23:21Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -111308,28 +111297,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-20T08:18:31Z",
-    "gold": 932658,
-    "elixir": 934038,
-    "darkElixir": 5995,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-20T08:20:17Z",
-    "gold": 862004,
-    "elixir": 2163795,
-    "darkElixir": 14607,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 75
-   },
    {
     "time": "2026-11-20T08:22:50Z",
     "gold": 1180270,
@@ -137298,6 +137265,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-22T08:18:42Z",
+    "gold": 1381814,
+    "elixir": 694009,
+    "darkElixir": 7038,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-22T08:20:32Z",
+    "gold": 1274925,
+    "elixir": 1677655,
+    "darkElixir": 15153,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
    }
   ]
  },
@@ -165862,7 +165851,7 @@
  {
   "tag": "#LVCRJ0JVU",
   "name": "jeel_patel_007",
-  "clan": "",
+  "clan": "The legend",
   "th": 16,
   "entries": [
    {
