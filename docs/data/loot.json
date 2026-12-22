@@ -43245,6 +43245,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-22T16:10:48Z",
+    "gold": 1838632,
+    "elixir": 1582600,
+    "darkElixir": 12353,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -79759,6 +79770,28 @@
     "battleType": "legend",
     "stars": 1,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-22T16:07:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T16:10:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -114890,17 +114923,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-20T16:07:45Z",
-    "gold": 828000,
-    "elixir": 703800,
-    "darkElixir": 8280,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 93
-   },
-   {
     "time": "2026-11-20T16:21:55Z",
     "gold": 828000,
     "elixir": 828000,
@@ -117440,28 +117462,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-20T16:08:56Z",
-    "gold": 32092,
-    "elixir": 153765,
-    "darkElixir": 9500,
-    "battleTime": 14,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-20T16:09:13Z",
-    "gold": 522741,
-    "elixir": 832345,
-    "darkElixir": 3122,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
    {
     "time": "2026-11-20T16:18:56Z",
     "gold": 414816,
@@ -144598,7 +144598,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "لحظـــہہ",
   "th": 17,
   "entries": [
    {
@@ -148608,6 +148608,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-22T16:09:36Z",
+    "gold": 1035000,
+    "elixir": 898568,
+    "darkElixir": 10350,
+    "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -186458,7 +186469,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "أوادم",
+  "clan": "أساطير الحرب",
   "th": 16,
   "entries": [
    {
@@ -194775,7 +194786,7 @@
  {
   "tag": "#LG22JCPJ2",
   "name": "ASL 4.0",
-  "clan": "STRIKING SWORD",
+  "clan": "",
   "th": 15,
   "entries": [
    {
