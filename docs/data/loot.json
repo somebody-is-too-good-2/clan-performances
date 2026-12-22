@@ -6877,28 +6877,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T21:02:30Z",
-    "gold": 375881,
-    "elixir": 699500,
-    "darkElixir": 11030,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 51
-   },
-   {
-    "time": "2026-11-20T21:03:04Z",
-    "gold": 467408,
-    "elixir": 666771,
-    "darkElixir": 15370,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 49
-   },
-   {
     "time": "2026-11-21T10:57:37Z",
     "gold": 706865,
     "elixir": 788688,
@@ -87961,6 +87939,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T21:04:15Z",
+    "gold": 2292463,
+    "elixir": 2271356,
+    "darkElixir": 12821,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -145527,7 +145516,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "SATHIBA BROTHER",
+  "clan": "کورد",
   "th": 17,
   "entries": [
    {
