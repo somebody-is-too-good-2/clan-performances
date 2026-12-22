@@ -122903,7 +122903,7 @@
  {
   "tag": "#PJQQGUCCY",
   "name": "sᴀʜɪʟ",
-  "clan": "Sipahi",
+  "clan": "GROWN ups",
   "th": 18,
   "entries": [
    {
@@ -132801,7 +132801,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "itz77",
+  "clan": "درمانسرا",
   "th": 17,
   "entries": [
    {
@@ -220747,6 +220747,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-22T14:05:03Z",
+    "gold": 412277,
+    "elixir": 411818,
+    "darkElixir": 2880,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-22T14:07:17Z",
+    "gold": 168891,
+    "elixir": 329106,
+    "darkElixir": 527,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
