@@ -28663,6 +28663,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-22T17:12:51Z",
+    "gold": 162308,
+    "elixir": 330900,
+    "darkElixir": 387,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2026-12-22T17:13:11Z",
+    "gold": 288507,
+    "elixir": 30490,
+    "darkElixir": 8832,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
+   },
+   {
+    "time": "2026-12-22T17:13:49Z",
+    "gold": 81455,
+    "elixir": 394337,
+    "darkElixir": 3648,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-12-22T17:14:08Z",
+    "gold": 48000,
+    "elixir": 276800,
+    "darkElixir": 4413,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
    }
   ]
  },
@@ -91349,7 +91393,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "BRASS",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
@@ -91951,17 +91995,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T17:14:16Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 2070,
-    "battleTime": 161,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 85
-   },
    {
     "time": "2026-11-20T17:17:16Z",
     "gold": 1035000,
@@ -114421,6 +114454,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T17:13:13Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 144,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -144653,7 +144697,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "شَجَن.",
   "th": 17,
   "entries": [
    {
@@ -187066,7 +187110,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سوري وافتخر",
+  "clan": "عاشقين سوريه",
   "th": 16,
   "entries": [
    {
