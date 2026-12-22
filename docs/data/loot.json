@@ -8261,6 +8261,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T22:12:50Z",
+    "gold": 1396996,
+    "elixir": 1755421,
+    "darkElixir": 11153,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T22:15:13Z",
+    "gold": 1525680,
+    "elixir": 1699470,
+    "darkElixir": 8117,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -81222,6 +81244,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-22T22:14:26Z",
+    "gold": 702630,
+    "elixir": 473103,
+    "darkElixir": 4473,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-22T22:15:07Z",
+    "gold": 354550,
+    "elixir": 383255,
+    "darkElixir": 5163,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-22T22:15:42Z",
+    "gold": 649625,
+    "elixir": 321718,
+    "darkElixir": 2015,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
    }
   ]
  },
@@ -97447,17 +97502,6 @@
   "clan": "Syndicate",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T22:14:19Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 92
-   },
    {
     "time": "2026-11-20T22:17:07Z",
     "gold": 1035000,
@@ -187380,7 +187424,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "محمد",
-  "clan": "주원클랜",
+  "clan": "",
   "th": 16,
   "entries": [
    {
