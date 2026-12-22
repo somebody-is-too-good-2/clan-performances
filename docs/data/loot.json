@@ -33343,50 +33343,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T08:42:11Z",
-    "gold": 340386,
-    "elixir": 368472,
-    "darkElixir": 4152,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 66
-   },
-   {
-    "time": "2026-11-20T08:42:45Z",
-    "gold": 584008,
-    "elixir": 170747,
-    "darkElixir": 1549,
-    "battleTime": 25,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-20T08:43:33Z",
-    "gold": 1276228,
-    "elixir": 1567172,
-    "darkElixir": 8736,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-20T08:44:40Z",
-    "gold": 1115946,
-    "elixir": 1159222,
-    "darkElixir": 9478,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 73
-   },
-   {
     "time": "2026-11-20T12:57:14Z",
     "gold": 1709585,
     "elixir": 1789430,
@@ -58728,6 +58684,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-22T08:42:39Z",
+    "gold": 436771,
+    "elixir": 498560,
+    "darkElixir": 7540,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-22T08:44:44Z",
+    "gold": 557556,
+    "elixir": 562737,
+    "darkElixir": 8103,
+    "battleTime": 129,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
@@ -101531,7 +101509,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "PUTRACO FC²",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -103986,7 +103964,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "OTTO’s Warriors",
+  "clan": "KERALA",
   "th": 18,
   "entries": [
    {
@@ -137309,6 +137287,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-22T08:41:58Z",
+    "gold": 1286367,
+    "elixir": 1292457,
+    "darkElixir": 17164,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
