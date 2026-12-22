@@ -17841,6 +17841,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T08:50:00Z",
+    "gold": 535894,
+    "elixir": 470814,
+    "darkElixir": 0,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
+   },
+   {
+    "time": "2026-12-22T08:50:37Z",
+    "gold": 125297,
+    "elixir": 544148,
+    "darkElixir": 3705,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
+   },
+   {
+    "time": "2026-12-22T08:51:26Z",
+    "gold": 0,
+    "elixir": 378991,
+    "darkElixir": 120,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
    }
   ]
  },
@@ -58706,6 +58739,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-22T08:46:02Z",
+    "gold": 633464,
+    "elixir": 321186,
+    "darkElixir": 7203,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-22T08:47:17Z",
+    "gold": 389885,
+    "elixir": 443247,
+    "darkElixir": 4920,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-22T08:48:24Z",
+    "gold": 548132,
+    "elixir": 563717,
+    "darkElixir": 1984,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-22T08:49:44Z",
+    "gold": 485067,
+    "elixir": 377315,
+    "darkElixir": 5881,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T08:51:20Z",
+    "gold": 404711,
+    "elixir": 965632,
+    "darkElixir": 8998,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
    }
   ]
  },
@@ -64378,6 +64466,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-22T08:47:08Z",
+    "gold": 949243,
+    "elixir": 1419532,
+    "darkElixir": 6789,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-22T08:47:46Z",
+    "gold": 721271,
+    "elixir": 143890,
+    "darkElixir": 1439,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-22T08:49:10Z",
+    "gold": 571846,
+    "elixir": 484172,
+    "darkElixir": 7186,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -70339,7 +70460,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "LONELY WOLVES",
+  "clan": "CG TITANS",
   "th": 19,
   "entries": [
    {
@@ -91146,17 +91267,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T08:51:16Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T08:54:30Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -101509,7 +101619,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "",
+  "clan": "\"BLACK WORLD\"",
   "th": 18,
   "entries": [
    {
@@ -113673,6 +113783,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T08:48:44Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 142,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -207967,7 +208088,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "REQ",
+  "clan": "",
   "th": 15,
   "entries": [
    {
