@@ -88004,17 +88004,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T21:29:55Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 131,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T21:42:25Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -184419,7 +184408,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "الدولة الإسلام",
+  "clan": "بـ تهون",
   "th": 16,
   "entries": [
    {
@@ -222966,6 +222955,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-22T21:29:19Z",
+    "gold": 249850,
+    "elixir": 364057,
+    "darkElixir": 3805,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
