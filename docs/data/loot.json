@@ -79748,13 +79748,24 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T16:04:14Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 88
    }
   ]
  },
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "3 Star in SUN",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -114879,17 +114890,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-20T16:04:04Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 156,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T16:07:45Z",
     "gold": 828000,
     "elixir": 703800,
@@ -117440,61 +117440,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-20T16:05:43Z",
-    "gold": 534573,
-    "elixir": 142636,
-    "darkElixir": 2153,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-20T16:06:00Z",
-    "gold": 402453,
-    "elixir": 434877,
-    "darkElixir": 2793,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
-    "time": "2026-11-20T16:06:19Z",
-    "gold": 575438,
-    "elixir": 390912,
-    "darkElixir": 11224,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 55
-   },
-   {
-    "time": "2026-11-20T16:06:37Z",
-    "gold": 297644,
-    "elixir": 167689,
-    "darkElixir": 1511,
-    "battleTime": 11,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-20T16:06:57Z",
-    "gold": 457689,
-    "elixir": 461006,
-    "darkElixir": 1781,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 52
-   },
    {
     "time": "2026-11-20T16:08:56Z",
     "gold": 32092,
@@ -148641,6 +148586,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T16:03:57Z",
+    "gold": 661918,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-22T16:06:40Z",
+    "gold": 486209,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -191000,7 +190967,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "DĒMØÑ ÄBYSS",
+  "clan": "Mumbaikars",
   "th": 16,
   "entries": [
    {
@@ -208726,7 +208693,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "كلان النسور",
+  "clan": "Derelict Co.",
   "th": 15,
   "entries": [
    {
