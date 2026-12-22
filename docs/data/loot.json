@@ -119419,6 +119419,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T12:36:32Z",
+    "gold": 565270,
+    "elixir": 551989,
+    "darkElixir": 9844,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
@@ -138269,7 +138280,7 @@
  {
   "tag": "#Y8PRJUCJR",
   "name": "queen warrior ☺",
-  "clan": "# REQ AND LEAVE",
+  "clan": "",
   "th": 17,
   "entries": [
    {
