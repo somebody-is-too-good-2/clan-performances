@@ -62135,7 +62135,7 @@
  {
   "tag": "#GGGYYYQ2",
   "name": "Mir The Meerkat",
-  "clan": "Cynic",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -73846,28 +73846,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T16:56:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 151,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T17:00:20Z",
-    "gold": 828000,
-    "elixir": 777453,
-    "darkElixir": 8280,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 97
-   },
-   {
     "time": "2026-11-20T17:35:52Z",
     "gold": 828000,
     "elixir": 828000,
@@ -75577,7 +75555,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -91316,7 +91294,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Fallen Saints",
+  "clan": "Active war",
   "th": 19,
   "entries": [
    {
@@ -91940,17 +91918,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T16:58:43Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 157,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T17:04:54Z",
     "gold": 828000,
@@ -96733,17 +96700,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T17:01:21Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 134,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T17:08:13Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -101301,7 +101257,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "GermanGladiator",
+  "clan": "INVICTA",
   "th": 19,
   "entries": [
    {
@@ -103527,7 +103483,7 @@
  {
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
-  "clan": "",
+  "clan": "Reaper crew",
   "th": 18,
   "entries": [
    {
@@ -154413,6 +154369,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 23
+   },
+   {
+    "time": "2026-12-22T17:00:17Z",
+    "gold": 0,
+    "elixir": 55799,
+    "darkElixir": 251,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
+   },
+   {
+    "time": "2026-12-22T17:01:24Z",
+    "gold": 274318,
+    "elixir": 620258,
+    "darkElixir": 5610,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-22T17:02:08Z",
+    "gold": 364179,
+    "elixir": 177514,
+    "darkElixir": 782,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 38
    }
   ]
  },
@@ -203979,28 +203968,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-20T16:59:15Z",
-    "gold": 690938,
-    "elixir": 1576276,
-    "darkElixir": 10246,
-    "battleTime": 70,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T17:00:34Z",
-    "gold": 1039633,
-    "elixir": 1118612,
-    "darkElixir": 6206,
-    "battleTime": 53,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-25T17:04:35Z",
     "gold": 399748,
     "elixir": 536066,
@@ -221594,6 +221561,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-22T16:58:29Z",
+    "gold": 90382,
+    "elixir": 21546,
+    "darkElixir": 2323,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T17:01:07Z",
+    "gold": 102745,
+    "elixir": 68113,
+    "darkElixir": 260,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
