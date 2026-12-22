@@ -82846,6 +82846,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-22T05:05:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -97372,28 +97383,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T05:03:09Z",
-    "gold": 1102957,
-    "elixir": 2035213,
-    "darkElixir": 15333,
-    "battleTime": 81,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T05:04:44Z",
-    "gold": 2068506,
-    "elixir": 1908644,
-    "darkElixir": 14564,
-    "battleTime": 71,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T05:07:43Z",
     "gold": 2851581,
@@ -187935,7 +187924,7 @@
  {
   "tag": "#QG2J99J8J",
   "name": "☆Lion☆︻╤デ╦╾━⠀⠀⠀",
-  "clan": "",
+  "clan": "BLACK♣️BULLS",
   "th": 16,
   "entries": [
    {
@@ -196756,39 +196745,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-20T05:02:20Z",
-    "gold": 530873,
-    "elixir": 593683,
-    "darkElixir": 6102,
-    "battleTime": 56,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
-    "time": "2026-11-20T05:03:45Z",
-    "gold": 410525,
-    "elixir": 387954,
-    "darkElixir": 1947,
-    "battleTime": 57,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-20T05:05:11Z",
-    "gold": 119601,
-    "elixir": 0,
-    "darkElixir": 1000,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 0
-   },
    {
     "time": "2026-11-22T00:50:35Z",
     "gold": 679222,
