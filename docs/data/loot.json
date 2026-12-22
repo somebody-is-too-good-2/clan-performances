@@ -58508,6 +58508,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-22T01:17:39Z",
+    "gold": 278811,
+    "elixir": 543008,
+    "darkElixir": 1626,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-22T01:18:52Z",
+    "gold": 1517084,
+    "elixir": 1213756,
+    "darkElixir": 810,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -60276,6 +60298,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-22T01:17:13Z",
+    "gold": 251288,
+    "elixir": 106078,
+    "darkElixir": 15247,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 36
+   },
+   {
+    "time": "2026-12-22T01:19:26Z",
+    "gold": 1927317,
+    "elixir": 2168839,
+    "darkElixir": 11096,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T01:21:46Z",
+    "gold": 1802405,
+    "elixir": 636501,
+    "darkElixir": 14740,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -64263,17 +64318,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T01:19:42Z",
-    "gold": 300681,
-    "elixir": 1135171,
-    "darkElixir": 8148,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 84
-   },
    {
     "time": "2026-11-20T02:41:11Z",
     "gold": 1420405,
@@ -122790,17 +122834,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-20T01:17:57Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T01:23:19Z",
     "gold": 1024000,
@@ -207882,7 +207915,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "WAR LEGENDS",
+  "clan": "",
   "th": 15,
   "entries": [
    {
