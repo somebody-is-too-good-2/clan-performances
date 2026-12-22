@@ -66630,7 +66630,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "G.T Rider BOY$.",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -116653,6 +116653,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-22T06:51:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -157312,7 +157323,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "REQ AND LEAVE",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -159506,7 +159517,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "Ms.Army",
+  "clan": "Lemon Choy ссср",
   "th": 16,
   "entries": [
    {
@@ -219581,6 +219592,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-22T06:52:02Z",
+    "gold": 407942,
+    "elixir": 142778,
+    "darkElixir": 0,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
