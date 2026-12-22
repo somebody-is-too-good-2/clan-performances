@@ -114414,6 +114414,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T13:06:32Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -175545,7 +175556,7 @@
  {
   "tag": "#GQCGG8RP9",
   "name": "Nasser Abo jood",
-  "clan": "",
+  "clan": "مشكله بلا حل",
   "th": 16,
   "entries": [
    {
@@ -220648,6 +220659,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 44
+   },
+   {
+    "time": "2026-12-22T13:03:53Z",
+    "gold": 401136,
+    "elixir": 309770,
+    "darkElixir": 647,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
