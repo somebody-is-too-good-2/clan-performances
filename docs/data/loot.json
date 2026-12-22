@@ -72747,6 +72747,28 @@
     "battleType": "legend",
     "stars": 1,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-22T06:27:58Z",
+    "gold": 642662,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-22T06:30:51Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -80507,7 +80529,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -119811,7 +119833,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Die Hard Allies",
+  "clan": "INDIAN AVENGERS",
   "th": 18,
   "entries": [
    {
@@ -201723,6 +201745,17 @@
     "elixir": 890732,
     "darkElixir": 10781,
     "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T06:29:19Z",
+    "gold": 660992,
+    "elixir": 1050279,
+    "darkElixir": 11497,
+    "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
