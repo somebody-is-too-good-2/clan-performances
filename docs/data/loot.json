@@ -13696,17 +13696,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T15:48:22Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T06:07:39Z",
     "gold": 2339818,
     "elixir": 2209790,
@@ -68112,7 +68101,7 @@
  {
   "tag": "#QQCJJ8U2V",
   "name": "Mr.Timefail",
-  "clan": "BENCH GANG COC",
+  "clan": "1v1",
   "th": 19,
   "entries": [
    {
@@ -120526,7 +120515,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "CWL",
+  "clan": "Aceh Rameune",
   "th": 18,
   "entries": [
    {
@@ -148597,6 +148586,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-22T15:48:28Z",
+    "gold": 1035000,
+    "elixir": 876221,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-22T15:51:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -186447,7 +186458,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "Ur",
+  "clan": "انوار",
   "th": 16,
   "entries": [
    {
@@ -220879,6 +220890,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-22T15:51:54Z",
+    "gold": 339258,
+    "elixir": 552931,
+    "darkElixir": 5848,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
    }
   ]
  },
