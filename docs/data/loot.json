@@ -43762,6 +43762,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-22T19:14:37Z",
+    "gold": 203972,
+    "elixir": 584632,
+    "darkElixir": 1584,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 44
    }
   ]
  },
@@ -186312,7 +186323,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "قبيلة الاساطير",
+  "clan": "The war",
   "th": 16,
   "entries": [
    {
@@ -191010,7 +191021,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "⚡ UNBEATABLE ⚡",
+  "clan": "冬天",
   "th": 16,
   "entries": [
    {
