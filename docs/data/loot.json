@@ -17995,6 +17995,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T09:13:03Z",
+    "gold": 678981,
+    "elixir": 458394,
+    "darkElixir": 5555,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T09:15:29Z",
+    "gold": 0,
+    "elixir": 67678,
+    "darkElixir": 0,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
+   },
+   {
+    "time": "2026-12-22T09:16:31Z",
+    "gold": 200848,
+    "elixir": 136309,
+    "darkElixir": 1694,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
    }
   ]
  },
@@ -50336,28 +50369,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T09:14:23Z",
-    "gold": 545313,
-    "elixir": 1097533,
-    "darkElixir": 4157,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-20T09:16:22Z",
-    "gold": 2482047,
-    "elixir": 2205381,
-    "darkElixir": 14722,
-    "battleTime": 102,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T09:18:00Z",
     "gold": 1317209,
@@ -91453,17 +91464,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T09:14:39Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
    {
     "time": "2026-11-20T09:17:41Z",
     "gold": 1035000,
@@ -185642,7 +185642,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "محمد",
-  "clan": "DRAGON FIRE",
+  "clan": "静虚问斋",
   "th": 16,
   "entries": [
    {
