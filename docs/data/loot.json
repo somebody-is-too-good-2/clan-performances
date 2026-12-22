@@ -190999,7 +190999,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "Req",
+  "clan": "⚡ UNBEATABLE ⚡",
   "th": 16,
   "entries": [
    {
@@ -222683,6 +222683,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 51
+   },
+   {
+    "time": "2026-12-22T19:25:15Z",
+    "gold": 179534,
+    "elixir": 311120,
+    "darkElixir": 1090,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-22T19:26:38Z",
+    "gold": 101506,
+    "elixir": 153932,
+    "darkElixir": 1424,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
