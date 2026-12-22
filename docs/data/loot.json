@@ -186384,7 +186384,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "أبطال القلمون",
   "th": 16,
   "entries": [
    {
@@ -220758,6 +220758,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 46
+   },
+   {
+    "time": "2026-12-22T15:23:15Z",
+    "gold": 152869,
+    "elixir": 183612,
+    "darkElixir": 4643,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-22T15:26:15Z",
+    "gold": 429786,
+    "elixir": 349138,
+    "darkElixir": 1695,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
