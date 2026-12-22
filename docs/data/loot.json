@@ -66630,7 +66630,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "G.T Rider BOY$.",
   "th": 19,
   "entries": [
    {
@@ -80551,7 +80551,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "Req",
+  "clan": "Oblivion Bound",
   "th": 19,
   "entries": [
    {
@@ -83128,6 +83128,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T06:44:59Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 178,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -97614,28 +97625,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T06:43:14Z",
-    "gold": 1692907,
-    "elixir": 2178522,
-    "darkElixir": 19111,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T06:46:28Z",
-    "gold": 2190831,
-    "elixir": 2161963,
-    "darkElixir": 16612,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T07:32:30Z",
     "gold": 2100025,
@@ -119932,7 +119921,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "INDIAN AVENGERS",
+  "clan": "Indian claSherS",
   "th": 18,
   "entries": [
    {
@@ -135902,17 +135891,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-20T06:41:48Z",
-    "gold": 962431,
-    "elixir": 769443,
-    "darkElixir": 8166,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 98
-   },
    {
     "time": "2026-11-20T21:58:29Z",
     "gold": 320000,
@@ -181953,7 +181931,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
