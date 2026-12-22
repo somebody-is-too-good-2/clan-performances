@@ -18438,7 +18438,7 @@
  {
   "tag": "#QQ0UU980",
   "name": "Briscoe",
-  "clan": "Reaper Crew",
+  "clan": "CEC Assassins",
   "th": 19,
   "entries": [
    {
@@ -88488,17 +88488,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T19:10:46Z",
-    "gold": 1035000,
-    "elixir": 839553,
-    "darkElixir": 10350,
-    "battleTime": 155,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 90
-   },
-   {
     "time": "2026-11-20T19:57:48Z",
     "gold": 931500,
     "elixir": 1035000,
@@ -102137,7 +102126,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "ZeroToHero!",
+  "clan": "INVICTA",
   "th": 19,
   "entries": [
    {
@@ -204256,6 +204245,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T19:07:15Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 131,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
