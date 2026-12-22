@@ -35574,6 +35574,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T20:14:42Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -69003,7 +69014,7 @@
  {
   "tag": "#QQCJJ8U2V",
   "name": "Mr.Timefail",
-  "clan": "BENCH GANG COC",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -125686,6 +125697,17 @@
     "elixir": 1115892,
     "darkElixir": 10559,
     "battleTime": 176,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T20:12:50Z",
+    "gold": 1773375,
+    "elixir": 1730441,
+    "darkElixir": 10865,
+    "battleTime": 162,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -200511,39 +200533,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-20T20:12:57Z",
-    "gold": 349002,
-    "elixir": 475991,
-    "darkElixir": 8511,
-    "battleTime": 109,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T20:14:15Z",
-    "gold": 1512688,
-    "elixir": 794019,
-    "darkElixir": 10136,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T20:16:49Z",
-    "gold": 1576679,
-    "elixir": 1045337,
-    "darkElixir": 9624,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T22:11:11Z",
     "gold": 1023000,
