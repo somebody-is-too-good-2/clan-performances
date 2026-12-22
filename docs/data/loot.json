@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "kak nailla",
+  "clan": "ramah sentosa",
   "th": 19,
   "entries": [
    {
@@ -13695,28 +13695,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T11:57:00Z",
-    "gold": 858808,
-    "elixir": 1035000,
-    "darkElixir": 3393,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-20T12:00:36Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 111,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T12:03:58Z",
     "gold": 1035000,
@@ -197644,6 +197622,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T11:56:53Z",
+    "gold": 194525,
+    "elixir": 101199,
+    "darkElixir": 1041,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 33
+   },
+   {
+    "time": "2026-12-22T11:57:29Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 7560,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 5
+   },
+   {
+    "time": "2026-12-22T11:58:08Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 5465,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
+   },
+   {
+    "time": "2026-12-22T11:58:22Z",
+    "gold": 18749,
+    "elixir": 0,
+    "darkElixir": 963,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2026-12-22T11:59:14Z",
+    "gold": 0,
+    "elixir": 27296,
+    "darkElixir": 1404,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
    }
   ]
  },
