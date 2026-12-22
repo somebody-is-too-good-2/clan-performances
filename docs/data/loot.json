@@ -70245,6 +70245,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-22T03:34:26Z",
+    "gold": 193847,
+    "elixir": 1540,
+    "darkElixir": 2397,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 38
+   },
+   {
+    "time": "2026-12-22T03:35:25Z",
+    "gold": 346794,
+    "elixir": 325467,
+    "darkElixir": 6622,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -97372,28 +97394,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T03:32:05Z",
-    "gold": 1351569,
-    "elixir": 1675956,
-    "darkElixir": 10076,
-    "battleTime": 123,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T03:34:47Z",
-    "gold": 1903887,
-    "elixir": 2111752,
-    "darkElixir": 11457,
-    "battleTime": 74,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T04:10:46Z",
     "gold": 2257548,
@@ -178679,7 +178679,7 @@
  {
   "tag": "#LRGPRV8UV",
   "name": "SAMARTH",
-  "clan": "HINDUSTAN",
+  "clan": "",
   "th": 16,
   "entries": [
    {
