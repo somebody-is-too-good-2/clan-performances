@@ -91069,17 +91069,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T08:09:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 167,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T08:13:16Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -100363,6 +100352,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T08:11:21Z",
+    "gold": 2106,
+    "elixir": 118204,
+    "darkElixir": 0,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 9
+   },
+   {
+    "time": "2026-12-22T08:11:46Z",
+    "gold": 125905,
+    "elixir": 247360,
+    "darkElixir": 1822,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
    }
   ]
  },
@@ -126667,6 +126678,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-22T08:09:38Z",
+    "gold": 476894,
+    "elixir": 484955,
+    "darkElixir": 4481,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -202515,7 +202537,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "ÁGUILAS DORADAS",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -219757,6 +219779,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-22T08:09:28Z",
+    "gold": 259200,
+    "elixir": 435085,
+    "darkElixir": 1452,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-22T08:11:49Z",
+    "gold": 281716,
+    "elixir": 77644,
+    "darkElixir": 377,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
