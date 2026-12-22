@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -4390,7 +4390,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -79111,7 +79111,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "★BaCkBeNcHeRs★",
+  "clan": "Void Reapers",
   "th": 19,
   "entries": [
    {
@@ -80196,6 +80196,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T04:18:14Z",
+    "gold": 1971615,
+    "elixir": 1970250,
+    "darkElixir": 11454,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-22T04:20:10Z",
+    "gold": 1460021,
+    "elixir": 1476763,
+    "darkElixir": 14378,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -97350,28 +97372,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T04:18:35Z",
-    "gold": 2277250,
-    "elixir": 2417708,
-    "darkElixir": 17096,
-    "battleTime": 118,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-20T04:20:07Z",
-    "gold": 1756679,
-    "elixir": 1303501,
-    "darkElixir": 11587,
-    "battleTime": 85,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T04:22:15Z",
     "gold": 2560541,
