@@ -50095,17 +50095,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T01:36:13Z",
-    "gold": 1447785,
-    "elixir": 1594057,
-    "darkElixir": 6220,
-    "battleTime": 59,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
-   {
     "time": "2026-11-20T01:36:52Z",
     "gold": 1195035,
     "elixir": 1136541,
@@ -60393,6 +60382,39 @@
     "elixir": 2343925,
     "darkElixir": 7192,
     "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T01:33:31Z",
+    "gold": 1649656,
+    "elixir": 1750008,
+    "darkElixir": 15051,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T01:34:38Z",
+    "gold": 1376732,
+    "elixir": 1836268,
+    "darkElixir": 10329,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T01:36:08Z",
+    "gold": 1741195,
+    "elixir": 1684722,
+    "darkElixir": 15589,
+    "battleTime": 56,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -89699,7 +89721,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "",
+  "clan": "Royel Rising",
   "th": 19,
   "entries": [
    {
@@ -148721,7 +148743,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "THE WARRIOR",
+  "clan": "COC STORIES",
   "th": 16,
   "entries": [
    {
@@ -185977,7 +185999,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "عاشقين سوريه",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
