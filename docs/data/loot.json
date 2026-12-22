@@ -18105,6 +18105,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 10
+   },
+   {
+    "time": "2026-12-22T10:06:03Z",
+    "gold": 418433,
+    "elixir": 142207,
+    "darkElixir": 1726,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-12-22T10:06:21Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 1612,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
    }
   ]
  },
@@ -45816,6 +45838,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T10:03:15Z",
+    "gold": 2126423,
+    "elixir": 2082715,
+    "darkElixir": 14070,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -59157,6 +59190,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-22T10:03:26Z",
+    "gold": 506911,
+    "elixir": 597001,
+    "darkElixir": 6482,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-22T10:04:29Z",
+    "gold": 631166,
+    "elixir": 766697,
+    "darkElixir": 2406,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T10:05:40Z",
+    "gold": 360989,
+    "elixir": 345356,
+    "darkElixir": 3183,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -208264,7 +208330,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "الشياطين الصفر",
+  "clan": "REQ",
   "th": 15,
   "entries": [
    {
