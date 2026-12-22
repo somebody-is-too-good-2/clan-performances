@@ -96711,17 +96711,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T12:16:47Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-20T12:22:04Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -101845,7 +101834,7 @@
  {
   "tag": "#Q0JRCLLL8",
   "name": "❤️Jash❤️",
-  "clan": "THE GAME",
+  "clan": "NO.2",
   "th": 19,
   "entries": [
    {
@@ -106358,6 +106347,17 @@
     "elixir": 2047977,
     "darkElixir": 14113,
     "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T12:21:19Z",
+    "gold": 2660869,
+    "elixir": 2616695,
+    "darkElixir": 16657,
+    "battleTime": 126,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -184805,7 +184805,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "TH12 FC GLOBAL",
+  "clan": "البركان",
   "th": 16,
   "entries": [
    {
@@ -210401,6 +210401,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T12:17:30Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T12:21:08Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
