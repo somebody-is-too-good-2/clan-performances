@@ -50095,39 +50095,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T01:36:52Z",
-    "gold": 1195035,
-    "elixir": 1136541,
-    "darkElixir": 8320,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-20T01:37:38Z",
-    "gold": 664989,
-    "elixir": 1397176,
-    "darkElixir": 6693,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-20T01:38:15Z",
-    "gold": 932302,
-    "elixir": 705929,
-    "darkElixir": 10607,
-    "battleTime": 60,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 83
-   },
-   {
     "time": "2026-11-20T09:14:23Z",
     "gold": 545313,
     "elixir": 1097533,
@@ -60419,6 +60386,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-22T01:37:33Z",
+    "gold": 614270,
+    "elixir": 521709,
+    "darkElixir": 14043,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T01:39:05Z",
+    "gold": 2107825,
+    "elixir": 362542,
+    "darkElixir": 14200,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T01:39:36Z",
+    "gold": 1635246,
+    "elixir": 1778650,
+    "darkElixir": 9694,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 35
    }
   ]
  },
@@ -89721,7 +89721,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Royel Rising",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
