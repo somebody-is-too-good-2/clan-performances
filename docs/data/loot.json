@@ -13696,17 +13696,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-20T12:03:58Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
     "time": "2026-11-20T12:09:20Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -71417,7 +71406,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "storm troppers",
+  "clan": "INDIA",
   "th": 19,
   "entries": [
    {
@@ -121699,17 +121688,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-20T12:04:43Z",
-    "gold": 454125,
-    "elixir": 1573565,
-    "darkElixir": 12097,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T04:45:45Z",
     "gold": 577133,
@@ -197677,6 +197655,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 14
+   },
+   {
+    "time": "2026-12-22T12:01:47Z",
+    "gold": 629311,
+    "elixir": 604712,
+    "darkElixir": 2038,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T12:04:09Z",
+    "gold": 717018,
+    "elixir": 739263,
+    "darkElixir": 5249,
+    "battleTime": 115,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T12:06:31Z",
+    "gold": 2293710,
+    "elixir": 2304516,
+    "darkElixir": 14018,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
