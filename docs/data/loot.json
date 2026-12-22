@@ -1181,7 +1181,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "The SavORES",
   "th": 19,
   "entries": [
    {
@@ -13695,17 +13695,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T15:32:27Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-20T15:48:22Z",
     "gold": 1035000,
@@ -148523,6 +148512,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-22T15:33:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -211441,7 +211441,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "God of War 2",
+  "clan": "Silent Assassin",
   "th": 14,
   "entries": [
    {
@@ -220835,6 +220835,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-22T15:35:30Z",
+    "gold": 119036,
+    "elixir": 247731,
+    "darkElixir": 530,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 38
+   },
+   {
+    "time": "2026-12-22T15:36:40Z",
+    "gold": 402773,
+    "elixir": 392556,
+    "darkElixir": 1485,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 49
    }
   ]
  },
