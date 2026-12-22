@@ -18438,7 +18438,7 @@
  {
   "tag": "#QQ0UU980",
   "name": "Briscoe",
-  "clan": "CEC Assassins",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -60433,6 +60433,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-22T18:16:49Z",
+    "gold": 730568,
+    "elixir": 1059229,
+    "darkElixir": 11839,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-22T18:17:27Z",
+    "gold": 1371513,
+    "elixir": 742252,
+    "darkElixir": 12488,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-22T18:18:36Z",
+    "gold": 1977214,
+    "elixir": 1924671,
+    "darkElixir": 3911,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-22T18:19:40Z",
+    "gold": 874908,
+    "elixir": 648692,
+    "darkElixir": 2167,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-22T18:20:16Z",
+    "gold": 749214,
+    "elixir": 818852,
+    "darkElixir": 1393,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
    }
   ]
  },
@@ -92394,7 +92449,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Clan #2LV900YQR",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
@@ -93081,28 +93136,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-20T18:17:56Z",
-    "gold": 2237077,
-    "elixir": 2114752,
-    "darkElixir": 17333,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
-    "time": "2026-11-20T18:18:44Z",
-    "gold": 864009,
-    "elixir": 1429579,
-    "darkElixir": 12383,
-    "battleTime": 39,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
    {
     "time": "2026-11-21T00:34:58Z",
     "gold": 423287,
@@ -101689,7 +101722,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "Team Astrix",
   "th": 19,
   "entries": [
    {
@@ -102057,7 +102090,7 @@
  {
   "tag": "#GQV8C2G0G",
   "name": "⚡Rush_SL⚡",
-  "clan": "Fallen Saints",
+  "clan": "Silent Demon",
   "th": 19,
   "entries": [
    {
@@ -203172,17 +203205,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-20T18:17:52Z",
-    "gold": 712206,
-    "elixir": 745160,
-    "darkElixir": 7491,
-    "battleTime": 71,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T06:24:36Z",
     "gold": 652868,
