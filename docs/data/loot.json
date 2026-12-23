@@ -117422,17 +117422,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-21T04:14:49Z",
-    "gold": 283764,
-    "elixir": 145076,
-    "darkElixir": 9299,
-    "battleTime": 126,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T10:47:30Z",
     "gold": 680593,
     "elixir": 722183,
@@ -118619,6 +118608,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T04:11:17Z",
+    "gold": 621000,
+    "elixir": 551828,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 88
    }
   ]
  },
@@ -145264,7 +145264,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Silent Howl",
+  "clan": "",
   "th": 17,
   "entries": [
    {
