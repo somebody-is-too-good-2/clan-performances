@@ -46245,6 +46245,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T14:25:48Z",
+    "gold": 719564,
+    "elixir": 740598,
+    "darkElixir": 6019,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-23T14:26:22Z",
+    "gold": 220663,
+    "elixir": 239819,
+    "darkElixir": 2191,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 85
    }
   ]
  },
@@ -122547,7 +122569,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Telugu",
+  "clan": "EPIK",
   "th": 18,
   "entries": [
    {
@@ -205368,6 +205390,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-23T14:26:26Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
