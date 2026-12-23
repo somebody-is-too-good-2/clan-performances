@@ -18028,6 +18028,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:08:07Z",
+    "gold": 610083,
+    "elixir": 613546,
+    "darkElixir": 13968,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:10:08Z",
+    "gold": 532319,
+    "elixir": 384481,
+    "darkElixir": 11726,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
    }
   ]
  },
@@ -102566,7 +102588,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "COC MADNESS",
   "th": 19,
   "entries": [
    {
@@ -142038,17 +142060,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-21T11:11:23Z",
-    "gold": 649925,
-    "elixir": 791461,
-    "darkElixir": 13483,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 70
-   },
-   {
     "time": "2026-11-21T12:01:58Z",
     "gold": 748762,
     "elixir": 629912,
@@ -163858,7 +163869,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "VΛNGUΛRD",
+  "clan": "WEIGHT LOSS",
   "th": 16,
   "entries": [
    {
@@ -186099,7 +186110,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "",
+  "clan": "الدولة الإسلام",
   "th": 16,
   "entries": [
    {
@@ -189142,7 +189153,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "KINGS OF NORTH",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -211683,7 +211694,7 @@
  {
   "tag": "#LP2RGJVL0",
   "name": "⚓DrkEagle⚓",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -212649,6 +212660,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:04:44Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 122,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
