@@ -28476,6 +28476,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 26
+   },
+   {
+    "time": "2026-12-23T02:40:33Z",
+    "gold": 1162862,
+    "elixir": 1937170,
+    "darkElixir": 9978,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
    }
   ]
  },
@@ -192238,7 +192249,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "乃发",
-  "clan": "",
+  "clan": "Little Garden2",
   "th": 16,
   "entries": [
    {
@@ -209581,28 +209592,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-21T02:43:31Z",
-    "gold": 412604,
-    "elixir": 1820803,
-    "darkElixir": 13394,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T02:45:55Z",
-    "gold": 715591,
-    "elixir": 668545,
-    "darkElixir": 9222,
-    "battleTime": 60,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T02:49:30Z",
     "gold": 671260,
