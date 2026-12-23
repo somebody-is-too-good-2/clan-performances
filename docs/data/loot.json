@@ -99647,17 +99647,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T06:52:30Z",
-    "gold": 2191803,
-    "elixir": 2261803,
-    "darkElixir": 12585,
-    "battleTime": 91,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 94
-   },
-   {
     "time": "2026-11-21T09:20:39Z",
     "gold": 1867774,
     "elixir": 1867767,
@@ -153597,6 +153586,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T06:52:36Z",
+    "gold": 1056989,
+    "elixir": 1071711,
+    "darkElixir": 8610,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -192543,7 +192543,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "乃发",
-  "clan": "مدريد الروح",
+  "clan": "",
   "th": 16,
   "entries": [
    {
