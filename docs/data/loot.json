@@ -185180,7 +185180,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "Золотой легион",
+  "clan": "Dare Bagh",
   "th": 16,
   "entries": [
    {
@@ -191720,7 +191720,7 @@
  {
   "tag": "#YUV2GQC0G",
   "name": "ᴡᴏʟғ",
-  "clan": "farvahar",
+  "clan": "دهکدی جهانی",
   "th": 16,
   "entries": [
    {
@@ -201564,6 +201564,17 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 119,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T21:03:27Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 134,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
