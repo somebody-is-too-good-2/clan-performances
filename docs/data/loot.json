@@ -17731,6 +17731,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T08:45:03Z",
+    "gold": 1803946,
+    "elixir": 1274505,
+    "darkElixir": 5869,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -27184,6 +27195,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T08:46:49Z",
+    "gold": 767825,
+    "elixir": 585715,
+    "darkElixir": 8280,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
@@ -120802,6 +120824,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-23T08:44:04Z",
+    "gold": 293644,
+    "elixir": 182242,
+    "darkElixir": 3733,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -122313,7 +122346,7 @@
  {
   "tag": "#YRLPQQ929",
   "name": "pikab boy",
-  "clan": "",
+  "clan": "Kinder Kiwis",
   "th": 18,
   "entries": [
    {
@@ -164594,17 +164627,6 @@
   "clan": "Reaper Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-11-21T08:44:59Z",
-    "gold": 574018,
-    "elixir": 1264759,
-    "darkElixir": 11542,
-    "battleTime": 86,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T09:46:38Z",
     "gold": 1299405,
