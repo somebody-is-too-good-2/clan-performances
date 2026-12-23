@@ -43443,6 +43443,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-23T14:48:58Z",
+    "gold": 627932,
+    "elixir": 1003709,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -46417,6 +46428,17 @@
     "elixir": 280624,
     "darkElixir": 3591,
     "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T14:50:30Z",
+    "gold": 495747,
+    "elixir": 1183544,
+    "darkElixir": 9410,
+    "battleTime": 35,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -68951,7 +68973,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "GULMOHAR",
   "th": 19,
   "entries": [
    {
@@ -192238,7 +192260,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "description",
+  "clan": "",
   "th": 16,
   "entries": []
  },
