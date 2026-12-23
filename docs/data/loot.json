@@ -75166,17 +75166,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T02:57:24Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T03:03:56Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -99657,28 +99646,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-21T02:58:38Z",
-    "gold": 2455479,
-    "elixir": 2501228,
-    "darkElixir": 19492,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T03:00:41Z",
-    "gold": 2382377,
-    "elixir": 1424882,
-    "darkElixir": 17407,
-    "battleTime": 83,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T03:02:28Z",
     "gold": 2916775,
@@ -139165,6 +139132,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-23T02:57:26Z",
+    "gold": 406252,
+    "elixir": 612300,
+    "darkElixir": 5142,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
    }
   ]
  },
