@@ -118016,17 +118016,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-21T13:03:31Z",
-    "gold": 664733,
-    "elixir": 675546,
-    "darkElixir": 6942,
-    "battleTime": 118,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T14:05:40Z",
     "gold": 1256158,
     "elixir": 2083563,
@@ -144097,7 +144086,7 @@
  {
   "tag": "#9JVGJGL8Q",
   "name": "Who's Next ❓",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
@@ -145067,6 +145056,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-23T12:57:39Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -177798,6 +177798,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-23T13:03:30Z",
+    "gold": 1715361,
+    "elixir": 1715368,
+    "darkElixir": 11368,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -204266,7 +204277,7 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "KlausfromBD",
-  "clan": "THE WARRIOR",
+  "clan": "1v1",
   "th": 15,
   "entries": [
    {
@@ -220075,17 +220086,6 @@
   "th": 11,
   "entries": [
    {
-    "time": "2026-11-21T13:02:49Z",
-    "gold": 480054,
-    "elixir": 408541,
-    "darkElixir": 3676,
-    "battleTime": 95,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T18:26:33Z",
     "gold": 222866,
     "elixir": 198504,
@@ -224055,6 +224055,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T13:05:04Z",
+    "gold": 599039,
+    "elixir": 667005,
+    "darkElixir": 10029,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
