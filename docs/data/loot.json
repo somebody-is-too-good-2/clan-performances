@@ -68423,7 +68423,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "SHIB SHAKTI",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -107437,6 +107437,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T07:13:21Z",
+    "gold": 0,
+    "elixir": 53548,
+    "darkElixir": 1546,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 6
+   },
+   {
+    "time": "2026-12-23T07:13:35Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 0,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 4
+   },
+   {
+    "time": "2026-12-23T07:14:50Z",
+    "gold": 597956,
+    "elixir": 577919,
+    "darkElixir": 4363,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-23T07:15:35Z",
+    "gold": 8,
+    "elixir": 7,
+    "darkElixir": 1480,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 25
    }
   ]
  },
@@ -124720,17 +124764,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-21T07:14:29Z",
-    "gold": 1529645,
-    "elixir": 888890,
-    "darkElixir": 3269,
-    "battleTime": 142,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 74
-   },
    {
     "time": "2026-11-21T07:17:50Z",
     "gold": 558271,
