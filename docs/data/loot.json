@@ -72968,7 +72968,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "ECLIPSE ELITES",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -134577,7 +134577,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "itz77",
+  "clan": "شورسیتی",
   "th": 17,
   "entries": [
    {
@@ -152427,7 +152427,7 @@
  {
   "tag": "#QR280PR2C",
   "name": "Ahmad 1",
-  "clan": "AHM_COC",
+  "clan": "clan AES",
   "th": 16,
   "entries": [
    {
@@ -163078,7 +163078,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "UZB LEGENDS",
+  "clan": "Lemon Choy ссср",
   "th": 16,
   "entries": [
    {
@@ -177805,6 +177805,28 @@
     "elixir": 1715368,
     "darkElixir": 11368,
     "battleTime": 134,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T13:06:10Z",
+    "gold": 956772,
+    "elixir": 957555,
+    "darkElixir": 8205,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T13:08:53Z",
+    "gold": 1738834,
+    "elixir": 1742759,
+    "darkElixir": 12014,
+    "battleTime": 119,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -224066,6 +224088,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-23T13:08:05Z",
+    "gold": 224426,
+    "elixir": 233176,
+    "darkElixir": 6,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-23T13:08:46Z",
+    "gold": 80068,
+    "elixir": 33333,
+    "darkElixir": 290,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 34
    }
   ]
  },
