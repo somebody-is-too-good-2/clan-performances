@@ -135842,7 +135842,7 @@
  {
   "tag": "#YQCJUJ2RP",
   "name": "LEADER IS HARE",
-  "clan": "heroic player",
+  "clan": "Ultimate Force",
   "th": 17,
   "entries": [
    {
@@ -147086,7 +147086,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "",
+  "clan": "با معرفت ها",
   "th": 17,
   "entries": [
    {
@@ -174512,7 +174512,7 @@
  {
   "tag": "#L9UJVJLLC",
   "name": "KTL•Saparbekov#",
-  "clan": "",
+  "clan": "S.T.A.L.K.E.R.",
   "th": 16,
   "entries": [
    {
@@ -224099,6 +224099,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-23T13:16:51Z",
+    "gold": 389730,
+    "elixir": 144628,
+    "darkElixir": 9490,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-23T13:19:21Z",
+    "gold": 329551,
+    "elixir": 250586,
+    "darkElixir": 1997,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-23T13:21:27Z",
+    "gold": 64996,
+    "elixir": 76271,
+    "darkElixir": 1023,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
