@@ -6899,17 +6899,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T23:22:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T09:19:04Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -94365,13 +94354,24 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-23T23:25:40Z",
+    "gold": 672545,
+    "elixir": 510558,
+    "darkElixir": 14134,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Wonky Donkeys",
+  "clan": "Texas",
   "th": 19,
   "entries": [
    {
