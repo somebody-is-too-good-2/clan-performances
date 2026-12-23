@@ -145319,7 +145319,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "BELILAS CITY",
   "th": 17,
   "entries": [
    {
@@ -223046,6 +223046,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-23T05:41:45Z",
+    "gold": 584456,
+    "elixir": 881991,
+    "darkElixir": 8932,
+    "battleTime": 99,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-23T05:43:47Z",
+    "gold": 59285,
+    "elixir": 158515,
+    "darkElixir": 2530,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 46
+   },
+   {
+    "time": "2026-12-23T05:45:58Z",
+    "gold": 202722,
+    "elixir": 110898,
+    "darkElixir": 4486,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
