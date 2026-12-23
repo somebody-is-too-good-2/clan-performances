@@ -3561,6 +3561,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T07:43:47Z",
+    "gold": 262591,
+    "elixir": 349036,
+    "darkElixir": 10299,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-23T07:46:20Z",
+    "gold": 607123,
+    "elixir": 654147,
+    "darkElixir": 6114,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-23T07:48:11Z",
+    "gold": 1350064,
+    "elixir": 884648,
+    "darkElixir": 13509,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-23T07:50:07Z",
+    "gold": 1006492,
+    "elixir": 1123422,
+    "darkElixir": 8834,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 50
    }
   ]
  },
@@ -72616,7 +72660,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "ECLIPSE ELITES",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -132494,7 +132538,7 @@
  {
   "tag": "#QQUUCPGQ2",
   "name": "FAYSAL",
-  "clan": "AE_clan",
+  "clan": "Bhojeshwar Army",
   "th": 17,
   "entries": [
    {
@@ -150934,7 +150978,7 @@
  {
   "tag": "#90PCYCLY",
   "name": "Adam",
-  "clan": "THE WARRIOR",
+  "clan": "twst",
   "th": 16,
   "entries": [
    {
