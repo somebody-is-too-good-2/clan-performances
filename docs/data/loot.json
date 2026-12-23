@@ -114758,6 +114758,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T14:16:31Z",
+    "gold": 346899,
+    "elixir": 720841,
+    "darkElixir": 7827,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -117905,17 +117916,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-21T14:14:41Z",
-    "gold": 2192485,
-    "elixir": 2236031,
-    "darkElixir": 11989,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 86
-   },
    {
     "time": "2026-11-21T14:17:45Z",
     "gold": 416025,
@@ -122437,7 +122437,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Die Hard Allies",
+  "clan": "Telugu",
   "th": 18,
   "entries": [
    {
