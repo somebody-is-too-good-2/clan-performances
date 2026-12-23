@@ -157105,7 +157105,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "",
+  "clan": "STRIKING SWORD",
   "th": 16,
   "entries": [
    {
@@ -163126,6 +163126,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 148,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T16:12:21Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 122,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -200694,7 +200705,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "# REQ AND LEAVE",
+  "clan": "KAŞIBEYAZ",
   "th": 15,
   "entries": [
    {
