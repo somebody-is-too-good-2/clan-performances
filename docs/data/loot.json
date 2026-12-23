@@ -68423,7 +68423,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "OVERLORD",
   "th": 19,
   "entries": [
    {
@@ -93151,6 +93151,17 @@
     "elixir": 1610806,
     "darkElixir": 9803,
     "battleTime": 161,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T07:01:09Z",
+    "gold": 674189,
+    "elixir": 1741339,
+    "darkElixir": 10564,
+    "battleTime": 150,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
