@@ -17742,6 +17742,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T08:47:26Z",
+    "gold": 568435,
+    "elixir": 576963,
+    "darkElixir": 14342,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T08:49:19Z",
+    "gold": 2009278,
+    "elixir": 1332737,
+    "darkElixir": 5684,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -22805,17 +22827,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-21T08:49:41Z",
-    "gold": 441842,
-    "elixir": 464245,
-    "darkElixir": 8070,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T12:39:45Z",
     "gold": 880906,
@@ -110478,17 +110489,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-21T08:51:00Z",
-    "gold": 752401,
-    "elixir": 445164,
-    "darkElixir": 8240,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 85
-   },
-   {
     "time": "2026-11-21T08:52:49Z",
     "gold": 1181530,
     "elixir": 653949,
@@ -122346,7 +122346,7 @@
  {
   "tag": "#YRLPQQ929",
   "name": "pikab boy",
-  "clan": "Kinder Kiwis",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -162627,7 +162627,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "",
+  "clan": "OVERLORD",
   "th": 16,
   "entries": [
    {
