@@ -13300,17 +13300,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T11:50:00Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 128,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 93
-   },
-   {
     "time": "2026-11-21T11:53:03Z",
     "gold": 828000,
     "elixir": 828000,
@@ -43548,7 +43537,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "The Saviours",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -112555,6 +112544,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:47:13Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:50:51Z",
+    "gold": 1025000,
+    "elixir": 1006294,
+    "darkElixir": 9199,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -193857,7 +193868,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "ʕ⁠·⁠ᴥ⁠·⁠ʔ",
+  "clan": "DĒMØÑ ÄBYSS",
   "th": 16,
   "entries": [
    {
@@ -205177,6 +205188,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:47:57Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 175,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
