@@ -13300,28 +13300,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T11:43:20Z",
-    "gold": 828000,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 174,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-21T11:46:26Z",
-    "gold": 1035000,
-    "elixir": 769458,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 93
-   },
-   {
     "time": "2026-11-21T11:50:00Z",
     "gold": 828000,
     "elixir": 828000,
@@ -60772,17 +60750,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-21T11:42:04Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 75,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T13:36:51Z",
     "gold": 1013000,
@@ -109414,6 +109381,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 15
+   },
+   {
+    "time": "2026-12-23T11:43:45Z",
+    "gold": 2130815,
+    "elixir": 2059624,
+    "darkElixir": 13640,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -112562,6 +112540,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 175,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:43:46Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 173,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -146141,7 +146130,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "One Piece",
+  "clan": "Silent Howl",
   "th": 17,
   "entries": [
    {
@@ -189208,7 +189197,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "اسود العالم",
+  "clan": "ألبـيت",
   "th": 16,
   "entries": [
    {
@@ -205177,6 +205166,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:43:30Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 169,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
