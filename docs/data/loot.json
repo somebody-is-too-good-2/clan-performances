@@ -17863,6 +17863,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T10:47:23Z",
+    "gold": 1053169,
+    "elixir": 861472,
+    "darkElixir": 13554,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -24361,7 +24372,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -117707,17 +117718,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-21T10:47:30Z",
-    "gold": 680593,
-    "elixir": 722183,
-    "darkElixir": 9639,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T12:55:24Z",
     "gold": 61054,
