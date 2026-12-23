@@ -10494,7 +10494,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Brazilian Storm",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -13257,6 +13257,94 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-23T16:18:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T16:21:19Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-23T16:24:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T16:27:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-23T16:30:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T16:33:27Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T16:36:08Z",
+    "gold": 922014,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-23T16:39:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -100274,17 +100362,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T17:08:52Z",
-    "gold": 1861690,
-    "elixir": 1861690,
-    "darkElixir": 15767,
-    "battleTime": 107,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T23:49:44Z",
     "gold": 2272113,
     "elixir": 2322161,
@@ -136238,7 +136315,7 @@
  {
   "tag": "#YQCJUJ2RP",
   "name": "LEADER IS HARE",
-  "clan": "Ultimate Force",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -175004,7 +175081,7 @@
  {
   "tag": "#GJRVQ9QC2",
   "name": "Legend⚡DRAGON",
-  "clan": "GolemLegion",
+  "clan": "Grind & Rise",
   "th": 16,
   "entries": [
    {
@@ -186042,7 +186119,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -192594,7 +192671,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "⚡ UNBEATABLE ⚡",
+  "clan": "MARCO",
   "th": 16,
   "entries": [
    {
