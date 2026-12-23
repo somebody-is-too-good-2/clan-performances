@@ -42323,28 +42323,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T20:29:23Z",
-    "gold": 1497574,
-    "elixir": 1320395,
-    "darkElixir": 4708,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T20:30:30Z",
-    "gold": 564173,
-    "elixir": 1484935,
-    "darkElixir": 6814,
-    "battleTime": 32,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T18:39:06Z",
     "gold": 1588606,
     "elixir": 1586297,
@@ -103630,7 +103608,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "Foederation",
+  "clan": "INVICTA",
   "th": 19,
   "entries": [
    {
@@ -201535,6 +201513,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T20:28:48Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T20:31:24Z",
+    "gold": 853970,
+    "elixir": 657876,
+    "darkElixir": 10040,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
