@@ -102692,6 +102692,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T16:25:08Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 2070,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 55
    }
   ]
  },
@@ -165773,7 +165784,7 @@
  {
   "tag": "#9J8V2UL2Y",
   "name": "Gasai-yuno",
-  "clan": "back to back",
+  "clan": "",
   "th": 16,
   "entries": [
    {
