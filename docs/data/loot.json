@@ -4570,39 +4570,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T16:43:59Z",
-    "gold": 140396,
-    "elixir": 222027,
-    "darkElixir": 4285,
-    "battleTime": 22,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-21T16:44:51Z",
-    "gold": 230737,
-    "elixir": 247000,
-    "darkElixir": 2790,
-    "battleTime": 27,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
-   {
-    "time": "2026-11-21T16:45:48Z",
-    "gold": 1128770,
-    "elixir": 1828280,
-    "darkElixir": 10479,
-    "battleTime": 46,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 61
-   },
-   {
     "time": "2026-11-21T16:48:35Z",
     "gold": 1136815,
     "elixir": 1662368,
@@ -28883,6 +28850,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-23T16:45:08Z",
+    "gold": 338688,
+    "elixir": 853220,
+    "darkElixir": 2070,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 30
    }
   ]
  },
@@ -43515,7 +43493,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "The Saviours",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -46494,6 +46472,94 @@
     "elixir": 1183544,
     "darkElixir": 9410,
     "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T15:35:41Z",
+    "gold": 2438442,
+    "elixir": 2120439,
+    "darkElixir": 14524,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T15:38:13Z",
+    "gold": 421450,
+    "elixir": 212161,
+    "darkElixir": 2119,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-23T15:39:09Z",
+    "gold": 468244,
+    "elixir": 439779,
+    "darkElixir": 7750,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-23T15:47:15Z",
+    "gold": 795281,
+    "elixir": 1539562,
+    "darkElixir": 8058,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-23T15:49:41Z",
+    "gold": 1328415,
+    "elixir": 1053608,
+    "darkElixir": 9138,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-23T16:43:00Z",
+    "gold": 426496,
+    "elixir": 407571,
+    "darkElixir": 5447,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-23T16:43:47Z",
+    "gold": 497145,
+    "elixir": 490890,
+    "darkElixir": 4494,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-23T16:46:29Z",
+    "gold": 788506,
+    "elixir": 1465417,
+    "darkElixir": 8052,
+    "battleTime": 48,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -102769,13 +102835,24 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-23T16:43:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "THE CHOKERs",
   "th": 19,
   "entries": [
    {
@@ -182026,7 +182103,7 @@
  {
   "tag": "#L8L9UPVR0",
   "name": "RishiShukla",
-  "clan": "Reaper crew",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -186009,7 +186086,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -188220,7 +188297,7 @@
  {
   "tag": "#LV8U8PUCY",
   "name": "بهنام",
-  "clan": "میناب رکن آباد",
+  "clan": "MARCO",
   "th": 16,
   "entries": [
    {
@@ -200782,7 +200859,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "Indian Army",
+  "clan": "TITAN SLAYER",
   "th": 15,
   "entries": [
    {
