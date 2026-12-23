@@ -43432,6 +43432,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 44
+   },
+   {
+    "time": "2026-12-23T14:45:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -46399,6 +46410,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-23T14:41:38Z",
+    "gold": 281028,
+    "elixir": 280624,
+    "darkElixir": 3591,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -181548,7 +181570,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
@@ -192216,7 +192238,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "lets do 1v1",
+  "clan": "description",
   "th": 16,
   "entries": []
  },
