@@ -69259,7 +69259,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "Indian",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -191297,7 +191297,7 @@
  {
   "tag": "#YUVPCGR9Y",
   "name": "ۦﺂۉﻟڪﯿﮧٰﻭࢪآٰۦム˹",
-  "clan": "ALSA7ER",
+  "clan": "ملوك العرب",
   "th": 16,
   "entries": [
    {
@@ -201487,6 +201487,17 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T20:14:29Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 141,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -221229,28 +221240,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-21T20:12:16Z",
-    "gold": 786150,
-    "elixir": 545457,
-    "darkElixir": 5719,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T20:14:28Z",
-    "gold": 421554,
-    "elixir": 546196,
-    "darkElixir": 4761,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 80
-   },
    {
     "time": "2026-11-22T03:31:33Z",
     "gold": 242903,
