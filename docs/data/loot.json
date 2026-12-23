@@ -12982,6 +12982,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T02:13:33Z",
+    "gold": 828000,
+    "elixir": 856246,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -76615,28 +76626,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T02:12:13Z",
-    "gold": 388555,
-    "elixir": 444046,
-    "darkElixir": 4008,
-    "battleTime": 19,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 69
-   },
-   {
-    "time": "2026-11-21T02:13:01Z",
-    "gold": 249719,
-    "elixir": 1955119,
-    "darkElixir": 4129,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T02:51:56Z",
     "gold": 116041,
     "elixir": 42222,
@@ -121637,7 +121626,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Indian claSherS",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
@@ -132494,7 +132483,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "EPIK",
+  "clan": "SH@DÖW HÜNTËRS",
   "th": 17,
   "entries": []
  },
