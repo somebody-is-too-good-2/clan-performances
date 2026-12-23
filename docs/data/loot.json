@@ -145789,7 +145789,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "BELILAS CITY",
+  "clan": "Silent Howl",
   "th": 17,
   "entries": [
    {
@@ -223538,6 +223538,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-23T09:02:08Z",
+    "gold": 47036,
+    "elixir": 64047,
+    "darkElixir": 4543,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
