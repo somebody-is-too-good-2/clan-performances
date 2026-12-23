@@ -17808,6 +17808,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T09:41:53Z",
+    "gold": 2172417,
+    "elixir": 1142274,
+    "darkElixir": 14415,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T09:44:09Z",
+    "gold": 575274,
+    "elixir": 462078,
+    "darkElixir": 15268,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -82783,17 +82805,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T09:45:42Z",
-    "gold": 39118,
-    "elixir": 959999,
-    "darkElixir": 2610,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 21
-   },
-   {
     "time": "2026-11-21T09:49:06Z",
     "gold": 1315531,
     "elixir": 848792,
@@ -83631,7 +83642,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "Oblivion Bound",
+  "clan": "writtn IN BLOOD",
   "th": 19,
   "entries": [
    {
@@ -135556,7 +135567,7 @@
  {
   "tag": "#YQCJUJ2RP",
   "name": "LEADER IS HARE",
-  "clan": "",
+  "clan": "gujarat",
   "th": 17,
   "entries": [
    {
@@ -204847,6 +204858,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T09:44:19Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 132,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
