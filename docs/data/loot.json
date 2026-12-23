@@ -69237,7 +69237,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "MEE ZAR NAZ BRI",
   "th": 19,
   "entries": [
    {
@@ -166389,7 +166389,7 @@
  {
   "tag": "#9J8V2UL2Y",
   "name": "Gasai-yuno",
-  "clan": "Chyfoumi",
+  "clan": "back to back",
   "th": 16,
   "entries": [
    {
@@ -201597,6 +201597,17 @@
     "elixir": 1771817,
     "darkElixir": 7352,
     "battleTime": 172,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T21:12:50Z",
+    "gold": 1568421,
+    "elixir": 1535693,
+    "darkElixir": 5264,
+    "battleTime": 136,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
