@@ -177674,17 +177674,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-21T20:17:43Z",
-    "gold": 1731999,
-    "elixir": 1388543,
-    "darkElixir": 12187,
-    "battleTime": 24,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 64
-   },
-   {
     "time": "2026-11-22T04:21:43Z",
     "gold": 275608,
     "elixir": 225479,
@@ -190190,7 +190179,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "تحدى تاون١٧",
   "th": 16,
   "entries": [
    {
@@ -201498,6 +201487,28 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T20:17:20Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T20:20:21Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 133,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
