@@ -50605,6 +50605,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2026-12-23T08:29:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -83265,6 +83276,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-23T08:27:34Z",
+    "gold": 818955,
+    "elixir": 752624,
+    "darkElixir": 7747,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -174905,17 +174927,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-21T08:29:37Z",
-    "gold": 1192239,
-    "elixir": 221303,
-    "darkElixir": 5545,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T08:32:57Z",
     "gold": 610046,
     "elixir": 524568,
@@ -202688,39 +202699,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-21T08:27:06Z",
-    "gold": 577815,
-    "elixir": 391674,
-    "darkElixir": 5034,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 26
-   },
-   {
-    "time": "2026-11-21T08:27:32Z",
-    "gold": 425210,
-    "elixir": 425179,
-    "darkElixir": 8959,
-    "battleTime": 10,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 19
-   },
-   {
-    "time": "2026-11-21T08:27:56Z",
-    "gold": 194397,
-    "elixir": 389702,
-    "darkElixir": 991,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
     "time": "2026-11-27T22:12:32Z",
     "gold": 1280962,
     "elixir": 466602,
@@ -210703,7 +210681,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Бойцовский клуб",
+  "clan": "",
   "th": 15,
   "entries": [
    {
