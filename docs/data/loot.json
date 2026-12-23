@@ -83287,6 +83287,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-23T08:31:49Z",
+    "gold": 742348,
+    "elixir": 1483051,
+    "darkElixir": 1924,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-23T08:34:21Z",
+    "gold": 1047359,
+    "elixir": 1156816,
+    "darkElixir": 1215,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-23T08:36:23Z",
+    "gold": 473546,
+    "elixir": 1651268,
+    "darkElixir": 3661,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -174927,17 +174960,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-21T08:32:57Z",
-    "gold": 610046,
-    "elixir": 524568,
-    "darkElixir": 4196,
-    "battleTime": 121,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-27T19:42:31Z",
     "gold": 819200,
     "elixir": 1024000,
@@ -195263,7 +195285,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "Payitaht",
+  "clan": "Alopogy",
   "th": 15,
   "entries": [
    {
