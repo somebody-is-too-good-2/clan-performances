@@ -17830,6 +17830,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T10:38:33Z",
+    "gold": 1898821,
+    "elixir": 1898849,
+    "darkElixir": 10241,
+    "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -112291,6 +112302,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T10:38:32Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -133341,17 +133363,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-21T10:38:20Z",
-    "gold": 489430,
-    "elixir": 340877,
-    "darkElixir": 4716,
-    "battleTime": 79,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T16:55:18Z",
     "gold": 708663,
     "elixir": 772291,
@@ -134464,7 +134475,7 @@
  {
   "tag": "#QJVQCQ9UL",
   "name": "J Hk",
-  "clan": "Air flight 23",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -180998,7 +181009,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "REQ",
+  "clan": "بی مرام",
   "th": 16,
   "entries": [
    {
@@ -185901,7 +185912,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "الهواشم313",
+  "clan": "الهواشم",
   "th": 16,
   "entries": [
    {
@@ -191666,7 +191677,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "KERALA",
+  "clan": "★★★",
   "th": 16,
   "entries": []
  },
