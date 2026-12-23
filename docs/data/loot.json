@@ -68687,7 +68687,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -99823,6 +99823,17 @@
     "elixir": 1812502,
     "darkElixir": 2287,
     "battleTime": 129,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T13:59:58Z",
+    "gold": 1996986,
+    "elixir": 1996979,
+    "darkElixir": 11632,
+    "battleTime": 172,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -192165,7 +192176,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "⚡ UNBEATABLE ⚡",
+  "clan": "Req N Leave",
   "th": 16,
   "entries": [
    {
