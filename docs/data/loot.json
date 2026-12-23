@@ -1990,28 +1990,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T17:57:23Z",
-    "gold": 796709,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-21T18:02:51Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 141,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T05:58:11Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -147592,7 +147570,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "درمانسرا",
+  "clan": "نگهبانان جهنم",
   "th": 17,
   "entries": [
    {
@@ -202181,6 +202159,28 @@
     "battleTime": 107,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T17:58:41Z",
+    "gold": 1795205,
+    "elixir": 1717096,
+    "darkElixir": 1322,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T18:01:19Z",
+    "gold": 1093481,
+    "elixir": 1629678,
+    "darkElixir": 10099,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
