@@ -46267,6 +46267,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-23T14:27:08Z",
+    "gold": 2026213,
+    "elixir": 1839450,
+    "darkElixir": 12627,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-23T14:28:03Z",
+    "gold": 823075,
+    "elixir": 859556,
+    "darkElixir": 8304,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-23T14:28:58Z",
+    "gold": 433254,
+    "elixir": 829848,
+    "darkElixir": 9055,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-23T14:29:40Z",
+    "gold": 1490901,
+    "elixir": 1448126,
+    "darkElixir": 8718,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T14:31:39Z",
+    "gold": 140904,
+    "elixir": 263239,
+    "darkElixir": 2142,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -118082,17 +118137,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-21T14:27:18Z",
-    "gold": 595206,
-    "elixir": 522333,
-    "darkElixir": 6975,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T05:04:14Z",
     "gold": 642270,
     "elixir": 541072,
@@ -122569,7 +122613,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "EPIK",
+  "clan": "",
   "th": 18,
   "entries": [
    {
