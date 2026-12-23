@@ -13168,39 +13168,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T06:07:39Z",
-    "gold": 2339818,
-    "elixir": 2209790,
-    "darkElixir": 16716,
-    "battleTime": 84,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T06:10:05Z",
-    "gold": 2014952,
-    "elixir": 1795939,
-    "darkElixir": 11470,
-    "battleTime": 102,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T06:12:03Z",
-    "gold": 2403795,
-    "elixir": 580297,
-    "darkElixir": 12277,
-    "battleTime": 92,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T06:13:49Z",
     "gold": 2108757,
     "elixir": 1434165,
@@ -35338,7 +35305,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "Clash of clans",
+  "clan": "X-CaLiBeR™",
   "th": 19,
   "entries": [
    {
@@ -48109,7 +48076,7 @@
  {
   "tag": "#GLLUR8CU2",
   "name": "kepin",
-  "clan": "THE WARRIOR",
+  "clan": "X-CaLiBeR™",
   "th": 19,
   "entries": [
    {
@@ -143611,6 +143578,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T06:11:31Z",
+    "gold": 600600,
+    "elixir": 600600,
+    "darkElixir": 10180,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 59
    }
   ]
  },
