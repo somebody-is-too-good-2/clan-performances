@@ -18160,6 +18160,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-23T18:05:05Z",
+    "gold": 423994,
+    "elixir": 529425,
+    "darkElixir": 13470,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -99048,28 +99059,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T18:07:43Z",
-    "gold": 1126814,
-    "elixir": 1531574,
-    "darkElixir": 9557,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T18:10:27Z",
-    "gold": 746440,
-    "elixir": 351803,
-    "darkElixir": 11503,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T07:54:28Z",
     "gold": 1023765,
     "elixir": 1022746,
@@ -116754,6 +116743,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T18:10:47Z",
+    "gold": 578501,
+    "elixir": 149958,
+    "darkElixir": 4513,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -163339,6 +163339,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T18:06:53Z",
+    "gold": 65386,
+    "elixir": 13684,
+    "darkElixir": 30,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-23T18:07:20Z",
+    "gold": 635685,
+    "elixir": 627202,
+    "darkElixir": 7743,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -186866,7 +186888,7 @@
  {
   "tag": "#GRP8GVG02",
   "name": "YT AmirOP",
-  "clan": "WINNER'S",
+  "clan": "KING WITH BD",
   "th": 16,
   "entries": [
    {
