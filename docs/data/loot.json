@@ -3561,6 +3561,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T07:42:10Z",
+    "gold": 355448,
+    "elixir": 313356,
+    "darkElixir": 6834,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -27135,7 +27146,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Req",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -49253,17 +49264,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-21T07:37:29Z",
-    "gold": 292189,
-    "elixir": 260279,
-    "darkElixir": 1433,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
    {
     "time": "2026-11-22T11:00:01Z",
     "gold": 400986,
@@ -132505,7 +132505,7 @@
  {
   "tag": "#QQUUCPGQ2",
   "name": "FAYSAL",
-  "clan": "Bhojeshwar Army",
+  "clan": "AE_clan",
   "th": 17,
   "entries": [
    {
@@ -202456,39 +202456,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-21T07:37:04Z",
-    "gold": 220788,
-    "elixir": 126344,
-    "darkElixir": 1218,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 27
-   },
-   {
-    "time": "2026-11-21T07:37:51Z",
-    "gold": 559761,
-    "elixir": 915043,
-    "darkElixir": 6413,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
-   },
-   {
-    "time": "2026-11-21T07:38:18Z",
-    "gold": 483904,
-    "elixir": 393183,
-    "darkElixir": 1979,
-    "battleTime": 16,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 19
-   },
    {
     "time": "2026-11-21T08:02:21Z",
     "gold": 858373,
