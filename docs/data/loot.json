@@ -46322,6 +46322,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-23T14:32:33Z",
+    "gold": 910145,
+    "elixir": 675674,
+    "darkElixir": 6362,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T14:34:10Z",
+    "gold": 527374,
+    "elixir": 508770,
+    "darkElixir": 4997,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-23T14:35:31Z",
+    "gold": 682372,
+    "elixir": 598584,
+    "darkElixir": 11732,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -102956,7 +102989,7 @@
  {
   "tag": "#GQV8C2G0G",
   "name": "⚡Rush_SL⚡",
-  "clan": "Silent Demon",
+  "clan": "fendicocyt",
   "th": 19,
   "entries": [
    {
@@ -122613,7 +122646,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
@@ -205445,6 +205478,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T14:32:39Z",
+    "gold": 409600,
+    "elixir": 575728,
+    "darkElixir": 1064,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 68
    }
   ]
  },
