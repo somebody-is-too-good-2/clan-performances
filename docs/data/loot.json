@@ -69237,7 +69237,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "MEE ZAR NAZ BRI",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -82971,6 +82971,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-23T21:26:09Z",
+    "gold": 372455,
+    "elixir": 215029,
+    "darkElixir": 1990,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-23T21:26:45Z",
+    "gold": 1277461,
+    "elixir": 266592,
+    "darkElixir": 4879,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-23T21:29:26Z",
+    "gold": 1719578,
+    "elixir": 1719569,
+    "darkElixir": 15046,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-23T21:30:11Z",
+    "gold": 530544,
+    "elixir": 188849,
+    "darkElixir": 7117,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
@@ -190297,7 +190341,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "انا عراقي",
+  "clan": "ألبـيت",
   "th": 16,
   "entries": [
    {
@@ -201729,6 +201773,17 @@
     "elixir": 72790,
     "darkElixir": 3133,
     "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T21:29:10Z",
+    "gold": 674643,
+    "elixir": 736495,
+    "darkElixir": 7854,
+    "battleTime": 108,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
