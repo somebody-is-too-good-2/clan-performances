@@ -100256,6 +100256,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T17:12:08Z",
+    "gold": 0,
+    "elixir": 6330,
+    "darkElixir": 0,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 11
    }
   ]
  },
@@ -117372,17 +117383,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-21T17:13:22Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
    {
     "time": "2026-11-21T17:48:37Z",
     "gold": 1035000,
@@ -136315,7 +136315,7 @@
  {
   "tag": "#YQCJUJ2RP",
   "name": "LEADER IS HARE",
-  "clan": "",
+  "clan": "Ultimate Force",
   "th": 17,
   "entries": [
    {
@@ -211781,7 +211781,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "الشاهين",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -212423,17 +212423,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-21T17:13:04Z",
-    "gold": 680445,
-    "elixir": 684195,
-    "darkElixir": 5796,
-    "battleTime": 60,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T17:16:18Z",
     "gold": 355558,
