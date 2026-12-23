@@ -3605,6 +3605,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-23T07:52:45Z",
+    "gold": 506097,
+    "elixir": 744451,
+    "darkElixir": 6897,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -114600,17 +114611,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-21T07:53:20Z",
-    "gold": 894098,
-    "elixir": 998237,
-    "darkElixir": 10944,
-    "battleTime": 105,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T07:55:35Z",
     "gold": 1983846,
     "elixir": 2033511,
@@ -191763,7 +191763,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "فرسان سوريا",
+  "clan": "كلان الأمراء",
   "th": 16,
   "entries": [
    {
