@@ -100032,28 +100032,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T13:12:27Z",
-    "gold": 1998993,
-    "elixir": 1998676,
-    "darkElixir": 8548,
-    "battleTime": 92,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T13:15:37Z",
-    "gold": 2140515,
-    "elixir": 2140501,
-    "darkElixir": 14027,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T17:08:52Z",
     "gold": 1861690,
     "elixir": 1861690,
@@ -134577,7 +134555,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "شورسیتی",
+  "clan": "☠ÀFĞ TÌTÄÑ♤™️",
   "th": 17,
   "entries": [
    {
@@ -147108,7 +147086,7 @@
  {
   "tag": "#92UU208V9",
   "name": "مهراب.",
-  "clan": "نگهبانان جهنم",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -224110,6 +224088,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 34
+   },
+   {
+    "time": "2026-12-23T13:14:38Z",
+    "gold": 103083,
+    "elixir": 174085,
+    "darkElixir": 1499,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
