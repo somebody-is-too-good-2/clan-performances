@@ -72649,7 +72649,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "vVv",
   "th": 19,
   "entries": [
    {
@@ -150611,39 +150611,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-21T05:24:22Z",
-    "gold": 341952,
-    "elixir": 548882,
-    "darkElixir": 4978,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 76
-   },
-   {
-    "time": "2026-11-21T05:24:52Z",
-    "gold": 254749,
-    "elixir": 253758,
-    "darkElixir": 4584,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 56
-   },
-   {
-    "time": "2026-11-21T05:25:28Z",
-    "gold": 401037,
-    "elixir": 363719,
-    "darkElixir": 4057,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 54
-   },
-   {
     "time": "2026-11-22T03:41:52Z",
     "gold": 646798,
     "elixir": 451105,
@@ -176657,6 +176624,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T05:21:56Z",
+    "gold": 1023000,
+    "elixir": 729422,
+    "darkElixir": 10300,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-23T05:24:43Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -195154,17 +195143,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-21T05:22:01Z",
-    "gold": 354372,
-    "elixir": 316537,
-    "darkElixir": 5053,
-    "battleTime": 23,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 52
-   },
    {
     "time": "2026-11-22T03:35:16Z",
     "gold": 324829,
@@ -222903,6 +222881,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-23T05:22:06Z",
+    "gold": 83433,
+    "elixir": 131126,
+    "darkElixir": 1879,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
    }
   ]
  },
