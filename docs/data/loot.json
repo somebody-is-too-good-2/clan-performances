@@ -69259,7 +69259,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "INDIAN LOOTERE",
+  "clan": "Indian",
   "th": 19,
   "entries": [
    {
@@ -76344,6 +76344,61 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 15
+   },
+   {
+    "time": "2026-12-23T20:05:15Z",
+    "gold": 186773,
+    "elixir": 111957,
+    "darkElixir": 9720,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 21
+   },
+   {
+    "time": "2026-12-23T20:05:30Z",
+    "gold": 23940,
+    "elixir": 0,
+    "darkElixir": 6754,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2026-12-23T20:05:50Z",
+    "gold": 17970,
+    "elixir": 33984,
+    "darkElixir": 11670,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
+   },
+   {
+    "time": "2026-12-23T20:06:28Z",
+    "gold": 49948,
+    "elixir": 210322,
+    "darkElixir": 9586,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 27
+   },
+   {
+    "time": "2026-12-23T20:06:46Z",
+    "gold": 288000,
+    "elixir": 62907,
+    "darkElixir": 10524,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
    }
   ]
  },
@@ -135391,7 +135446,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "legend’s clan",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -172880,7 +172935,7 @@
  {
   "tag": "#82PL82QQ0",
   "name": "khamees864",
-  "clan": "ملوك الحروب ☠️",
+  "clan": "حصن الشموخ",
   "th": 16,
   "entries": [
    {
@@ -201414,6 +201469,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T20:06:17Z",
+    "gold": 1617500,
+    "elixir": 1657803,
+    "darkElixir": 6577,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T20:10:08Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -221152,17 +221229,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-21T20:06:32Z",
-    "gold": 490717,
-    "elixir": 486715,
-    "darkElixir": 5351,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T20:12:16Z",
     "gold": 786150,
