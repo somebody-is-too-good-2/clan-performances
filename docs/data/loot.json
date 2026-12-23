@@ -13300,28 +13300,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T11:32:31Z",
-    "gold": 798283,
-    "elixir": 993316,
-    "darkElixir": 12664,
-    "battleTime": 107,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-21T11:35:26Z",
-    "gold": 630348,
-    "elixir": 807748,
-    "darkElixir": 5448,
-    "battleTime": 83,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T11:43:20Z",
     "gold": 828000,
     "elixir": 828000,
@@ -112555,6 +112533,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:33:00Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -187552,7 +187541,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "The war",
+  "clan": "قبيلة الاساطير",
   "th": 16,
   "entries": [
    {
@@ -189197,7 +189186,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "",
+  "clan": "اسود العالم",
   "th": 16,
   "entries": [
    {
