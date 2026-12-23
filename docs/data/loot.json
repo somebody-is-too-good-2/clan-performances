@@ -121843,7 +121843,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "CWL",
+  "clan": "Die Hard Allies",
   "th": 18,
   "entries": [
    {
@@ -176609,6 +176609,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 112,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T05:10:50Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 169,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
