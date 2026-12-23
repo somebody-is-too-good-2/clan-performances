@@ -27168,7 +27168,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "",
+  "clan": "Inferno Wolves",
   "th": 19,
   "entries": [
    {
@@ -68423,7 +68423,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "OVERLORD",
+  "clan": "SHIB SHAKTI",
   "th": 19,
   "entries": [
    {
@@ -107426,6 +107426,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T07:07:24Z",
+    "gold": 2033095,
+    "elixir": 2001124,
+    "darkElixir": 12986,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -108886,6 +108897,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T07:10:53Z",
+    "gold": 2269024,
+    "elixir": 716935,
+    "darkElixir": 5190,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T07:11:38Z",
+    "gold": 64653,
+    "elixir": 338924,
+    "darkElixir": 0,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
    }
   ]
  },
@@ -124687,17 +124720,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-21T07:11:44Z",
-    "gold": 1284441,
-    "elixir": 852689,
-    "darkElixir": 18583,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-21T07:14:29Z",
     "gold": 1529645,
@@ -183181,7 +183203,7 @@
  {
   "tag": "#G99RYYJJ2",
   "name": "SSTxGOLDENBOY",
-  "clan": "مجرمين",
+  "clan": "",
   "th": 16,
   "entries": [
    {
