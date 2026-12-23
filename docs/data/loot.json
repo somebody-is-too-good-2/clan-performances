@@ -85121,7 +85121,7 @@
  {
   "tag": "#YCY08LR",
   "name": "Sniperjaden_4",
-  "clan": "3☆ in the ⓢⓤⓝ",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -87026,6 +87026,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T19:32:03Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T19:35:38Z",
+    "gold": 828000,
+    "elixir": 624416,
+    "darkElixir": 8280,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-23T19:38:28Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -189926,7 +189959,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "عاشقين سوريه",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
@@ -201102,6 +201135,17 @@
     "elixir": 284147,
     "darkElixir": 3140,
     "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T19:41:16Z",
+    "gold": 858742,
+    "elixir": 881352,
+    "darkElixir": 9199,
+    "battleTime": 115,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
