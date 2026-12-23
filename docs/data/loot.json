@@ -69292,7 +69292,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "INDIAN LOOTERE",
   "th": 19,
   "entries": [
    {
@@ -87077,6 +87077,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 137,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T19:46:55Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 140,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -175254,6 +175265,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-23T19:47:24Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T19:50:56Z",
+    "gold": 820000,
+    "elixir": 615000,
+    "darkElixir": 8256,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 86
    }
   ]
  },
@@ -201183,6 +201216,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T19:48:03Z",
+    "gold": 421826,
+    "elixir": 488953,
+    "darkElixir": 3859,
+    "battleTime": 78,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T19:51:17Z",
+    "gold": 353763,
+    "elixir": 1239867,
+    "darkElixir": 7456,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -213704,7 +213759,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "أبطال العراق",
+  "clan": "الاصدقاء",
   "th": 15,
   "entries": [
    {
