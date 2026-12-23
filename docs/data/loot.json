@@ -122031,6 +122031,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-23T11:19:08Z",
+    "gold": 1175395,
+    "elixir": 1159245,
+    "darkElixir": 6742,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:21:58Z",
+    "gold": 689378,
+    "elixir": 716024,
+    "darkElixir": 7582,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -146097,7 +146119,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "noah fc",
+  "clan": "One Piece",
   "th": 17,
   "entries": [
    {
@@ -223868,6 +223890,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:17:20Z",
+    "gold": 93072,
+    "elixir": 106199,
+    "darkElixir": 2032,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
