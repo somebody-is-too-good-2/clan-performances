@@ -103608,7 +103608,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "Warriors!",
+  "clan": "INVICTA",
   "th": 19,
   "entries": [
    {
@@ -190168,7 +190168,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "...",
   "th": 16,
   "entries": [
    {
@@ -201577,6 +201577,28 @@
     "battleTime": 134,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T21:06:40Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-23T21:10:01Z",
+    "gold": 1738472,
+    "elixir": 1771817,
+    "darkElixir": 7352,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
