@@ -60773,17 +60773,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-21T11:39:27Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 83,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-21T11:42:04Z",
     "gold": 1013000,
     "elixir": 1013000,
@@ -107877,6 +107866,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 25
+   },
+   {
+    "time": "2026-12-23T11:38:35Z",
+    "gold": 1455586,
+    "elixir": 1685280,
+    "darkElixir": 9210,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -112540,6 +112540,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:36:33Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-23T11:40:21Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 175,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -163902,7 +163924,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "Twix Trix",
+  "clan": "VΛNGUΛRD",
   "th": 16,
   "entries": [
    {
