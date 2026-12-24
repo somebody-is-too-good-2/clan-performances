@@ -16627,61 +16627,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T17:27:13Z",
-    "gold": 1868608,
-    "elixir": 1868881,
-    "darkElixir": 8122,
-    "battleTime": 86,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T17:27:45Z",
-    "gold": 72648,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 3,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 7
-   },
-   {
-    "time": "2026-11-22T17:28:02Z",
-    "gold": 10031,
-    "elixir": 62860,
-    "darkElixir": 0,
-    "battleTime": 3,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 9
-   },
-   {
-    "time": "2026-11-22T17:28:22Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 7,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 10
-   },
-   {
-    "time": "2026-11-22T17:28:39Z",
-    "gold": 4623,
-    "elixir": 624,
-    "darkElixir": 5,
-    "battleTime": 2,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 8
-   },
-   {
     "time": "2026-11-22T17:31:10Z",
     "gold": 1825143,
     "elixir": 1823505,
@@ -50749,6 +50694,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:27:49Z",
+    "gold": 922480,
+    "elixir": 920990,
+    "darkElixir": 10350,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -82440,6 +82396,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-24T17:26:51Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -96472,7 +96439,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "NO.1",
+  "clan": "THE HUNTERS",
   "th": 19,
   "entries": [
    {
@@ -142316,6 +142283,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:28:13Z",
+    "gold": 1289383,
+    "elixir": 1259442,
+    "darkElixir": 4986,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -148163,7 +148141,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "BSK999",
+  "clan": "Everdraco™",
   "th": 17,
   "entries": [
    {
@@ -215414,7 +215392,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "إمبراطورية بابل",
+  "clan": "الاصدقاء",
   "th": 15,
   "entries": [
    {
