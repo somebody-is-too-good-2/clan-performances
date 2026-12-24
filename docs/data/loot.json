@@ -31248,6 +31248,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-24T21:47:34Z",
+    "gold": 1732028,
+    "elixir": 1881470,
+    "darkElixir": 10148,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -97845,28 +97856,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T21:50:42Z",
-    "gold": 1454216,
-    "elixir": 10424,
-    "darkElixir": 4751,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 42
-   },
-   {
-    "time": "2026-11-22T21:51:08Z",
-    "gold": 207807,
-    "elixir": 72926,
-    "darkElixir": 0,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 9
-   },
-   {
     "time": "2026-11-22T21:52:26Z",
     "gold": 244300,
     "elixir": 324778,
@@ -141690,28 +141679,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-22T21:47:28Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 2062,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 95
-   },
-   {
-    "time": "2026-11-22T21:50:16Z",
-    "gold": 643024,
-    "elixir": 629068,
-    "darkElixir": 10310,
-    "battleTime": 155,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 75
-   },
    {
     "time": "2026-11-22T21:52:38Z",
     "gold": 1024000,
@@ -214349,7 +214316,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Queen♥Army",
+  "clan": "الابطال",
   "th": 15,
   "entries": [
    {
