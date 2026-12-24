@@ -8470,6 +8470,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 12
+   },
+   {
+    "time": "2026-12-24T14:04:46Z",
+    "gold": 1865870,
+    "elixir": 1543174,
+    "darkElixir": 12230,
+    "battleTime": 115,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -21109,6 +21120,17 @@
     "elixir": 2412803,
     "darkElixir": 19438,
     "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T14:04:08Z",
+    "gold": 2079065,
+    "elixir": 2044491,
+    "darkElixir": 14739,
+    "battleTime": 82,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -124328,7 +124350,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "Red Devil",
+  "clan": "Angelic Remnant",
   "th": 18,
   "entries": [
    {
@@ -225523,6 +225545,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-24T14:03:53Z",
+    "gold": 457526,
+    "elixir": 434049,
+    "darkElixir": 5605,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
