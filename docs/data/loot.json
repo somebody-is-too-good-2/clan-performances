@@ -27576,28 +27576,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T06:28:23Z",
-    "gold": 2380390,
-    "elixir": 1047420,
-    "darkElixir": 10981,
-    "battleTime": 61,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T06:29:52Z",
-    "gold": 1801981,
-    "elixir": 1808386,
-    "darkElixir": 13883,
-    "battleTime": 63,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T06:44:16Z",
     "gold": 2146122,
     "elixir": 2439374,
@@ -76245,6 +76223,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 16
+   },
+   {
+    "time": "2026-12-24T06:28:27Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T06:31:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 93
    }
   ]
  },
@@ -168731,7 +168731,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "# Req n Leave",
+  "clan": "REQ AND LEAVE",
   "th": 16,
   "entries": [
    {
