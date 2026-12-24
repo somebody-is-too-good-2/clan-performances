@@ -21553,6 +21553,72 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 12
+   },
+   {
+    "time": "2026-12-24T15:57:30Z",
+    "gold": 2031535,
+    "elixir": 2071528,
+    "darkElixir": 15230,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-24T15:59:13Z",
+    "gold": 416167,
+    "elixir": 348211,
+    "darkElixir": 13061,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 42
+   },
+   {
+    "time": "2026-12-24T16:00:09Z",
+    "gold": 463081,
+    "elixir": 71482,
+    "darkElixir": 11286,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 21
+   },
+   {
+    "time": "2026-12-24T16:00:56Z",
+    "gold": 914,
+    "elixir": 0,
+    "darkElixir": 5563,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 4
+   },
+   {
+    "time": "2026-12-24T16:03:26Z",
+    "gold": 1207580,
+    "elixir": 823039,
+    "darkElixir": 12711,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-24T16:05:31Z",
+    "gold": 433473,
+    "elixir": 2153758,
+    "darkElixir": 13114,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -107619,6 +107685,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-24T16:02:04Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T16:05:28Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -134879,7 +134967,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "دقيقة",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -157743,7 +157831,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "ME AND YOU",
+  "clan": "D R A G O N",
   "th": 16,
   "entries": [
    {
