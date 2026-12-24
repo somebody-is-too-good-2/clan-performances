@@ -16627,28 +16627,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T17:03:09Z",
-    "gold": 1039313,
-    "elixir": 2004120,
-    "darkElixir": 13451,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T17:06:25Z",
-    "gold": 2055762,
-    "elixir": 2100851,
-    "darkElixir": 11879,
-    "battleTime": 104,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T17:10:52Z",
     "gold": 126385,
     "elixir": 0,
@@ -50749,6 +50727,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:01:36Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-24T17:03:59Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 142,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-24T17:06:21Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -65397,17 +65408,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T17:05:03Z",
-    "gold": 1681486,
-    "elixir": 1802722,
-    "darkElixir": 11554,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 92
-   },
    {
     "time": "2026-11-22T17:12:56Z",
     "gold": 2680803,
@@ -82436,6 +82436,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:01:20Z",
+    "gold": 973475,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-24T17:04:18Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -108549,7 +108571,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "fire nation",
+  "clan": "Practice",
   "th": 19,
   "entries": [
    {
