@@ -119704,17 +119704,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-22T14:37:34Z",
-    "gold": 148616,
-    "elixir": 428677,
-    "darkElixir": 234,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 91
-   },
-   {
     "time": "2026-12-02T04:47:46Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -124125,7 +124114,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "",
+  "clan": "4aklisme",
   "th": 18,
   "entries": [
    {
@@ -124570,7 +124559,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "Бойцовский клуб",
+  "clan": "kastmannen",
   "th": 18,
   "entries": [
    {
@@ -170452,6 +170441,17 @@
     "elixir": 446272,
     "darkElixir": 3412,
     "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T14:38:01Z",
+    "gold": 2082053,
+    "elixir": 802016,
+    "darkElixir": 15094,
+    "battleTime": 75,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
