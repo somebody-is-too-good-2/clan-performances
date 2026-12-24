@@ -91925,17 +91925,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T02:38:41Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 168,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T02:42:19Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -101362,28 +101351,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T02:37:25Z",
-    "gold": 377301,
-    "elixir": 1583164,
-    "darkElixir": 5295,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 38
-   },
-   {
-    "time": "2026-11-22T02:39:35Z",
-    "gold": 2058119,
-    "elixir": 2056513,
-    "darkElixir": 7538,
-    "battleTime": 94,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T02:42:41Z",
     "gold": 2261881,
@@ -134614,7 +134581,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "MASTER FORCE",
+  "clan": "",
   "th": 17,
   "entries": []
  },
