@@ -31078,7 +31078,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -50758,6 +50758,17 @@
     "battleTime": 160,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:48:54Z",
+    "gold": 1848581,
+    "elixir": 1897437,
+    "darkElixir": 10247,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -73015,7 +73026,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "MooNvEiL✨",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -112254,7 +112265,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "OTTO’s Warriors",
+  "clan": "KERALA",
   "th": 18,
   "entries": [
    {
@@ -119929,28 +119940,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-22T17:47:57Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
-    "time": "2026-11-22T17:50:35Z",
-    "gold": 828000,
-    "elixir": 819046,
-    "darkElixir": 0,
-    "battleTime": 91,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 60
-   },
    {
     "time": "2026-11-22T17:55:36Z",
     "gold": 627210,
@@ -142400,6 +142389,17 @@
     "elixir": 1349210,
     "darkElixir": 7993,
     "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:47:34Z",
+    "gold": 1071780,
+    "elixir": 1788490,
+    "darkElixir": 12261,
+    "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -172850,7 +172850,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "IRAN 19",
+  "clan": "clash of kings",
   "th": 16,
   "entries": [
    {
@@ -201277,17 +201277,6 @@
   "clan": "Reaper Crew",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-22T17:49:24Z",
-    "gold": 462517,
-    "elixir": 380446,
-    "darkElixir": 10342,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 87
-   },
    {
     "time": "2026-11-22T17:52:16Z",
     "gold": 588194,
