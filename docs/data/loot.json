@@ -31835,28 +31835,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T13:23:50Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T13:26:50Z",
-    "gold": 1980973,
-    "elixir": 1983317,
-    "darkElixir": 12970,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T13:30:35Z",
     "gold": 1642752,
     "elixir": 1605477,
@@ -111308,6 +111286,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T13:25:54Z",
+    "gold": 1021391,
+    "elixir": 323662,
+    "darkElixir": 11183,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -196731,7 +196720,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "◥✦3★ONLY✦◤",
+  "clan": "Payitaht",
   "th": 15,
   "entries": [
    {
