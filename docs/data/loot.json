@@ -89992,28 +89992,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T16:27:32Z",
-    "gold": 805369,
-    "elixir": 653474,
-    "darkElixir": 12151,
-    "battleTime": 96,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-22T16:31:01Z",
-    "gold": 1938605,
-    "elixir": 1898584,
-    "darkElixir": 13017,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T16:32:47Z",
     "gold": 444532,
     "elixir": 422765,
@@ -107751,6 +107729,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T16:27:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T16:30:02Z",
+    "gold": 828000,
+    "elixir": 581514,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 88
    }
   ]
  },
@@ -151655,7 +151655,7 @@
  {
   "tag": "#YC02JUPCV",
   "name": "꧁✰BŁUE✰꧂✈︎",
-  "clan": "G6’s Clan",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
@@ -170650,6 +170650,17 @@
     "elixir": 1627045,
     "darkElixir": 8436,
     "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T16:30:55Z",
+    "gold": 1058454,
+    "elixir": 1264664,
+    "darkElixir": 9701,
+    "battleTime": 57,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
