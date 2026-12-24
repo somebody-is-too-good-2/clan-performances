@@ -1170,7 +1170,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "solo leveling",
   "th": 19,
   "entries": [
    {
@@ -156364,28 +156364,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-22T09:58:40Z",
-    "gold": 889960,
-    "elixir": 977855,
-    "darkElixir": 9847,
-    "battleTime": 76,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T09:59:21Z",
-    "gold": 137896,
-    "elixir": 182627,
-    "darkElixir": 4781,
-    "battleTime": 69,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-23T04:35:33Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -185240,7 +185218,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "Dare Bagh",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -225622,6 +225600,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 35
+   },
+   {
+    "time": "2026-12-24T09:58:31Z",
+    "gold": 92690,
+    "elixir": 95592,
+    "darkElixir": 0,
+    "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-24T10:00:03Z",
+    "gold": 614518,
+    "elixir": 477240,
+    "darkElixir": 7828,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
