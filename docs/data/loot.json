@@ -18149,6 +18149,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T08:18:17Z",
+    "gold": 744810,
+    "elixir": 1001431,
+    "darkElixir": 15340,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -27586,7 +27597,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "",
+  "clan": "Inferno Wolves",
   "th": 19,
   "entries": [
    {
@@ -66765,6 +66776,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T08:20:20Z",
+    "gold": 2190266,
+    "elixir": 2290874,
+    "darkElixir": 15144,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-24T08:21:04Z",
+    "gold": 1433450,
+    "elixir": 271972,
+    "darkElixir": 2470,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -91924,7 +91957,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "",
+  "clan": "NO.1",
   "th": 19,
   "entries": [
    {
@@ -96273,28 +96306,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T08:17:19Z",
-    "gold": 1349932,
-    "elixir": 1703778,
-    "darkElixir": 11835,
-    "battleTime": 33,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-22T08:18:36Z",
-    "gold": 1555112,
-    "elixir": 1436387,
-    "darkElixir": 14280,
-    "battleTime": 50,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 63
-   },
    {
     "time": "2026-11-22T08:22:18Z",
     "gold": 1331939,
