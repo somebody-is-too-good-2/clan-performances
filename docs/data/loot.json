@@ -43718,6 +43718,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T09:08:51Z",
+    "gold": 604030,
+    "elixir": 1918186,
+    "darkElixir": 10961,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -46791,6 +46802,17 @@
     "elixir": 1465417,
     "darkElixir": 8052,
     "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T09:10:36Z",
+    "gold": 685842,
+    "elixir": 620167,
+    "darkElixir": 6155,
+    "battleTime": 45,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -141582,7 +141604,7 @@
  {
   "tag": "#Y8PRJUCJR",
   "name": "queen warrior ☺",
-  "clan": "# REQ AND LEAVE",
+  "clan": "",
   "th": 17,
   "entries": [
    {
