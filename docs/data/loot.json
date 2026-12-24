@@ -1990,17 +1990,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T19:36:00Z",
-    "gold": 1035000,
-    "elixir": 796709,
-    "darkElixir": 2070,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 69
-   },
-   {
     "time": "2026-12-01T08:23:53Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -21652,6 +21641,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T19:34:39Z",
+    "gold": 614166,
+    "elixir": 379697,
+    "darkElixir": 14859,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -77890,7 +77890,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "WarX",
+  "clan": "Goat's",
   "th": 19,
   "entries": [
    {
@@ -101558,39 +101558,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T19:32:31Z",
-    "gold": 1267112,
-    "elixir": 1159863,
-    "darkElixir": 1163,
-    "battleTime": 49,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 68
-   },
-   {
-    "time": "2026-11-22T19:34:54Z",
-    "gold": 599361,
-    "elixir": 546835,
-    "darkElixir": 4423,
-    "battleTime": 81,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 93
-   },
-   {
-    "time": "2026-11-22T19:35:37Z",
-    "gold": 210150,
-    "elixir": 305674,
-    "darkElixir": 3363,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 52
-   },
    {
     "time": "2026-11-22T20:49:14Z",
     "gold": 1271309,
@@ -192183,7 +192150,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "أوادم",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -222810,7 +222777,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "SS",
+  "clan": "",
   "th": 12,
   "entries": [
    {
@@ -227513,7 +227480,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "SS",
+  "clan": "",
   "th": 11,
   "entries": []
  },
