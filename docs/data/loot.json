@@ -136162,7 +136162,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "Renege",
+  "clan": "MASTER FORCE",
   "th": 17,
   "entries": []
  },
@@ -148708,7 +148708,7 @@
  {
   "tag": "#P828JUQG9",
   "name": "Yasin",
-  "clan": "Req",
+  "clan": "بابامبارکی سیتی",
   "th": 17,
   "entries": [
    {
@@ -203428,6 +203428,28 @@
     "elixir": 407904,
     "darkElixir": 2384,
     "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T19:56:44Z",
+    "gold": 1682536,
+    "elixir": 1641273,
+    "darkElixir": 9020,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-24T19:59:12Z",
+    "gold": 1321128,
+    "elixir": 1321163,
+    "darkElixir": 7699,
+    "battleTime": 132,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
