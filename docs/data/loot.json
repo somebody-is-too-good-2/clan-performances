@@ -4533,7 +4533,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "Lost Souls",
   "th": 19,
   "entries": [
    {
@@ -61213,17 +61213,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T00:56:03Z",
-    "gold": 1694444,
-    "elixir": 1548897,
-    "darkElixir": 13294,
-    "battleTime": 84,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T00:58:22Z",
     "gold": 1947896,
     "elixir": 1302899,
@@ -77848,13 +77837,24 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T00:54:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper Crew",
+  "clan": "Lost Souls",
   "th": 19,
   "entries": [
    {
@@ -91745,7 +91745,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -104122,7 +104122,7 @@
  {
   "tag": "#GQV8C2G0G",
   "name": "⚡Rush_SL⚡",
-  "clan": "Silent Demon",
+  "clan": "Lost Souls",
   "th": 19,
   "entries": [
    {
@@ -144187,17 +144187,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-22T00:56:29Z",
-    "gold": 224592,
-    "elixir": 693714,
-    "darkElixir": 3578,
-    "battleTime": 98,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T01:00:30Z",
     "gold": 561701,
@@ -202264,17 +202253,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-22T00:52:45Z",
-    "gold": 1171523,
-    "elixir": 1100559,
-    "darkElixir": 10827,
-    "battleTime": 84,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-28T02:52:46Z",
     "gold": 976000,
