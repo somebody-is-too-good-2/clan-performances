@@ -16627,28 +16627,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T17:18:21Z",
-    "gold": 362264,
-    "elixir": 374053,
-    "darkElixir": 5200,
-    "battleTime": 79,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T17:20:35Z",
-    "gold": 1059705,
-    "elixir": 1136841,
-    "darkElixir": 10884,
-    "battleTime": 99,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T17:22:46Z",
     "gold": 1236151,
     "elixir": 970934,
@@ -50749,6 +50727,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-24T17:16:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:19:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -82407,6 +82407,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:17:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:20:28Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -109590,7 +109612,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "TÜRK GÜCÜ",
+  "clan": "\"BLACK WORLD\"",
   "th": 18,
   "entries": [
    {
@@ -135667,7 +135689,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "The Great One",
+  "clan": "Renege",
   "th": 17,
   "entries": []
  },
@@ -172740,7 +172762,7 @@
  {
   "tag": "#GP9YRQGLV",
   "name": "JOHN WICK",
-  "clan": "بامرام ها",
+  "clan": "IRAN 19",
   "th": 16,
   "entries": [
    {
@@ -191416,7 +191438,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -222598,28 +222620,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-22T17:19:07Z",
-    "gold": 376214,
-    "elixir": 253780,
-    "darkElixir": 1280,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 96
-   },
-   {
-    "time": "2026-11-22T17:21:41Z",
-    "gold": 479274,
-    "elixir": 470560,
-    "darkElixir": 1646,
-    "battleTime": 143,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T17:24:15Z",
     "gold": 473551,
