@@ -13146,50 +13146,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T09:38:50Z",
-    "gold": 0,
-    "elixir": 0,
-    "darkElixir": 0,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 14
-   },
-   {
-    "time": "2026-11-22T09:39:14Z",
-    "gold": 156716,
-    "elixir": 141781,
-    "darkElixir": 1333,
-    "battleTime": 8,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 11
-   },
-   {
-    "time": "2026-11-22T09:39:31Z",
-    "gold": 137130,
-    "elixir": 137130,
-    "darkElixir": 707,
-    "battleTime": 4,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 9
-   },
-   {
-    "time": "2026-11-22T09:39:53Z",
-    "gold": 129838,
-    "elixir": 360654,
-    "darkElixir": 6300,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 15
-   },
-   {
     "time": "2026-11-22T09:40:25Z",
     "gold": 134398,
     "elixir": 7576,
@@ -61421,17 +61377,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T09:39:18Z",
-    "gold": 2067454,
-    "elixir": 2077356,
-    "darkElixir": 19315,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 96
-   },
    {
     "time": "2026-11-22T09:42:50Z",
     "gold": 1006150,
@@ -124712,7 +124657,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Reaper Crew",
+  "clan": "1v1",
   "th": 18,
   "entries": [
    {
@@ -156529,61 +156474,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-22T09:38:42Z",
-    "gold": 495104,
-    "elixir": 401245,
-    "darkElixir": 6205,
-    "battleTime": 40,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-22T09:39:02Z",
-    "gold": 201761,
-    "elixir": 193332,
-    "darkElixir": 1465,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 24
-   },
-   {
-    "time": "2026-11-22T09:39:19Z",
-    "gold": 294249,
-    "elixir": 351933,
-    "darkElixir": 2263,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 27
-   },
-   {
-    "time": "2026-11-22T09:39:35Z",
-    "gold": 206973,
-    "elixir": 172508,
-    "darkElixir": 1948,
-    "battleTime": 6,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 14
-   },
-   {
-    "time": "2026-11-22T09:39:51Z",
-    "gold": 243064,
-    "elixir": 0,
-    "darkElixir": 4660,
-    "battleTime": 5,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 18
-   },
-   {
     "time": "2026-11-22T09:41:23Z",
     "gold": 909828,
     "elixir": 845435,
@@ -164535,7 +164425,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "UZB LEGENDS",
+  "clan": "ISP TURNIR 14th",
   "th": 16,
   "entries": [
    {
@@ -183068,7 +182958,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "REQ",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -226007,6 +225897,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-24T09:38:50Z",
+    "gold": 666039,
+    "elixir": 682308,
+    "darkElixir": 3239,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
