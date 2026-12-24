@@ -177382,6 +177382,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-24T22:24:16Z",
+    "gold": 464494,
+    "elixir": 1025000,
+    "darkElixir": 3327,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -205024,28 +205035,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-22T22:23:07Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T22:25:55Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T22:30:52Z",
     "gold": 818400,
     "elixir": 818400,
@@ -216365,7 +216354,7 @@
  {
   "tag": "#LUJJLVJJG",
   "name": "ㄥayanami reiㄟ",
-  "clan": "No Longer Human",
+  "clan": "AK-ORDA",
   "th": 15,
   "entries": [
    {
