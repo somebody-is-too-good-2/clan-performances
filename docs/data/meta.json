@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-24T02:31:52Z",
+ "updatedAt": "2026-12-24T02:36:47Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
    "name": "Reaper Crew",
-   "members": 45,
+   "members": 46,
    "level": 25,
    "warLeague": "Champion League I",
    "warWins": 251,
@@ -67,6 +67,10 @@
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "500 unknownException on /leaguegroup/%238VUUY2R/1795410000"
+  "500 unknownException on /leaguegroup/%238VUUY2R/1795410000",
+  "520  on /players/%23LQYG802UU",
+  "520  on /players/%23LRGCUVV8",
+  "520  on /players/%23LRGPRV8UV",
+  "520  on /players/%23LRPVYVRV2"
  ]
 }
