@@ -16627,28 +16627,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T17:10:52Z",
-    "gold": 126385,
-    "elixir": 0,
-    "darkElixir": 4411,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 20
-   },
-   {
-    "time": "2026-11-22T17:11:17Z",
-    "gold": 138037,
-    "elixir": 222094,
-    "darkElixir": 3418,
-    "battleTime": 9,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 14
-   },
-   {
     "time": "2026-11-22T17:13:25Z",
     "gold": 2032332,
     "elixir": 2032311,
@@ -50760,6 +50738,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:09:03Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:12:02Z",
+    "gold": 911809,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -80758,28 +80758,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T17:09:46Z",
-    "gold": 1337808,
-    "elixir": 1625451,
-    "darkElixir": 10382,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 87
-   },
-   {
-    "time": "2026-11-22T17:11:32Z",
-    "gold": 388525,
-    "elixir": 518963,
-    "darkElixir": 1513,
-    "battleTime": 46,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 85
-   },
    {
     "time": "2026-11-22T17:12:47Z",
     "gold": 462298,
@@ -112243,7 +112221,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "KERALA",
+  "clan": "OTTO’s Warriors",
   "th": 18,
   "entries": [
    {
@@ -135722,7 +135700,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "Clash Addict",
+  "clan": "The Great One",
   "th": 17,
   "entries": []
  },
@@ -169863,7 +169841,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "Dead Locks",
+  "clan": "Mercury Esport",
   "th": 16,
   "entries": [
    {
