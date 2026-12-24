@@ -13048,6 +13048,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-24T10:52:44Z",
+    "gold": 60177,
+    "elixir": 4952,
+    "darkElixir": 8268,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2026-12-24T10:53:04Z",
+    "gold": 60268,
+    "elixir": 85416,
+    "darkElixir": 5801,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2026-12-24T10:53:54Z",
+    "gold": 315336,
+    "elixir": 281239,
+    "darkElixir": 6106,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2026-12-24T10:54:20Z",
+    "gold": 129578,
+    "elixir": 173242,
+    "darkElixir": 6914,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2026-12-24T10:54:50Z",
+    "gold": 13179,
+    "elixir": 56609,
+    "darkElixir": 5543,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
+   },
+   {
+    "time": "2026-12-24T10:55:09Z",
+    "gold": 154624,
+    "elixir": 58075,
+    "darkElixir": 6297,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
    }
   ]
  },
@@ -68896,7 +68962,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "INDIAN LOOTERE",
   "th": 19,
   "entries": [
    {
@@ -110559,6 +110625,17 @@
     "elixir": 2248005,
     "darkElixir": 15728,
     "battleTime": 142,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T10:56:18Z",
+    "gold": 1660805,
+    "elixir": 2433038,
+    "darkElixir": 16393,
+    "battleTime": 126,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -185086,7 +185163,7 @@
  {
   "tag": "#GCR0Q8ULJ",
   "name": "SUB__ZERO",
-  "clan": "",
+  "clan": "Dare Bagh",
   "th": 16,
   "entries": [
    {
