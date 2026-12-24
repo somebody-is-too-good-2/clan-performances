@@ -18006,6 +18006,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T07:42:31Z",
+    "gold": 1885869,
+    "elixir": 1886884,
+    "darkElixir": 11020,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T07:45:47Z",
+    "gold": 1992715,
+    "elixir": 1992708,
+    "darkElixir": 12193,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -91781,7 +91803,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -96130,61 +96152,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T07:42:18Z",
-    "gold": 1055426,
-    "elixir": 1606460,
-    "darkElixir": 9208,
-    "battleTime": 65,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 81
-   },
-   {
-    "time": "2026-11-22T07:43:40Z",
-    "gold": 133876,
-    "elixir": 1734639,
-    "darkElixir": 8873,
-    "battleTime": 74,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 86
-   },
-   {
-    "time": "2026-11-22T07:44:46Z",
-    "gold": 1562209,
-    "elixir": 1284843,
-    "darkElixir": 13355,
-    "battleTime": 52,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-22T07:45:53Z",
-    "gold": 829998,
-    "elixir": 1003831,
-    "darkElixir": 5159,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 82
-   },
-   {
-    "time": "2026-11-22T07:46:54Z",
-    "gold": 188627,
-    "elixir": 112589,
-    "darkElixir": 10217,
-    "battleTime": 53,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 76
-   },
    {
     "time": "2026-11-22T07:47:49Z",
     "gold": 896968,
@@ -120967,6 +120934,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T07:44:16Z",
+    "gold": 984453,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -215293,7 +215271,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "Kurdstan is 2",
+  "clan": "الاصدقاء",
   "th": 15,
   "entries": [
    {
