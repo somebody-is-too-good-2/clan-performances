@@ -186619,7 +186619,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "",
+  "clan": "REQ N REQ N GO",
   "th": 16,
   "entries": [
    {
@@ -208049,6 +208049,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-24T11:23:01Z",
+    "gold": 1353409,
+    "elixir": 2010483,
+    "darkElixir": 14338,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -211948,28 +211959,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-22T11:24:30Z",
-    "gold": 250598,
-    "elixir": 490412,
-    "darkElixir": 8177,
-    "battleTime": 103,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T11:26:06Z",
-    "gold": 467005,
-    "elixir": 498295,
-    "darkElixir": 6412,
-    "battleTime": 75,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T11:28:14Z",
     "gold": 317410,
