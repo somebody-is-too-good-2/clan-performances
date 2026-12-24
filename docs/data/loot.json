@@ -31259,6 +31259,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T21:59:07Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -68146,28 +68157,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T21:58:22Z",
-    "gold": 2357501,
-    "elixir": 2356575,
-    "darkElixir": 15992,
-    "battleTime": 89,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T22:00:01Z",
-    "gold": 1825307,
-    "elixir": 461955,
-    "darkElixir": 8034,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 64
-   },
    {
     "time": "2026-12-01T19:01:01Z",
     "gold": 828000,
@@ -141592,17 +141581,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-22T21:58:32Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 141,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-02T01:12:24Z",
     "gold": 2408671,
     "elixir": 2412725,
@@ -214206,7 +214184,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "Salotto Barocco",
   "th": 15,
   "entries": [
    {
