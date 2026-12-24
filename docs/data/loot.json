@@ -177294,6 +177294,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-24T22:10:18Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -192021,7 +192032,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "زعيم المحاربين",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
@@ -192084,7 +192095,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "ألبـيت",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -204935,17 +204946,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-22T22:11:11Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T22:14:14Z",
     "gold": 1023000,
