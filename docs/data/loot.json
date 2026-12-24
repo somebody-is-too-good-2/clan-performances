@@ -95664,17 +95664,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T07:00:04Z",
-    "gold": 782694,
-    "elixir": 1479202,
-    "darkElixir": 8460,
-    "battleTime": 28,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T07:02:35Z",
     "gold": 1652450,
     "elixir": 1608340,
@@ -107580,7 +107569,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "wednesday9",
+  "clan": "KERALA",
   "th": 18,
   "entries": [
    {
@@ -212778,6 +212767,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T06:58:28Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
