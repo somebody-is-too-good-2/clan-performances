@@ -16627,28 +16627,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T17:22:46Z",
-    "gold": 1236151,
-    "elixir": 970934,
-    "darkElixir": 9472,
-    "battleTime": 84,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T17:24:55Z",
-    "gold": 350311,
-    "elixir": 820508,
-    "darkElixir": 12542,
-    "battleTime": 81,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T17:27:13Z",
     "gold": 1868608,
     "elixir": 1868881,
@@ -50749,6 +50727,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:22:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:25:12Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -73004,7 +73004,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -82429,6 +82429,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T17:23:43Z",
+    "gold": 828000,
+    "elixir": 447505,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 81
    }
   ]
  },
@@ -109612,7 +109623,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "\"BLACK WORLD\"",
+  "clan": "TÜRK GÜCÜ",
   "th": 18,
   "entries": [
    {
@@ -222304,7 +222315,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "SchizoMaxxing",
+  "clan": "SS",
   "th": 12,
   "entries": [
    {
@@ -222620,28 +222631,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-22T17:24:15Z",
-    "gold": 473551,
-    "elixir": 404877,
-    "darkElixir": 2476,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T17:26:19Z",
-    "gold": 472257,
-    "elixir": 560283,
-    "darkElixir": 3861,
-    "battleTime": 87,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
    {
     "time": "2026-12-01T04:36:42Z",
     "gold": 478400,
@@ -227029,7 +227018,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "SchizoMaxxing",
+  "clan": "SS",
   "th": 11,
   "entries": []
  },
