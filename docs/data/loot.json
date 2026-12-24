@@ -21377,6 +21377,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 6
+   },
+   {
+    "time": "2026-12-24T14:44:18Z",
+    "gold": 2478169,
+    "elixir": 977943,
+    "darkElixir": 20310,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-24T14:46:26Z",
+    "gold": 1014676,
+    "elixir": 898308,
+    "darkElixir": 13500,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -124125,7 +124147,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "4aklisme",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -170474,6 +170496,17 @@
     "elixir": 1358687,
     "darkElixir": 13755,
     "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T14:42:38Z",
+    "gold": 1220128,
+    "elixir": 1627045,
+    "darkElixir": 8436,
+    "battleTime": 76,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
