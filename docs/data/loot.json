@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "CLASHER SOLID",
+  "clan": "kak nailla",
   "th": 19,
   "entries": [
    {
@@ -73573,6 +73573,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-24T23:38:19Z",
+    "gold": 2198727,
+    "elixir": 2182022,
+    "darkElixir": 9286,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T23:40:16Z",
+    "gold": 1480554,
+    "elixir": 240271,
+    "darkElixir": 9197,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-24T23:41:53Z",
+    "gold": 1630708,
+    "elixir": 403601,
+    "darkElixir": 13127,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
