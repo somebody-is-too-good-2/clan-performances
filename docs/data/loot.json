@@ -66827,28 +66827,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T01:32:58Z",
-    "gold": 1626972,
-    "elixir": 1760212,
-    "darkElixir": 15546,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 72
-   },
-   {
-    "time": "2026-11-22T01:33:58Z",
-    "gold": 1442052,
-    "elixir": 1509848,
-    "darkElixir": 7680,
-    "battleTime": 30,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 68
-   },
-   {
     "time": "2026-12-01T01:37:15Z",
     "gold": 558911,
     "elixir": 1255980,
@@ -83433,6 +83411,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-24T01:31:50Z",
+    "gold": 406429,
+    "elixir": 352921,
+    "darkElixir": 2678,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -94899,7 +94888,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Clan #2LV900YQR",
+  "clan": "getrekt",
   "th": 19,
   "entries": [
    {
