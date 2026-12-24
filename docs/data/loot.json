@@ -73540,6 +73540,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-24T23:26:44Z",
+    "gold": 587882,
+    "elixir": 940684,
+    "darkElixir": 12255,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-24T23:28:11Z",
+    "gold": 424326,
+    "elixir": 374408,
+    "darkElixir": 5477,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-24T23:29:31Z",
+    "gold": 565641,
+    "elixir": 576103,
+    "darkElixir": 9547,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 86
    }
   ]
  },
@@ -205166,17 +205199,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-22T23:28:47Z",
-    "gold": 835080,
-    "elixir": 489785,
-    "darkElixir": 11257,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 50
-   },
    {
     "time": "2026-12-03T15:47:20Z",
     "gold": 276375,
