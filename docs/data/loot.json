@@ -27597,7 +27597,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "Devils Yard",
   "th": 19,
   "entries": [
    {
@@ -95572,6 +95572,94 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 39
+   },
+   {
+    "time": "2026-12-24T08:46:04Z",
+    "gold": 345669,
+    "elixir": 429070,
+    "darkElixir": 4080,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 33
+   },
+   {
+    "time": "2026-12-24T08:46:17Z",
+    "gold": 273884,
+    "elixir": 553751,
+    "darkElixir": 5328,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 27
+   },
+   {
+    "time": "2026-12-24T08:46:36Z",
+    "gold": 346418,
+    "elixir": 172733,
+    "darkElixir": 4392,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 27
+   },
+   {
+    "time": "2026-12-24T08:46:55Z",
+    "gold": 463608,
+    "elixir": 481637,
+    "darkElixir": 3631,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 39
+   },
+   {
+    "time": "2026-12-24T08:47:14Z",
+    "gold": 306029,
+    "elixir": 294880,
+    "darkElixir": 1260,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 31
+   },
+   {
+    "time": "2026-12-24T08:47:34Z",
+    "gold": 273056,
+    "elixir": 448241,
+    "darkElixir": 4536,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 32
+   },
+   {
+    "time": "2026-12-24T08:47:53Z",
+    "gold": 401215,
+    "elixir": 419914,
+    "darkElixir": 3676,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 42
+   },
+   {
+    "time": "2026-12-24T08:48:19Z",
+    "gold": 866281,
+    "elixir": 980712,
+    "darkElixir": 1932,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 20
    }
   ]
  },
@@ -96482,61 +96570,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-22T08:46:49Z",
-    "gold": 762635,
-    "elixir": 777510,
-    "darkElixir": 20625,
-    "battleTime": 43,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 63
-   },
-   {
-    "time": "2026-11-22T08:48:05Z",
-    "gold": 423791,
-    "elixir": 876926,
-    "darkElixir": 4628,
-    "battleTime": 47,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 70
-   },
-   {
-    "time": "2026-11-22T08:49:03Z",
-    "gold": 1124654,
-    "elixir": 1085805,
-    "darkElixir": 15496,
-    "battleTime": 51,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 62
-   },
-   {
-    "time": "2026-11-22T08:49:56Z",
-    "gold": 811038,
-    "elixir": 1533872,
-    "darkElixir": 2785,
-    "battleTime": 41,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 57
-   },
-   {
-    "time": "2026-11-22T08:51:03Z",
-    "gold": 724449,
-    "elixir": 546350,
-    "darkElixir": 4328,
-    "battleTime": 48,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 72
-   },
    {
     "time": "2026-11-22T08:52:35Z",
     "gold": 590692,
@@ -127013,28 +127046,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-22T08:46:31Z",
-    "gold": 203082,
-    "elixir": 713284,
-    "darkElixir": 11713,
-    "battleTime": 159,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T08:49:05Z",
-    "gold": 1109964,
-    "elixir": 1031624,
-    "darkElixir": 10322,
-    "battleTime": 123,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T10:24:04Z",
     "gold": 517122,
