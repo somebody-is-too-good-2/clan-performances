@@ -26255,6 +26255,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T11:36:15Z",
+    "gold": 1402487,
+    "elixir": 1719277,
+    "darkElixir": 13705,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -61213,28 +61224,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T11:37:16Z",
-    "gold": 631094,
-    "elixir": 987648,
-    "darkElixir": 7799,
-    "battleTime": 105,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 81
-   },
-   {
-    "time": "2026-11-22T11:41:06Z",
-    "gold": 1056814,
-    "elixir": 2027195,
-    "darkElixir": 13077,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T11:43:42Z",
     "gold": 1754226,
     "elixir": 1747449,
@@ -68918,7 +68907,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "INDIAN LOOTERE",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -148915,17 +148904,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-22T11:38:53Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 136,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T11:42:40Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -186575,7 +186553,7 @@
  {
   "tag": "#YVQL9ULY9",
   "name": "Viole",
-  "clan": "",
+  "clan": "REQ N REQ N GO",
   "th": 16,
   "entries": [
    {
@@ -205583,28 +205561,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-22T11:39:02Z",
-    "gold": 1216099,
-    "elixir": 2019038,
-    "darkElixir": 12321,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T11:41:46Z",
-    "gold": 421159,
-    "elixir": 1149642,
-    "darkElixir": 6658,
-    "battleTime": 127,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-22T17:01:11Z",
     "gold": 499234,
