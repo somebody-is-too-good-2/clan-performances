@@ -67970,7 +67970,7 @@
  {
   "tag": "#GGGYYYQ2",
   "name": "Mir The Meerkat",
-  "clan": "Cynic",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -177426,6 +177426,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T22:36:15Z",
+    "gold": 820000,
+    "elixir": 820000,
+    "darkElixir": 8256,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 95
    }
   ]
  },
@@ -205067,17 +205078,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-22T22:36:19Z",
-    "gold": 613800,
-    "elixir": 613973,
-    "darkElixir": 8240,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 89
-   },
    {
     "time": "2026-11-22T22:39:28Z",
     "gold": 818400,
