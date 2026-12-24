@@ -13146,17 +13146,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T08:55:35Z",
-    "gold": 1925421,
-    "elixir": 1320562,
-    "darkElixir": 9084,
-    "battleTime": 80,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T08:57:47Z",
     "gold": 2152942,
     "elixir": 2022629,
@@ -27597,7 +27586,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Devils Yard",
+  "clan": "Inferno Wolves",
   "th": 19,
   "entries": [
    {
@@ -96571,50 +96560,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T08:52:35Z",
-    "gold": 590692,
-    "elixir": 520176,
-    "darkElixir": 7655,
-    "battleTime": 61,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 72
-   },
-   {
-    "time": "2026-11-22T08:53:59Z",
-    "gold": 1730694,
-    "elixir": 2378568,
-    "darkElixir": 18891,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 71
-   },
-   {
-    "time": "2026-11-22T08:54:55Z",
-    "gold": 741241,
-    "elixir": 545172,
-    "darkElixir": 5605,
-    "battleTime": 47,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 77
-   },
-   {
-    "time": "2026-11-22T08:55:59Z",
-    "gold": 992362,
-    "elixir": 812548,
-    "darkElixir": 10814,
-    "battleTime": 54,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 62
-   },
-   {
     "time": "2026-11-22T09:01:13Z",
     "gold": 1755214,
     "elixir": 1751920,
@@ -110948,6 +110893,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T08:53:34Z",
+    "gold": 732098,
+    "elixir": 578576,
+    "darkElixir": 9020,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-24T08:54:32Z",
+    "gold": 130784,
+    "elixir": 53743,
+    "darkElixir": 3722,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 53
    }
   ]
  },
@@ -195306,7 +195273,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "KING & QUEEN",
+  "clan": "...",
   "th": 16,
   "entries": [
    {
