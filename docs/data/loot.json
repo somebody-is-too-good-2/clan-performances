@@ -81463,17 +81463,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T20:20:31Z",
-    "gold": 403236,
-    "elixir": 404601,
-    "darkElixir": 4294,
-    "battleTime": 26,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T20:22:04Z",
     "gold": 708315,
     "elixir": 526021,
@@ -106536,6 +106525,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T20:17:23Z",
+    "gold": 2073624,
+    "elixir": 366905,
+    "darkElixir": 10496,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T20:19:20Z",
+    "gold": 32542,
+    "elixir": 683805,
+    "darkElixir": 2400,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 22
+   },
+   {
+    "time": "2026-12-24T20:20:14Z",
+    "gold": 16698,
+    "elixir": 227516,
+    "darkElixir": 2726,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2026-12-24T20:20:45Z",
+    "gold": 284670,
+    "elixir": 210671,
+    "darkElixir": 5841,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 23
+   },
+   {
+    "time": "2026-12-24T20:21:16Z",
+    "gold": 131880,
+    "elixir": 92898,
+    "darkElixir": 7446,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 21
    }
   ]
  },
@@ -192252,7 +192296,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "بياض الثلج",
+  "clan": "حرب ودعم",
   "th": 16,
   "entries": [
    {
