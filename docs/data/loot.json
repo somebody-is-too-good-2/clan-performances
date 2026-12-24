@@ -18138,6 +18138,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T08:14:09Z",
+    "gold": 2412263,
+    "elixir": 2254623,
+    "darkElixir": 7960,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -96263,50 +96274,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T08:12:00Z",
-    "gold": 2124234,
-    "elixir": 1177463,
-    "darkElixir": 9704,
-    "battleTime": 35,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-22T08:14:18Z",
-    "gold": 1069949,
-    "elixir": 1514939,
-    "darkElixir": 11619,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 74
-   },
-   {
-    "time": "2026-11-22T08:15:29Z",
-    "gold": 179266,
-    "elixir": 357794,
-    "darkElixir": 5995,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 46
-   },
-   {
-    "time": "2026-11-22T08:16:19Z",
-    "gold": 907958,
-    "elixir": 1305009,
-    "darkElixir": 13738,
-    "battleTime": 34,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 56
-   },
-   {
     "time": "2026-11-22T08:17:19Z",
     "gold": 1349932,
     "elixir": 1703778,
@@ -134934,7 +134901,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "باب العرب",
   "th": 17,
   "entries": [
    {
@@ -222279,17 +222246,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-11-22T08:11:56Z",
-    "gold": 176932,
-    "elixir": 28817,
-    "darkElixir": 319,
-    "battleTime": 64,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 43
-   },
    {
     "time": "2026-11-22T11:31:52Z",
     "gold": 467308,
