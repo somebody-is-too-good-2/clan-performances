@@ -10113,17 +10113,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T00:08:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 95,
-    "league": "",
-    "battleType": "legend",
-    "stars": 2,
-    "destruction": 95
-   },
-   {
     "time": "2026-11-22T00:21:09Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -77705,6 +77694,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T00:10:39Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -83077,6 +83077,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 164,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-24T00:08:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 173,
     "league": "",
     "battleType": "legend",
     "stars": 3,
