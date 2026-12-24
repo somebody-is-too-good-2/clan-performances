@@ -6900,6 +6900,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-24T02:55:03Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 179,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -91914,17 +91925,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-22T02:53:04Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 161,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-22T19:45:48Z",
     "gold": 630710,
     "elixir": 612210,
@@ -134511,7 +134511,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "KING OF KING",
   "th": 17,
   "entries": [
    {
