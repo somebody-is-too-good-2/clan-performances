@@ -1203,7 +1203,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -91721,6 +91721,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-25T19:43:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -140849,7 +140860,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "أساطير العرب",
+  "clan": "KñîGhT AvéñgErs",
   "th": 17,
   "entries": [
    {
@@ -152450,6 +152461,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T19:43:19Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 119,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
