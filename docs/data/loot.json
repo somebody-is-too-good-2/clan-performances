@@ -1203,7 +1203,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "TwentyWarSeven",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -210243,6 +210243,17 @@
     "gold": 1658415,
     "elixir": 598258,
     "darkElixir": 10933,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T22:19:42Z",
+    "gold": 821177,
+    "elixir": 1429623,
+    "darkElixir": 7983,
     "battleTime": 76,
     "league": "",
     "battleType": "homeVillage",
