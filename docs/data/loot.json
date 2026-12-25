@@ -127733,7 +127733,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "CWL",
+  "clan": "TRUBUS ALAMI",
   "th": 18,
   "entries": [
    {
@@ -172058,7 +172058,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "LEVEL LAND™",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -198499,7 +198499,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "乃发",
-  "clan": "",
+  "clan": "*DARK KINGDOM*",
   "th": 16,
   "entries": [
    {
@@ -207017,6 +207017,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T08:02:21Z",
+    "gold": 913148,
+    "elixir": 873489,
+    "darkElixir": 6194,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-25T08:04:06Z",
+    "gold": 431327,
+    "elixir": 541384,
+    "darkElixir": 4950,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-25T08:05:02Z",
+    "gold": 473857,
+    "elixir": 579496,
+    "darkElixir": 3917,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-25T08:06:22Z",
+    "gold": 614378,
+    "elixir": 776703,
+    "darkElixir": 8963,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
