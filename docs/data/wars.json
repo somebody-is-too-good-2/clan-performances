@@ -201,12 +201,12 @@
   "tag": "#CQ920RP2",
   "th": 19,
   "pos": 7,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 1,
+  "avgDestruction": 44.0,
+  "attackDetail": "1★ 44%"
  },
  {
   "date": "2026-12-25T18:18:45Z",

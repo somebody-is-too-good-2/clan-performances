@@ -80645,6 +80645,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 27
+   },
+   {
+    "time": "2026-12-25T22:32:18Z",
+    "gold": 652276,
+    "elixir": 1050013,
+    "darkElixir": 390,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
    }
   ]
  },
@@ -99461,6 +99472,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T22:33:16Z",
+    "gold": 1488275,
+    "elixir": 1085764,
+    "darkElixir": 8676,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -104691,7 +104713,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "",
+  "clan": "Fallen Saints",
   "th": 19,
   "entries": [
    {
@@ -141351,7 +141373,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "MASTER FORCE",
   "th": 17,
   "entries": []
  },
