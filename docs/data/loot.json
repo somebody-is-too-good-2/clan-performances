@@ -27289,6 +27289,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-25T18:42:59Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 0,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 0
+   },
+   {
+    "time": "2026-12-25T18:45:06Z",
+    "gold": 52663,
+    "elixir": 39740,
+    "darkElixir": 484,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-25T18:46:50Z",
+    "gold": 338921,
+    "elixir": 332481,
+    "darkElixir": 3069,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -122141,6 +122174,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T18:45:20Z",
+    "gold": 892530,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -221707,7 +221751,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "ولا شئ ♡••••♡",
+  "clan": "الاصدقاء",
   "th": 15,
   "entries": [
    {
