@@ -212669,6 +212669,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T10:37:41Z",
+    "gold": 1556242,
+    "elixir": 1479651,
+    "darkElixir": 1981,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-25T10:39:36Z",
+    "gold": 874031,
+    "elixir": 673144,
+    "darkElixir": 13061,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -217153,7 +217175,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "سـبـع",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -230142,6 +230164,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2026-12-25T10:41:25Z",
+    "gold": 224794,
+    "elixir": 79399,
+    "darkElixir": 989,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
