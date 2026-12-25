@@ -79006,6 +79006,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 14
+   },
+   {
+    "time": "2026-12-25T04:03:25Z",
+    "gold": 405189,
+    "elixir": 382872,
+    "darkElixir": 5753,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 40
+   },
+   {
+    "time": "2026-12-25T04:04:29Z",
+    "gold": 519884,
+    "elixir": 444576,
+    "darkElixir": 13868,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 37
+   },
+   {
+    "time": "2026-12-25T04:06:12Z",
+    "gold": 345853,
+    "elixir": 302328,
+    "darkElixir": 3882,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -84140,7 +84173,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
