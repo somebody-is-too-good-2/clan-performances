@@ -80381,6 +80381,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 42
+   },
+   {
+    "time": "2026-12-25T15:32:01Z",
+    "gold": 1084547,
+    "elixir": 721083,
+    "darkElixir": 8013,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 37
+   },
+   {
+    "time": "2026-12-25T15:32:39Z",
+    "gold": 320772,
+    "elixir": 381370,
+    "darkElixir": 9524,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 41
    }
   ]
  },
@@ -154549,7 +154571,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "قبيله العراق",
+  "clan": "black",
   "th": 17,
   "entries": [
    {
@@ -170367,6 +170389,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-25T15:31:23Z",
+    "gold": 697221,
+    "elixir": 732335,
+    "darkElixir": 8710,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-25T15:32:01Z",
+    "gold": 589692,
+    "elixir": 567393,
+    "darkElixir": 2405,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-25T15:32:38Z",
+    "gold": 1112140,
+    "elixir": 915460,
+    "darkElixir": 2066,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-25T15:33:26Z",
+    "gold": 1102905,
+    "elixir": 1566012,
+    "darkElixir": 10532,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
