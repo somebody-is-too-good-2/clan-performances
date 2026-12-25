@@ -3539,6 +3539,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-25T10:12:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-25T10:16:03Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -8730,6 +8752,17 @@
     "elixir": 2581434,
     "darkElixir": 17243,
     "battleTime": 144,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T10:16:08Z",
+    "gold": 2158211,
+    "elixir": 2429197,
+    "darkElixir": 16092,
+    "battleTime": 160,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -30759,6 +30792,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-25T10:12:21Z",
+    "gold": 646754,
+    "elixir": 314745,
+    "darkElixir": 10192,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-25T10:13:11Z",
+    "gold": 566269,
+    "elixir": 573971,
+    "darkElixir": 1946,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-25T10:14:25Z",
+    "gold": 158111,
+    "elixir": 202557,
+    "darkElixir": 981,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -111508,7 +111574,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "LIGHTNING WAR",
+  "clan": "Sourav's Shadow",
   "th": 19,
   "entries": [
    {
