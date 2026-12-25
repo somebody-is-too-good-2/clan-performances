@@ -121423,6 +121423,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T04:38:33Z",
+    "gold": 2571050,
+    "elixir": 1593657,
+    "darkElixir": 17291,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -159961,17 +159972,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-23T04:38:56Z",
-    "gold": 1000249,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 168,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 90
-   },
-   {
     "time": "2026-11-23T04:42:19Z",
     "gold": 818400,
     "elixir": 818400,
@@ -196632,7 +196632,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "",
+  "clan": "KERALA",
   "th": 16,
   "entries": []
  },
@@ -215304,28 +215304,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-23T04:37:40Z",
-    "gold": 663161,
-    "elixir": 545950,
-    "darkElixir": 7864,
-    "battleTime": 106,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-23T04:40:07Z",
-    "gold": 108920,
-    "elixir": 937975,
-    "darkElixir": 1762,
-    "battleTime": 100,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-23T04:42:22Z",
     "gold": 1014040,
     "elixir": 989597,
@@ -217564,6 +217542,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-25T04:38:25Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
