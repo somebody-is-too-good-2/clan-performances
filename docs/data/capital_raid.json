@@ -3159,6 +3159,19 @@
   "avgLoot": 3537.5
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Iskimaka Dorara",
+  "tag": "#R2JJ0JP9G",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20875,
+  "avgLoot": 4175.0
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -3365,19 +3378,6 @@
   "missed": 0,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Iskimaka Dorara",
-  "tag": "#R2JJ0JP9G",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12000,
-  "avgLoot": 4000.0
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",
