@@ -40045,6 +40045,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T14:04:30Z",
+    "gold": 1035000,
+    "elixir": 828000,
+    "darkElixir": 3363,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -68278,6 +68289,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T14:02:44Z",
+    "gold": 1398599,
+    "elixir": 2016348,
+    "darkElixir": 8128,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-25T14:05:08Z",
+    "gold": 1538092,
+    "elixir": 1538099,
+    "darkElixir": 2312,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-25T14:06:24Z",
+    "gold": 448353,
+    "elixir": 369793,
+    "darkElixir": 4573,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -74602,7 +74646,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "VALHEIM",
+  "clan": "UZBEKISTAN",
   "th": 19,
   "entries": [
    {
@@ -202745,7 +202789,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "Payitaht",
+  "clan": "fdh",
   "th": 15,
   "entries": [
    {
@@ -218451,7 +218495,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "THE PUNISHER",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -232028,6 +232072,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-25T14:03:11Z",
+    "gold": 271896,
+    "elixir": 554092,
+    "darkElixir": 1512,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 48
+   },
+   {
+    "time": "2026-12-25T14:05:57Z",
+    "gold": 498728,
+    "elixir": 471853,
+    "darkElixir": 3853,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 92
    }
   ]
  },
