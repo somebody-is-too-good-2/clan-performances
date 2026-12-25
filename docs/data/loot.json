@@ -104476,6 +104476,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-25T21:22:06Z",
+    "gold": 353370,
+    "elixir": 376195,
+    "darkElixir": 3881,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
@@ -139776,7 +139787,7 @@
  {
   "tag": "#QLCG0RQGP",
   "name": "COBRA",
-  "clan": "أني عراقي وفتخر",
+  "clan": "كلاش الاقوياء ❤",
   "th": 17,
   "entries": [
    {
@@ -212922,6 +212933,17 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:22:24Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 125,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
