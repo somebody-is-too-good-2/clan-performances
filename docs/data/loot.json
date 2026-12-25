@@ -1203,7 +1203,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "INDIA'S LEGACY",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -27322,6 +27322,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-25T18:47:19Z",
+    "gold": 1669874,
+    "elixir": 1234495,
+    "darkElixir": 9558,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-25T18:48:13Z",
+    "gold": 495736,
+    "elixir": 630088,
+    "darkElixir": 9170,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-25T18:48:42Z",
+    "gold": 435260,
+    "elixir": 221897,
+    "darkElixir": 5818,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-25T18:49:03Z",
+    "gold": 262884,
+    "elixir": 320144,
+    "darkElixir": 3217,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -104064,7 +104108,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Wonky Donkeys",
+  "clan": "Seattle Spy",
   "th": 19,
   "entries": [
    {
@@ -122185,6 +122229,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-25T18:48:47Z",
+    "gold": 621000,
+    "elixir": 414000,
+    "darkElixir": 0,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -217726,7 +217781,7 @@
  {
   "tag": "#P8P90YG0P",
   "name": "Tehseen",
-  "clan": "",
+  "clan": "X7T4",
   "th": 15,
   "entries": [
    {
