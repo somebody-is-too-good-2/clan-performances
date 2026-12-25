@@ -122240,6 +122240,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 60
+   },
+   {
+    "time": "2026-12-25T18:52:09Z",
+    "gold": 828000,
+    "elixir": 897946,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-25T18:55:46Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -152267,6 +152289,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-25T18:56:15Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -167410,7 +167443,7 @@
  {
   "tag": "#8RJVQUURP",
   "name": "BRUXA BRANCA ❄️",
-  "clan": "Aurora Eterna",
+  "clan": "Dragon Ball Z",
   "th": 16,
   "entries": [
    {
@@ -217781,7 +217814,7 @@
  {
   "tag": "#P8P90YG0P",
   "name": "Tehseen",
-  "clan": "X7T4",
+  "clan": "",
   "th": 15,
   "entries": [
    {
