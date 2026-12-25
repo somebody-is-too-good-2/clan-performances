@@ -46881,7 +46881,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "Indian Army",
+  "clan": "Team Vertigo",
   "th": 19,
   "entries": [
    {
@@ -104493,7 +104493,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "TKV-K7",
+  "clan": "Aurora",
   "th": 19,
   "entries": [
    {
@@ -212944,6 +212944,28 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:32:49Z",
+    "gold": 781600,
+    "elixir": 874957,
+    "darkElixir": 10040,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-25T21:36:40Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 110,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
