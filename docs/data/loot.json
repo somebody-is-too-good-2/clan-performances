@@ -31518,7 +31518,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Inferno Wolves",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -78918,6 +78918,94 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 43
+   },
+   {
+    "time": "2026-12-25T03:54:11Z",
+    "gold": 710374,
+    "elixir": 107765,
+    "darkElixir": 5066,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 37
+   },
+   {
+    "time": "2026-12-25T03:55:40Z",
+    "gold": 81058,
+    "elixir": 54349,
+    "darkElixir": 8081,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 49
+   },
+   {
+    "time": "2026-12-25T03:57:01Z",
+    "gold": 233787,
+    "elixir": 186598,
+    "darkElixir": 7958,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 37
+   },
+   {
+    "time": "2026-12-25T03:58:11Z",
+    "gold": 84833,
+    "elixir": 1024876,
+    "darkElixir": 12706,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 39
+   },
+   {
+    "time": "2026-12-25T03:59:23Z",
+    "gold": 95122,
+    "elixir": 70298,
+    "darkElixir": 12142,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 21
+   },
+   {
+    "time": "2026-12-25T04:00:18Z",
+    "gold": 382542,
+    "elixir": 324562,
+    "darkElixir": 7715,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-25T04:01:15Z",
+    "gold": 703610,
+    "elixir": 920549,
+    "darkElixir": 8642,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 39
+   },
+   {
+    "time": "2026-12-25T04:01:52Z",
+    "gold": 122831,
+    "elixir": 163867,
+    "darkElixir": 41,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 14
    }
   ]
  },
