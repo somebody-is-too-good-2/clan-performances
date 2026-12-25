@@ -3393,6 +3393,19 @@
   "avgLoot": 5113.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Nico",
+  "tag": "#CQ920RP2",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 4895,
+  "avgLoot": 4895.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
