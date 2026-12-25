@@ -28799,7 +28799,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -104240,7 +104240,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "VINLAND",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -121131,6 +121131,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:00:10Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 152,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
