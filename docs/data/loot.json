@@ -6900,6 +6900,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T00:58:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -89268,6 +89279,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T00:57:46Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-25T01:00:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -150540,7 +150573,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "",
+  "clan": "هزرافه",
   "th": 17,
   "entries": [
    {
@@ -153309,6 +153342,17 @@
     "elixir": 872226,
     "darkElixir": 9983,
     "battleTime": 121,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T00:59:23Z",
+    "gold": 909162,
+    "elixir": 705175,
+    "darkElixir": 7276,
+    "battleTime": 152,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
