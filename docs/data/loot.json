@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "CLASHER SOLID",
+  "clan": "ANGKER",
   "th": 19,
   "entries": [
    {
@@ -99013,7 +99013,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "THE HUNTERS",
+  "clan": "TELUGU PLAYERS",
   "th": 19,
   "entries": [
    {
@@ -218219,6 +218219,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:01:57Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 147,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
