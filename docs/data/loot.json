@@ -127007,7 +127007,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Noble Chaos",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
@@ -206126,6 +206126,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T03:08:39Z",
+    "gold": 1314638,
+    "elixir": 836290,
+    "darkElixir": 3510,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-25T03:09:16Z",
+    "gold": 229457,
+    "elixir": 155302,
+    "darkElixir": 2464,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-25T03:10:17Z",
+    "gold": 398429,
+    "elixir": 559448,
+    "darkElixir": 5314,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-25T03:10:57Z",
+    "gold": 301128,
+    "elixir": 468162,
+    "darkElixir": 4153,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
