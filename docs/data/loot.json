@@ -91402,7 +91402,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "writtn IN BLOOD",
+  "clan": "DARK SOULS",
   "th": 19,
   "entries": [
    {
@@ -167150,6 +167150,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-25T03:02:22Z",
+    "gold": 550384,
+    "elixir": 521643,
+    "darkElixir": 5827,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-25T03:02:49Z",
+    "gold": 640179,
+    "elixir": 798003,
+    "darkElixir": 9402,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-25T03:03:25Z",
+    "gold": 485501,
+    "elixir": 293505,
+    "darkElixir": 6559,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-25T03:03:48Z",
+    "gold": 460236,
+    "elixir": 542563,
+    "darkElixir": 5021,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-25T03:04:17Z",
+    "gold": 713992,
+    "elixir": 728568,
+    "darkElixir": 7863,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
