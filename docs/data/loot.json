@@ -22109,7 +22109,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "OCEAN 99",
+  "clan": "Cliffhanger B's",
   "th": 19,
   "entries": [
    {
@@ -104256,6 +104256,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-25T21:08:58Z",
+    "gold": 505738,
+    "elixir": 526572,
+    "darkElixir": 2407,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 25
+   },
+   {
+    "time": "2026-12-25T21:09:28Z",
+    "gold": 85652,
+    "elixir": 261027,
+    "darkElixir": 783,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
+   },
+   {
+    "time": "2026-12-25T21:10:12Z",
+    "gold": 849180,
+    "elixir": 912132,
+    "darkElixir": 6917,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-25T21:10:57Z",
+    "gold": 1516772,
+    "elixir": 981919,
+    "darkElixir": 6050,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-25T21:11:24Z",
+    "gold": 257509,
+    "elixir": 231519,
+    "darkElixir": 963,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 23
    }
   ]
  },
@@ -148882,7 +148937,7 @@
  {
   "tag": "#8RRLJ8Y9U",
   "name": "sahil 2.o",
-  "clan": "IYI Kabila",
+  "clan": "ملوك الحروب ☠️",
   "th": 17,
   "entries": [
    {
@@ -152663,6 +152718,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-25T21:09:12Z",
+    "gold": 134462,
+    "elixir": 404284,
+    "darkElixir": 6146,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -197735,7 +197801,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "غضب الليل",
+  "clan": "سيوف الله",
   "th": 16,
   "entries": [
    {
@@ -209786,6 +209852,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:07:15Z",
+    "gold": 1658415,
+    "elixir": 598258,
+    "darkElixir": 10933,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -212658,6 +212735,17 @@
     "elixir": 977000,
     "darkElixir": 10040,
     "battleTime": 108,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:07:13Z",
+    "gold": 977000,
+    "elixir": 977000,
+    "darkElixir": 10040,
+    "battleTime": 169,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
