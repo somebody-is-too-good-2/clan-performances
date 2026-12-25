@@ -194977,7 +194977,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "اسود سوريا",
+  "clan": "العراق",
   "th": 16,
   "entries": [
    {
@@ -212691,6 +212691,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T10:41:40Z",
+    "gold": 555488,
+    "elixir": 818430,
+    "darkElixir": 9112,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T10:42:05Z",
+    "gold": 2773,
+    "elixir": 4054,
+    "darkElixir": 150,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 28
    }
   ]
  },
@@ -216947,7 +216969,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "الكهف المظلم",
+  "clan": "مملكة الاصدقاء",
   "th": 15,
   "entries": [
    {
@@ -230175,6 +230197,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-25T10:43:15Z",
+    "gold": 417476,
+    "elixir": 396006,
+    "darkElixir": 4252,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
