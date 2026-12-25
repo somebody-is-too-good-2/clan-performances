@@ -79941,6 +79941,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-25T12:29:22Z",
+    "gold": 2087605,
+    "elixir": 1547616,
+    "darkElixir": 11628,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T12:31:51Z",
+    "gold": 1088801,
+    "elixir": 544380,
+    "darkElixir": 827,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 46
    }
   ]
  },
@@ -128778,7 +128800,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Dragon Taco",
+  "clan": "EMPERORS OF COC",
   "th": 18,
   "entries": [
    {
@@ -231338,6 +231360,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-25T12:30:33Z",
+    "gold": 521060,
+    "elixir": 448503,
+    "darkElixir": 3065,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
