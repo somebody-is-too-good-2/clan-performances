@@ -46881,7 +46881,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "LIGHTNING WAR",
+  "clan": "TOP.SECRET",
   "th": 19,
   "entries": [
    {
@@ -121091,6 +121091,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T20:14:19Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -140926,7 +140937,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "Al-Massri",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -152575,6 +152586,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T20:15:20Z",
+    "gold": 379757,
+    "elixir": 212777,
+    "darkElixir": 3646,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
