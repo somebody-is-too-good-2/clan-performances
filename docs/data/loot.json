@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "gudang lagu",
+  "clan": "Zenith ID²",
   "th": 19,
   "entries": [
    {
@@ -80365,7 +80365,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "ritik roshan",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -119402,6 +119402,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T15:02:07Z",
+    "gold": 576522,
+    "elixir": 842166,
+    "darkElixir": 6584,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T15:04:05Z",
+    "gold": 553510,
+    "elixir": 253227,
+    "darkElixir": 0,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-12-25T15:04:38Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 3,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 0
    }
   ]
  },
