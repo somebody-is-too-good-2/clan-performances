@@ -106199,6 +106199,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:17:54Z",
+    "gold": 1933072,
+    "elixir": 547618,
+    "darkElixir": 4161,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-25T09:19:06Z",
+    "gold": 1577066,
+    "elixir": 1684672,
+    "darkElixir": 11996,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-25T09:20:11Z",
+    "gold": 883047,
+    "elixir": 658860,
+    "darkElixir": 12482,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-25T09:21:15Z",
+    "gold": 844507,
+    "elixir": 535161,
+    "darkElixir": 6363,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -111179,6 +111223,28 @@
     "elixir": 1643978,
     "darkElixir": 10734,
     "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:18:00Z",
+    "gold": 2387947,
+    "elixir": 2329443,
+    "darkElixir": 15857,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:20:13Z",
+    "gold": 2031087,
+    "elixir": 2031087,
+    "darkElixir": 8417,
+    "battleTime": 78,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -132288,6 +132354,17 @@
     "elixir": 2211624,
     "darkElixir": 11809,
     "battleTime": 143,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:16:54Z",
+    "gold": 579066,
+    "elixir": 591100,
+    "darkElixir": 9672,
+    "battleTime": 152,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -198598,7 +198675,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "乃发",
-  "clan": "*DARK KINGDOM*",
+  "clan": "Knights",
   "th": 16,
   "entries": [
    {
