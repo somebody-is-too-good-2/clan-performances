@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "ramah sentosa",
+  "clan": "CLASHER SOLID",
   "th": 19,
   "entries": [
    {
@@ -122732,6 +122732,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-25T12:39:07Z",
+    "gold": 625492,
+    "elixir": 554516,
+    "darkElixir": 6841,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -153900,7 +153911,7 @@
  {
   "tag": "#2CQ89PYQR",
   "name": "كرار♧>",
-  "clan": "ابطال العراق",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -220031,6 +220042,28 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 142,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T12:38:32Z",
+    "gold": 818400,
+    "elixir": 1019907,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-25T12:41:34Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 161,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
