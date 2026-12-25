@@ -28667,7 +28667,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -74679,7 +74679,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "UZBEKISTAN",
+  "clan": "VALHEIM",
   "th": 19,
   "entries": [
    {
@@ -93137,7 +93137,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "DSM♠️ABO NORAH",
+  "clan": "Turri",
   "th": 19,
   "entries": [
    {
@@ -203095,7 +203095,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "Grind & Rise",
+  "clan": "Rise & Grind",
   "th": 15,
   "entries": [
    {
@@ -232182,6 +232182,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-25T14:18:28Z",
+    "gold": 454339,
+    "elixir": 430378,
+    "darkElixir": 2394,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-25T14:21:07Z",
+    "gold": 242657,
+    "elixir": 114441,
+    "darkElixir": 2419,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
