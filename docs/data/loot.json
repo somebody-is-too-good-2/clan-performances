@@ -83590,7 +83590,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -143544,6 +143544,17 @@
     "elixir": 452538,
     "darkElixir": 1820,
     "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T01:39:21Z",
+    "gold": 1667494,
+    "elixir": 1667480,
+    "darkElixir": 10638,
+    "battleTime": 100,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
