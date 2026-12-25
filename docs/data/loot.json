@@ -163372,6 +163372,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:46:41Z",
+    "gold": 983721,
+    "elixir": 921600,
+    "darkElixir": 5756,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -220524,7 +220535,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "إتحاد العرب",
+  "clan": "",
   "th": 15,
   "entries": [
    {
