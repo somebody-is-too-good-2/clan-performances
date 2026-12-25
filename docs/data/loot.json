@@ -99024,7 +99024,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "3 Star in SUN",
+  "clan": "TELUGU PLAYERS",
   "th": 19,
   "entries": [
    {
@@ -111168,6 +111168,17 @@
     "elixir": 1899650,
     "darkElixir": 10469,
     "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:14:44Z",
+    "gold": 1664925,
+    "elixir": 1643978,
+    "darkElixir": 10734,
+    "battleTime": 81,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
