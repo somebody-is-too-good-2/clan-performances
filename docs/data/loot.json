@@ -80359,6 +80359,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-25T15:28:20Z",
+    "gold": 702316,
+    "elixir": 723120,
+    "darkElixir": 6284,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-25T15:29:58Z",
+    "gold": 509829,
+    "elixir": 344401,
+    "darkElixir": 184,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 42
    }
   ]
  },
@@ -93030,7 +93052,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "Oblivion Bound",
+  "clan": "DARK SOULS",
   "th": 19,
   "entries": [
    {
@@ -170290,6 +170312,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-25T15:27:27Z",
+    "gold": 621229,
+    "elixir": 628962,
+    "darkElixir": 4291,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-25T15:28:28Z",
+    "gold": 449712,
+    "elixir": 380606,
+    "darkElixir": 2792,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-25T15:29:20Z",
+    "gold": 866508,
+    "elixir": 1612840,
+    "darkElixir": 5840,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T15:29:49Z",
+    "gold": 464700,
+    "elixir": 355650,
+    "darkElixir": 2577,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-25T15:30:31Z",
+    "gold": 712944,
+    "elixir": 793253,
+    "darkElixir": 9688,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
