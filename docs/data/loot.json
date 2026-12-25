@@ -99024,7 +99024,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "",
+  "clan": "3 Star in SUN",
   "th": 19,
   "entries": [
    {
@@ -111146,6 +111146,28 @@
     "elixir": 1998766,
     "darkElixir": 11243,
     "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:09:01Z",
+    "gold": 1869634,
+    "elixir": 1786693,
+    "darkElixir": 13601,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T09:10:39Z",
+    "gold": 1899733,
+    "elixir": 1899650,
+    "darkElixir": 10469,
+    "battleTime": 79,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
