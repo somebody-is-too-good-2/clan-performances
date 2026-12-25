@@ -505,12 +505,12 @@
   "tag": "#2R0GQ99CV",
   "th": 19,
   "pos": 22,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 1,
+  "avgDestruction": 52.0,
+  "attackDetail": "1★ 52%"
  },
  {
   "date": "2026-12-24T20:59:48Z",
@@ -21652,12 +21652,12 @@
   "tag": "#LP2RGJVL0",
   "th": 15,
   "pos": 32,
-  "attacksUsed": 1,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 3,
+  "stars": 6,
   "avgDestruction": 100.0,
-  "attackDetail": "3★ 100%"
+  "attackDetail": "3★ 100%, 3★ 100%"
  },
  {
   "date": "2026-12-23T14:24:16Z",
