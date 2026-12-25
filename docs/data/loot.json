@@ -145003,7 +145003,7 @@
  {
   "tag": "#Y8PRJUCJR",
   "name": "queen warrior ☺",
-  "clan": "",
+  "clan": "[REQ__&__GO]",
   "th": 17,
   "entries": [
    {
@@ -217592,6 +217592,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 143,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T06:07:13Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 138,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
