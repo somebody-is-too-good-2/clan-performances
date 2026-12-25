@@ -79897,6 +79897,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-25T12:18:48Z",
+    "gold": 276549,
+    "elixir": 1100618,
+    "darkElixir": 9630,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 40
+   },
+   {
+    "time": "2026-12-25T12:20:22Z",
+    "gold": 1657279,
+    "elixir": 124634,
+    "darkElixir": 10456,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
    }
   ]
  },
@@ -174323,7 +174345,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "",
+  "clan": "Dead Locks",
   "th": 16,
   "entries": [
    {
