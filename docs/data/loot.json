@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "CLASHER SOLID",
+  "clan": "ramah sentosa",
   "th": 19,
   "entries": [
    {
@@ -79864,6 +79864,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-25T12:13:09Z",
+    "gold": 639146,
+    "elixir": 758779,
+    "darkElixir": 3992,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-25T12:15:09Z",
+    "gold": 1701854,
+    "elixir": 970888,
+    "darkElixir": 9775,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-25T12:16:14Z",
+    "gold": 1706727,
+    "elixir": 675561,
+    "darkElixir": 6027,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
