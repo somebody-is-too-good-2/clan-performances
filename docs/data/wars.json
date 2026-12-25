@@ -7250,12 +7250,12 @@
   "tag": "#LVU2UGCVR",
   "th": 18,
   "pos": 30,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 1,
+  "avgDestruction": 85.0,
+  "attackDetail": "1★ 85%"
  },
  {
   "date": "2026-12-24T20:59:48Z",
