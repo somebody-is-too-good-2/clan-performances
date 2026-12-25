@@ -79287,7 +79287,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "WarX",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -207127,6 +207127,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-25T08:11:50Z",
+    "gold": 133850,
+    "elixir": 107309,
+    "darkElixir": 4363,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-25T08:12:19Z",
+    "gold": 251597,
+    "elixir": 175798,
+    "darkElixir": 2068,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 46
+   },
+   {
+    "time": "2026-12-25T08:12:46Z",
+    "gold": 471318,
+    "elixir": 318116,
+    "darkElixir": 6338,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-25T08:13:26Z",
+    "gold": 1033286,
+    "elixir": 1552661,
+    "darkElixir": 11112,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-25T08:14:52Z",
+    "gold": 234927,
+    "elixir": 342374,
+    "darkElixir": 4389,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
