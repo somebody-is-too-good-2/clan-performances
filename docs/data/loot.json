@@ -99439,6 +99439,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T22:27:20Z",
+    "gold": 1619256,
+    "elixir": 1758160,
+    "darkElixir": 4636,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
@@ -104669,7 +104680,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "ASCEND",
+  "clan": "",
   "th": 19,
   "entries": [
    {
