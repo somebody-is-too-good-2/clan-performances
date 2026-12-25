@@ -80013,7 +80013,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "FW 2",
+  "clan": "Fw",
   "th": 19,
   "entries": [
    {
@@ -131391,6 +131391,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T13:12:28Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-25T13:14:59Z",
+    "gold": 1035000,
+    "elixir": 999274,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -146914,7 +146936,7 @@
  {
   "tag": "#YRG2PYY8G",
   "name": "ranjeet king 2",
-  "clan": "THE WARRIOR",
+  "clan": "ENSLAVE MOLLUSK",
   "th": 17,
   "entries": [
    {
@@ -197736,7 +197758,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "IRANIAN TIGERS",
+  "clan": "BALOOCH",
   "th": 16,
   "entries": [
    {
@@ -231536,6 +231558,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 46
+   },
+   {
+    "time": "2026-12-25T13:14:38Z",
+    "gold": 663673,
+    "elixir": 422649,
+    "darkElixir": 8957,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-25T13:16:42Z",
+    "gold": 398766,
+    "elixir": 367181,
+    "darkElixir": 744,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
