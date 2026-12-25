@@ -140038,7 +140038,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "عطر الورد",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -170257,6 +170257,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-25T15:23:21Z",
+    "gold": 396656,
+    "elixir": 492415,
+    "darkElixir": 10116,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-25T15:24:02Z",
+    "gold": 1350603,
+    "elixir": 1350589,
+    "darkElixir": 8369,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-25T15:26:34Z",
+    "gold": 409465,
+    "elixir": 502229,
+    "darkElixir": 5413,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
    }
   ]
  },
