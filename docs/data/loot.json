@@ -103882,6 +103882,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T18:23:46Z",
+    "gold": 42141,
+    "elixir": 73628,
+    "darkElixir": 202,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
+   },
+   {
+    "time": "2026-12-25T18:24:16Z",
+    "gold": 535130,
+    "elixir": 598373,
+    "darkElixir": 8548,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-25T18:25:18Z",
+    "gold": 1533467,
+    "elixir": 429559,
+    "darkElixir": 4834,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -132234,6 +132267,28 @@
     "elixir": 757681,
     "darkElixir": 9060,
     "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T18:23:40Z",
+    "gold": 1906631,
+    "elixir": 108432,
+    "darkElixir": 11161,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T18:25:47Z",
+    "gold": 2039507,
+    "elixir": 1987909,
+    "darkElixir": 11559,
+    "battleTime": 110,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -194650,7 +194705,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "Ayam Tampan",
+  "clan": "KLAKAR",
   "th": 16,
   "entries": [
    {
