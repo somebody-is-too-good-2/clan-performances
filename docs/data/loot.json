@@ -203084,7 +203084,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "BombersWarriors",
+  "clan": "Grind & Rise",
   "th": 15,
   "entries": [
    {
@@ -232138,6 +232138,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-25T14:11:42Z",
+    "gold": 812621,
+    "elixir": 491846,
+    "darkElixir": 3275,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 48
+   },
+   {
+    "time": "2026-12-25T14:13:39Z",
+    "gold": 350617,
+    "elixir": 136031,
+    "darkElixir": 740,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
