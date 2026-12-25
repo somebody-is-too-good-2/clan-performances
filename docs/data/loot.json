@@ -78654,6 +78654,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-25T02:27:00Z",
+    "gold": 1424062,
+    "elixir": 1383850,
+    "darkElixir": 1209,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-25T02:27:40Z",
+    "gold": 127035,
+    "elixir": 303255,
+    "darkElixir": 0,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-25T02:28:41Z",
+    "gold": 334168,
+    "elixir": 308974,
+    "darkElixir": 1083,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-25T02:29:41Z",
+    "gold": 765772,
+    "elixir": 644349,
+    "darkElixir": 1511,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-25T02:30:43Z",
+    "gold": 273174,
+    "elixir": 561008,
+    "darkElixir": 3114,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 47
    }
   ]
  },
@@ -110182,6 +110237,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-25T02:31:11Z",
+    "gold": 550620,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -137082,7 +137148,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "req",
+  "clan": "DHAKA clan",
   "th": 17,
   "entries": [
    {
