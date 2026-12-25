@@ -99417,6 +99417,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:02:36Z",
+    "gold": 774532,
+    "elixir": 631034,
+    "darkElixir": 10555,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-25T21:04:37Z",
+    "gold": 1580847,
+    "elixir": 1649629,
+    "darkElixir": 10099,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -104240,7 +104262,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "",
+  "clan": "From The Ashes",
   "th": 19,
   "entries": [
    {
