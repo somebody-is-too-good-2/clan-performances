@@ -7230,6 +7230,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T20:17:14Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -134287,6 +134298,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-26T20:19:34Z",
+    "gold": 820000,
+    "elixir": 712732,
+    "darkElixir": 8256,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 90
    }
   ]
  },
@@ -224290,7 +224312,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "Clash enjoeры",
+  "clan": "",
   "th": 15,
   "entries": [
    {
