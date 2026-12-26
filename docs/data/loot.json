@@ -17277,6 +17277,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T13:33:36Z",
+    "gold": 706652,
+    "elixir": 783259,
+    "darkElixir": 9951,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -32449,6 +32460,28 @@
     "elixir": 1275500,
     "darkElixir": 8213,
     "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-26T13:34:21Z",
+    "gold": 1468126,
+    "elixir": 1468126,
+    "darkElixir": 8442,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-26T13:35:39Z",
+    "gold": 480603,
+    "elixir": 374090,
+    "darkElixir": 5818,
+    "battleTime": 42,
     "league": "",
     "battleType": "homeVillage",
     "stars": 2,
@@ -115303,7 +115336,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "KARNATAKA",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -213798,6 +213831,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-26T13:32:42Z",
+    "gold": 367673,
+    "elixir": 244966,
+    "darkElixir": 1874,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-26T13:34:00Z",
+    "gold": 436113,
+    "elixir": 904632,
+    "darkElixir": 4061,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-26T13:34:42Z",
+    "gold": 614908,
+    "elixir": 653147,
+    "darkElixir": 2652,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
