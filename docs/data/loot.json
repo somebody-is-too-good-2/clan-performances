@@ -29530,6 +29530,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:23:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:26:02Z",
+    "gold": 854659,
+    "elixir": 836697,
+    "darkElixir": 10350,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 74
    }
   ]
  },
@@ -137114,7 +137136,7 @@
  {
   "tag": "#PJQQGUCCY",
   "name": "sᴀʜɪʟ",
-  "clan": "ATTITUDE BOYS 3",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -145146,7 +145168,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "Lone Wolf & Cub",
   "th": 17,
   "entries": []
  },
@@ -239271,6 +239293,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 42
+   },
+   {
+    "time": "2026-12-26T18:23:02Z",
+    "gold": 392697,
+    "elixir": 386090,
+    "darkElixir": 3202,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:26:43Z",
+    "gold": 479387,
+    "elixir": 209164,
+    "darkElixir": 650,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
