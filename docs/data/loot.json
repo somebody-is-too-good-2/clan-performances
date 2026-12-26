@@ -22565,6 +22565,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-26T14:18:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T14:20:40Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -86073,6 +86095,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T14:18:28Z",
+    "gold": 106525,
+    "elixir": 142707,
+    "darkElixir": 7058,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 23
+   },
+   {
+    "time": "2026-12-26T14:19:24Z",
+    "gold": 606431,
+    "elixir": 451455,
+    "darkElixir": 13321,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 31
    }
   ]
  },
@@ -200851,7 +200895,7 @@
  {
   "tag": "#2R9UYJ9UQ",
   "name": "مدريدي وافتخر",
-  "clan": "Eternal Abyss",
+  "clan": "Voltage",
   "th": 16,
   "entries": [
    {
