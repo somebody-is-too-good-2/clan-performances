@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "SEGFAULT",
+  "clan": "...",
   "th": 19,
   "entries": [
    {
@@ -8877,6 +8877,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T04:46:14Z",
+    "gold": 2525432,
+    "elixir": 2740375,
+    "darkElixir": 19397,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -13880,6 +13891,17 @@
     "elixir": 2310932,
     "darkElixir": 17701,
     "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T04:42:18Z",
+    "gold": 2524832,
+    "elixir": 2747720,
+    "darkElixir": 19401,
+    "battleTime": 171,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
