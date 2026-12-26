@@ -3497,6 +3497,19 @@
   "avgLoot": 5289.5
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "krkic",
+  "tag": "#82CGYU22R",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 9750,
+  "avgLoot": 4875.0
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
