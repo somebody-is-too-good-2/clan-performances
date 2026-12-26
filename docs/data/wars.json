@@ -239,12 +239,12 @@
   "tag": "#9U8Y92RJ",
   "th": 19,
   "pos": 9,
-  "attacksUsed": 1,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 3,
+  "stars": 6,
   "avgDestruction": 100.0,
-  "attackDetail": "3★ 100%"
+  "attackDetail": "3★ 100%, 3★ 100%"
  },
  {
   "date": "2026-12-24T20:59:48Z",
@@ -7478,12 +7478,12 @@
   "tag": "#Y9VYJR8GL",
   "th": 18,
   "pos": 14,
-  "attacksUsed": 0,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 6,
+  "avgDestruction": 100.0,
+  "attackDetail": "3★ 100%, 3★ 100%"
  },
  {
   "date": "2026-12-25T18:18:45Z",
