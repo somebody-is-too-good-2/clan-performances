@@ -7120,6 +7120,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-26T04:29:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -141758,7 +141769,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "☠️Dead Kingdom2",
   "th": 17,
   "entries": []
  },
@@ -234937,6 +234948,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-26T04:28:29Z",
+    "gold": 154125,
+    "elixir": 142786,
+    "darkElixir": 2944,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-26T04:30:45Z",
+    "gold": 284974,
+    "elixir": 611413,
+    "darkElixir": 4807,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 86
    }
   ]
  },
