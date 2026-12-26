@@ -33333,6 +33333,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-26T20:47:33Z",
+    "gold": 981010,
+    "elixir": 465769,
+    "darkElixir": 6258,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-26T20:49:13Z",
+    "gold": 1437547,
+    "elixir": 1662737,
+    "darkElixir": 2286,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-26T20:50:30Z",
+    "gold": 1812352,
+    "elixir": 1754752,
+    "darkElixir": 10396,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -167173,7 +167206,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -168594,6 +168627,50 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-26T20:48:35Z",
+    "gold": 393733,
+    "elixir": 325198,
+    "darkElixir": 5037,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
+   },
+   {
+    "time": "2026-12-26T20:48:58Z",
+    "gold": 95078,
+    "elixir": 91708,
+    "darkElixir": 118,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2026-12-26T20:50:13Z",
+    "gold": 734048,
+    "elixir": 300341,
+    "darkElixir": 642,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 23
+   },
+   {
+    "time": "2026-12-26T20:51:09Z",
+    "gold": 84760,
+    "elixir": 378,
+    "darkElixir": 1966,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 23
    }
   ]
  },
@@ -206365,7 +206442,7 @@
  {
   "tag": "#YYVJCQ8JP",
   "name": "⚡ATEŞ NİJASI⚡",
-  "clan": "Damnnn",
+  "clan": "YıLDıRıMHaNN",
   "th": 16,
   "entries": [
    {
@@ -225906,7 +225983,7 @@
  {
   "tag": "#YPJQ29G9Y",
   "name": "wolverine",
-  "clan": "THE WARRIOR",
+  "clan": "",
   "th": 15,
   "entries": []
  },
