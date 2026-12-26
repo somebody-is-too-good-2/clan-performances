@@ -4511,7 +4511,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -29702,6 +29702,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T19:13:59Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -120369,7 +120380,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "Indian champion",
+  "clan": "(SAVAŞÇİ)",
   "th": 18,
   "entries": [
    {
