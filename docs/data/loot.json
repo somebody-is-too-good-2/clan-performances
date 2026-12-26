@@ -7131,6 +7131,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T04:32:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -52864,7 +52875,7 @@
  {
   "tag": "#9C9G80Y8G",
   "name": "JaY 11",
-  "clan": "",
+  "clan": "Req",
   "th": 19,
   "entries": [
    {
@@ -141769,14 +141780,14 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "☠️Dead Kingdom2",
+  "clan": "",
   "th": 17,
   "entries": []
  },
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "BARUD",
+  "clan": "WaR-KiiNGz",
   "th": 17,
   "entries": [
    {
@@ -234970,6 +234981,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-26T04:32:54Z",
+    "gold": 1152712,
+    "elixir": 1108911,
+    "darkElixir": 8251,
+    "battleTime": 107,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
