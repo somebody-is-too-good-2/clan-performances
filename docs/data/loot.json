@@ -29585,6 +29585,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:37:44Z",
+    "gold": 828000,
+    "elixir": 600459,
+    "darkElixir": 0,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-26T18:40:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -116326,7 +116348,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "fire nation",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -137169,7 +137191,7 @@
  {
   "tag": "#PJQQGUCCY",
   "name": "sᴀʜɪʟ",
-  "clan": "Little Kingdom.",
+  "clan": "GROWN ups",
   "th": 18,
   "entries": [
    {
@@ -193172,6 +193194,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:38:25Z",
+    "gold": 748817,
+    "elixir": 915829,
+    "darkElixir": 10536,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:39:47Z",
+    "gold": 10568,
+    "elixir": 0,
+    "darkElixir": 5559,
+    "battleTime": 3,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
    }
   ]
  },
@@ -239414,6 +239458,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-26T18:37:14Z",
+    "gold": 328309,
+    "elixir": 284787,
+    "darkElixir": 11064,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-26T18:40:15Z",
+    "gold": 309148,
+    "elixir": 129241,
+    "darkElixir": 6180,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-26T18:40:52Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 6
    }
   ]
  },
