@@ -1203,7 +1203,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "Lethal Noobs™",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -116510,7 +116510,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "",
+  "clan": "ZeroToHero!",
   "th": 19,
   "entries": [
    {
@@ -124640,6 +124640,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T17:52:08Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 161,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -144948,7 +144959,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "Lunar Eclipse",
+  "clan": "",
   "th": 17,
   "entries": []
  },
@@ -205096,7 +205107,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "make space",
+  "clan": "KERALA",
   "th": 16,
   "entries": []
  },
@@ -227003,6 +227014,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-26T17:53:49Z",
+    "gold": 578515,
+    "elixir": 881184,
+    "darkElixir": 7741,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
