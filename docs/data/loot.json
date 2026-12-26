@@ -32112,6 +32112,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-26T12:47:18Z",
+    "gold": 607662,
+    "elixir": 279634,
+    "darkElixir": 6799,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-26T12:49:58Z",
+    "gold": 312235,
+    "elixir": 243057,
+    "darkElixir": 10628,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-26T12:50:33Z",
+    "gold": 173156,
+    "elixir": 201551,
+    "darkElixir": 3335,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -231982,7 +232015,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "Blitz Kings",
+  "clan": "",
   "th": 12,
   "entries": [
    {
