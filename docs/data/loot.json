@@ -134617,6 +134617,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-26T21:34:22Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -226701,28 +226712,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-24T21:33:23Z",
-    "gold": 1013000,
-    "elixir": 810400,
-    "darkElixir": 2050,
-    "battleTime": 162,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 78
-   },
-   {
-    "time": "2026-11-24T21:36:29Z",
-    "gold": 1013000,
-    "elixir": 1013000,
-    "darkElixir": 10250,
-    "battleTime": 165,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-24T22:44:45Z",
     "gold": 1013000,
