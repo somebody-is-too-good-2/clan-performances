@@ -10343,7 +10343,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -131404,7 +131404,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "〔warmachines〕",
+  "clan": "grand empire",
   "th": 18,
   "entries": [
    {
@@ -163359,7 +163359,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "Payitaht",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -179562,6 +179562,17 @@
     "elixir": 284204,
     "darkElixir": 4870,
     "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T10:11:25Z",
+    "gold": 785512,
+    "elixir": 257846,
+    "darkElixir": 7558,
+    "battleTime": 86,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
