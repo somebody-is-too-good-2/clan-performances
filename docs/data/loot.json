@@ -76906,6 +76906,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 49
+   },
+   {
+    "time": "2026-12-26T16:27:07Z",
+    "gold": 823950,
+    "elixir": 1425536,
+    "darkElixir": 4750,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-26T16:29:03Z",
+    "gold": 1506185,
+    "elixir": 726003,
+    "darkElixir": 1566,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -77544,7 +77566,7 @@
  {
   "tag": "#QQCJJ8U2V",
   "name": "Mr.Timefail",
-  "clan": "TEAM SPARTAN",
+  "clan": "E DRAGS KOTH",
   "th": 19,
   "entries": [
    {
@@ -113059,6 +113081,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T16:29:56Z",
+    "gold": 1029925,
+    "elixir": 999042,
+    "darkElixir": 12238,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -145692,7 +145725,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "Hazara army7",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
