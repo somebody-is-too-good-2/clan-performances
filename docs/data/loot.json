@@ -22109,7 +22109,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "Wraith",
+  "clan": "OCEAN 99",
   "th": 19,
   "entries": [
    {
@@ -153154,6 +153154,17 @@
     "elixir": 404284,
     "darkElixir": 6146,
     "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T01:00:47Z",
+    "gold": 695153,
+    "elixir": 1262826,
+    "darkElixir": 9664,
+    "battleTime": 159,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
