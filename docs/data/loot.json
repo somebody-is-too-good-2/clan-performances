@@ -105406,7 +105406,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Aurora",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -131404,7 +131404,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "G.O.A.T",
+  "clan": "Laurel & Ruin",
   "th": 18,
   "entries": [
    {
@@ -143581,6 +143581,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 122,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T09:39:27Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 145,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
