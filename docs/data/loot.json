@@ -29739,6 +29739,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-26T19:31:13Z",
+    "gold": 874212,
+    "elixir": 749219,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-26T19:34:07Z",
+    "gold": 1035000,
+    "elixir": 853740,
+    "darkElixir": 2306,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -217909,6 +217931,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-26T19:33:32Z",
+    "gold": 781600,
+    "elixir": 408335,
+    "darkElixir": 10040,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -223718,7 +223751,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "ELDER KNIGHTS",
+  "clan": "Payitaht",
   "th": 15,
   "entries": [
    {
