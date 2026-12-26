@@ -113180,6 +113180,83 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T16:42:04Z",
+    "gold": 1511457,
+    "elixir": 837473,
+    "darkElixir": 8862,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-26T16:43:10Z",
+    "gold": 70845,
+    "elixir": 70715,
+    "darkElixir": 930,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 21
+   },
+   {
+    "time": "2026-12-26T16:43:54Z",
+    "gold": 168399,
+    "elixir": 262397,
+    "darkElixir": 4025,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 20
+   },
+   {
+    "time": "2026-12-26T16:44:22Z",
+    "gold": 0,
+    "elixir": 54330,
+    "darkElixir": 858,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
+   },
+   {
+    "time": "2026-12-26T16:44:33Z",
+    "gold": 15861,
+    "elixir": 19665,
+    "darkElixir": 0,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 5
+   },
+   {
+    "time": "2026-12-26T16:44:49Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 714,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
+   },
+   {
+    "time": "2026-12-26T16:45:34Z",
+    "gold": 57688,
+    "elixir": 17139,
+    "darkElixir": 0,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 9
    }
   ]
  },
@@ -124358,6 +124435,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T16:46:48Z",
+    "gold": 820000,
+    "elixir": 770596,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 92
    }
   ]
  },
@@ -187243,7 +187331,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Lemon",
-  "clan": "Lemon Choy ссср",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
