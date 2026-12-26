@@ -32376,7 +32376,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "",
+  "clan": "Req",
   "th": 19,
   "entries": [
    {
@@ -111277,6 +111277,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 6
+   },
+   {
+    "time": "2026-12-26T08:57:22Z",
+    "gold": 529120,
+    "elixir": 1350029,
+    "darkElixir": 9794,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -173433,7 +173444,7 @@
  {
   "tag": "#P2CJLJC9P",
   "name": "DS⚜️Devendra",
-  "clan": "Dead Galaxy",
+  "clan": "DiRtY SoUtH",
   "th": 16,
   "entries": [
    {
@@ -230058,6 +230069,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-26T08:57:54Z",
+    "gold": 594176,
+    "elixir": 795990,
+    "darkElixir": 2588,
+    "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T08:59:33Z",
+    "gold": 83094,
+    "elixir": 85833,
+    "darkElixir": 1419,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T09:00:50Z",
+    "gold": 736585,
+    "elixir": 698158,
+    "darkElixir": 6237,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
