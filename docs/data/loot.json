@@ -75025,6 +75025,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T02:49:09Z",
+    "gold": 1083182,
+    "elixir": 1150549,
+    "darkElixir": 11940,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-26T02:50:52Z",
+    "gold": 2280821,
+    "elixir": 2269167,
+    "darkElixir": 14037,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -201191,7 +201213,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "KERALA",
+  "clan": "",
   "th": 16,
   "entries": []
  },
