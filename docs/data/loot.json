@@ -31551,6 +31551,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-26T10:59:23Z",
+    "gold": 416593,
+    "elixir": 256600,
+    "darkElixir": 1614,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-26T10:59:55Z",
+    "gold": 615253,
+    "elixir": 1818802,
+    "darkElixir": 7866,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
    }
   ]
  },
@@ -183108,7 +183130,7 @@
  {
   "tag": "#Y088GGPJ0",
   "name": "KING",
-  "clan": "KUIRUCHUK ATA",
+  "clan": "|||БАЖИНО|||",
   "th": 16,
   "entries": [
    {
