@@ -32035,6 +32035,83 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-26T12:41:45Z",
+    "gold": 630766,
+    "elixir": 226678,
+    "darkElixir": 7822,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-26T12:42:34Z",
+    "gold": 664584,
+    "elixir": 517585,
+    "darkElixir": 9685,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-26T12:43:17Z",
+    "gold": 237272,
+    "elixir": 737212,
+    "darkElixir": 4417,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-26T12:43:52Z",
+    "gold": 8956,
+    "elixir": 88960,
+    "darkElixir": 4105,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-26T12:44:21Z",
+    "gold": 700153,
+    "elixir": 450883,
+    "darkElixir": 6629,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-26T12:45:22Z",
+    "gold": 969679,
+    "elixir": 977587,
+    "darkElixir": 8706,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-26T12:46:26Z",
+    "gold": 520889,
+    "elixir": 746883,
+    "darkElixir": 8959,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -123159,6 +123236,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-26T12:45:42Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -222944,7 +223032,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "حرب السجيل",
+  "clan": "",
   "th": 15,
   "entries": [
    {
