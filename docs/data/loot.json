@@ -81113,7 +81113,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "BLACK EMPIRE",
+  "clan": "CG TITANS",
   "th": 19,
   "entries": [
    {
@@ -134028,6 +134028,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-26T07:43:01Z",
+    "gold": 552760,
+    "elixir": 308471,
+    "darkElixir": 7219,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 42
+   },
+   {
+    "time": "2026-12-26T07:43:58Z",
+    "gold": 190628,
+    "elixir": 288918,
+    "darkElixir": 8698,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 28
+   },
+   {
+    "time": "2026-12-26T07:44:32Z",
+    "gold": 129637,
+    "elixir": 10190,
+    "darkElixir": 5491,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
    }
   ]
  },
