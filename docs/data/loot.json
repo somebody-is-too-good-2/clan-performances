@@ -77610,7 +77610,7 @@
  {
   "tag": "#QQCJJ8U2V",
   "name": "Mr.Timefail",
-  "clan": "E DRAGS KOTH",
+  "clan": "TEAM SPARTAN",
   "th": 19,
   "entries": [
    {
@@ -110830,6 +110830,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-26T16:52:23Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -116485,7 +116496,7 @@
  {
   "tag": "#GQV8C2G0G",
   "name": "⚡Rush_SL⚡",
-  "clan": "Silent Demon",
+  "clan": "Fallen Saints",
   "th": 19,
   "entries": [
    {
@@ -119940,7 +119951,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "KERALA",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -238468,6 +238479,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-26T16:52:14Z",
+    "gold": 167616,
+    "elixir": 176634,
+    "darkElixir": 5000,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 48
+   },
+   {
+    "time": "2026-12-26T16:53:50Z",
+    "gold": 57914,
+    "elixir": 60616,
+    "darkElixir": 602,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 44
+   },
+   {
+    "time": "2026-12-26T16:56:10Z",
+    "gold": 88300,
+    "elixir": 14479,
+    "darkElixir": 10,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
