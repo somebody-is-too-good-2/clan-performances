@@ -29563,6 +29563,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-26T18:31:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:34:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -77173,7 +77195,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -120226,7 +120248,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "KERALA",
+  "clan": "Indian champion",
   "th": 18,
   "entries": [
    {
@@ -193128,6 +193150,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:32:32Z",
+    "gold": 526718,
+    "elixir": 491331,
+    "darkElixir": 12022,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:35:49Z",
+    "gold": 849794,
+    "elixir": 895786,
+    "darkElixir": 9781,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -239359,6 +239403,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T18:33:02Z",
+    "gold": 480178,
+    "elixir": 695804,
+    "darkElixir": 4087,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
