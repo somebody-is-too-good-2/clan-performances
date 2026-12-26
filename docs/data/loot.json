@@ -98,7 +98,7 @@
  {
   "tag": "#8CUCYG9",
   "name": "/Sam\\",
-  "clan": "angry birds",
+  "clan": "WAQFS",
   "th": 19,
   "entries": [
    {
@@ -7101,6 +7101,17 @@
    },
    {
     "time": "2026-12-26T04:20:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-26T04:25:56Z",
     "gold": 1035000,
     "elixir": 1035000,
     "darkElixir": 10350,
@@ -234915,6 +234926,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-26T04:25:37Z",
+    "gold": 170315,
+    "elixir": 252452,
+    "darkElixir": 16,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
