@@ -22543,6 +22543,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-26T14:03:26Z",
+    "gold": 1709541,
+    "elixir": 1648776,
+    "darkElixir": 13929,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
+   },
+   {
+    "time": "2026-12-26T14:04:58Z",
+    "gold": 576335,
+    "elixir": 652567,
+    "darkElixir": 10120,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -32646,7 +32668,7 @@
  {
   "tag": "#G9CC8CRYJ",
   "name": "Dark God",
-  "clan": "Reaper crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -132944,7 +132966,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Emperors",
+  "clan": "dhehe",
   "th": 18,
   "entries": [
    {
