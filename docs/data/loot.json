@@ -33421,6 +33421,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-26T20:59:47Z",
+    "gold": 895425,
+    "elixir": 1534742,
+    "darkElixir": 6496,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -77646,7 +77657,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "Indian",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -168836,6 +168847,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 23
+   },
+   {
+    "time": "2026-12-26T20:59:16Z",
+    "gold": 466554,
+    "elixir": 130909,
+    "darkElixir": 2634,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 32
+   },
+   {
+    "time": "2026-12-26T21:00:06Z",
+    "gold": 166992,
+    "elixir": 152676,
+    "darkElixir": 2836,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-26T21:00:33Z",
+    "gold": 451410,
+    "elixir": 64836,
+    "darkElixir": 4247,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 38
+   },
+   {
+    "time": "2026-12-26T21:01:26Z",
+    "gold": 798185,
+    "elixir": 625899,
+    "darkElixir": 6689,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 51
    }
   ]
  },
