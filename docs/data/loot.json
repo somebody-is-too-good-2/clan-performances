@@ -3578,7 +3578,7 @@
  {
   "tag": "#GPQVGYJYC",
   "name": "AL|£Ñ Z©",
-  "clan": "西瓜比巴卜之战营",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -75311,6 +75311,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-26T06:24:41Z",
+    "gold": 754502,
+    "elixir": 0,
+    "darkElixir": 983,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 17
    }
   ]
  },
@@ -75413,7 +75424,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -81102,7 +81113,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "INDIAN FRIENDS",
   "th": 19,
   "entries": [
    {
@@ -84676,6 +84687,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-26T06:24:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -141967,7 +141989,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "RPS",
   "th": 17,
   "entries": []
  },
@@ -176595,7 +176617,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "PIDE Y VETE",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
