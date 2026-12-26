@@ -2405,6 +2405,19 @@
   "avgLoot": 4199.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "EK THA PRO",
+  "tag": "#LC9LLVCRJ",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25154,
+  "avgLoot": 5030.8
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -3456,19 +3469,6 @@
   "missed": 4,
   "loot": 9162,
   "avgLoot": 4581.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "EK THA PRO",
-  "tag": "#LC9LLVCRJ",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 7565,
-  "avgLoot": 3782.5
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
