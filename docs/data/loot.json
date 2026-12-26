@@ -31507,6 +31507,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 51
+   },
+   {
+    "time": "2026-12-26T10:56:29Z",
+    "gold": 321109,
+    "elixir": 266349,
+    "darkElixir": 9847,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-26T10:57:23Z",
+    "gold": 1407528,
+    "elixir": 858623,
+    "darkElixir": 8891,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-26T10:57:58Z",
+    "gold": 370518,
+    "elixir": 393837,
+    "darkElixir": 3921,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-26T10:58:51Z",
+    "gold": 656197,
+    "elixir": 185619,
+    "darkElixir": 7651,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -166814,7 +166858,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "gg",
+  "clan": "",
   "th": 16,
   "entries": [
    {
