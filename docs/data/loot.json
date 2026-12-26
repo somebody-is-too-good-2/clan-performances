@@ -32376,7 +32376,7 @@
  {
   "tag": "#YCVV98GPV",
   "name": "Delulu Champion",
-  "clan": "Req",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -207106,6 +207106,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 23
+   },
+   {
+    "time": "2026-12-26T09:02:53Z",
+    "gold": 1462580,
+    "elixir": 194867,
+    "darkElixir": 764,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T09:04:17Z",
+    "gold": 255791,
+    "elixir": 386886,
+    "darkElixir": 4221,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
