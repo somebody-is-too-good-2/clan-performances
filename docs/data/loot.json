@@ -32266,6 +32266,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-26T13:06:15Z",
+    "gold": 789281,
+    "elixir": 1172879,
+    "darkElixir": 8388,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
    }
   ]
  },
@@ -82020,6 +82031,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-26T13:06:45Z",
+    "gold": 485090,
+    "elixir": 503810,
+    "darkElixir": 12573,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 33
    }
   ]
  },
@@ -126322,6 +126344,17 @@
     "elixir": 956014,
     "darkElixir": 14869,
     "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-26T13:05:01Z",
+    "gold": 989869,
+    "elixir": 1200489,
+    "darkElixir": 13215,
+    "battleTime": 114,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -174338,7 +174371,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Dr.Nykterstein",
-  "clan": "",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
