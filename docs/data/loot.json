@@ -61984,7 +61984,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Reaper Crew",
+  "clan": "Req N Leave",
   "th": 19,
   "entries": [
    {
@@ -98132,7 +98132,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "# Req n Leave",
+  "clan": "REQ AND GO",
   "th": 19,
   "entries": [
    {
@@ -107232,6 +107232,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-27T14:17:19Z",
+    "gold": 659326,
+    "elixir": 596203,
+    "darkElixir": 6492,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-27T14:18:52Z",
+    "gold": 383256,
+    "elixir": 334199,
+    "darkElixir": 3631,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-27T14:19:13Z",
+    "gold": 546856,
+    "elixir": 260468,
+    "darkElixir": 5514,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-27T14:19:33Z",
+    "gold": 388847,
+    "elixir": 390812,
+    "darkElixir": 5393,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
