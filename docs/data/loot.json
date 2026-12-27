@@ -10876,6 +10876,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-27T07:21:40Z",
+    "gold": 1726127,
+    "elixir": 295951,
+    "darkElixir": 6705,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -169601,7 +169612,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "THE WARRIOR",
+  "clan": "Payitaht",
   "th": 16,
   "entries": [
    {
