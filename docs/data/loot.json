@@ -9251,6 +9251,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T04:42:49Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T04:45:33Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -188564,7 +188586,7 @@
  {
   "tag": "#RQ80CU00",
   "name": "Kil",
-  "clan": "BLOODWYRM",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -217589,6 +217611,28 @@
     "elixir": 1624318,
     "darkElixir": 1551,
     "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T04:41:15Z",
+    "gold": 1109547,
+    "elixir": 1005319,
+    "darkElixir": 7681,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T04:43:09Z",
+    "gold": 1987633,
+    "elixir": 609595,
+    "darkElixir": 7467,
+    "battleTime": 87,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
