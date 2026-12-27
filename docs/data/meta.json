@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:32:55Z",
+ "updatedAt": "2026-12-27T12:36:49Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -59,7 +59,6 @@
  "errors": [
   "500 unknownException on /leaguegroup/%232JJRY8V/1777870800",
   "500 unknownException on /leaguegroup/%23800UR9P/1795410000",
-  "500 unknownException on /leaguegroup/%23880JGR2/1795410000",
   "500 unknownException on /leaguegroup/%2388QGQQG/1782709200",
   "500 unknownException on /leaguegroup/%2388UGC28/1795410000",
   "500 unknownException on /leaguegroup/%238CVCJV2/1795410000",
@@ -68,8 +67,14 @@
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
   "500 unknownException on /leaguegroup/%238VUUY2R/1795410000",
-  "520  on /players/%23R0LUUG9Y2",
-  "520  on /players/%23R0V200CCR",
-  "520  on /players/%23R28P29PYR"
+  "520  on /leaguegroup/%230/1797224400",
+  "520  on /leaguegroup/%239YJ800V/1797829200",
+  "520  on /leaguegroup/%239YR2LL2/1797829200",
+  "520  on /players/%232VCUV90J8",
+  "520  on /players/%23809J0VLJL",
+  "525  on /leaguegroup/%23880JGR2/1795410000",
+  "525  on /leaguegroup/%239YGYQQC/1797829200",
+  "525  on /leaguegroup/%239YYCQCL/1797829200",
+  "525  on /players/%23G9C9PJUU2"
  ]
 }
