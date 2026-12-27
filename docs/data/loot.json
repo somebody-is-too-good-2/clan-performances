@@ -151455,6 +151455,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-27T02:47:35Z",
+    "gold": 869425,
+    "elixir": 786289,
+    "darkElixir": 9965,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-27T02:48:46Z",
+    "gold": 615237,
+    "elixir": 618559,
+    "darkElixir": 8584,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T02:49:41Z",
+    "gold": 322644,
+    "elixir": 352481,
+    "darkElixir": 3540,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T02:50:54Z",
+    "gold": 319695,
+    "elixir": 507205,
+    "darkElixir": 9482,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -172316,7 +172360,7 @@
  {
   "tag": "#GY9UYUUYQ",
   "name": "Blinne 3.0",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 16,
   "entries": [
    {
