@@ -10893,7 +10893,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reaper Crew",
+  "clan": "BEARD BROS",
   "th": 19,
   "entries": [
    {
@@ -218499,7 +218499,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "WAR BOYS",
+  "clan": "# REQ AND LEAVE",
   "th": 15,
   "entries": [
    {
@@ -228170,7 +228170,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "LAZY WARRIOS BD",
+  "clan": "Dog Squad V2",
   "th": 15,
   "entries": [
    {
@@ -244611,6 +244611,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 37
+   },
+   {
+    "time": "2026-12-27T09:52:33Z",
+    "gold": 770825,
+    "elixir": 585255,
+    "darkElixir": 2286,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T09:54:11Z",
+    "gold": 241429,
+    "elixir": 426011,
+    "darkElixir": 1941,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T09:55:36Z",
+    "gold": 338525,
+    "elixir": 211258,
+    "darkElixir": 905,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T09:55:59Z",
+    "gold": 8566,
+    "elixir": 8782,
+    "darkElixir": 43,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2026-12-27T09:56:15Z",
+    "gold": 101101,
+    "elixir": 141680,
+    "darkElixir": 0,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 26
+   },
+   {
+    "time": "2026-12-27T09:56:33Z",
+    "gold": 45898,
+    "elixir": 34265,
+    "darkElixir": 0,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 24
    }
   ]
  },
