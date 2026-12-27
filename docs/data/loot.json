@@ -86706,7 +86706,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "MahaTu.in",
+  "clan": "ECLIPSE ELITES",
   "th": 19,
   "entries": [
    {
@@ -92274,7 +92274,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -247358,6 +247358,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-27T19:37:33Z",
+    "gold": 623063,
+    "elixir": 708950,
+    "darkElixir": 7807,
+    "battleTime": 127,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T19:39:18Z",
+    "gold": 388720,
+    "elixir": 376636,
+    "darkElixir": 3816,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
