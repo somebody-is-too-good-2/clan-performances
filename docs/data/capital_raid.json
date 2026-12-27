@@ -3666,6 +3666,19 @@
   "avgLoot": 2421.8
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Bondokk",
+  "tag": "#GJPG0P08C",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 13212,
+  "avgLoot": 4404.0
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
