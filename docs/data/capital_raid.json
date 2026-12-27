@@ -3666,6 +3666,19 @@
   "avgLoot": 4581.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Somebody",
+  "tag": "#GPP0V0Q92",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 8923,
+  "avgLoot": 4461.5
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3731,6 +3744,19 @@
   "avgLoot": 4186.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Alpha Sierra",
+  "tag": "#GUVYQU9YV",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 4040,
+  "avgLoot": 4040.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -3768,19 +3794,6 @@
   "missed": 5,
   "loot": 3405,
   "avgLoot": 3405.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Somebody",
-  "tag": "#GPP0V0Q92",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 2768,
-  "avgLoot": 2768.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
