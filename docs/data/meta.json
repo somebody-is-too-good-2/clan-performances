@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T12:02:54Z",
+ "updatedAt": "2026-12-27T12:10:52Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -57,7 +57,6 @@
   }
  ],
  "errors": [
-  "500 unknownException on /leaguegroup/%232JJRY8V/1777870800",
   "500 unknownException on /leaguegroup/%23800UR9P/1795410000",
   "500 unknownException on /leaguegroup/%23880JGR2/1795410000",
   "500 unknownException on /leaguegroup/%2388QGQQG/1782709200",
@@ -67,12 +66,21 @@
   "500 unknownException on /leaguegroup/%238JGCUP2/1795410000",
   "500 unknownException on /leaguegroup/%238RRCU8U/1795410000",
   "500 unknownException on /leaguegroup/%238UG00UC/1795410000",
-  "500 unknownException on /leaguegroup/%238VUUY2R/1795410000",
-  "520  on /players/%232PVPRR80L",
-  "525  on /players/%232LPRVL8CY",
-  "525  on /players/%232LQP9082P",
-  "525  on /players/%232LV892U99",
-  "525  on /players/%232P22UCYU9",
-  "525  on /players/%232P9LJR08Q"
+  "520  on /leaguegroup/%232JJRY8V/1777870800",
+  "520  on /leaguegroup/%238VUUY2R/1795410000",
+  "520  on /players/%232L0QGV",
+  "520  on /players/%238C9R9YLUR",
+  "520  on /players/%23G8G8V980Q",
+  "520  on /players/%23GLLUR8CU2",
+  "520  on /players/%23Y0C2PUVV2",
+  "525  on /leaguegroup/%239YJVG2G/1797829200",
+  "525  on /players/%23G00J22GGQ",
+  "525  on /players/%23G08GLYPGR",
+  "525  on /players/%23GJPPLR9LR",
+  "525  on /players/%23LJPQJGUJ9",
+  "525  on /players/%23Y209QCRUL",
+  "525  on /players/%23Y9VYJR8GL",
+  "525  on /players/%23YRVPCVUJ2",
+  "525  on /players/%23YVJ02C2JP"
  ]
 }
