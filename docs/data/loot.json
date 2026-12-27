@@ -187813,6 +187813,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T12:20:42Z",
+    "gold": 658382,
+    "elixir": 1854573,
+    "darkElixir": 5871,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T12:22:37Z",
+    "gold": 1280020,
+    "elixir": 1135390,
+    "darkElixir": 10076,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -234098,7 +234120,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "WAR HEROES",
+  "clan": "",
   "th": 14,
   "entries": [
    {
