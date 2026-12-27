@@ -31131,7 +31131,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "MC-Tribe",
   "th": 19,
   "entries": [
    {
@@ -104888,6 +104888,17 @@
     "elixir": 2239524,
     "darkElixir": 9482,
     "battleTime": 116,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T10:04:36Z",
+    "gold": 2034853,
+    "elixir": 1879295,
+    "darkElixir": 13467,
+    "battleTime": 152,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -244798,6 +244809,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T10:03:39Z",
+    "gold": 189420,
+    "elixir": 176895,
+    "darkElixir": 2897,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-27T10:04:11Z",
+    "gold": 149399,
+    "elixir": 218082,
+    "darkElixir": 1687,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 30
+   },
+   {
+    "time": "2026-12-27T10:05:20Z",
+    "gold": 570076,
+    "elixir": 656310,
+    "darkElixir": 5046,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-27T10:06:07Z",
+    "gold": 191437,
+    "elixir": 346153,
+    "darkElixir": 5327,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 47
+   },
+   {
+    "time": "2026-12-27T10:06:35Z",
+    "gold": 98503,
+    "elixir": 204777,
+    "darkElixir": 2896,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 23
    }
   ]
  },
