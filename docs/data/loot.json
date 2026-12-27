@@ -91127,6 +91127,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T11:42:42Z",
+    "gold": 562386,
+    "elixir": 1116610,
+    "darkElixir": 9045,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-27T11:43:40Z",
+    "gold": 1908408,
+    "elixir": 828897,
+    "darkElixir": 6278,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-27T11:45:15Z",
+    "gold": 435330,
+    "elixir": 518613,
+    "darkElixir": 10561,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -114468,6 +114501,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-27T11:43:09Z",
+    "gold": 553219,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-27T11:45:46Z",
+    "gold": 801259,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 115,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -182100,7 +182155,7 @@
  {
   "tag": "#QVJCRQR0J",
   "name": "Entiy god is ba",
-  "clan": "Munal eSpoRt$",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -228632,7 +228687,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "War Heros",
+  "clan": "",
   "th": 15,
   "entries": [
    {
