@@ -1428,6 +1428,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-27T22:33:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -152008,6 +152019,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-27T22:33:03Z",
+    "gold": 896449,
+    "elixir": 691568,
+    "darkElixir": 10350,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-27T22:35:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -233852,19 +233885,7 @@
   "name": "Неадекватный",
   "clan": "THE WARRIOR",
   "th": 15,
-  "entries": [
-   {
-    "time": "2026-11-25T22:33:25Z",
-    "gold": 810400,
-    "elixir": 810400,
-    "darkElixir": 10250,
-    "battleTime": 179,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 91
-   }
-  ]
+  "entries": []
  },
  {
   "tag": "#YRVPCVUJ2",
