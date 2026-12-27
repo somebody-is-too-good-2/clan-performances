@@ -2119,6 +2119,19 @@
   "avgLoot": 4407.3
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "MONSTER-2",
+  "tag": "#PPGY9Q88U",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 26442,
+  "avgLoot": 4407.0
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -3300,19 +3313,6 @@
   "missed": 0,
   "loot": 22207,
   "avgLoot": 3701.2
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "MONSTER-2",
-  "tag": "#PPGY9Q88U",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22097,
-  "avgLoot": 4419.4
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
