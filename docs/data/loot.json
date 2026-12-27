@@ -23874,6 +23874,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-27T11:23:06Z",
+    "gold": 421061,
+    "elixir": 399413,
+    "darkElixir": 15935,
+    "battleTime": 79,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-27T11:26:04Z",
+    "gold": 726410,
+    "elixir": 1633713,
+    "darkElixir": 14774,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -61427,6 +61449,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 173,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T11:22:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T11:25:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -114303,6 +114347,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-27T11:22:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -228434,7 +228489,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "PolarFox",
+  "clan": "Ёрмундгард",
   "th": 15,
   "entries": [
    {
