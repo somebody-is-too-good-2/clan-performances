@@ -97713,6 +97713,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-27T13:29:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -105603,6 +105614,17 @@
     "elixir": 2014903,
     "darkElixir": 11524,
     "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:30:27Z",
+    "gold": 366153,
+    "elixir": 846781,
+    "darkElixir": 4778,
+    "battleTime": 113,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -138815,7 +138837,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "史上最強火力防守村部落衝突16",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
@@ -164592,7 +164614,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "FAMILY LASKAR",
+  "clan": "",
   "th": 17,
   "entries": [
    {
