@@ -37905,6 +37905,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-27T15:23:37Z",
+    "gold": 621000,
+    "elixir": 900209,
+    "darkElixir": 10350,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-27T15:25:52Z",
+    "gold": 311747,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 65
    }
   ]
  },
@@ -139926,7 +139948,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Noble Chaos",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -145200,6 +145222,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-27T15:24:37Z",
+    "gold": 2237003,
+    "elixir": 2389560,
+    "darkElixir": 15774,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -208203,7 +208236,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "TROPAS 0800",
+  "clan": "درع العراق",
   "th": 16,
   "entries": [
    {
@@ -246910,6 +246943,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T15:23:18Z",
+    "gold": 212230,
+    "elixir": 101557,
+    "darkElixir": 1626,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
