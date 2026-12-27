@@ -1247,7 +1247,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "The SavORES",
   "th": 19,
   "entries": [
    {
@@ -9425,6 +9425,17 @@
     "battleTime": 165,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T14:02:30Z",
+    "gold": 2392379,
+    "elixir": 1096379,
+    "darkElixir": 16816,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -24013,6 +24024,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:58:16Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T14:01:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -106836,6 +106869,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-27T14:00:04Z",
+    "gold": 330745,
+    "elixir": 418075,
+    "darkElixir": 4565,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-27T14:00:24Z",
+    "gold": 807908,
+    "elixir": 539522,
+    "darkElixir": 2456,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-27T14:00:45Z",
+    "gold": 360390,
+    "elixir": 506033,
+    "darkElixir": 4880,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-27T14:01:04Z",
+    "gold": 178117,
+    "elixir": 175562,
+    "darkElixir": 1747,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-27T14:01:23Z",
+    "gold": 231526,
+    "elixir": 298526,
+    "darkElixir": 1461,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-27T14:01:46Z",
+    "gold": 496701,
+    "elixir": 324399,
+    "darkElixir": 2986,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-27T14:02:20Z",
+    "gold": 174980,
+    "elixir": 1549495,
+    "darkElixir": 10497,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-27T14:02:39Z",
+    "gold": 267615,
+    "elixir": 515617,
+    "darkElixir": 1525,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -205807,7 +205928,7 @@
  {
   "tag": "#LJQ090JU8",
   "name": "X¹•PCULツ",
-  "clan": "",
+  "clan": "Ghost Riders",
   "th": 16,
   "entries": [
    {
