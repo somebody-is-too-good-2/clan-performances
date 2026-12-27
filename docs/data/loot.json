@@ -136385,6 +136385,83 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 18
+   },
+   {
+    "time": "2026-12-27T06:27:50Z",
+    "gold": 108114,
+    "elixir": 284879,
+    "darkElixir": 3345,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 14
+   },
+   {
+    "time": "2026-12-27T06:28:50Z",
+    "gold": 877060,
+    "elixir": 306202,
+    "darkElixir": 0,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 34
+   },
+   {
+    "time": "2026-12-27T06:29:42Z",
+    "gold": 382034,
+    "elixir": 312834,
+    "darkElixir": 3234,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 28
+   },
+   {
+    "time": "2026-12-27T06:30:14Z",
+    "gold": 538013,
+    "elixir": 288018,
+    "darkElixir": 7072,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 28
+   },
+   {
+    "time": "2026-12-27T06:31:30Z",
+    "gold": 62908,
+    "elixir": 495726,
+    "darkElixir": 1059,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2026-12-27T06:31:45Z",
+    "gold": 72845,
+    "elixir": 290220,
+    "darkElixir": 0,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
+   },
+   {
+    "time": "2026-12-27T06:32:02Z",
+    "gold": 107798,
+    "elixir": 300245,
+    "darkElixir": 49,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
    }
   ]
  },
@@ -236788,17 +236865,6 @@
   "clan": "Reaper Crew",
   "th": 12,
   "entries": [
-   {
-    "time": "2026-11-25T06:30:33Z",
-    "gold": 149028,
-    "elixir": 300833,
-    "darkElixir": 268,
-    "battleTime": 21,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 32
-   },
    {
     "time": "2026-12-11T07:50:01Z",
     "gold": 1363348,
