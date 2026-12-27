@@ -188586,7 +188586,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -225970,7 +225970,7 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "KlausfromBD",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -247380,6 +247380,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-27T19:42:16Z",
+    "gold": 208562,
+    "elixir": 158584,
+    "darkElixir": 6639,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-27T19:43:53Z",
+    "gold": 484121,
+    "elixir": 314291,
+    "darkElixir": 6482,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
