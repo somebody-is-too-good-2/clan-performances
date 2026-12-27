@@ -1329,6 +1329,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-27T20:50:54Z",
+    "gold": 621000,
+    "elixir": 621000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 57
    }
   ]
  },
@@ -57258,6 +57269,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T20:49:43Z",
+    "gold": 59920,
+    "elixir": 327718,
+    "darkElixir": 0,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 22
    }
   ]
  },
@@ -163976,6 +163998,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 7
+   },
+   {
+    "time": "2026-12-27T20:48:03Z",
+    "gold": 438361,
+    "elixir": 824984,
+    "darkElixir": 4209,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -169768,7 +169801,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "乃发",
-  "clan": "Barbaros BR",
+  "clan": "REQ",
   "th": 17,
   "entries": [
    {
@@ -220142,17 +220175,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-25T20:48:40Z",
-    "gold": 965000,
-    "elixir": 965000,
-    "darkElixir": 9970,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
     "time": "2026-11-25T21:24:23Z",
     "gold": 965000,
     "elixir": 965000,
@@ -229102,7 +229124,7 @@
  {
   "tag": "#GRLQ2C02J",
   "name": "RAKIB乄BHAI 亗",
-  "clan": "",
+  "clan": "Kings of it",
   "th": 15,
   "entries": [
    {
