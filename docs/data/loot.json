@@ -85757,6 +85757,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 35
+   },
+   {
+    "time": "2026-12-27T12:53:31Z",
+    "gold": 870713,
+    "elixir": 720952,
+    "darkElixir": 10566,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-27T12:54:52Z",
+    "gold": 479896,
+    "elixir": 1260869,
+    "darkElixir": 1422,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
@@ -114782,7 +114804,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "Reaper Crew",
+  "clan": "ELITE SPEC OPS3",
   "th": 19,
   "entries": [
    {
@@ -174680,6 +174702,28 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T12:52:45Z",
+    "gold": 874063,
+    "elixir": 818400,
+    "darkElixir": 10300,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-27T12:55:52Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 168,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
