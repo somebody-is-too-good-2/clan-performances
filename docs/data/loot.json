@@ -1247,7 +1247,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "시간의 방",
   "th": 19,
   "entries": [
    {
@@ -51432,7 +51432,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "Hydra TeamB",
+  "clan": "HINDUTVA -_-",
   "th": 19,
   "entries": [
    {
@@ -138519,6 +138519,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-27T17:52:15Z",
+    "gold": 438560,
+    "elixir": 508467,
+    "darkElixir": 5462,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-27T17:52:36Z",
+    "gold": 502492,
+    "elixir": 200178,
+    "darkElixir": 7055,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-27T17:53:09Z",
+    "gold": 272726,
+    "elixir": 347294,
+    "darkElixir": 2697,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-27T17:53:33Z",
+    "gold": 248508,
+    "elixir": 106413,
+    "darkElixir": 2543,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
@@ -234866,6 +234910,17 @@
     "elixir": 375282,
     "darkElixir": 6228,
     "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T17:54:33Z",
+    "gold": 462197,
+    "elixir": 464891,
+    "darkElixir": 5222,
+    "battleTime": 80,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
