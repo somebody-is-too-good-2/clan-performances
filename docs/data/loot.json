@@ -61984,7 +61984,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Req N Leave",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -107276,6 +107276,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-27T14:21:47Z",
+    "gold": 302920,
+    "elixir": 229671,
+    "darkElixir": 2266,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-27T14:23:10Z",
+    "gold": 505937,
+    "elixir": 511168,
+    "darkElixir": 5171,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -208878,7 +208900,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "سلطان جنگل",
+  "clan": "توحیدباغک",
   "th": 16,
   "entries": [
    {
