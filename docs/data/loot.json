@@ -44695,6 +44695,50 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T16:02:32Z",
+    "gold": 964196,
+    "elixir": 524702,
+    "darkElixir": 4210,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-27T16:04:36Z",
+    "gold": 259688,
+    "elixir": 136271,
+    "darkElixir": 872,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-27T16:05:40Z",
+    "gold": 858645,
+    "elixir": 1044587,
+    "darkElixir": 14009,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-27T16:06:26Z",
+    "gold": 471902,
+    "elixir": 419824,
+    "darkElixir": 2895,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -176774,7 +176818,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "TH TOURNAMENT",
+  "clan": "",
   "th": 16,
   "entries": [
    {
