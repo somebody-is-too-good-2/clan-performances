@@ -14709,6 +14709,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T06:04:37Z",
+    "gold": 949598,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-27T06:07:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -147184,7 +147206,7 @@
  {
   "tag": "#8VU9VQYPQ",
   "name": "Dexツ",
-  "clan": "FRIENDS",
+  "clan": "ωαη∂єηяєι¢н",
   "th": 17,
   "entries": [
    {
@@ -147360,7 +147382,7 @@
  {
   "tag": "#YPJP8Q290",
   "name": "EnterNameHere",
-  "clan": "",
+  "clan": "Grillin Dory",
   "th": 17,
   "entries": [
    {
@@ -158309,6 +158331,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-27T06:03:11Z",
+    "gold": 1202910,
+    "elixir": 1111720,
+    "darkElixir": 15101,
+    "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
