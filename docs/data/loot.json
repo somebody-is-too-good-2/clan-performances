@@ -23973,6 +23973,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:47:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 121,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:50:28Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -106693,6 +106715,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:48:34Z",
+    "gold": 2217838,
+    "elixir": 2257824,
+    "darkElixir": 13658,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:49:47Z",
+    "gold": 447968,
+    "elixir": 385533,
+    "darkElixir": 3972,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-27T13:50:13Z",
+    "gold": 410264,
+    "elixir": 235840,
+    "darkElixir": 6661,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -120508,6 +120563,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:46:43Z",
+    "gold": 74062,
+    "elixir": 184107,
+    "darkElixir": 1560,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 6
    }
   ]
  },
@@ -127932,6 +127998,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 14
+   },
+   {
+    "time": "2026-12-27T13:49:53Z",
+    "gold": 1848351,
+    "elixir": 1848438,
+    "darkElixir": 3219,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -200692,7 +200769,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "DARK HOUNDS",
+  "clan": "Silent Island",
   "th": 16,
   "entries": [
    {
@@ -227477,7 +227554,7 @@
  {
   "tag": "#GRLQ2C02J",
   "name": "RAKIB乄BHAI 亗",
-  "clan": "Soul Society",
+  "clan": "",
   "th": 15,
   "entries": [
    {
