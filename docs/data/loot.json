@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "Mad The GOAT",
+  "clan": "ROBOT BERNYAWA",
   "th": 19,
   "entries": [
    {
@@ -103047,6 +103047,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 0
+   },
+   {
+    "time": "2026-12-27T02:08:00Z",
+    "gold": 2173220,
+    "elixir": 2173220,
+    "darkElixir": 14296,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T02:11:36Z",
+    "gold": 2442950,
+    "elixir": 2344492,
+    "darkElixir": 15744,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -174404,6 +174426,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T02:08:33Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T02:10:59Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 141,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
