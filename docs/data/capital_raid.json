@@ -1027,6 +1027,19 @@
   "avgLoot": 5434.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "demon empire",
+  "tag": "#L0LJP9C8C",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 32581,
+  "avgLoot": 5430.2
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -3339,19 +3352,6 @@
   "missed": 0,
   "loot": 21555,
   "avgLoot": 3592.5
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "demon empire",
-  "tag": "#L0LJP9C8C",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 21280,
-  "avgLoot": 5320.0
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
