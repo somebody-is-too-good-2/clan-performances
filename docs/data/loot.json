@@ -14566,6 +14566,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T05:23:36Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T05:26:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -191362,7 +191384,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Lemon",
-  "clan": "Lemon Choy ссср",
+  "clan": "....",
   "th": 16,
   "entries": [
    {
@@ -194611,6 +194633,28 @@
     "elixir": 800737,
     "darkElixir": 15492,
     "battleTime": 110,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T05:23:08Z",
+    "gold": 1771042,
+    "elixir": 1744171,
+    "darkElixir": 4434,
+    "battleTime": 176,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T05:26:17Z",
+    "gold": 1427780,
+    "elixir": 1463593,
+    "darkElixir": 11744,
+    "battleTime": 122,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
