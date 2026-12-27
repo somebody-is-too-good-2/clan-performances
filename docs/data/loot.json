@@ -37872,6 +37872,39 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-27T15:17:46Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 10350,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-27T15:19:27Z",
+    "gold": 621000,
+    "elixir": 556010,
+    "darkElixir": 2070,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-27T15:21:34Z",
+    "gold": 900209,
+    "elixir": 818061,
+    "darkElixir": 9551,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -145156,6 +145189,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T15:21:53Z",
+    "gold": 290537,
+    "elixir": 900659,
+    "darkElixir": 14006,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
    }
   ]
  },
@@ -208159,7 +208203,7 @@
  {
   "tag": "#GJY2QVLC8",
   "name": "المدمر",
-  "clan": "زعماالجبال",
+  "clan": "TROPAS 0800",
   "th": 16,
   "entries": [
    {
