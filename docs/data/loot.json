@@ -84729,7 +84729,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "FURY SUPREMACY",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -88358,6 +88358,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 31
+   },
+   {
+    "time": "2026-12-27T07:26:26Z",
+    "gold": 828000,
+    "elixir": 719255,
+    "darkElixir": 8280,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-27T07:30:07Z",
+    "gold": 975523,
+    "elixir": 828000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
