@@ -4555,7 +4555,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "묵향",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -7285,6 +7285,94 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-27T05:10:59Z",
+    "gold": 355937,
+    "elixir": 1253056,
+    "darkElixir": 7853,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
+   },
+   {
+    "time": "2026-12-27T05:11:23Z",
+    "gold": 238356,
+    "elixir": 138585,
+    "darkElixir": 4060,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
+   },
+   {
+    "time": "2026-12-27T05:11:54Z",
+    "gold": 597994,
+    "elixir": 577672,
+    "darkElixir": 5995,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-27T05:12:18Z",
+    "gold": 373444,
+    "elixir": 402936,
+    "darkElixir": 2459,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-27T05:12:55Z",
+    "gold": 1004809,
+    "elixir": 145002,
+    "darkElixir": 9387,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-27T05:13:30Z",
+    "gold": 721699,
+    "elixir": 510643,
+    "darkElixir": 10891,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-27T05:14:20Z",
+    "gold": 572377,
+    "elixir": 533970,
+    "darkElixir": 7436,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 41
+   },
+   {
+    "time": "2026-12-27T05:14:34Z",
+    "gold": 65267,
+    "elixir": 174691,
+    "darkElixir": 0,
+    "battleTime": 3,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 10
    }
   ]
  },
@@ -14456,6 +14544,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-27T05:18:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 8305,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-27T05:21:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -172704,7 +172814,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "",
+  "clan": "Gang of Gujrat",
   "th": 16,
   "entries": [
    {
@@ -194490,6 +194600,17 @@
     "elixir": 1742759,
     "darkElixir": 12014,
     "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T05:19:11Z",
+    "gold": 1023866,
+    "elixir": 800737,
+    "darkElixir": 15492,
+    "battleTime": 110,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
