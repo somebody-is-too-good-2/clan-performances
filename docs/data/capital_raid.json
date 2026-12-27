@@ -1274,6 +1274,19 @@
   "avgLoot": 5138.3
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "$AcE DeViL¥",
+  "tag": "#LVP8RPUYG",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 30726,
+  "avgLoot": 5121.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -3495,19 +3508,6 @@
   "missed": 2,
   "loot": 18873,
   "avgLoot": 4718.2
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "$AcE DeViL¥",
-  "tag": "#LVP8RPUYG",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18583,
-  "avgLoot": 6194.3
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
