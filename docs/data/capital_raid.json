@@ -1573,6 +1573,19 @@
   "avgLoot": 4819.7
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "sq",
+  "tag": "#LLV2JP2CP",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28806,
+  "avgLoot": 4801.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3773,14 +3786,14 @@
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "sq",
-  "tag": "#LLV2JP2CP",
-  "attacks": 3,
+  "clanTag": "#QQR8892U",
+  "name": "CLAY",
+  "tag": "#GG9UPV2UV",
+  "attacks": 4,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 14027,
-  "avgLoot": 4675.7
+  "loot": 14467,
+  "avgLoot": 3616.8
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
@@ -3794,19 +3807,6 @@
   "missed": 4,
   "loot": 10579,
   "avgLoot": 5289.5
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "CLAY",
-  "tag": "#GG9UPV2UV",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10427,
-  "avgLoot": 3475.7
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
