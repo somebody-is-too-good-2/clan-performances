@@ -1222,6 +1222,19 @@
   "avgLoot": 5245.2
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Monte",
+  "tag": "#2RJCQJPC",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 31434,
+  "avgLoot": 5239.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -3406,19 +3419,6 @@
   "avgLoot": 3771.5
  },
  {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Monte",
-  "tag": "#2RJCQJPC",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22559,
-  "avgLoot": 5639.8
- },
- {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -3770,6 +3770,19 @@
   "avgLoot": 2421.8
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "sq",
+  "tag": "#LLV2JP2CP",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 14027,
+  "avgLoot": 4675.7
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -3781,6 +3794,19 @@
   "missed": 4,
   "loot": 10579,
   "avgLoot": 5289.5
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "CLAY",
+  "tag": "#GG9UPV2UV",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 10427,
+  "avgLoot": 3475.7
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
@@ -3911,19 +3937,6 @@
   "missed": 5,
   "loot": 3405,
   "avgLoot": 3405.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "CLAY",
-  "tag": "#GG9UPV2UV",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 2295,
-  "avgLoot": 2295.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
