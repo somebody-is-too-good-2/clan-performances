@@ -1300,6 +1300,19 @@
   "avgLoot": 5193.5
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Somebody",
+  "tag": "#GPP0V0Q92",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 31073,
+  "avgLoot": 5178.8
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -2182,19 +2195,6 @@
   "missed": 0,
   "loot": 26641,
   "avgLoot": 4440.2
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Somebody",
-  "tag": "#GPP0V0Q92",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 26621,
-  "avgLoot": 5324.2
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -3677,6 +3677,19 @@
   "missed": 0,
   "loot": 20398,
   "avgLoot": 3399.7
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Hithem V2",
+  "tag": "#G0UGCQGQU",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20271,
+  "avgLoot": 3378.5
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",
