@@ -1274,6 +1274,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-27T18:30:43Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -121908,7 +121919,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "wwwwwwww",
+  "clan": "TEAM DUCK",
   "th": 19,
   "entries": [
    {
@@ -123472,6 +123483,28 @@
     "elixir": 1803269,
     "darkElixir": 10018,
     "battleTime": 67,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T18:28:27Z",
+    "gold": 245015,
+    "elixir": 419709,
+    "darkElixir": 3327,
+    "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T18:31:00Z",
+    "gold": 1354769,
+    "elixir": 1597475,
+    "darkElixir": 12760,
+    "battleTime": 105,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
