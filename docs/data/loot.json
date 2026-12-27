@@ -121691,7 +121691,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "Sourav's Shadow",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -125646,7 +125646,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "KERALA",
+  "clan": "Dead Galaxy",
   "th": 18,
   "entries": [
    {
@@ -145485,6 +145485,28 @@
     "league": "",
     "battleType": "homeVillage",
     "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-27T17:03:58Z",
+    "gold": 294854,
+    "elixir": 2006270,
+    "darkElixir": 10916,
+    "battleTime": 115,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T17:05:58Z",
+    "gold": 176836,
+    "elixir": 1206139,
+    "darkElixir": 1355,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
     "destruction": 56
    }
   ]
@@ -221282,7 +221304,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "NEW",
+  "clan": "كلان الأبطال",
   "th": 15,
   "entries": [
    {
@@ -227706,7 +227728,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "_F_A_E_R_B_O_L_",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -227871,28 +227893,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-25T17:04:35Z",
-    "gold": 399748,
-    "elixir": 536066,
-    "darkElixir": 5211,
-    "battleTime": 40,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-25T17:05:58Z",
-    "gold": 1282150,
-    "elixir": 1401025,
-    "darkElixir": 8828,
-    "battleTime": 44,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-25T17:06:52Z",
     "gold": 1023580,
