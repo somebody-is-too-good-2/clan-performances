@@ -114875,6 +114875,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-27T13:02:59Z",
+    "gold": 480684,
+    "elixir": 480041,
+    "darkElixir": 11212,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-27T13:04:22Z",
+    "gold": 552921,
+    "elixir": 502696,
+    "darkElixir": 7442,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2026-12-27T13:05:39Z",
+    "gold": 1426438,
+    "elixir": 316207,
+    "darkElixir": 8234,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
@@ -164026,7 +164059,7 @@
  {
   "tag": "#QUVJYLPCL",
   "name": "ɪᴛᴀᴄʜɪ ᴜᴄʜɪʜᴀ",
-  "clan": "TH 17",
+  "clan": "Clashers",
   "th": 17,
   "entries": [
    {
@@ -174812,6 +174845,28 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T13:02:24Z",
+    "gold": 1023000,
+    "elixir": 651860,
+    "darkElixir": 10300,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-27T13:05:50Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 153,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
