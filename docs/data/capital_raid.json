@@ -3926,6 +3926,19 @@
   "avgLoot": 4650.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Farhan",
+  "tag": "#99UG9LVL9",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 4410,
+  "avgLoot": 4410.0
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
