@@ -10893,7 +10893,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Heros of Nepal",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -12897,6 +12897,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 31
+   },
+   {
+    "time": "2026-12-27T10:05:45Z",
+    "gold": 510351,
+    "elixir": 491734,
+    "darkElixir": 5709,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
    }
   ]
  },
@@ -61394,6 +61405,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T11:15:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -114215,6 +114237,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 94
+   },
+   {
+    "time": "2026-12-27T11:12:23Z",
+    "gold": 856296,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-27T11:15:55Z",
+    "gold": 1035000,
+    "elixir": 926112,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -228346,7 +228390,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "قبيله الملوك $$",
   "th": 15,
   "entries": [
    {
@@ -230341,7 +230385,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "La mafia",
+  "clan": "",
   "th": 15,
   "entries": [
    {
