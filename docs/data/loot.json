@@ -4940,7 +4940,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "묵향",
   "th": 19,
   "entries": [
    {
@@ -100472,7 +100472,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "REQ AND LEAVE",
+  "clan": "Req and Leave",
   "th": 19,
   "entries": [
    {
@@ -109743,7 +109743,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "TELUGU PLAYERS",
+  "clan": "Telugu",
   "th": 19,
   "entries": [
    {
@@ -135516,6 +135516,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T04:46:49Z",
+    "gold": 1935750,
+    "elixir": 1935757,
+    "darkElixir": 10792,
+    "battleTime": 93,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -153771,7 +153782,7 @@
  {
   "tag": "#QLQQ9U92P",
   "name": "GG FAHIM",
-  "clan": "DHAKA clan",
+  "clan": "WaR-KiiNGz",
   "th": 17,
   "entries": [
    {
@@ -158734,6 +158745,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T04:48:34Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 133,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -187270,7 +187292,7 @@
  {
   "tag": "#GVP8LLG2L",
   "name": "FBI ZEQ !",
-  "clan": "USA warriors",
+  "clan": "TEAM FBI",
   "th": 16,
   "entries": [
    {
@@ -196327,6 +196349,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-28T04:47:42Z",
+    "gold": 1025000,
+    "elixir": 820000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -230064,7 +230097,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "Grind & Rise",
+  "clan": "pekka's",
   "th": 15,
   "entries": [
    {
@@ -234176,6 +234209,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T04:48:49Z",
+    "gold": 459466,
+    "elixir": 931716,
+    "darkElixir": 8620,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
