@@ -5380,7 +5380,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "NO WARDEN KOTH",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -93740,6 +93740,39 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:18:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:20:24Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:22:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -108179,7 +108212,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "NO WARDEN KOTH",
+  "clan": "KING MAKER",
   "th": 19,
   "entries": [
    {
@@ -238561,6 +238594,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 151,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:21:43Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 149,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
