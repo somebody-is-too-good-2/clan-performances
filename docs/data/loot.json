@@ -12163,6 +12163,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T20:37:16Z",
+    "gold": 542230,
+    "elixir": 21399,
+    "darkElixir": 10072,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T20:38:36Z",
+    "gold": 1564278,
+    "elixir": 1158043,
+    "darkElixir": 10115,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T20:39:44Z",
+    "gold": 2181447,
+    "elixir": 2185170,
+    "darkElixir": 14411,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -92943,7 +92976,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "ECLIPSE ELITES",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -113575,6 +113608,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T20:38:59Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 115,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -200576,6 +200620,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T20:37:23Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 101,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
