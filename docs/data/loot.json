@@ -160811,7 +160811,7 @@
  {
   "tag": "#QLR9VUY2G",
   "name": "PM♦️ JOD",
-  "clan": "مشاهير العراق",
+  "clan": "pinoy malditos",
   "th": 17,
   "entries": [
    {
@@ -195876,6 +195876,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T03:12:59Z",
+    "gold": 410000,
+    "elixir": 410000,
+    "darkElixir": 8256,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -202590,6 +202601,28 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T03:13:55Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T03:16:24Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 106,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
