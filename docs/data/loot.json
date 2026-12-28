@@ -92139,6 +92139,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-28T06:56:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T06:59:27Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -143479,7 +143501,7 @@
  {
   "tag": "#YGR89L22L",
   "name": "RohanVIRU5",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -198788,7 +198810,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Lemon",
-  "clan": "",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {

@@ -1469,6 +1469,19 @@
   "avgLoot": 5115.8
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Adam",
+  "tag": "#90PCYCLY",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 30689,
+  "avgLoot": 5114.8
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -3302,6 +3315,19 @@
   "avgLoot": 3992.7
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "RohanVIRU5",
+  "tag": "#YGR89L22L",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23932,
+  "avgLoot": 3988.7
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -4134,19 +4160,6 @@
   "avgLoot": 3086.0
  },
  {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Adam",
-  "tag": "#90PCYCLY",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18422,
-  "avgLoot": 4605.5
- },
- {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -4268,13 +4281,13 @@
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
-  "name": "RohanVIRU5",
-  "tag": "#YGR89L22L",
+  "name": "RohanVIRUS",
+  "tag": "#PVP2UC2PR",
   "attacks": 3,
   "attacksAvailable": 6,
   "missed": null,
-  "loot": 11983,
-  "avgLoot": 3994.3
+  "loot": 13634,
+  "avgLoot": 4544.7
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
