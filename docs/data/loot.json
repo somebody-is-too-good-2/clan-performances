@@ -1500,7 +1500,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -12588,6 +12588,39 @@
     "elixir": 548816,
     "darkElixir": 6920,
     "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:37:28Z",
+    "gold": 297077,
+    "elixir": 435204,
+    "darkElixir": 8461,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:38:37Z",
+    "gold": 509467,
+    "elixir": 548191,
+    "darkElixir": 8585,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:39:57Z",
+    "gold": 1979993,
+    "elixir": 745648,
+    "darkElixir": 14005,
+    "battleTime": 39,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -58422,7 +58455,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "Reaper Crew",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -143621,6 +143654,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-28T21:39:27Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -242484,7 +242528,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "sholid",
+  "clan": "Spezial Clan",
   "th": 15,
   "entries": [
    {
