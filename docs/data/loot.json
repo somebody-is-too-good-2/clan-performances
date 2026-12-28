@@ -115842,6 +115842,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:55:02Z",
+    "gold": 1999002,
+    "elixir": 1980784,
+    "darkElixir": 4268,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:56:28Z",
+    "gold": 2063284,
+    "elixir": 2023424,
+    "darkElixir": 12416,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -205455,6 +205477,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-28T21:55:45Z",
+    "gold": 2133848,
+    "elixir": 2133853,
+    "darkElixir": 15312,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -242649,7 +242682,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "VANIALA",
+  "clan": "",
   "th": 15,
   "entries": [
    {
