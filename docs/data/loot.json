@@ -153621,7 +153621,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "blue exorcist",
+  "clan": "",
   "th": 17,
   "entries": []
  },
@@ -158415,6 +158415,28 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T04:02:20Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T04:05:49Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 156,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -243560,6 +243582,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-28T04:02:51Z",
+    "gold": 987000,
+    "elixir": 971794,
+    "darkElixir": 10090,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -249605,6 +249638,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-28T04:02:44Z",
+    "gold": 67171,
+    "elixir": 69871,
+    "darkElixir": 3878,
+    "battleTime": 68,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-28T04:04:34Z",
+    "gold": 234813,
+    "elixir": 503004,
+    "darkElixir": 630,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
