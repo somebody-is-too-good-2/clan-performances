@@ -82304,6 +82304,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-28T07:30:33Z",
+    "gold": 224534,
+    "elixir": 161726,
+    "darkElixir": 1359,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
+   },
+   {
+    "time": "2026-12-28T07:30:49Z",
+    "gold": 132941,
+    "elixir": 51633,
+    "darkElixir": 1066,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 9
    }
   ]
  },
@@ -82513,7 +82535,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "DANGEROUS",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
