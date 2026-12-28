@@ -1573,6 +1573,19 @@
   "avgLoot": 4906.3
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Fortress",
+  "tag": "#Y2Q202JJJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 29403,
+  "avgLoot": 4900.5
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3250,6 +3263,19 @@
   "avgLoot": 3918.8
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "asianmaster8",
+  "tag": "#U0J88QLL",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23462,
+  "avgLoot": 3910.3
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3926,6 +3952,19 @@
   "avgLoot": 3062.2
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Mochi",
+  "tag": "#PP8CLJC2G",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 18342,
+  "avgLoot": 6114.0
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -4046,32 +4085,6 @@
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "asianmaster8",
-  "tag": "#U0J88QLL",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12530,
-  "avgLoot": 4176.7
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Fortress",
-  "tag": "#Y2Q202JJJ",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12151,
-  "avgLoot": 4050.3
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "ASL",
   "tag": "#28R82CJQ9",
@@ -4132,19 +4145,6 @@
   "missed": null,
   "loot": 6449,
   "avgLoot": 1074.8
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Mochi",
-  "tag": "#PP8CLJC2G",
-  "attacks": 1,
-  "attacksAvailable": 5,
-  "missed": null,
-  "loot": 6345,
-  "avgLoot": 6345.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
