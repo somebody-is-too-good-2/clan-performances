@@ -81622,6 +81622,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T00:53:11Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 99
    }
   ]
  },
@@ -93313,6 +93324,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-28T00:52:16Z",
+    "gold": 246332,
+    "elixir": 47075,
+    "darkElixir": 2597,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-28T00:53:48Z",
+    "gold": 420800,
+    "elixir": 391940,
+    "darkElixir": 4671,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T00:54:42Z",
+    "gold": 302707,
+    "elixir": 713406,
+    "darkElixir": 9921,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-28T00:55:53Z",
+    "gold": 418339,
+    "elixir": 351799,
+    "darkElixir": 11877,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -113606,7 +113661,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "Active war",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
