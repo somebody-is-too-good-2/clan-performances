@@ -36182,6 +36182,83 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-28T09:37:12Z",
+    "gold": 574945,
+    "elixir": 624510,
+    "darkElixir": 6322,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-28T09:37:40Z",
+    "gold": 410424,
+    "elixir": 369303,
+    "darkElixir": 4360,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-28T09:38:15Z",
+    "gold": 548981,
+    "elixir": 364901,
+    "darkElixir": 11870,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-28T09:39:02Z",
+    "gold": 491563,
+    "elixir": 497203,
+    "darkElixir": 6603,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-28T09:39:32Z",
+    "gold": 116670,
+    "elixir": 189999,
+    "darkElixir": 5811,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-28T09:40:01Z",
+    "gold": 410276,
+    "elixir": 444929,
+    "darkElixir": 5335,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-28T09:40:59Z",
+    "gold": 474853,
+    "elixir": 442466,
+    "darkElixir": 5084,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
@@ -75846,7 +75923,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "",
+  "clan": "ayyildizim 1",
   "th": 19,
   "entries": [
    {
@@ -217260,7 +217337,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "CITY☆☆☆",
+  "clan": "",
   "th": 16,
   "entries": []
  },
