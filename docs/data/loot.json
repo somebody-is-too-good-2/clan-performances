@@ -81600,6 +81600,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-28T00:44:53Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -113551,7 +113562,7 @@
  {
   "tag": "#809J0VLJL",
   "name": "Tony",
-  "clan": "starboy",
+  "clan": "Active war",
   "th": 19,
   "entries": [
    {
@@ -201746,6 +201757,17 @@
     "elixir": 1622193,
     "darkElixir": 11165,
     "battleTime": 144,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T00:42:38Z",
+    "gold": 546748,
+    "elixir": 460694,
+    "darkElixir": 10481,
+    "battleTime": 80,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
