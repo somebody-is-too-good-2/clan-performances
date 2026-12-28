@@ -1057,6 +1057,19 @@
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "MiNuTka",
+  "tag": "#8CRU8Q0V0",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 32967,
+  "avgLoot": 5494.5
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Bondokk",
   "tag": "#2LPRVL8CY",
   "attacks": 6,
@@ -1740,6 +1753,19 @@
   "missed": 0,
   "loot": 28625,
   "avgLoot": 4770.8
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Amoo",
+  "tag": "#Y8RLVRJR",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28560,
+  "avgLoot": 5712.0
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",
@@ -3302,19 +3328,6 @@
   "avgLoot": 3924.7
  },
  {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Amoo",
-  "tag": "#Y8RLVRJR",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 23538,
-  "avgLoot": 5884.5
- },
- {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -3612,19 +3625,6 @@
   "missed": 0,
   "loot": 22999,
   "avgLoot": 3833.2
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "MiNuTka",
-  "tag": "#8CRU8Q0V0",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 22930,
-  "avgLoot": 5732.5
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",

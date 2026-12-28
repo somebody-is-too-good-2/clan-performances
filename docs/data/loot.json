@@ -100791,7 +100791,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "Almost Divorced",
+  "clan": "Req and Leave",
   "th": 19,
   "entries": [
    {
@@ -101986,6 +101986,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T06:24:53Z",
+    "gold": 714857,
+    "elixir": 721536,
+    "darkElixir": 10401,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
