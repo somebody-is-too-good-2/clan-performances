@@ -19076,7 +19076,7 @@
  {
   "tag": "#2LPRVL8CY",
   "name": "Bondokk",
-  "clan": "Reaper Crew",
+  "clan": "Syndicate",
   "th": 19,
   "entries": [
    {
@@ -36020,7 +36020,7 @@
  {
   "tag": "#G9CC8CRYJ",
   "name": "Dark God",
-  "clan": "G3’s Clan",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -36187,6 +36187,105 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-22T05:45:26Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T18:58:06Z",
+    "gold": 493999,
+    "elixir": 6613,
+    "darkElixir": 6174,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-27T18:59:21Z",
+    "gold": 391567,
+    "elixir": 294155,
+    "darkElixir": 5285,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-27T19:00:32Z",
+    "gold": 270797,
+    "elixir": 465092,
+    "darkElixir": 2208,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-27T19:01:53Z",
+    "gold": 605504,
+    "elixir": 521774,
+    "darkElixir": 1157,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-27T19:02:26Z",
+    "gold": 14329,
+    "elixir": 171602,
+    "darkElixir": 4752,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-27T19:03:56Z",
+    "gold": 361789,
+    "elixir": 446336,
+    "darkElixir": 5710,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
+   },
+   {
+    "time": "2026-12-27T19:05:30Z",
+    "gold": 1021697,
+    "elixir": 343162,
+    "darkElixir": 7920,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-27T19:05:49Z",
+    "gold": 969186,
+    "elixir": 489419,
+    "darkElixir": 7145,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
@@ -101799,6 +101898,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-28T05:50:11Z",
+    "gold": 399249,
+    "elixir": 394667,
+    "darkElixir": 4408,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-28T05:51:21Z",
+    "gold": 2126666,
+    "elixir": 2084897,
+    "darkElixir": 11824,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -175608,7 +175729,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "Payitaht",
+  "clan": "Reaper Crew",
   "th": 16,
   "entries": [
    {
@@ -177304,6 +177425,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 28
+   },
+   {
+    "time": "2026-12-27T07:24:29Z",
+    "gold": 455703,
+    "elixir": 1240836,
+    "darkElixir": 1693,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-27T07:26:53Z",
+    "gold": 1601023,
+    "elixir": 1439939,
+    "darkElixir": 10562,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
