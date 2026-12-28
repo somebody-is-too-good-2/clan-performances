@@ -1976,6 +1976,19 @@
   "avgLoot": 4629.8
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Dark God 2",
+  "tag": "#GCY8JPU8L",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27752,
+  "avgLoot": 5550.4
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -4119,19 +4132,6 @@
   "missed": 0,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Dark God 2",
-  "tag": "#GCY8JPU8L",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12900,
-  "avgLoot": 6450.0
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",
