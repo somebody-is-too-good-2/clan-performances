@@ -101975,6 +101975,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-28T06:21:45Z",
+    "gold": 1512723,
+    "elixir": 1751365,
+    "darkElixir": 9701,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -125841,6 +125852,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T06:16:18Z",
+    "gold": 170677,
+    "elixir": 500127,
+    "darkElixir": 5702,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -198568,7 +198590,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Lemon",
-  "clan": "Lemon Choy ссср",
+  "clan": "Ms.Army",
   "th": 16,
   "entries": [
    {
