@@ -7791,6 +7791,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T04:22:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -100417,7 +100428,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "REQ AND GO",
+  "clan": "# Req n Leave",
   "th": 19,
   "entries": [
    {
@@ -128700,7 +128711,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "QUEEN OF CLASH",
+  "clan": "NIGHT❄️WALKERS",
   "th": 18,
   "entries": [
    {
@@ -153709,7 +153720,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "Pro Elite",
+  "clan": "",
   "th": 17,
   "entries": []
  },
@@ -158573,6 +158584,50 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-28T04:24:17Z",
+    "gold": 1024000,
+    "elixir": 956511,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-28T04:25:56Z",
+    "gold": 323614,
+    "elixir": 383753,
+    "darkElixir": 5204,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-28T04:26:20Z",
+    "gold": 169939,
+    "elixir": 280801,
+    "darkElixir": 1602,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-28T04:26:37Z",
+    "gold": 487594,
+    "elixir": 592187,
+    "darkElixir": 4279,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
