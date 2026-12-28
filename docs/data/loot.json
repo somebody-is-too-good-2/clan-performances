@@ -33958,7 +33958,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "MC-Tribe",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -93804,6 +93804,39 @@
     "battleTime": 123,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:31:58Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:36:18Z",
+    "gold": 2266895,
+    "elixir": 2263991,
+    "darkElixir": 15306,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:37:21Z",
+    "gold": 1930612,
+    "elixir": 1929966,
+    "darkElixir": 6393,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -243658,17 +243691,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-26T23:33:09Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 172,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-26T23:41:38Z",
     "gold": 1025000,
