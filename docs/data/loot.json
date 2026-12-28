@@ -12218,6 +12218,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:13:34Z",
+    "gold": 595240,
+    "elixir": 658266,
+    "darkElixir": 13594,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:14:37Z",
+    "gold": 1966744,
+    "elixir": 640721,
+    "darkElixir": 9610,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:15:44Z",
+    "gold": 973784,
+    "elixir": 1576439,
+    "darkElixir": 8937,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:16:42Z",
+    "gold": 1731927,
+    "elixir": 1036482,
+    "darkElixir": 14582,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -26026,6 +26070,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 107,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:11:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:14:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 148,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -87188,7 +87254,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -242000,7 +242066,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "فرسان سوريا",
+  "clan": "black rose",
   "th": 15,
   "entries": [
    {
