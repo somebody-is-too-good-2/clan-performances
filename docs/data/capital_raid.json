@@ -3345,6 +3345,19 @@
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "⚓DrkEagle⚓",
+  "tag": "#LP2RGJVL0",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23185,
+  "avgLoot": 3864.2
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "kepin",
   "tag": "#GLLUR8CU2",
   "attacks": 6,
@@ -3898,19 +3911,6 @@
   "missed": 0,
   "loot": 18199,
   "avgLoot": 3033.2
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "⚓DrkEagle⚓",
-  "tag": "#LP2RGJVL0",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 17895,
-  "avgLoot": 3579.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
