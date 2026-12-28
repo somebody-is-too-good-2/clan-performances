@@ -64581,7 +64581,7 @@
  {
   "tag": "#PU0RRV0C",
   "name": "kampfteam",
-  "clan": "Severance",
+  "clan": "Wonky Donkeys",
   "th": 19,
   "entries": [
    {
@@ -115915,6 +115915,17 @@
     "elixir": 870956,
     "darkElixir": 7169,
     "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T22:24:58Z",
+    "gold": 1088798,
+    "elixir": 1045119,
+    "darkElixir": 9013,
+    "battleTime": 45,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
