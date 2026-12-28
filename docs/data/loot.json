@@ -38239,6 +38239,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-28T15:02:36Z",
+    "gold": 329131,
+    "elixir": 118754,
+    "darkElixir": 6845,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-28T15:04:05Z",
+    "gold": 1701861,
+    "elixir": 851944,
+    "darkElixir": 14172,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-28T15:04:47Z",
+    "gold": 299508,
+    "elixir": 334397,
+    "darkElixir": 3290,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-28T15:05:38Z",
+    "gold": 421999,
+    "elixir": 441639,
+    "darkElixir": 5235,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -195552,7 +195596,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "",
+  "clan": "REQ AND LEAVE",
   "th": 16,
   "entries": [
    {
