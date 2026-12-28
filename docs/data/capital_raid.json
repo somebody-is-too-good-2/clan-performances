@@ -3956,6 +3956,19 @@
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "Toasty",
+  "tag": "#28GQU9V0",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 8540,
+  "avgLoot": 2846.7
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Prazy",
   "tag": "#RPPY92V0P",
   "attacks": 2,
@@ -4080,19 +4093,6 @@
   "missed": 5,
   "loot": 2252,
   "avgLoot": 2252.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Toasty",
-  "tag": "#28GQU9V0",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 981,
-  "avgLoot": 981.0
  },
  {
   "seasonId": "2025-12-05T07:00:00Z",
