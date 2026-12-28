@@ -102173,6 +102173,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-28T07:46:56Z",
+    "gold": 875892,
+    "elixir": 1254020,
+    "darkElixir": 9433,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-28T07:48:03Z",
+    "gold": 442707,
+    "elixir": 421147,
+    "darkElixir": 5123,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:48:49Z",
+    "gold": 622907,
+    "elixir": 437893,
+    "darkElixir": 8186,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 51
    }
   ]
  },
@@ -102657,7 +102690,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "Romy The Queen",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -156614,7 +156647,7 @@
  {
   "tag": "#2C2VYQCLQ",
   "name": "Just Nwdy",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
