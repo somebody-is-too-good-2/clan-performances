@@ -36721,6 +36721,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-28T10:21:35Z",
+    "gold": 911563,
+    "elixir": 843878,
+    "darkElixir": 9870,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-28T10:22:28Z",
+    "gold": 746554,
+    "elixir": 889408,
+    "darkElixir": 8269,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T10:23:30Z",
+    "gold": 704271,
+    "elixir": 970585,
+    "darkElixir": 7505,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-28T10:24:28Z",
+    "gold": 2126558,
+    "elixir": 2149372,
+    "darkElixir": 15684,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T10:25:52Z",
+    "gold": 408580,
+    "elixir": 1229943,
+    "darkElixir": 9556,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -189210,7 +189265,7 @@
  {
   "tag": "#YP8J82JLG",
   "name": "en1gma",
-  "clan": "",
+  "clan": "OLI SOMON 001",
   "th": 16,
   "entries": [
    {
@@ -192323,7 +192378,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "Req N Leave",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
@@ -253169,6 +253224,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-28T10:25:10Z",
+    "gold": 85028,
+    "elixir": 55587,
+    "darkElixir": 5763,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
