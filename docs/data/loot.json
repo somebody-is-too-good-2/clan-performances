@@ -25326,6 +25326,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T13:35:24Z",
+    "gold": 1947086,
+    "elixir": 2319801,
+    "darkElixir": 10759,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -124124,17 +124135,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-26T13:33:27Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 157,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-26T13:48:46Z",
     "gold": 828000,
     "elixir": 828000,
@@ -132782,7 +132782,7 @@
  {
   "tag": "#QC29JL8Q8",
   "name": "ALTHAFEYYYᵍᵒᵃᵗ",
-  "clan": "KERALA",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -218366,7 +218366,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "",
+  "clan": "Ur",
   "th": 16,
   "entries": [
    {
@@ -221088,7 +221088,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "KERALA",
+  "clan": "anti ai",
   "th": 16,
   "entries": []
  },
@@ -241811,7 +241811,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "حيتان الساحل",
+  "clan": "تحدي",
   "th": 15,
   "entries": [
    {
