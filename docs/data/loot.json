@@ -25513,6 +25513,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T18:03:06Z",
+    "gold": 1822029,
+    "elixir": 2094531,
+    "darkElixir": 6648,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-28T18:04:21Z",
+    "gold": 1987880,
+    "elixir": 2162475,
+    "darkElixir": 17675,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -104585,6 +104607,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-28T18:04:09Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -137493,6 +137526,17 @@
     "elixir": 1554268,
     "darkElixir": 6699,
     "battleTime": 121,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T18:06:28Z",
+    "gold": 1328766,
+    "elixir": 518094,
+    "darkElixir": 6571,
+    "battleTime": 137,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -219338,7 +219382,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "GALESPIRE",
+  "clan": "سلطان جنگل",
   "th": 16,
   "entries": [
    {
@@ -240822,7 +240866,7 @@
  {
   "tag": "#P8P90YG0P",
   "name": "Tehseen",
-  "clan": "Eclipsed",
+  "clan": "",
   "th": 15,
   "entries": [
    {
