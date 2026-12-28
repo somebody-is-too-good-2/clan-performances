@@ -81633,6 +81633,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-28T01:03:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -163184,7 +163195,7 @@
  {
   "tag": "#QJRGRLJPY",
   "name": "ThatOneGuy",
-  "clan": "ELITE SPEC OPS",
+  "clan": "ELITE SPEC OPS3",
   "th": 17,
   "entries": [
    {
