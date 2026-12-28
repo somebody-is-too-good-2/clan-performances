@@ -25469,6 +25469,50 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T17:57:23Z",
+    "gold": 235340,
+    "elixir": 151457,
+    "darkElixir": 10112,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T17:59:05Z",
+    "gold": 2044292,
+    "elixir": 707162,
+    "darkElixir": 11449,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T18:00:09Z",
+    "gold": 2054638,
+    "elixir": 2045508,
+    "darkElixir": 13853,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T18:01:36Z",
+    "gold": 1858039,
+    "elixir": 1814875,
+    "darkElixir": 10873,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -141927,6 +141971,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2026-12-28T18:02:30Z",
+    "gold": 621000,
+    "elixir": 302316,
+    "darkElixir": 3900,
+    "battleTime": 139,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -219283,7 +219338,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "سلطان جنگل",
+  "clan": "GALESPIRE",
   "th": 16,
   "entries": [
    {
