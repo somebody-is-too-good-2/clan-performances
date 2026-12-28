@@ -36105,6 +36105,83 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-28T09:31:37Z",
+    "gold": 42025,
+    "elixir": 42196,
+    "darkElixir": 429,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-28T09:32:04Z",
+    "gold": 508223,
+    "elixir": 511671,
+    "darkElixir": 7122,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-28T09:32:34Z",
+    "gold": 275149,
+    "elixir": 313725,
+    "darkElixir": 3491,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-28T09:33:33Z",
+    "gold": 1764570,
+    "elixir": 1842754,
+    "darkElixir": 10666,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2026-12-28T09:34:24Z",
+    "gold": 151132,
+    "elixir": 35522,
+    "darkElixir": 2326,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-28T09:35:47Z",
+    "gold": 440198,
+    "elixir": 532859,
+    "darkElixir": 3008,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T09:36:20Z",
+    "gold": 331729,
+    "elixir": 252388,
+    "darkElixir": 3002,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
    }
   ]
  },
@@ -75769,7 +75846,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "TEAM FBI",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -79791,6 +79868,72 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-28T09:32:28Z",
+    "gold": 48012,
+    "elixir": 70369,
+    "darkElixir": 5236,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 18
+   },
+   {
+    "time": "2026-12-28T09:33:16Z",
+    "gold": 425736,
+    "elixir": 95918,
+    "darkElixir": 9423,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 22
+   },
+   {
+    "time": "2026-12-28T09:33:59Z",
+    "gold": 108103,
+    "elixir": 929756,
+    "darkElixir": 10060,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-28T09:34:26Z",
+    "gold": 237703,
+    "elixir": 56267,
+    "darkElixir": 5828,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 23
+   },
+   {
+    "time": "2026-12-28T09:35:02Z",
+    "gold": 751940,
+    "elixir": 505800,
+    "darkElixir": 13138,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-28T09:36:18Z",
+    "gold": 849567,
+    "elixir": 1254204,
+    "darkElixir": 17344,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -83041,7 +83184,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "Garib gang",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -156763,7 +156906,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "itz77",
+  "clan": "MARCO",
   "th": 17,
   "entries": [
    {
@@ -191179,7 +191322,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
