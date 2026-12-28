@@ -121934,6 +121934,72 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T11:46:41Z",
+    "gold": 414588,
+    "elixir": 425186,
+    "darkElixir": 4664,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T11:47:50Z",
+    "gold": 776146,
+    "elixir": 664652,
+    "darkElixir": 1887,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T11:48:38Z",
+    "gold": 899132,
+    "elixir": 477538,
+    "darkElixir": 6081,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T11:49:30Z",
+    "gold": 1719565,
+    "elixir": 1941795,
+    "darkElixir": 6142,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T11:50:15Z",
+    "gold": 2158811,
+    "elixir": 2148743,
+    "darkElixir": 12333,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T11:51:15Z",
+    "gold": 489462,
+    "elixir": 439743,
+    "darkElixir": 11456,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -145699,6 +145765,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-28T11:48:58Z",
+    "gold": 2219128,
+    "elixir": 2219164,
+    "darkElixir": 10826,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T11:51:18Z",
+    "gold": 1609210,
+    "elixir": 2094207,
+    "darkElixir": 12590,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -155759,7 +155847,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "LEGION",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -179172,7 +179260,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -219636,7 +219724,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "☠FighterS☠",
+  "clan": "KERALA",
   "th": 16,
   "entries": []
  },
