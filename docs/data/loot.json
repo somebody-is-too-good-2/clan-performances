@@ -100521,7 +100521,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "3 star in sun 4",
+  "clan": "3 Star in SUN",
   "th": 19,
   "entries": [
    {
@@ -143479,7 +143479,7 @@
  {
   "tag": "#YGR89L22L",
   "name": "RohanVIRU5",
-  "clan": "CODE: TERMY",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -143525,6 +143525,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 16
+   },
+   {
+    "time": "2026-12-22T05:42:23Z",
+    "gold": 252125,
+    "elixir": 222283,
+    "darkElixir": 2033,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T05:44:06Z",
+    "gold": 302604,
+    "elixir": 339190,
+    "darkElixir": 8705,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T05:46:14Z",
+    "gold": 951399,
+    "elixir": 518649,
+    "darkElixir": 7763,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-22T05:47:06Z",
+    "gold": 1085942,
+    "elixir": 1320292,
+    "darkElixir": 8049,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-22T06:02:15Z",
+    "gold": 298711,
+    "elixir": 1113142,
+    "darkElixir": 2052,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T06:03:28Z",
+    "gold": 397712,
+    "elixir": 496912,
+    "darkElixir": 8280,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-22T06:05:42Z",
+    "gold": 795075,
+    "elixir": 833808,
+    "darkElixir": 11161,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-22T06:07:20Z",
+    "gold": 605180,
+    "elixir": 677021,
+    "darkElixir": 9236,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -162650,7 +162738,7 @@
  {
   "tag": "#PPQLV29P0",
   "name": "RohanV1RUS",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 17,
   "entries": [
    {
