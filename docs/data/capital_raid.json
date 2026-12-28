@@ -3566,6 +3566,19 @@
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#QQR8892U",
+  "name": "Amoo 2.0",
+  "tag": "#8JCLJLVLQ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23125,
+  "avgLoot": 3854.2
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
   "name": "Azrael",
   "tag": "#GPYYJV0CG",
   "attacks": 6,
@@ -3742,6 +3755,19 @@
   "missed": 0,
   "loot": 22772,
   "avgLoot": 3795.3
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "RohanV1RUS",
+  "tag": "#PPQLV29P0",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22767,
+  "avgLoot": 4553.4
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -4199,19 +4225,6 @@
   "avgLoot": 2893.2
  },
  {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Amoo 2.0",
-  "tag": "#8JCLJLVLQ",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 17205,
-  "avgLoot": 3441.0
- },
- {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -4223,6 +4236,19 @@
   "missed": 2,
   "loot": 16656,
   "avgLoot": 4164.0
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Adam",
+  "tag": "#90PCYCLY",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 14637,
+  "avgLoot": 4879.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",

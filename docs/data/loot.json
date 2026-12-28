@@ -162650,7 +162650,7 @@
  {
   "tag": "#PPQLV29P0",
   "name": "RohanV1RUS",
-  "clan": "CODE: TERMY",
+  "clan": "Reaper Crew",
   "th": 17,
   "entries": [
    {
@@ -162718,6 +162718,94 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-22T04:49:28Z",
+    "gold": 619165,
+    "elixir": 1887561,
+    "darkElixir": 11074,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-22T04:55:40Z",
+    "gold": 1255273,
+    "elixir": 360089,
+    "darkElixir": 10539,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T04:57:37Z",
+    "gold": 605486,
+    "elixir": 572878,
+    "darkElixir": 6597,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T04:59:42Z",
+    "gold": 821041,
+    "elixir": 689311,
+    "darkElixir": 4883,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T05:03:22Z",
+    "gold": 992179,
+    "elixir": 886875,
+    "darkElixir": 14318,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T05:05:21Z",
+    "gold": 1505694,
+    "elixir": 864020,
+    "darkElixir": 14799,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T05:09:23Z",
+    "gold": 1030273,
+    "elixir": 1116161,
+    "darkElixir": 5846,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-22T05:19:18Z",
+    "gold": 1460251,
+    "elixir": 1465721,
+    "darkElixir": 12269,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
