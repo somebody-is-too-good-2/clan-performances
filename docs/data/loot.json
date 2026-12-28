@@ -81611,6 +81611,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T00:48:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -93269,6 +93280,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-28T00:50:15Z",
+    "gold": 633211,
+    "elixir": 319647,
+    "darkElixir": 5136,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-28T00:50:48Z",
+    "gold": 377819,
+    "elixir": 400653,
+    "darkElixir": 3346,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-28T00:51:35Z",
+    "gold": 473314,
+    "elixir": 196269,
+    "darkElixir": 7907,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
    }
   ]
  },
@@ -185253,7 +185297,7 @@
  {
   "tag": "#YP8J82JLG",
   "name": "en1gma",
-  "clan": "ТРОЯ",
+  "clan": "",
   "th": 16,
   "entries": [
    {
