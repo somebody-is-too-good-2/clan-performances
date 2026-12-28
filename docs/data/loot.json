@@ -32115,6 +32115,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T05:59:50Z",
+    "gold": 1531101,
+    "elixir": 1208350,
+    "darkElixir": 6991,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -36020,7 +36031,7 @@
  {
   "tag": "#G9CC8CRYJ",
   "name": "Dark God",
-  "clan": "THE WARRIOR",
+  "clan": "G3’s Clan",
   "th": 19,
   "entries": [
    {
@@ -101920,6 +101931,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T05:58:10Z",
+    "gold": 1009536,
+    "elixir": 1033510,
+    "darkElixir": 8477,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T06:00:36Z",
+    "gold": 1399703,
+    "elixir": 1152269,
+    "darkElixir": 1600,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
    }
   ]
  },
