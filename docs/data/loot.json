@@ -36941,6 +36941,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-28T10:57:07Z",
+    "gold": 811315,
+    "elixir": 1646861,
+    "darkElixir": 12295,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-28T10:57:42Z",
+    "gold": 233768,
+    "elixir": 145835,
+    "darkElixir": 3689,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-28T10:58:33Z",
+    "gold": 424531,
+    "elixir": 394447,
+    "darkElixir": 2953,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-28T10:59:46Z",
+    "gold": 670462,
+    "elixir": 965427,
+    "darkElixir": 4962,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-28T11:01:15Z",
+    "gold": 146644,
+    "elixir": 456402,
+    "darkElixir": 4510,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-28T11:01:58Z",
+    "gold": 313286,
+    "elixir": 481596,
+    "darkElixir": 3908,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -76715,7 +76781,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "如烟若梦",
+  "clan": "TIGER BLOOD",
   "th": 19,
   "entries": [
    {
@@ -120856,6 +120922,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 15
+   },
+   {
+    "time": "2026-12-28T10:57:31Z",
+    "gold": 801808,
+    "elixir": 1403725,
+    "darkElixir": 2538,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T10:59:17Z",
+    "gold": 715255,
+    "elixir": 1400636,
+    "darkElixir": 12781,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -156341,7 +156429,7 @@
  {
   "tag": "#QQUUCPGQ2",
   "name": "FAYSAL",
-  "clan": "KhrOnyx",
+  "clan": "Bhojeshwar Army",
   "th": 17,
   "entries": [
    {
@@ -218481,7 +218569,7 @@
  {
   "tag": "#QYYG9R8LR",
   "name": "⚜️彡aaaaa彡⚜️",
-  "clan": "",
+  "clan": "KERALA",
   "th": 16,
   "entries": []
  },
