@@ -689,6 +689,19 @@
   "avgLoot": 6348.3
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "mini Praz",
+  "tag": "#R0LUUG9Y2",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 37664,
+  "avgLoot": 6277.3
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -3703,19 +3716,6 @@
   "missed": null,
   "loot": 20271,
   "avgLoot": 3378.5
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "mini Praz",
-  "tag": "#R0LUUG9Y2",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 20207,
-  "avgLoot": 10103.5
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
