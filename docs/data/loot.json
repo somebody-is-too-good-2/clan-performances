@@ -8176,6 +8176,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T15:56:45Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T16:00:09Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -185861,7 +185883,7 @@
  {
   "tag": "#GY9UYUUYQ",
   "name": "Blinne 3.0",
-  "clan": "Brazilian Storm",
+  "clan": "Reaper Crew",
   "th": 16,
   "entries": [
    {
@@ -188173,6 +188195,61 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-27T22:17:27Z",
+    "gold": 515183,
+    "elixir": 480551,
+    "darkElixir": 4417,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-27T22:17:57Z",
+    "gold": 686047,
+    "elixir": 650002,
+    "darkElixir": 5315,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-27T22:18:20Z",
+    "gold": 497194,
+    "elixir": 544018,
+    "darkElixir": 6182,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-27T22:18:53Z",
+    "gold": 115232,
+    "elixir": 198773,
+    "darkElixir": 438,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-27T22:19:25Z",
+    "gold": 380933,
+    "elixir": 298552,
+    "darkElixir": 3647,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -240965,6 +241042,17 @@
     "elixir": 445316,
     "darkElixir": 2518,
     "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T16:00:44Z",
+    "gold": 84030,
+    "elixir": 1612880,
+    "darkElixir": 5836,
+    "battleTime": 107,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
