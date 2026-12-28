@@ -858,6 +858,19 @@
   "avgLoot": 5757.3
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Prazy",
+  "tag": "#RPPY92V0P",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 34292,
+  "avgLoot": 5715.3
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -2811,19 +2824,6 @@
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Prazy",
-  "tag": "#RPPY92V0P",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 24836,
-  "avgLoot": 6209.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
   "clanTag": "#QQR8892U",
   "name": "Nico²",
   "tag": "#R8GPQVCG2",
@@ -3170,6 +3170,19 @@
   "missed": null,
   "loot": 23639,
   "avgLoot": 3939.8
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "liam",
+  "tag": "#Y2L00Y9G",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23548,
+  "avgLoot": 3924.7
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
@@ -3807,19 +3820,6 @@
   "missed": 0,
   "loot": 19462,
   "avgLoot": 3243.7
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "liam",
-  "tag": "#Y2L00Y9G",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 19251,
-  "avgLoot": 3850.2
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
