@@ -153632,7 +153632,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "",
+  "clan": "blue exorcist",
   "th": 17,
   "entries": []
  },
@@ -178667,7 +178667,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "",
+  "clan": "STRIKING SWORD",
   "th": 16,
   "entries": [
    {
@@ -195898,6 +195898,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T03:33:12Z",
+    "gold": 1025000,
+    "elixir": 686511,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -233703,6 +233714,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T03:32:25Z",
+    "gold": 1013000,
+    "elixir": 1013000,
+    "darkElixir": 10250,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -243336,6 +243358,28 @@
     "elixir": 987000,
     "darkElixir": 10090,
     "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T03:32:26Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 134,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T03:35:49Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 141,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
