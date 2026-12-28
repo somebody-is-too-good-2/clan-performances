@@ -3172,6 +3172,19 @@
   "avgLoot": 3995.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Vaxshiy",
+  "tag": "#R89VV0P9V",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23967,
+  "avgLoot": 3994.5
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -4792,19 +4805,6 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
-  "missed": null,
-  "loot": 0,
-  "avgLoot": null
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Vaxshiy",
-  "tag": "#R89VV0P9V",
-  "attacks": 0,
-  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null
