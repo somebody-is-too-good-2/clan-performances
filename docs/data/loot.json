@@ -214793,7 +214793,7 @@
  {
   "tag": "#2VPUR28LU",
   "name": "۞سجاد۩۩مغاوير۞",
-  "clan": "عالم الانمي",
+  "clan": "COC WARRIOR",
   "th": 16,
   "entries": [
    {
@@ -225104,6 +225104,28 @@
     "elixir": 2112216,
     "darkElixir": 12951,
     "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T09:05:53Z",
+    "gold": 1069074,
+    "elixir": 1154474,
+    "darkElixir": 11160,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T09:07:02Z",
+    "gold": 548618,
+    "elixir": 2137659,
+    "darkElixir": 13165,
+    "battleTime": 49,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
