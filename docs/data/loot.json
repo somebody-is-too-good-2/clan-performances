@@ -81578,6 +81578,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T00:35:02Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 96
    }
   ]
  },
@@ -87587,6 +87598,17 @@
     "elixir": 322103,
     "darkElixir": 3240,
     "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T00:36:26Z",
+    "gold": 1848667,
+    "elixir": 2119319,
+    "darkElixir": 13578,
+    "battleTime": 150,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -198880,7 +198902,7 @@
  {
   "tag": "#R0LUUG9Y2",
   "name": "mini Praz",
-  "clan": "Reaper Crew",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -250270,7 +250292,7 @@
  {
   "tag": "#RPPY92V0P",
   "name": "Prazy",
-  "clan": "Syndicate",
+  "clan": "Reaper Crew",
   "th": 6,
   "entries": [
    {

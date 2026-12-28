@@ -3900,6 +3900,19 @@
   "avgLoot": 4581.0
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Prazy",
+  "tag": "#RPPY92V0P",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 8435,
+  "avgLoot": 4217.5
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
