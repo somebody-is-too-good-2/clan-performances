@@ -22906,12 +22906,12 @@
   "tag": "#R2JJ0JP9G",
   "th": 15,
   "pos": 40,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 1,
+  "avgDestruction": 10.0,
+  "attackDetail": "1★ 10%"
  },
  {
   "date": "2026-12-27T20:12:20Z",
