@@ -78398,7 +78398,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "Muslim",
+  "clan": "NeverSettle",
   "th": 19,
   "entries": [
    {
@@ -109080,6 +109080,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2026-12-28T16:43:56Z",
+    "gold": 1849486,
+    "elixir": 1808662,
+    "darkElixir": 10235,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T16:46:06Z",
+    "gold": 2155400,
+    "elixir": 1837638,
+    "darkElixir": 9800,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
