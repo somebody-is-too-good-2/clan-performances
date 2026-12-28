@@ -4940,7 +4940,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "묵향",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -125804,6 +125804,39 @@
     "elixir": 923557,
     "darkElixir": 8630,
     "battleTime": 84,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T06:12:53Z",
+    "gold": 10703,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 3
+   },
+   {
+    "time": "2026-12-28T06:14:04Z",
+    "gold": 282302,
+    "elixir": 322589,
+    "darkElixir": 3226,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-28T06:15:21Z",
+    "gold": 559787,
+    "elixir": 599894,
+    "darkElixir": 5419,
+    "battleTime": 41,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
