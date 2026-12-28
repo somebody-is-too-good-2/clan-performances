@@ -4940,7 +4940,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -39393,6 +39393,94 @@
     "gold": 863101,
     "elixir": 1578404,
     "darkElixir": 11414,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-28T00:07:11Z",
+    "gold": 778598,
+    "elixir": 874720,
+    "darkElixir": 4197,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-28T00:07:32Z",
+    "gold": 200211,
+    "elixir": 118713,
+    "darkElixir": 35,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-28T00:07:53Z",
+    "gold": 141742,
+    "elixir": 202778,
+    "darkElixir": 2747,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-28T00:08:12Z",
+    "gold": 271145,
+    "elixir": 248784,
+    "darkElixir": 4579,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-28T00:08:51Z",
+    "gold": 384270,
+    "elixir": 197327,
+    "darkElixir": 8750,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-28T00:09:51Z",
+    "gold": 341224,
+    "elixir": 400185,
+    "darkElixir": 5307,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-28T00:10:25Z",
+    "gold": 597315,
+    "elixir": 518136,
+    "darkElixir": 4144,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-28T00:10:57Z",
+    "gold": 346575,
+    "elixir": 161188,
+    "darkElixir": 0,
     "battleTime": 21,
     "league": "",
     "battleType": "homeVillage",
@@ -81358,6 +81446,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T00:08:32Z",
+    "gold": 828000,
+    "elixir": 766273,
+    "darkElixir": 8280,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 92
    }
   ]
  },
@@ -122793,6 +122892,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 6
+   },
+   {
+    "time": "2026-12-28T00:09:40Z",
+    "gold": 2016727,
+    "elixir": 2049725,
+    "darkElixir": 10657,
+    "battleTime": 101,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -184956,7 +185066,7 @@
  {
   "tag": "#YP8J82JLG",
   "name": "en1gma",
-  "clan": "OLI SOMON 001",
+  "clan": "ТРОЯ",
   "th": 16,
   "entries": [
    {
