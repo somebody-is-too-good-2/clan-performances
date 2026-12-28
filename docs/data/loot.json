@@ -1500,7 +1500,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "The Saviours",
+  "clan": "The SavORES",
   "th": 19,
   "entries": [
    {
@@ -8132,6 +8132,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T15:42:50Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -57146,7 +57157,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "The Saviours",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -256672,6 +256683,17 @@
     "elixir": 362413,
     "darkElixir": 7046,
     "battleTime": 139,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T15:40:59Z",
+    "gold": 709284,
+    "elixir": 749524,
+    "darkElixir": 6123,
+    "battleTime": 71,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
