@@ -25315,6 +25315,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T13:28:07Z",
+    "gold": 1053565,
+    "elixir": 686378,
+    "darkElixir": 14925,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -118605,17 +118616,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-26T13:30:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-26T13:37:23Z",
     "gold": 1035000,
@@ -221559,7 +221559,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "ملوك حرب",
+  "clan": "فرسان سوريا",
   "th": 16,
   "entries": [
    {
@@ -256146,6 +256146,17 @@
     "elixir": 1321630,
     "darkElixir": 12516,
     "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T13:28:48Z",
+    "gold": 819763,
+    "elixir": 600659,
+    "darkElixir": 8354,
+    "battleTime": 61,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
