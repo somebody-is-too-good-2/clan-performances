@@ -1131,6 +1131,19 @@
   "avgLoot": 5370.3
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Mochi",
+  "tag": "#PP8CLJC2G",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 32212,
+  "avgLoot": 6442.4
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -2656,19 +2669,6 @@
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
-  "name": "Mochi",
-  "tag": "#PP8CLJC2G",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 25482,
-  "avgLoot": 6370.5
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
   "name": "HWD",
   "tag": "#2LQP9082P",
   "attacks": 6,
@@ -3497,6 +3497,19 @@
   "avgLoot": 3842.5
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "MIRAJ",
+  "tag": "#GCVY89CGY",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23054,
+  "avgLoot": 3842.3
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -3799,6 +3812,19 @@
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Trawal",
+  "tag": "#URQ08YC",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21009,
+  "avgLoot": 4201.8
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "Blinne",
   "tag": "#GLCR9LCU2",
@@ -4072,19 +4098,6 @@
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "MIRAJ",
-  "tag": "#GCVY89CGY",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 12993,
-  "avgLoot": 4331.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "ASL",
   "tag": "#28R82CJQ9",
@@ -4093,19 +4106,6 @@
   "missed": null,
   "loot": 11517,
   "avgLoot": 3839.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Trawal",
-  "tag": "#URQ08YC",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10639,
-  "avgLoot": 3546.3
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
