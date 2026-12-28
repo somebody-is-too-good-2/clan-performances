@@ -92161,6 +92161,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:03:07Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-28T07:05:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 116,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -102030,6 +102052,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-28T07:03:45Z",
+    "gold": 1209750,
+    "elixir": 1823290,
+    "darkElixir": 11335,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2026-12-28T07:05:56Z",
+    "gold": 1561707,
+    "elixir": 1514889,
+    "darkElixir": 9458,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -114509,6 +114553,17 @@
     "elixir": 252477,
     "darkElixir": 2593,
     "battleTime": 153,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:03:20Z",
+    "gold": 651359,
+    "elixir": 863261,
+    "darkElixir": 3137,
+    "battleTime": 146,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -136248,7 +136303,7 @@
  {
   "tag": "#9LVRQY02L",
   "name": "Joao",
-  "clan": "THE WARRIOR",
+  "clan": "",
   "th": 18,
   "entries": []
  },
@@ -216472,7 +216527,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "MARCO",
+  "clan": "⚡ UNBEATABLE ⚡",
   "th": 16,
   "entries": [
    {
