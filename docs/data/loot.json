@@ -12207,6 +12207,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:10:32Z",
+    "gold": 902881,
+    "elixir": 678978,
+    "darkElixir": 11746,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -26004,6 +26015,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 139,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T21:08:22Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 107,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -87166,7 +87188,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -203545,7 +203567,7 @@
  {
   "tag": "#RQ80CU00",
   "name": "Kil",
-  "clan": "Eclipsed",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -208695,7 +208717,7 @@
  {
   "tag": "#R2J2QGRY0",
   "name": "MohammaD",
-  "clan": "",
+  "clan": "*persian lords*",
   "th": 16,
   "entries": [
    {
@@ -221059,7 +221081,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "المدمرين",
+  "clan": "شباب العراق &",
   "th": 16,
   "entries": [
    {
@@ -241978,7 +242000,7 @@
  {
   "tag": "#QUJQYJJG2",
   "name": "tiger",
-  "clan": "",
+  "clan": "فرسان سوريا",
   "th": 15,
   "entries": [
    {
