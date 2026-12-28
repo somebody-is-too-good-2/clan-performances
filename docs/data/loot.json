@@ -48985,6 +48985,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 15
+   },
+   {
+    "time": "2026-12-28T18:43:12Z",
+    "gold": 325925,
+    "elixir": 280326,
+    "darkElixir": 5086,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-28T18:44:25Z",
+    "gold": 1512744,
+    "elixir": 705703,
+    "darkElixir": 9236,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-28T18:45:44Z",
+    "gold": 595218,
+    "elixir": 448426,
+    "darkElixir": 10322,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -162019,7 +162052,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "جنگجویان",
+  "clan": "itz77",
   "th": 17,
   "entries": [
    {
