@@ -35819,6 +35819,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-28T09:12:59Z",
+    "gold": 609871,
+    "elixir": 2217215,
+    "darkElixir": 14606,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T09:14:32Z",
+    "gold": 1633987,
+    "elixir": 1729765,
+    "darkElixir": 5449,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T09:15:21Z",
+    "gold": 1961843,
+    "elixir": 1961843,
+    "darkElixir": 12136,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
@@ -153204,7 +153237,7 @@
  {
   "tag": "#LPCJV08LP",
   "name": "Anima",
-  "clan": "Aztec Bears",
+  "clan": "FreeLancers",
   "th": 17,
   "entries": [
    {
