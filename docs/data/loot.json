@@ -115908,6 +115908,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T22:14:57Z",
+    "gold": 1130809,
+    "elixir": 870956,
+    "darkElixir": 7169,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -160701,7 +160712,7 @@
  {
   "tag": "#QLCG0RQGP",
   "name": "COBRA",
-  "clan": "لمه شرقيه",
+  "clan": "✌صقور بغداد ✌",
   "th": 17,
   "entries": [
    {
@@ -205532,6 +205543,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T22:13:09Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
