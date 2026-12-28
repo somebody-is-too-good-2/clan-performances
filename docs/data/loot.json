@@ -5380,7 +5380,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -12676,6 +12676,28 @@
     "elixir": 566197,
     "darkElixir": 16351,
     "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:39:57Z",
+    "gold": 483078,
+    "elixir": 527523,
+    "darkElixir": 8462,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:41:19Z",
+    "gold": 908589,
+    "elixir": 852325,
+    "darkElixir": 15046,
+    "battleTime": 37,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -93839,6 +93861,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T23:40:26Z",
+    "gold": 292751,
+    "elixir": 256805,
+    "darkElixir": 7164,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-28T23:40:59Z",
+    "gold": 304913,
+    "elixir": 89053,
+    "darkElixir": 5408,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -243691,17 +243735,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-26T23:41:38Z",
-    "gold": 1025000,
-    "elixir": 758023,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 78
-   },
    {
     "time": "2026-11-27T10:19:20Z",
     "gold": 1025000,
