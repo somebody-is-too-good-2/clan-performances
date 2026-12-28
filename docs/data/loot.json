@@ -82439,7 +82439,7 @@
  {
   "tag": "#QQV22UR0P",
   "name": "MR.788",
-  "clan": "VALHEIM",
+  "clan": "DARK AVENGERS",
   "th": 19,
   "entries": [
    {
@@ -102140,6 +102140,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-28T07:43:05Z",
+    "gold": 387126,
+    "elixir": 557244,
+    "darkElixir": 14531,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:44:03Z",
+    "gold": 2625,
+    "elixir": 0,
+    "darkElixir": 8000,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 10
+   },
+   {
+    "time": "2026-12-28T07:45:08Z",
+    "gold": 396675,
+    "elixir": 359546,
+    "darkElixir": 6975,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -136385,6 +136418,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:42:18Z",
+    "gold": 1434044,
+    "elixir": 1633775,
+    "darkElixir": 10223,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:45:06Z",
+    "gold": 758908,
+    "elixir": 885337,
+    "darkElixir": 11271,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -150375,6 +150430,17 @@
     "elixir": 1318115,
     "darkElixir": 6571,
     "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:41:41Z",
+    "gold": 527610,
+    "elixir": 408995,
+    "darkElixir": 6182,
+    "battleTime": 78,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
