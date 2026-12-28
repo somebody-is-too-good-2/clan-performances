@@ -101953,6 +101953,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 91
+   },
+   {
+    "time": "2026-12-28T06:02:47Z",
+    "gold": 1975255,
+    "elixir": 1975255,
+    "darkElixir": 11721,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-28T06:04:31Z",
+    "gold": 2096080,
+    "elixir": 2080224,
+    "darkElixir": 14083,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -190057,7 +190079,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "KERALA",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
