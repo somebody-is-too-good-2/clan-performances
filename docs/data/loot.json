@@ -30545,6 +30545,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T12:36:46Z",
+    "gold": 131612,
+    "elixir": 110810,
+    "darkElixir": 2789,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-28T12:38:27Z",
+    "gold": 205649,
+    "elixir": 734139,
+    "darkElixir": 7850,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-28T12:39:41Z",
+    "gold": 465268,
+    "elixir": 793603,
+    "darkElixir": 12590,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
    }
   ]
  },
@@ -32517,7 +32550,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -37733,6 +37766,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-28T12:39:09Z",
+    "gold": 225914,
+    "elixir": 103750,
+    "darkElixir": 2470,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
@@ -122737,6 +122781,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T12:37:07Z",
+    "gold": 565896,
+    "elixir": 547418,
+    "darkElixir": 5027,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -123595,28 +123650,6 @@
   "clan": "Syndicate",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-26T12:36:59Z",
-    "gold": 510494,
-    "elixir": 525233,
-    "darkElixir": 4592,
-    "battleTime": 12,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 53
-   },
-   {
-    "time": "2026-11-26T12:37:34Z",
-    "gold": 165262,
-    "elixir": 324489,
-    "darkElixir": 0,
-    "battleTime": 7,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 36
-   },
    {
     "time": "2026-11-26T13:27:23Z",
     "gold": 837627,
