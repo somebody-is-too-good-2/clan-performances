@@ -82513,7 +82513,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "DANGEROUS",
   "th": 19,
   "entries": [
    {
@@ -88345,7 +88345,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "AVENGER",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -92212,6 +92212,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 131,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T07:18:34Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 97,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -100879,7 +100890,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "Req and Leave",
+  "clan": "3 Star in SUN",
   "th": 19,
   "entries": [
    {
@@ -121380,6 +121391,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 6
+   },
+   {
+    "time": "2026-12-28T07:21:09Z",
+    "gold": 1756338,
+    "elixir": 2048816,
+    "darkElixir": 8827,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
