@@ -55414,7 +55414,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "HINDUTVA -_-",
+  "clan": "inv",
   "th": 19,
   "entries": [
    {
@@ -57228,6 +57228,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T16:52:03Z",
+    "gold": 2252562,
+    "elixir": 2194670,
+    "darkElixir": 4596,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -109157,6 +109168,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-28T16:52:11Z",
+    "gold": 118264,
+    "elixir": 195125,
+    "darkElixir": 36,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-28T16:52:40Z",
+    "gold": 86420,
+    "elixir": 65496,
+    "darkElixir": 4872,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-28T16:53:00Z",
+    "gold": 331302,
+    "elixir": 323909,
+    "darkElixir": 3279,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-28T16:53:29Z",
+    "gold": 1170510,
+    "elixir": 983702,
+    "darkElixir": 8507,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
