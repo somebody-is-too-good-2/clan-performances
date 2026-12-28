@@ -2565,6 +2565,19 @@
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ongoing",
   "clanTag": "#2G9J22R0P",
+  "name": "RohanVirus",
+  "tag": "#CLG88L0C",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 25844,
+  "avgLoot": 4307.3
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
   "name": "Muhfli Pakoda",
   "tag": "#LVU2UGCVR",
   "attacks": 6,
@@ -3313,6 +3326,19 @@
   "missed": null,
   "loot": 23639,
   "avgLoot": 3939.8
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "ASL",
+  "tag": "#28R82CJQ9",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23579,
+  "avgLoot": 3929.8
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",
@@ -4173,6 +4199,19 @@
   "avgLoot": 2893.2
  },
  {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Amoo 2.0",
+  "tag": "#8JCLJLVLQ",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 17205,
+  "avgLoot": 3441.0
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -4184,19 +4223,6 @@
   "missed": 2,
   "loot": 16656,
   "avgLoot": 4164.0
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "ASL",
-  "tag": "#28R82CJQ9",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 15042,
-  "avgLoot": 3760.5
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
@@ -4223,19 +4249,6 @@
   "missed": 4,
   "loot": 10579,
   "avgLoot": 5289.5
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "RohanVirus",
-  "tag": "#CLG88L0C",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 10570,
-  "avgLoot": 5285.0
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",
@@ -4288,19 +4301,6 @@
   "missed": null,
   "loot": 6449,
   "avgLoot": 1074.8
- },
- {
-  "seasonId": "2026-12-25T07:00:00Z",
-  "seasonStart": "2026-12-25T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Amoo 2.0",
-  "tag": "#8JCLJLVLQ",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 5150,
-  "avgLoot": 2575.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
