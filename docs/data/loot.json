@@ -25436,6 +25436,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-28T17:47:11Z",
+    "gold": 530542,
+    "elixir": 538747,
+    "darkElixir": 12593,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T17:50:16Z",
+    "gold": 978115,
+    "elixir": 2176244,
+    "darkElixir": 13560,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -240734,7 +240756,7 @@
  {
   "tag": "#P8P90YG0P",
   "name": "Tehseen",
-  "clan": "",
+  "clan": "Eclipsed",
   "th": 15,
   "entries": [
    {
