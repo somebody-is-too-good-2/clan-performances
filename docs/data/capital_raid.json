@@ -4990,5 +4990,18 @@
   "missed": null,
   "loot": 0,
   "avgLoot": null
+ },
+ {
+  "seasonId": "2026-12-25T07:00:00Z",
+  "seasonStart": "2026-12-25T07:00:00Z",
+  "state": "ended",
+  "clanTag": "#2JR2Y8G0V",
+  "name": "Archived season total (member details unavailable)",
+  "tag": "",
+  "attacks": 0,
+  "attacksAvailable": null,
+  "missed": null,
+  "loot": 0,
+  "avgLoot": null
  }
 ]
