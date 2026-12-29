@@ -111380,7 +111380,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "",
+  "clan": "KING MAKER",
   "th": 19,
   "entries": [
    {
@@ -167142,7 +167142,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "هہڊوٍء",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -200128,6 +200128,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 51
+   },
+   {
+    "time": "2026-12-29T13:53:02Z",
+    "gold": 359686,
+    "elixir": 325822,
+    "darkElixir": 2017,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-29T13:53:22Z",
+    "gold": 351372,
+    "elixir": 374497,
+    "darkElixir": 3628,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-29T13:53:51Z",
+    "gold": 330029,
+    "elixir": 324942,
+    "darkElixir": 3112,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-29T13:54:10Z",
+    "gold": 537357,
+    "elixir": 582780,
+    "darkElixir": 2017,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-29T13:54:24Z",
+    "gold": 221064,
+    "elixir": 284834,
+    "darkElixir": 1194,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -219514,7 +219569,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "بی مرام",
+  "clan": "REQ",
   "th": 16,
   "entries": [
    {
