@@ -59280,7 +59280,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "The Saviours",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -109433,6 +109433,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-29T08:36:50Z",
+    "gold": 37439,
+    "elixir": 2403,
+    "darkElixir": 6631,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2026-12-29T08:41:46Z",
+    "gold": 1952644,
+    "elixir": 1950079,
+    "darkElixir": 11497,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
