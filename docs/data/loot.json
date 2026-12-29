@@ -6587,7 +6587,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "@@@@@@@@@@@",
+  "clan": "NO REVIVE KOTH",
   "th": 19,
   "entries": [
    {
@@ -113508,7 +113508,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "@@@@@@@@@@@",
+  "clan": "NO REVIVE KOTH",
   "th": 19,
   "entries": [
    {
@@ -126800,17 +126800,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-27T23:19:00Z",
-    "gold": 1035000,
-    "elixir": 789488,
-    "darkElixir": 5778,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 81
-   },
    {
     "time": "2026-12-09T16:33:56Z",
     "gold": 1035000,
@@ -184222,7 +184211,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "عاشقين سوريه",
+  "clan": "سيوف الله",
   "th": 17,
   "entries": [
    {
@@ -212390,6 +212379,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-29T23:20:40Z",
+    "gold": 900375,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
