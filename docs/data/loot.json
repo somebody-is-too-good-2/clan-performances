@@ -80477,7 +80477,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "",
+  "clan": "TEAM FBI",
   "th": 19,
   "entries": [
    {
@@ -108960,7 +108960,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "KING MAKER",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -172240,7 +172240,7 @@
  {
   "tag": "#YRG2PYY8G",
   "name": "ranjeet king 2",
-  "clan": "DARK LEGEND S",
+  "clan": "Req and Leave",
   "th": 17,
   "entries": [
    {
@@ -196868,6 +196868,39 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:57:00Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 150,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:59:52Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T05:02:46Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 147,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
