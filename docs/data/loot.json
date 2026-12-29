@@ -126387,6 +126387,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 19
+   },
+   {
+    "time": "2026-12-29T21:08:39Z",
+    "gold": 129601,
+    "elixir": 461078,
+    "darkElixir": 1508,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-29T21:10:18Z",
+    "gold": 965767,
+    "elixir": 737953,
+    "darkElixir": 628,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-29T21:10:59Z",
+    "gold": 590100,
+    "elixir": 297296,
+    "darkElixir": 5075,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -142097,17 +142130,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-27T21:07:58Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 167,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-27T21:14:42Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -149117,6 +149139,17 @@
     "elixir": 874281,
     "darkElixir": 10368,
     "battleTime": 87,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T21:08:22Z",
+    "gold": 1949800,
+    "elixir": 1949807,
+    "darkElixir": 12529,
+    "battleTime": 101,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -168198,7 +168231,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "MLOK KLASH",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -253674,7 +253707,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "",
+  "clan": "أبطال العراق",
   "th": 15,
   "entries": [
    {

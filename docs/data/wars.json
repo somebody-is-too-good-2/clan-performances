@@ -9131,12 +9131,12 @@
   "tag": "#LVU2UGCVR",
   "th": 18,
   "pos": 30,
-  "attacksUsed": 1,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 2,
-  "avgDestruction": 92.0,
-  "attackDetail": "2★ 92%"
+  "stars": 4,
+  "avgDestruction": 92.5,
+  "attackDetail": "2★ 92%, 2★ 93%"
  },
  {
   "date": "2026-12-29T00:46:11Z",
@@ -20968,12 +20968,12 @@
   "tag": "#GG2RQ9UPY",
   "th": 16,
   "pos": 29,
-  "attacksUsed": 0,
+  "attacksUsed": 1,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 3,
+  "avgDestruction": 100.0,
+  "attackDetail": "3★ 100%"
  },
  {
   "date": "2026-12-29T20:54:10Z",
