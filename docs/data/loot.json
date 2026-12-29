@@ -108487,6 +108487,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T05:54:28Z",
+    "gold": 1809751,
+    "elixir": 560817,
+    "darkElixir": 10106,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T05:55:36Z",
+    "gold": 1609518,
+    "elixir": 106064,
+    "darkElixir": 10003,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T05:56:31Z",
+    "gold": 1850663,
+    "elixir": 1027635,
+    "darkElixir": 10419,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -178770,7 +178803,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "다소니",
   "th": 17,
   "entries": [
    {
