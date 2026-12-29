@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "ANGKER",
+  "clan": "ramah sentosa",
   "th": 19,
   "entries": [
    {
@@ -17256,7 +17256,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Ashen",
+  "clan": "Ottoman Empire",
   "th": 19,
   "entries": [
    {
@@ -236644,6 +236644,28 @@
     "elixir": 987000,
     "darkElixir": 10090,
     "battleTime": 75,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T09:13:03Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 100,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T09:15:10Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 89,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
