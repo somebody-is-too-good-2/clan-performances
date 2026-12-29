@@ -1500,7 +1500,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "",
+  "clan": "The Saviours",
   "th": 19,
   "entries": [
    {
@@ -177886,7 +177886,7 @@
  {
   "tag": "#Y0GJRVC0R",
   "name": "ZAYROx302",
-  "clan": "",
+  "clan": "Titan's",
   "th": 17,
   "entries": [
    {
@@ -236663,6 +236663,17 @@
     "elixir": 965000,
     "darkElixir": 9970,
     "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T06:31:20Z",
+    "gold": 965000,
+    "elixir": 965000,
+    "darkElixir": 9970,
+    "battleTime": 120,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
