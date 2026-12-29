@@ -14162,6 +14162,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T19:59:52Z",
+    "gold": 665266,
+    "elixir": 1171119,
+    "darkElixir": 12204,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -83724,7 +83735,7 @@
  {
   "tag": "#GGGYYYQ2",
   "name": "Mir The Meerkat",
-  "clan": "",
+  "clan": "Cynic",
   "th": 19,
   "entries": [
    {
@@ -210590,7 +210601,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "PLENGER SQUAD",
+  "clan": "TH12 FC GLOBAL",
   "th": 16,
   "entries": [
    {
