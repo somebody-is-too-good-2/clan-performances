@@ -10489,7 +10489,7 @@
  {
   "tag": "#U0J88QLL",
   "name": "asianmaster8",
-  "clan": "USA Patriots",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -12698,6 +12698,50 @@
     "elixir": 852325,
     "darkElixir": 15046,
     "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T01:36:28Z",
+    "gold": 880887,
+    "elixir": 1108134,
+    "darkElixir": 12135,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T01:37:34Z",
+    "gold": 335742,
+    "elixir": 279397,
+    "darkElixir": 8424,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T01:39:29Z",
+    "gold": 870455,
+    "elixir": 731200,
+    "darkElixir": 11374,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T01:40:48Z",
+    "gold": 1895369,
+    "elixir": 1895369,
+    "darkElixir": 11019,
+    "battleTime": 44,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -114668,6 +114712,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-29T01:40:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
