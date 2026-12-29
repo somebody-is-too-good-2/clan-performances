@@ -106862,6 +106862,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-29T04:47:20Z",
+    "gold": 510388,
+    "elixir": 626056,
+    "darkElixir": 5784,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:48:19Z",
+    "gold": 1585129,
+    "elixir": 1394221,
+    "darkElixir": 12072,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -112024,6 +112046,28 @@
     "elixir": 1872852,
     "darkElixir": 10696,
     "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:47:09Z",
+    "gold": 880219,
+    "elixir": 545163,
+    "darkElixir": 11708,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-29T04:47:44Z",
+    "gold": 867775,
+    "elixir": 576953,
+    "darkElixir": 5409,
+    "battleTime": 21,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -178693,7 +178737,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "BRUTAL SSM",
+  "clan": "NighthounD II",
   "th": 17,
   "entries": [
    {
@@ -196795,6 +196839,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2026-12-29T04:48:10Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
