@@ -36548,7 +36548,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "Big Trouble",
   "th": 19,
   "entries": [
    {
@@ -59951,7 +59951,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "WAR ELITES",
+  "clan": "Legion Of Doom",
   "th": 19,
   "entries": [
    {
@@ -91901,7 +91901,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -122359,7 +122359,7 @@
  {
   "tag": "#28GQU9V0",
   "name": "Toasty",
-  "clan": "Reaper Crew",
+  "clan": "Pancake Platoon",
   "th": 19,
   "entries": [
    {
@@ -149187,6 +149187,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T21:17:36Z",
+    "gold": 183201,
+    "elixir": 991912,
+    "darkElixir": 4224,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
