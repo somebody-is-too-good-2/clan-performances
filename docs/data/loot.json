@@ -36427,7 +36427,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Big Trouble",
+  "clan": "#WarTime",
   "th": 19,
   "entries": [
    {
@@ -104027,7 +104027,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "KAKASHI KOTH⚡️",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -207133,6 +207133,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T17:53:02Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -213091,7 +213102,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Lemon",
-  "clan": "Lemon Choy ссср",
+  "clan": "Uz",
   "th": 16,
   "entries": [
    {
@@ -227351,7 +227362,7 @@
  {
   "tag": "#GG2LUQV2R",
   "name": "محمد",
-  "clan": "فخامه ألملوك",
+  "clan": "أسود النشامى ⚔️",
   "th": 16,
   "entries": [
    {
@@ -244594,6 +244605,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 121,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T17:56:44Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 120,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
