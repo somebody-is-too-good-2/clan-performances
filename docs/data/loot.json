@@ -20819,6 +20819,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T02:37:12Z",
+    "gold": 2092303,
+    "elixir": 2167066,
+    "darkElixir": 16133,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -51191,6 +51202,17 @@
     "battleTime": 33,
     "league": "",
     "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T02:41:05Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
     "stars": 3,
     "destruction": 100
    }
@@ -134155,6 +134177,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T02:37:58Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T02:40:36Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -207792,6 +207836,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T02:38:38Z",
+    "gold": 579913,
+    "elixir": 627794,
+    "darkElixir": 5987,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T02:40:15Z",
+    "gold": 273392,
+    "elixir": 373003,
+    "darkElixir": 4914,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -218284,7 +218350,7 @@
  {
   "tag": "#Y0YY0QGQY",
   "name": "SUVA Ji Live",
-  "clan": "سلطان جنگل",
+  "clan": "",
   "th": 16,
   "entries": [
    {
