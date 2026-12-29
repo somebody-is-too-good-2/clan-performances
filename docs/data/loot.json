@@ -80477,7 +80477,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -146537,6 +146537,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:34:36Z",
+    "gold": 1597107,
+    "elixir": 880078,
+    "darkElixir": 7106,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:35:57Z",
+    "gold": 2076486,
+    "elixir": 2076478,
+    "darkElixir": 12391,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -173094,7 +173116,7 @@
  {
   "tag": "#PVGGP8JYP",
   "name": "shailash",
-  "clan": "war master",
+  "clan": "Rican Crew",
   "th": 17,
   "entries": [
    {
@@ -178649,7 +178671,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Danger Line",
+  "clan": "Silent Howl",
   "th": 17,
   "entries": [
    {
@@ -196718,6 +196740,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-29T04:33:46Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:36:16Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
