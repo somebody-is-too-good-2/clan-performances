@@ -108986,7 +108986,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BEST WAR CLAN 2",
+  "clan": "# Req",
   "th": 19,
   "entries": [
    {
@@ -148006,6 +148006,17 @@
     "elixir": 1393858,
     "darkElixir": 8590,
     "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T13:05:41Z",
+    "gold": 595226,
+    "elixir": 958897,
+    "darkElixir": 17486,
+    "battleTime": 116,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
