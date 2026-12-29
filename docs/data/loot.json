@@ -10489,7 +10489,7 @@
  {
   "tag": "#U0J88QLL",
   "name": "asianmaster8",
-  "clan": "THE WARRIOR",
+  "clan": "USA Patriots",
   "th": 19,
   "entries": [
    {
@@ -114646,6 +114646,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T01:31:52Z",
+    "gold": 758936,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 90
+   },
+   {
+    "time": "2026-12-29T01:35:15Z",
+    "gold": 588746,
+    "elixir": 459769,
+    "darkElixir": 0,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
