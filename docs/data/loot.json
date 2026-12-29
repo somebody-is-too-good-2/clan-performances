@@ -34717,7 +34717,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -86442,6 +86442,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T12:44:05Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 93,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -147988,6 +147999,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T12:46:22Z",
+    "gold": 248382,
+    "elixir": 1393858,
+    "darkElixir": 8590,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -155145,7 +155167,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "unique pokhara",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
