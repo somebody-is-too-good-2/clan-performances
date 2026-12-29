@@ -80477,7 +80477,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "# Req n Leave",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -152752,7 +152752,7 @@
  {
   "tag": "#QV2PQQRJL",
   "name": "Rishad",
-  "clan": "夜中クラン連合",
+  "clan": "سلطان",
   "th": 18,
   "entries": [
    {
@@ -178737,7 +178737,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "NighthounD II",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -196846,6 +196846,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:51:03Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:53:52Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 145,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
