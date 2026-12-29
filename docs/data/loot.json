@@ -80477,7 +80477,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "",
+  "clan": "# Req n Leave",
   "th": 19,
   "entries": [
    {
@@ -94483,7 +94483,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -146559,6 +146559,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:39:00Z",
+    "gold": 677374,
+    "elixir": 2034655,
+    "darkElixir": 1847,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T04:40:14Z",
+    "gold": 1419740,
+    "elixir": 1377740,
+    "darkElixir": 2705,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -196762,6 +196784,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2026-12-29T04:39:26Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
