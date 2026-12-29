@@ -96171,6 +96171,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T13:09:59Z",
+    "gold": 1268246,
+    "elixir": 982169,
+    "darkElixir": 7196,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 45
+   },
+   {
+    "time": "2026-12-29T13:12:00Z",
+    "gold": 835908,
+    "elixir": 1704861,
+    "darkElixir": 5576,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
    }
   ]
  },
@@ -250148,7 +250170,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "júst laanestir",
   "th": 15,
   "entries": [
    {
