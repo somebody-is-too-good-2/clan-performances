@@ -32745,6 +32745,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T15:55:50Z",
+    "gold": 516225,
+    "elixir": 329850,
+    "darkElixir": 7405,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -111861,7 +111872,7 @@
  {
   "tag": "#YCY08LR",
   "name": "Sniperjaden_4",
-  "clan": "혼자한다",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -114503,6 +114514,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T15:48:33Z",
+    "gold": 1574500,
+    "elixir": 1574057,
+    "darkElixir": 9229,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-29T15:50:10Z",
+    "gold": 128524,
+    "elixir": 381650,
+    "darkElixir": 2685,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-29T15:50:39Z",
+    "gold": 50316,
+    "elixir": 626332,
+    "darkElixir": 1092,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -203898,7 +203942,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "Indian champion",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
@@ -210816,6 +210860,17 @@
     "elixir": 1024000,
     "darkElixir": 10310,
     "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T15:57:06Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 100,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
