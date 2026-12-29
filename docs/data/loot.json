@@ -28629,7 +28629,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "Proper Job",
+  "clan": "Bull Dogs",
   "th": 19,
   "entries": [
    {
@@ -141687,6 +141687,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-29T23:01:52Z",
+    "gold": 724500,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
