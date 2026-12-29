@@ -27218,6 +27218,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-29T10:38:42Z",
+    "gold": 376144,
+    "elixir": 2105896,
+    "darkElixir": 14293,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T10:40:12Z",
+    "gold": 77398,
+    "elixir": 86070,
+    "darkElixir": 2898,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
    }
   ]
  },
@@ -40890,6 +40912,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2026-12-29T10:36:28Z",
+    "gold": 421719,
+    "elixir": 267956,
+    "darkElixir": 5682,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-29T10:36:55Z",
+    "gold": 371855,
+    "elixir": 547962,
+    "darkElixir": 8239,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-29T10:37:34Z",
+    "gold": 373351,
+    "elixir": 379547,
+    "darkElixir": 7852,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-29T10:38:19Z",
+    "gold": 1556311,
+    "elixir": 720255,
+    "darkElixir": 9423,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-29T10:38:53Z",
+    "gold": 746471,
+    "elixir": 586508,
+    "darkElixir": 5097,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-29T10:39:27Z",
+    "gold": 61369,
+    "elixir": 346427,
+    "darkElixir": 6854,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
    }
   ]
  },
