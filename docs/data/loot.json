@@ -35283,6 +35283,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-30T17:05:42Z",
+    "gold": 475072,
+    "elixir": 473944,
+    "darkElixir": 4963,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-30T17:06:18Z",
+    "gold": 406395,
+    "elixir": 320223,
+    "darkElixir": 10079,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
@@ -113232,6 +113254,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 139,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T17:05:49Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 150,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -219535,7 +219568,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Lemon",
-  "clan": "Lemon Choy ссср",
+  "clan": "UZBEKISTAN",
   "th": 16,
   "entries": [
    {
