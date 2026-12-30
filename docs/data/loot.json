@@ -104288,6 +104288,94 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-30T14:32:19Z",
+    "gold": 1258420,
+    "elixir": 511384,
+    "darkElixir": 4214,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-30T14:32:47Z",
+    "gold": 604513,
+    "elixir": 443228,
+    "darkElixir": 4375,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-30T14:33:15Z",
+    "gold": 194691,
+    "elixir": 623104,
+    "darkElixir": 4292,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-30T14:33:44Z",
+    "gold": 794271,
+    "elixir": 1385078,
+    "darkElixir": 10084,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-30T14:34:44Z",
+    "gold": 680518,
+    "elixir": 1015704,
+    "darkElixir": 8068,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-30T14:35:25Z",
+    "gold": 459181,
+    "elixir": 430336,
+    "darkElixir": 5613,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-30T14:36:03Z",
+    "gold": 314448,
+    "elixir": 858930,
+    "darkElixir": 6308,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-30T14:36:25Z",
+    "gold": 516639,
+    "elixir": 440203,
+    "darkElixir": 6010,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -115194,7 +115282,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "writtn IN BLOOD",
+  "clan": "Oblivion Bound",
   "th": 19,
   "entries": [
    {
@@ -185035,6 +185123,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 97
+   },
+   {
+    "time": "2026-12-30T14:32:41Z",
+    "gold": 410000,
+    "elixir": 615000,
+    "darkElixir": 8256,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -210196,7 +210295,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "REQ AND GO",
+  "clan": "Dead Locks",
   "th": 16,
   "entries": [
    {
