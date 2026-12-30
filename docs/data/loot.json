@@ -94431,7 +94431,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -121340,17 +121340,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-28T20:39:11Z",
-    "gold": 1035000,
-    "elixir": 830358,
-    "darkElixir": 10350,
-    "battleTime": 169,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 93
-   },
    {
     "time": "2026-11-28T20:43:08Z",
     "gold": 1035000,
@@ -185229,6 +185218,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T20:38:44Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -210536,6 +210536,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-30T20:37:03Z",
+    "gold": 1405076,
+    "elixir": 1280000,
+    "darkElixir": 3915,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-30T20:39:03Z",
+    "gold": 1247738,
+    "elixir": 1957056,
+    "darkElixir": 10798,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-30T20:40:50Z",
+    "gold": 1024535,
+    "elixir": 1276146,
+    "darkElixir": 5957,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
