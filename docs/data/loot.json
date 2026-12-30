@@ -28651,7 +28651,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "Green Kitty",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -98519,6 +98519,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 53
+   },
+   {
+    "time": "2026-12-30T01:37:33Z",
+    "gold": 804669,
+    "elixir": 955004,
+    "darkElixir": 15550,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 57
+   },
+   {
+    "time": "2026-12-30T01:39:02Z",
+    "gold": 380378,
+    "elixir": 390426,
+    "darkElixir": 8754,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
