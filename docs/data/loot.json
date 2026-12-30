@@ -121341,17 +121341,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-28T20:43:08Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
     "time": "2026-11-28T20:47:15Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -185229,6 +185218,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T20:42:44Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T20:45:55Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -210569,6 +210580,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-30T20:42:03Z",
+    "gold": 1454386,
+    "elixir": 1023103,
+    "darkElixir": 5241,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-30T20:43:29Z",
+    "gold": 866936,
+    "elixir": 597168,
+    "darkElixir": 12939,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-30T20:44:55Z",
+    "gold": 840062,
+    "elixir": 1179022,
+    "darkElixir": 5411,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-30T20:45:59Z",
+    "gold": 972667,
+    "elixir": 828153,
+    "darkElixir": 7445,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -243313,7 +243368,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "Real War™ •",
+  "clan": "Genova",
   "th": 15,
   "entries": [
    {
