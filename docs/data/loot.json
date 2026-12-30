@@ -204081,6 +204081,50 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-30T07:43:32Z",
+    "gold": 373576,
+    "elixir": 689929,
+    "darkElixir": 2784,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2026-12-30T07:44:21Z",
+    "gold": 399832,
+    "elixir": 535446,
+    "darkElixir": 0,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
+   },
+   {
+    "time": "2026-12-30T07:44:53Z",
+    "gold": 255623,
+    "elixir": 882280,
+    "darkElixir": 8225,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 35
+   },
+   {
+    "time": "2026-12-30T07:45:23Z",
+    "gold": 111675,
+    "elixir": 852060,
+    "darkElixir": 1098,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 22
    }
   ]
  },
@@ -238748,7 +238792,7 @@
  {
   "tag": "#LG22JCPJ2",
   "name": "ASL 4.0",
-  "clan": "coc inspectors",
+  "clan": "ASL",
   "th": 15,
   "entries": [
    {
