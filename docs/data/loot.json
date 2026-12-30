@@ -120041,6 +120041,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 90
+   },
+   {
+    "time": "2026-12-30T21:54:49Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -158542,6 +158553,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-30T21:55:06Z",
+    "gold": 608028,
+    "elixir": 689675,
+    "darkElixir": 6453,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-30T21:55:29Z",
+    "gold": 33477,
+    "elixir": 46239,
+    "darkElixir": 5934,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-30T21:55:44Z",
+    "gold": 742859,
+    "elixir": 615290,
+    "darkElixir": 5565,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
@@ -185493,6 +185537,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-30T21:54:07Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -211031,6 +211086,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-30T21:54:53Z",
+    "gold": 1347500,
+    "elixir": 1338231,
+    "darkElixir": 9450,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-30T21:56:22Z",
+    "gold": 518781,
+    "elixir": 812556,
+    "darkElixir": 2049,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
    }
   ]
  },
@@ -243775,7 +243852,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "foot of strike2",
+  "clan": "BombersWarriors",
   "th": 15,
   "entries": [
    {
