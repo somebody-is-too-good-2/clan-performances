@@ -61535,7 +61535,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "come",
+  "clan": "Stranger",
   "th": 19,
   "entries": [
    {
@@ -223903,7 +223903,7 @@
  {
   "tag": "#QVJQYVUQ2",
   "name": "Oguz30",
-  "clan": "THE X FILE",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -246491,6 +246491,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-30T16:03:06Z",
+    "gold": 1077506,
+    "elixir": 1526442,
+    "darkElixir": 11440,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-30T16:04:24Z",
+    "gold": 631213,
+    "elixir": 366674,
+    "darkElixir": 606,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-30T16:05:32Z",
+    "gold": 923006,
+    "elixir": 908889,
+    "darkElixir": 7631,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-30T16:06:46Z",
+    "gold": 1654338,
+    "elixir": 1388789,
+    "darkElixir": 13838,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
