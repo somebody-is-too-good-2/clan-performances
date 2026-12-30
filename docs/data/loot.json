@@ -64081,7 +64081,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -210283,6 +210283,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-30T20:13:13Z",
+    "gold": 736847,
+    "elixir": 622424,
+    "darkElixir": 9140,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-30T20:15:02Z",
+    "gold": 675275,
+    "elixir": 1278423,
+    "darkElixir": 10306,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-30T20:16:11Z",
+    "gold": 533507,
+    "elixir": 1028411,
+    "darkElixir": 4154,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
    }
   ]
  },
@@ -218981,7 +219014,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "Vanguard",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -243027,7 +243060,7 @@
  {
   "tag": "#2RCP0QLC",
   "name": "alberto",
-  "clan": "Eternal Vietnam",
+  "clan": "AK-ORDA",
   "th": 15,
   "entries": [
    {
