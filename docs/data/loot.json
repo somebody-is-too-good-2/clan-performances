@@ -67339,6 +67339,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T09:21:14Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 98
    }
   ]
  },
@@ -140208,7 +140219,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "TÜRK GÜCÜ",
+  "clan": "\"BLACK WORLD\"",
   "th": 18,
   "entries": [
    {
@@ -175269,7 +175280,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "req",
+  "clan": "PERSIAN GULF",
   "th": 17,
   "entries": [
    {
@@ -184935,7 +184946,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "Kenangan",
   "th": 17,
   "entries": [
    {
@@ -206143,6 +206154,17 @@
     "elixir": 2264894,
     "darkElixir": 19237,
     "battleTime": 132,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T09:18:56Z",
+    "gold": 359193,
+    "elixir": 1805850,
+    "darkElixir": 11430,
+    "battleTime": 109,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
