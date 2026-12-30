@@ -10010,6 +10010,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-30T10:41:58Z",
+    "gold": 484308,
+    "elixir": 401434,
+    "darkElixir": 3078,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 38
+   },
+   {
+    "time": "2026-12-30T10:43:07Z",
+    "gold": 1805158,
+    "elixir": 1474487,
+    "darkElixir": 261,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -136087,6 +136109,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T10:45:11Z",
+    "gold": 2022919,
+    "elixir": 2022638,
+    "darkElixir": 9221,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -139271,6 +139304,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2026-12-30T10:45:35Z",
+    "gold": 563457,
+    "elixir": 1803472,
+    "darkElixir": 10060,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -146015,6 +146059,17 @@
     "elixir": 1964472,
     "darkElixir": 6645,
     "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T10:44:21Z",
+    "gold": 178515,
+    "elixir": 579896,
+    "darkElixir": 3062,
+    "battleTime": 140,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -185416,7 +185471,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "انتصار",
+  "clan": "BELILAS CITY",
   "th": 17,
   "entries": [
    {
