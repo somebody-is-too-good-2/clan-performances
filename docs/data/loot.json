@@ -188658,7 +188658,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "Silent Howl",
   "th": 17,
   "entries": [
    {
@@ -212318,6 +212318,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-30T23:13:22Z",
+    "gold": 1281786,
+    "elixir": 924976,
+    "darkElixir": 6801,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2026-12-30T23:14:58Z",
+    "gold": 2061460,
+    "elixir": 1349516,
+    "darkElixir": 10332,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-30T23:16:00Z",
+    "gold": 1175166,
+    "elixir": 1340866,
+    "darkElixir": 5321,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
