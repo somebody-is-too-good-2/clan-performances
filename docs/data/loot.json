@@ -104376,6 +104376,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-30T14:37:12Z",
+    "gold": 843757,
+    "elixir": 1176130,
+    "darkElixir": 896,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
@@ -185134,6 +185145,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-30T14:38:49Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -215423,7 +215445,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "",
+  "clan": "Elextro King",
   "th": 16,
   "entries": [
    {
