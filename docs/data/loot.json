@@ -34541,7 +34541,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "The Royals",
+  "clan": "YANGON UNITED",
   "th": 19,
   "entries": [
    {
@@ -118404,17 +118404,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-28T03:10:03Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 96
-   },
-   {
     "time": "2026-11-28T03:13:45Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -197259,6 +197248,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T03:07:14Z",
+    "gold": 945304,
+    "elixir": 807770,
+    "darkElixir": 8009,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -197318,6 +197318,17 @@
     "elixir": 826920,
     "darkElixir": 6109,
     "battleTime": 81,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T03:08:46Z",
+    "gold": 1838425,
+    "elixir": 1841809,
+    "darkElixir": 16200,
+    "battleTime": 82,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
