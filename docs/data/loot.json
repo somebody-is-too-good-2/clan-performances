@@ -183508,7 +183508,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "",
+  "clan": "Legendary SQUAD",
   "th": 17,
   "entries": [
    {
@@ -266857,6 +266857,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T03:34:43Z",
+    "gold": 520800,
+    "elixir": 560000,
+    "darkElixir": 0,
+    "battleTime": 87,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
