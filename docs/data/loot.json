@@ -121341,17 +121341,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-28T20:52:41Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 99
-   },
-   {
     "time": "2026-11-28T20:57:12Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -187855,7 +187844,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "SULAWESI PRIDE",
+  "clan": "انتصار",
   "th": 17,
   "entries": [
    {
@@ -210679,6 +210668,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-30T20:52:45Z",
+    "gold": 1074043,
+    "elixir": 1182101,
+    "darkElixir": 12373,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-30T20:54:13Z",
+    "gold": 1634432,
+    "elixir": 539914,
+    "darkElixir": 16946,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-30T20:55:34Z",
+    "gold": 988879,
+    "elixir": 1022319,
+    "darkElixir": 7648,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
