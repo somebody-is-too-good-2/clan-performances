@@ -61513,7 +61513,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "SOLITARY",
+  "clan": "HamzyGaming",
   "th": 19,
   "entries": [
    {
@@ -167638,6 +167638,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T13:18:20Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 4578,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
+   },
+   {
+    "time": "2026-12-30T13:22:06Z",
+    "gold": 589709,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -168992,7 +169014,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "",
+  "clan": "Nowhere Land",
   "th": 17,
   "entries": [
    {
@@ -204659,6 +204681,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-30T13:17:28Z",
+    "gold": 789408,
+    "elixir": 735677,
+    "darkElixir": 11611,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 91
+   },
+   {
+    "time": "2026-12-30T13:18:10Z",
+    "gold": 223674,
+    "elixir": 405390,
+    "darkElixir": 4628,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
