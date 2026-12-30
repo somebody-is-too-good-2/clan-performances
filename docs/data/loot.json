@@ -116906,6 +116906,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-30T03:44:46Z",
+    "gold": 1766669,
+    "elixir": 1766655,
+    "darkElixir": 10191,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -183508,7 +183519,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Legendary SQUAD",
+  "clan": "",
   "th": 17,
   "entries": [
    {
