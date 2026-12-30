@@ -38280,6 +38280,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-30T18:24:41Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -55212,6 +55223,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T18:26:30Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -209381,6 +209403,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-30T18:23:10Z",
+    "gold": 315400,
+    "elixir": 764693,
+    "darkElixir": 7839,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-30T18:24:06Z",
+    "gold": 1106182,
+    "elixir": 836312,
+    "darkElixir": 7992,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-30T18:25:37Z",
+    "gold": 885225,
+    "elixir": 747318,
+    "darkElixir": 8562,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-30T18:26:38Z",
+    "gold": 876972,
+    "elixir": 1279565,
+    "darkElixir": 9091,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -237206,7 +237272,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "CLAN DE GUERRA",
+  "clan": "balebale",
   "th": 16,
   "entries": [
    {
@@ -258502,7 +258568,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "حرب السجيل",
   "th": 15,
   "entries": [
    {
@@ -272962,6 +273028,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T18:23:46Z",
+    "gold": 632855,
+    "elixir": 534336,
+    "darkElixir": 0,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
