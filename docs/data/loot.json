@@ -100257,6 +100257,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-30T16:57:00Z",
+    "gold": 361265,
+    "elixir": 344962,
+    "darkElixir": 4597,
+    "battleTime": 76,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-30T16:58:08Z",
+    "gold": 155341,
+    "elixir": 159755,
+    "darkElixir": 10719,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 43
    }
   ]
  },
@@ -113188,6 +113210,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 171,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T16:58:55Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T17:02:15Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -222942,6 +222986,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-30T16:58:00Z",
+    "gold": 818400,
+    "elixir": 818400,
+    "darkElixir": 0,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -226129,7 +226184,7 @@
  {
   "tag": "#GYY29R8LG",
   "name": "R.a.d.o.w.a.n 2",
-  "clan": "Silent Island",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -256778,7 +256833,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "",
+  "clan": "BD LEGEND⚡",
   "th": 15,
   "entries": [
    {
