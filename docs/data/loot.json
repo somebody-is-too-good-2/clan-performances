@@ -186021,6 +186021,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T23:07:54Z",
+    "gold": 546403,
+    "elixir": 440253,
+    "darkElixir": 1306,
+    "battleTime": 124,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T23:11:12Z",
+    "gold": 1018918,
+    "elixir": 985128,
+    "darkElixir": 6004,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -188636,7 +188658,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Shadow Craft",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -212240,6 +212262,61 @@
     "league": "",
     "battleType": "homeVillage",
     "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-30T23:07:50Z",
+    "gold": 617510,
+    "elixir": 707274,
+    "darkElixir": 8467,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-30T23:08:51Z",
+    "gold": 880777,
+    "elixir": 1021569,
+    "darkElixir": 7542,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-30T23:10:22Z",
+    "gold": 671271,
+    "elixir": 512952,
+    "darkElixir": 13296,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-30T23:11:29Z",
+    "gold": 747086,
+    "elixir": 780454,
+    "darkElixir": 15679,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-30T23:12:27Z",
+    "gold": 1705459,
+    "elixir": 1453139,
+    "darkElixir": 10238,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
     "destruction": 83
    }
   ]
