@@ -163176,17 +163176,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-28T15:07:04Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 147,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-28T15:10:58Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -237537,7 +237526,7 @@
  {
   "tag": "#GRY08YGUP",
   "name": "卩ㄩ乃Ꮆ•Ç尺À乙ㄚ",
-  "clan": "Indian",
+  "clan": "DĒMØÑ ÄBYSS",
   "th": 16,
   "entries": [
    {
@@ -245897,7 +245886,19 @@
   "name": "fahad village",
   "clan": "Reaper Crew",
   "th": 15,
-  "entries": []
+  "entries": [
+   {
+    "time": "2026-12-30T15:07:09Z",
+    "gold": 1017890,
+    "elixir": 730264,
+    "darkElixir": 5608,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   }
+  ]
  },
  {
   "tag": "#LJQ2C8VRU",
