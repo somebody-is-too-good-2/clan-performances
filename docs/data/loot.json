@@ -29250,6 +29250,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T11:12:44Z",
+    "gold": 115367,
+    "elixir": 47031,
+    "darkElixir": 1158,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
+   },
+   {
+    "time": "2026-12-30T11:14:43Z",
+    "gold": 2119365,
+    "elixir": 2194265,
+    "darkElixir": 12771,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -204876,7 +204898,7 @@
  {
   "tag": "#QR82U2CG0",
   "name": "eee405",
-  "clan": "THE WARRIOR",
+  "clan": "AZƏRBAYCAN",
   "th": 16,
   "entries": [
    {
@@ -226245,7 +226267,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "Aao",
+  "clan": "REQ AND GO",
   "th": 16,
   "entries": [
    {
