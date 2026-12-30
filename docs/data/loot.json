@@ -54630,6 +54630,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T04:10:16Z",
+    "gold": 1035000,
+    "elixir": 849662,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -111719,7 +111730,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "Req N Leave",
+  "clan": "req",
   "th": 19,
   "entries": [
    {
