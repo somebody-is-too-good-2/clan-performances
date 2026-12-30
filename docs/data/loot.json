@@ -5703,6 +5703,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-30T06:33:25Z",
+    "gold": 1206802,
+    "elixir": 1596212,
+    "darkElixir": 5947,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-30T06:35:01Z",
+    "gold": 411128,
+    "elixir": 369602,
+    "darkElixir": 9167,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -34871,7 +34893,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "NIGHT❄️WALKERS",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -218321,6 +218343,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T06:32:36Z",
+    "gold": 818400,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-30T06:35:32Z",
+    "gold": 818400,
+    "elixir": 818400,
+    "darkElixir": 8240,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 90
    }
   ]
  },
