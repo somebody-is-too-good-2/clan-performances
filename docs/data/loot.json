@@ -5835,6 +5835,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 37
+   },
+   {
+    "time": "2026-12-30T08:05:16Z",
+    "gold": 943961,
+    "elixir": 1743344,
+    "darkElixir": 13235,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -138881,7 +138892,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "DREAM KOTH TH19",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -139521,7 +139532,7 @@
  {
   "tag": "#Q0JRCLLL8",
   "name": "❤️Jash❤️",
-  "clan": "Reaper Two",
+  "clan": "INDIAN CLASHERS",
   "th": 19,
   "entries": [
    {
@@ -237328,6 +237339,13 @@
     "destruction": 100
    }
   ]
+ },
+ {
+  "tag": "#G8J8QR000",
+  "name": "A1",
+  "clan": "Reaper Two",
+  "th": 15,
+  "entries": []
  },
  {
   "tag": "#LQYG802UU",
