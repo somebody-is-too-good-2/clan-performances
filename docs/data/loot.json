@@ -6895,7 +6895,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -62379,7 +62379,7 @@
  {
   "tag": "#QPJL98L9R",
   "name": "Hithem V1",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -181495,7 +181495,7 @@
  {
   "tag": "#8RRLJ8Y9U",
   "name": "sahil 2.o",
-  "clan": "IYI Kabila",
+  "clan": "ملوك الحروب ☠️",
   "th": 17,
   "entries": [
    {
@@ -209645,6 +209645,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 82
+   },
+   {
+    "time": "2026-12-30T18:47:37Z",
+    "gold": 1312220,
+    "elixir": 1555084,
+    "darkElixir": 8231,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-30T18:49:03Z",
+    "gold": 811410,
+    "elixir": 753993,
+    "darkElixir": 2443,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2026-12-30T18:50:08Z",
+    "gold": 1397218,
+    "elixir": 1241557,
+    "darkElixir": 3896,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-30T18:51:37Z",
+    "gold": 1525988,
+    "elixir": 447445,
+    "darkElixir": 5370,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
    }
   ]
  },
