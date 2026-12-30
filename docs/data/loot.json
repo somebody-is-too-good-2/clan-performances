@@ -171406,7 +171406,7 @@
  {
   "tag": "#YQCJUJ2RP",
   "name": "LEADER IS HARE",
-  "clan": "Ultimate Force",
+  "clan": "heroic player",
   "th": 17,
   "entries": [
    {
@@ -239792,7 +239792,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "200%awesomeness",
+  "clan": "# REQ AND LEAVE",
   "th": 15,
   "entries": [
    {
@@ -266835,6 +266835,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-30T03:30:06Z",
+    "gold": 556000,
+    "elixir": 417000,
+    "darkElixir": 0,
+    "battleTime": 81,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-30T03:32:03Z",
+    "gold": 628000,
+    "elixir": 628000,
+    "darkElixir": 6060,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
