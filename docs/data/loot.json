@@ -136266,7 +136266,7 @@
  {
   "tag": "#YVPYGG8UQ",
   "name": "™️⚓VëÑøM⚓™️",
-  "clan": "Reaper Crew",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -151116,6 +151116,17 @@
     "elixir": 1857957,
     "darkElixir": 3824,
     "battleTime": 88,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T11:06:37Z",
+    "gold": 214334,
+    "elixir": 117326,
+    "darkElixir": 1044,
+    "battleTime": 86,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -211076,6 +211087,17 @@
     "battleTime": 126,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T11:08:13Z",
+    "gold": 98155,
+    "elixir": 196653,
+    "darkElixir": 5313,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
