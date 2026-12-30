@@ -6587,7 +6587,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": ".gg/WarOdyssey",
   "th": 19,
   "entries": [
    {
@@ -104544,7 +104544,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper Crew",
+  "clan": ".gg/WarOdyssey",
   "th": 19,
   "entries": [
    {
@@ -154709,6 +154709,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T01:48:40Z",
+    "gold": 287640,
+    "elixir": 262304,
+    "darkElixir": 2832,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
