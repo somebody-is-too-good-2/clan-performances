@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "Mad The GOAT",
+  "clan": "CLASHER SOLID",
   "th": 19,
   "entries": [
    {
@@ -149770,6 +149770,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2026-12-30T05:07:58Z",
+    "gold": 2150586,
+    "elixir": 1783840,
+    "darkElixir": 11242,
+    "battleTime": 112,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T05:11:57Z",
+    "gold": 1806906,
+    "elixir": 1447818,
+    "darkElixir": 9153,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
