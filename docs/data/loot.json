@@ -29272,6 +29272,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T12:11:28Z",
+    "gold": 830344,
+    "elixir": 1868950,
+    "darkElixir": 11312,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -54485,7 +54496,7 @@
  {
   "tag": "#8C9R9YLUR",
   "name": "Flóki",
-  "clan": "THE REVENGERS",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -147894,17 +147905,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-28T12:13:54Z",
-    "gold": 828000,
-    "elixir": 558162,
-    "darkElixir": 2070,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 56
-   },
-   {
     "time": "2026-11-28T12:17:36Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -185790,7 +185790,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Silent Howl",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -253812,17 +253812,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-28T12:13:20Z",
-    "gold": 1937930,
-    "elixir": 1919880,
-    "darkElixir": 15424,
-    "battleTime": 125,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-10T16:17:39Z",
     "gold": 1698366,
