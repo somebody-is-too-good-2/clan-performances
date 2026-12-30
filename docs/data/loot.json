@@ -28651,7 +28651,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -28781,6 +28781,94 @@
     "elixir": 1270140,
     "darkElixir": 11299,
     "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T13:25:24Z",
+    "gold": 961716,
+    "elixir": 727784,
+    "darkElixir": 14347,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T13:26:49Z",
+    "gold": 1912875,
+    "elixir": 126959,
+    "darkElixir": 10820,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T13:29:35Z",
+    "gold": 1730249,
+    "elixir": 690704,
+    "darkElixir": 6924,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T19:44:37Z",
+    "gold": 625211,
+    "elixir": 998558,
+    "darkElixir": 8434,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-28T19:50:28Z",
+    "gold": 754543,
+    "elixir": 1502681,
+    "darkElixir": 11411,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T13:51:17Z",
+    "gold": 1280973,
+    "elixir": 1220746,
+    "darkElixir": 14596,
+    "battleTime": 102,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-29T13:53:58Z",
+    "gold": 780744,
+    "elixir": 859763,
+    "darkElixir": 10212,
+    "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T00:06:57Z",
+    "gold": 2197187,
+    "elixir": 2197201,
+    "darkElixir": 16236,
+    "battleTime": 113,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -179512,17 +179600,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-28T00:26:13Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-28T00:49:39Z",
     "gold": 468637,
     "elixir": 191210,
@@ -183126,7 +183203,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "MK2_CLASHERS",
+  "clan": "AK-ORDA",
   "th": 17,
   "entries": [
    {
