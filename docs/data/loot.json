@@ -55609,6 +55609,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T11:53:55Z",
+    "gold": 423627,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 154,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
@@ -133749,6 +133760,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T11:55:43Z",
+    "gold": 326044,
+    "elixir": 409964,
+    "darkElixir": 4271,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -172383,7 +172405,7 @@
  {
   "tag": "#2C2VYQCLQ",
   "name": "Just Nwdy",
-  "clan": "",
+  "clan": "Fire Storm",
   "th": 17,
   "entries": [
    {
@@ -175907,7 +175929,7 @@
  {
   "tag": "#QRQC090Y2",
   "name": "lucifer",
-  "clan": "PERSIAN GULF",
+  "clan": "",
   "th": 17,
   "entries": [
    {
