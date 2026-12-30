@@ -266813,6 +266813,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 67
+   },
+   {
+    "time": "2026-12-30T03:24:59Z",
+    "gold": 630000,
+    "elixir": 630000,
+    "darkElixir": 6110,
+    "battleTime": 98,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T03:27:12Z",
+    "gold": 279295,
+    "elixir": 468105,
+    "darkElixir": 5720,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 65
    }
   ]
  },
