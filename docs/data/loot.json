@@ -5846,6 +5846,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T08:33:13Z",
+    "gold": 366721,
+    "elixir": 1563142,
+    "darkElixir": 12454,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-30T08:36:20Z",
+    "gold": 1901959,
+    "elixir": 1650786,
+    "darkElixir": 15172,
+    "battleTime": 77,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -213350,7 +213372,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "!ND!AN CL@$HER$",
+  "clan": "transformers",
   "th": 16,
   "entries": [
    {
