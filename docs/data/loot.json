@@ -5901,6 +5901,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T08:49:21Z",
+    "gold": 1897987,
+    "elixir": 2043327,
+    "darkElixir": 13196,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -225662,7 +225673,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "CORONA",
+  "clan": "Aao",
   "th": 16,
   "entries": [
    {
