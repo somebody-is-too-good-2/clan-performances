@@ -184109,17 +184109,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-28T18:45:13Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 146,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-28T21:58:28Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -209612,6 +209601,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-30T18:43:02Z",
+    "gold": 895745,
+    "elixir": 411429,
+    "darkElixir": 4350,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-30T18:44:03Z",
+    "gold": 835770,
+    "elixir": 747238,
+    "darkElixir": 11927,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-30T18:45:21Z",
+    "gold": 880895,
+    "elixir": 745097,
+    "darkElixir": 6652,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-30T18:46:32Z",
+    "gold": 924097,
+    "elixir": 972290,
+    "darkElixir": 6736,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
    }
   ]
  },
@@ -218310,7 +218343,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "ggg",
+  "clan": "Đoàn Kết",
   "th": 16,
   "entries": [
    {
