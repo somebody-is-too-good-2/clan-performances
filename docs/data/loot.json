@@ -38258,6 +38258,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T18:18:51Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 690,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-30T18:21:55Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -209326,6 +209348,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-30T18:18:07Z",
+    "gold": 1035987,
+    "elixir": 1267071,
+    "darkElixir": 438,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-30T18:19:36Z",
+    "gold": 1075452,
+    "elixir": 770982,
+    "darkElixir": 3988,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-30T18:21:07Z",
+    "gold": 531782,
+    "elixir": 816888,
+    "darkElixir": 10238,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -218024,7 +218079,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "aao",
+  "clan": "ggg",
   "th": 16,
   "entries": [
    {
@@ -227342,7 +227397,7 @@
  {
   "tag": "#GQRVQP820",
   "name": "Q7⚡️",
-  "clan": "zarbat team",
+  "clan": "افغانستان کلن",
   "th": 16,
   "entries": [
    {
@@ -258219,7 +258274,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "BD LEGEND⚡",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -258447,7 +258502,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "حرب السجيل",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -272896,6 +272951,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-30T18:18:33Z",
+    "gold": 450139,
+    "elixir": 369077,
+    "darkElixir": 9198,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
