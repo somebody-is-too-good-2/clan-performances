@@ -94431,7 +94431,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "LA CENA",
   "th": 19,
   "entries": [
    {
@@ -150620,6 +150620,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2026-12-30T19:08:57Z",
+    "gold": 2120641,
+    "elixir": 2135299,
+    "darkElixir": 14010,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-30T19:10:58Z",
+    "gold": 1590572,
+    "elixir": 457415,
+    "darkElixir": 16014,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-30T19:11:42Z",
+    "gold": 492625,
+    "elixir": 462920,
+    "darkElixir": 5614,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
    }
   ]
  },
@@ -172140,7 +172173,7 @@
  {
   "tag": "#YPJP8Q290",
   "name": "EnterNameHere",
-  "clan": "asskicked98",
+  "clan": "Your Clans Dad",
   "th": 17,
   "entries": [
    {
@@ -173876,6 +173909,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T19:09:54Z",
+    "gold": 855411,
+    "elixir": 1023000,
+    "darkElixir": 7908,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
