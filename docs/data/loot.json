@@ -99878,7 +99878,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "Only indians",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -136153,6 +136153,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-30T11:03:10Z",
+    "gold": 1803722,
+    "elixir": 1783792,
+    "darkElixir": 11157,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -139381,6 +139392,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2026-12-30T11:03:34Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 2070,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-30T11:06:16Z",
+    "gold": 832812,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -151072,6 +151105,17 @@
     "elixir": 329830,
     "darkElixir": 10681,
     "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-30T11:02:51Z",
+    "gold": 1525086,
+    "elixir": 1857957,
+    "darkElixir": 3824,
+    "battleTime": 88,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
