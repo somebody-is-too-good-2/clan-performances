@@ -114787,6 +114787,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2026-12-31T00:11:54Z",
+    "gold": 492007,
+    "elixir": 853307,
+    "darkElixir": 1291,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T00:12:22Z",
+    "gold": 1837647,
+    "elixir": 670640,
+    "darkElixir": 6091,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-31T00:13:24Z",
+    "gold": 607065,
+    "elixir": 539579,
+    "darkElixir": 5393,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2026-12-31T00:14:10Z",
+    "gold": 512669,
+    "elixir": 386651,
+    "darkElixir": 5410,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -125688,6 +125732,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T00:13:18Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 146,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -141856,6 +141911,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T00:14:55Z",
+    "gold": 2071818,
+    "elixir": 2029569,
+    "darkElixir": 13490,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 38
    }
   ]
  },
@@ -145484,6 +145550,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-31T00:14:37Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 99
    }
   ]
  },
@@ -173516,7 +173593,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "MLOK KLASH",
+  "clan": "ميدان الرجال",
   "th": 17,
   "entries": [
    {
@@ -213286,6 +213363,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-31T00:12:38Z",
+    "gold": 726016,
+    "elixir": 557726,
+    "darkElixir": 9552,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T00:13:51Z",
+    "gold": 732237,
+    "elixir": 676929,
+    "darkElixir": 10387,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-31T00:15:11Z",
+    "gold": 971951,
+    "elixir": 755158,
+    "darkElixir": 6178,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2026-12-31T00:16:10Z",
+    "gold": 2103238,
+    "elixir": 2205014,
+    "darkElixir": 14293,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
    }
   ]
  },
