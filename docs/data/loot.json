@@ -178402,7 +178402,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "MASTER FORCE",
+  "clan": "Unlucky Pros",
   "th": 17,
   "entries": []
  },
@@ -193222,6 +193222,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T23:33:05Z",
+    "gold": 1024000,
+    "elixir": 819200,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -225736,6 +225747,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-31T23:33:32Z",
+    "gold": 1012057,
+    "elixir": 843420,
+    "darkElixir": 1670,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-31T23:35:39Z",
+    "gold": 1086030,
+    "elixir": 1360297,
+    "darkElixir": 11879,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
    }
   ]
  },
