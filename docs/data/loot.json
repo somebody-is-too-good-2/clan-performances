@@ -35718,7 +35718,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "NIGHT❄️WALKERS",
+  "clan": "The Royals",
   "th": 19,
   "entries": [
    {
@@ -170856,7 +170856,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "TEST1",
+  "clan": "Strangе War™️",
   "th": 18,
   "entries": [
    {
@@ -214353,6 +214353,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-31T01:02:53Z",
+    "gold": 704896,
+    "elixir": 826891,
+    "darkElixir": 5191,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-31T01:03:47Z",
+    "gold": 877464,
+    "elixir": 720146,
+    "darkElixir": 12885,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-31T01:04:43Z",
+    "gold": 1598265,
+    "elixir": 1561340,
+    "darkElixir": 8565,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T01:05:37Z",
+    "gold": 1277500,
+    "elixir": 1085000,
+    "darkElixir": 8550,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T01:06:42Z",
+    "gold": 673025,
+    "elixir": 679285,
+    "darkElixir": 8155,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
