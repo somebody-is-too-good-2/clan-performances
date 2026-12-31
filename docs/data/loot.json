@@ -218962,6 +218962,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-31T08:41:32Z",
+    "gold": 1856952,
+    "elixir": 1726893,
+    "darkElixir": 10456,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T08:42:54Z",
+    "gold": 1063167,
+    "elixir": 865471,
+    "darkElixir": 11569,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-31T08:43:50Z",
+    "gold": 815029,
+    "elixir": 767248,
+    "darkElixir": 4085,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T08:44:58Z",
+    "gold": 117722,
+    "elixir": 762190,
+    "darkElixir": 6442,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 43
+   },
+   {
+    "time": "2026-12-31T08:46:00Z",
+    "gold": 611726,
+    "elixir": 653050,
+    "darkElixir": 4688,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
    }
   ]
  },
