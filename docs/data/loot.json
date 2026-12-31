@@ -39133,7 +39133,7 @@
  {
   "tag": "#Y9JPGRURQ",
   "name": "Chief Kugo",
-  "clan": "Reaper Crew",
+  "clan": "ACE",
   "th": 19,
   "entries": [
    {
@@ -54623,17 +54623,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-29T12:30:38Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 154,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-29T12:41:18Z",
     "gold": 1035000,
@@ -75013,7 +75002,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "Reaper Crew",
+  "clan": "ACE",
   "th": 19,
   "entries": [
    {
@@ -220579,6 +220568,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T12:31:28Z",
+    "gold": 1414581,
+    "elixir": 1101106,
+    "darkElixir": 5472,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-31T12:32:22Z",
+    "gold": 1153969,
+    "elixir": 1387299,
+    "darkElixir": 15065,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-31T12:33:24Z",
+    "gold": 745310,
+    "elixir": 1253751,
+    "darkElixir": 8237,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
    }
   ]
  },
