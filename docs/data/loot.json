@@ -124848,6 +124848,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T07:39:02Z",
+    "gold": 184200,
+    "elixir": 190734,
+    "darkElixir": 4476,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -173515,28 +173526,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-29T07:38:35Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 173,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-29T07:41:34Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-29T07:44:41Z",
     "gold": 621000,
     "elixir": 1035000,
@@ -199689,7 +199678,7 @@
  {
   "tag": "#YCVC9Y8U9",
   "name": "Ansh&Steveyo",
-  "clan": "THE BLACK ORDER",
+  "clan": "EviL's SmILe",
   "th": 16,
   "entries": [
    {
@@ -218643,6 +218632,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-31T07:36:50Z",
+    "gold": 690000,
+    "elixir": 771107,
+    "darkElixir": 6601,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T07:38:01Z",
+    "gold": 960000,
+    "elixir": 135984,
+    "darkElixir": 192,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 47
+   },
+   {
+    "time": "2026-12-31T07:39:02Z",
+    "gold": 445447,
+    "elixir": 938012,
+    "darkElixir": 11193,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T07:40:17Z",
+    "gold": 652286,
+    "elixir": 632448,
+    "darkElixir": 5697,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-31T07:41:16Z",
+    "gold": 1018641,
+    "elixir": 1132092,
+    "darkElixir": 4995,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 84
    }
   ]
  },
@@ -227341,7 +227385,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "TH16 KOTH",
+  "clan": "",
   "th": 16,
   "entries": [
    {
