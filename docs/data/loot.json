@@ -139772,6 +139772,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T12:47:31Z",
+    "gold": 2043192,
+    "elixir": 1906408,
+    "darkElixir": 7803,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T12:50:10Z",
+    "gold": 1807802,
+    "elixir": 1807798,
+    "darkElixir": 12836,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -151920,17 +151942,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-29T12:49:34Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-29T13:06:27Z",
     "gold": 828000,
     "elixir": 878060,
@@ -162773,7 +162784,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Nashik Warriors",
+  "clan": "",
   "th": 18,
   "entries": [
    {
@@ -176335,7 +176346,7 @@
  {
   "tag": "#QUU8J8YV9",
   "name": "itz77",
-  "clan": "SAVAGE-V",
+  "clan": "☠ÀFĞ TÌTÄÑ♤™️",
   "th": 17,
   "entries": [
    {
@@ -220711,6 +220722,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2026-12-31T12:46:52Z",
+    "gold": 924890,
+    "elixir": 1609384,
+    "darkElixir": 5750,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-31T12:48:27Z",
+    "gold": 686242,
+    "elixir": 272233,
+    "darkElixir": 486,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-31T12:49:46Z",
+    "gold": 699558,
+    "elixir": 1347500,
+    "darkElixir": 9450,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T12:51:05Z",
+    "gold": 862866,
+    "elixir": 1889616,
+    "darkElixir": 3769,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
