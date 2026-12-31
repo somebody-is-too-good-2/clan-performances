@@ -86623,7 +86623,7 @@
  {
   "tag": "#GPRRPYG08",
   "name": "m@¥@ñk 2.0",
-  "clan": "DANGEROUS",
+  "clan": "invite kro",
   "th": 19,
   "entries": [
    {
@@ -118205,7 +118205,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "TS X SIZAN",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -217774,6 +217774,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-31T06:06:59Z",
+    "gold": 1762028,
+    "elixir": 661046,
+    "darkElixir": 7973,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-31T06:08:35Z",
+    "gold": 1602814,
+    "elixir": 1157641,
+    "darkElixir": 3864,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-31T06:09:44Z",
+    "gold": 860587,
+    "elixir": 815370,
+    "darkElixir": 3435,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-31T06:10:38Z",
+    "gold": 638588,
+    "elixir": 689746,
+    "darkElixir": 3026,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
