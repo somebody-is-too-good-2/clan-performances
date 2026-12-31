@@ -119693,7 +119693,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "writtn IN BLOOD",
+  "clan": "DARK SOULS",
   "th": 19,
   "entries": [
    {
@@ -189735,6 +189735,28 @@
     "elixir": 794159,
     "darkElixir": 8539,
     "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T19:10:18Z",
+    "gold": 2522099,
+    "elixir": 1306170,
+    "darkElixir": 12374,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2026-12-31T19:13:45Z",
+    "gold": 226167,
+    "elixir": 933883,
+    "darkElixir": 4076,
+    "battleTime": 178,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
