@@ -174147,7 +174147,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "MASTER FORCE",
+  "clan": "The Lounge",
   "th": 17,
   "entries": []
  },
@@ -201833,17 +201833,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-29T02:07:32Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 153,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-02T15:37:46Z",
     "gold": 105565,
     "elixir": 153082,
@@ -214881,6 +214870,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-31T02:07:16Z",
+    "gold": 1531564,
+    "elixir": 1072952,
+    "darkElixir": 3254,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-31T02:08:58Z",
+    "gold": 228230,
+    "elixir": 263985,
+    "darkElixir": 413,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 45
+   },
+   {
+    "time": "2026-12-31T02:09:52Z",
+    "gold": 722265,
+    "elixir": 700755,
+    "darkElixir": 6936,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T02:11:08Z",
+    "gold": 766281,
+    "elixir": 975067,
+    "darkElixir": 4198,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-31T02:12:10Z",
+    "gold": 824180,
+    "elixir": 700255,
+    "darkElixir": 4601,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
