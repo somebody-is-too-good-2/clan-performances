@@ -35718,7 +35718,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "The Royals",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -214408,6 +214408,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-31T01:07:27Z",
+    "gold": 1270120,
+    "elixir": 1449406,
+    "darkElixir": 13505,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T01:08:28Z",
+    "gold": 1127480,
+    "elixir": 2189877,
+    "darkElixir": 16591,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T01:09:37Z",
+    "gold": 1037928,
+    "elixir": 649489,
+    "darkElixir": 10151,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-31T01:10:40Z",
+    "gold": 1352274,
+    "elixir": 896832,
+    "darkElixir": 9522,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T01:11:49Z",
+    "gold": 1200000,
+    "elixir": 1200000,
+    "darkElixir": 4562,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
