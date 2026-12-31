@@ -36532,7 +36532,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "INDIAN",
+  "clan": "NIGHT❄️WALKERS",
   "th": 19,
   "entries": [
    {
@@ -122129,6 +122129,17 @@
     "battleTime": 171,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T16:41:51Z",
+    "gold": 2016135,
+    "elixir": 1963734,
+    "darkElixir": 11585,
+    "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
