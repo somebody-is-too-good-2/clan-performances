@@ -94267,7 +94267,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "ELITE SPEC OPS",
+  "clan": "FC Dojo",
   "th": 19,
   "entries": [
    {
@@ -193211,6 +193211,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T23:29:21Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -225681,6 +225692,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2026-12-31T23:28:42Z",
+    "gold": 642315,
+    "elixir": 794374,
+    "darkElixir": 5433,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-31T23:29:50Z",
+    "gold": 526692,
+    "elixir": 958809,
+    "darkElixir": 9786,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-31T23:31:31Z",
+    "gold": 1718212,
+    "elixir": 1429021,
+    "darkElixir": 12118,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T23:32:29Z",
+    "gold": 1230718,
+    "elixir": 1285548,
+    "darkElixir": 9102,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
