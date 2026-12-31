@@ -6917,7 +6917,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper crew",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -117306,6 +117306,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-31T18:12:02Z",
+    "gold": 185697,
+    "elixir": 118765,
+    "darkElixir": 1187,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-31T18:12:35Z",
+    "gold": 468150,
+    "elixir": 498586,
+    "darkElixir": 3175,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
@@ -119561,7 +119583,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "writtn IN BLOOD",
   "th": 19,
   "entries": [
    {
@@ -168664,17 +168686,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-29T18:13:56Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 119,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-29T18:18:06Z",
     "gold": 820000,
