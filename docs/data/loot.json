@@ -19450,7 +19450,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Brazilian Storm",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -23357,6 +23357,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-31T05:12:10Z",
+    "gold": 828000,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-31T05:15:22Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T05:18:41Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 5844,
+    "battleTime": 170,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2026-12-31T05:21:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 163,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T05:25:09Z",
+    "gold": 1035000,
+    "elixir": 852548,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-31T05:28:01Z",
+    "gold": 591515,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-31T05:31:03Z",
+    "gold": 785339,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2026-12-31T05:34:19Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -217367,6 +217455,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 74
+   },
+   {
+    "time": "2026-12-31T05:33:17Z",
+    "gold": 859365,
+    "elixir": 916355,
+    "darkElixir": 6580,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T05:34:23Z",
+    "gold": 1385952,
+    "elixir": 1769128,
+    "darkElixir": 6266,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T05:36:11Z",
+    "gold": 1091457,
+    "elixir": 705556,
+    "darkElixir": 4482,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
@@ -219695,7 +219816,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "LaureTole OGs",
+  "clan": "Req_strawberry",
   "th": 16,
   "entries": [
    {
@@ -256047,6 +256168,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2026-12-31T05:32:45Z",
+    "gold": 543050,
+    "elixir": 454994,
+    "darkElixir": 376,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-31T05:33:39Z",
+    "gold": 66645,
+    "elixir": 127010,
+    "darkElixir": 1597,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-31T05:34:44Z",
+    "gold": 533428,
+    "elixir": 422466,
+    "darkElixir": 4454,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T05:36:39Z",
+    "gold": 2133988,
+    "elixir": 2040873,
+    "darkElixir": 11255,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
