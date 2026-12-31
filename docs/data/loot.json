@@ -36235,7 +36235,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "NOVA Squad",
+  "clan": "H A K E R L A R",
   "th": 19,
   "entries": [
    {
@@ -186308,7 +186308,7 @@
  {
   "tag": "#QJRGRLJPY",
   "name": "ThatOneGuy",
-  "clan": "FC Dojo",
+  "clan": "ELITE SPEC OPS4",
   "th": 17,
   "entries": [
    {
@@ -219743,6 +219743,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-31T10:02:50Z",
+    "gold": 999656,
+    "elixir": 791508,
+    "darkElixir": 5279,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-31T10:04:18Z",
+    "gold": 891482,
+    "elixir": 891653,
+    "darkElixir": 5613,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2026-12-31T10:05:21Z",
+    "gold": 1986703,
+    "elixir": 1227190,
+    "darkElixir": 5467,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T10:06:13Z",
+    "gold": 1000963,
+    "elixir": 1322079,
+    "darkElixir": 5177,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
