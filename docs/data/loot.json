@@ -177643,7 +177643,7 @@
  {
   "tag": "#R9LU8VU89",
   "name": "KR DRAGON",
-  "clan": "R_R",
+  "clan": "NTB",
   "th": 17,
   "entries": [
    {
@@ -199683,6 +199683,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-31T13:07:22Z",
+    "gold": 47884,
+    "elixir": 1641631,
+    "darkElixir": 9871,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T13:10:25Z",
+    "gold": 2329390,
+    "elixir": 2223260,
+    "darkElixir": 8076,
+    "battleTime": 126,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -201984,7 +202006,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "⚜️GEARS OF WAR",
+  "clan": "HRY超会玩",
   "th": 16,
   "entries": [
    {
@@ -220953,6 +220975,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-31T13:06:35Z",
+    "gold": 1900573,
+    "elixir": 1614732,
+    "darkElixir": 11515,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T13:07:46Z",
+    "gold": 978289,
+    "elixir": 1008120,
+    "darkElixir": 4208,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-31T13:08:54Z",
+    "gold": 562958,
+    "elixir": 606363,
+    "darkElixir": 7483,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T13:10:10Z",
+    "gold": 1404797,
+    "elixir": 1248899,
+    "darkElixir": 8809,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-31T13:11:10Z",
+    "gold": 1420306,
+    "elixir": 570898,
+    "darkElixir": 7849,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
