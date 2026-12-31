@@ -118362,6 +118362,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-31T22:01:09Z",
+    "gold": 173289,
+    "elixir": 207600,
+    "darkElixir": 1852,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
@@ -247689,7 +247700,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "",
+  "clan": "قوات خاصة",
   "th": 16,
   "entries": [
    {
