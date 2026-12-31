@@ -87145,6 +87145,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-31T16:42:53Z",
+    "gold": 576031,
+    "elixir": 1888391,
+    "darkElixir": 12323,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T16:44:15Z",
+    "gold": 2126089,
+    "elixir": 338980,
+    "darkElixir": 13823,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T16:46:38Z",
+    "gold": 908084,
+    "elixir": 577292,
+    "darkElixir": 11939,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -122142,6 +122175,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T16:44:22Z",
+    "gold": 1655788,
+    "elixir": 1680766,
+    "darkElixir": 11175,
+    "battleTime": 89,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-31T16:45:33Z",
+    "gold": 176199,
+    "elixir": 321558,
+    "darkElixir": 1662,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -242577,7 +242632,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "Mugen無限",
+  "clan": "EGO",
   "th": 16,
   "entries": [
    {
@@ -259255,7 +259310,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "DARK DYNASTY",
+  "clan": "PRIDE WARRIORS",
   "th": 15,
   "entries": [
    {
