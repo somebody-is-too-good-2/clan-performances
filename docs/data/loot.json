@@ -54624,17 +54624,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-29T12:41:18Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 139,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-29T12:45:50Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -139761,6 +139750,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T12:38:49Z",
+    "gold": 806995,
+    "elixir": 1541976,
+    "darkElixir": 9369,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T12:41:50Z",
+    "gold": 1369916,
+    "elixir": 1361643,
+    "darkElixir": 7320,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -151908,17 +151919,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-29T12:37:52Z",
-    "gold": 1035000,
-    "elixir": 1031436,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 90
-   },
    {
     "time": "2026-11-29T12:49:34Z",
     "gold": 1035000,
@@ -220634,6 +220634,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-31T12:38:35Z",
+    "gold": 1140543,
+    "elixir": 822270,
+    "darkElixir": 7104,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T12:39:58Z",
+    "gold": 1333706,
+    "elixir": 784705,
+    "darkElixir": 6117,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2026-12-31T12:41:10Z",
+    "gold": 1277932,
+    "elixir": 987135,
+    "darkElixir": 10572,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T12:42:32Z",
+    "gold": 1019833,
+    "elixir": 638489,
+    "darkElixir": 9898,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -229332,7 +229376,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "BROKEN DREAM",
+  "clan": "Mumbaikars",
   "th": 16,
   "entries": [
    {
