@@ -118898,7 +118898,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "",
+  "clan": "Quit",
   "th": 19,
   "entries": [
    {
@@ -186957,7 +186957,7 @@
  {
   "tag": "#QJRGRLJPY",
   "name": "ThatOneGuy",
-  "clan": "ELITE SPEC OPS4",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -196128,6 +196128,17 @@
     "elixir": 1985192,
     "darkElixir": 15776,
     "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T15:16:11Z",
+    "gold": 1170774,
+    "elixir": 1128177,
+    "darkElixir": 3945,
+    "battleTime": 103,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
