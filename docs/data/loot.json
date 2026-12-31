@@ -54624,17 +54624,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-29T12:15:19Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 149,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-29T12:24:01Z",
     "gold": 621000,
     "elixir": 828000,
@@ -234515,7 +234504,7 @@
  {
   "tag": "#R2J2QGRY0",
   "name": "MohammaD",
-  "clan": "",
+  "clan": "*persian lords*",
   "th": 16,
   "entries": [
    {
@@ -284633,6 +284622,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T12:16:58Z",
+    "gold": 128408,
+    "elixir": 128128,
+    "darkElixir": 2664,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
    }
   ]
  },
