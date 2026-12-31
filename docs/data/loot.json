@@ -63130,7 +63130,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "the resistence",
+  "clan": "HamzyGaming",
   "th": 19,
   "entries": [
    {
@@ -75046,7 +75046,7 @@
  {
   "tag": "#2R0GQ99CV",
   "name": "Levantine",
-  "clan": "ACE",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -102116,13 +102116,35 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-31T13:23:36Z",
+    "gold": 511511,
+    "elixir": 1602935,
+    "darkElixir": 2015,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 43
+   },
+   {
+    "time": "2026-12-31T13:25:09Z",
+    "gold": 315605,
+    "elixir": 329748,
+    "darkElixir": 10034,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
    }
   ]
  },
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -221129,6 +221151,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-31T13:22:45Z",
+    "gold": 825554,
+    "elixir": 1206042,
+    "darkElixir": 18849,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-31T13:24:02Z",
+    "gold": 661341,
+    "elixir": 365320,
+    "darkElixir": 8442,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
+   },
+   {
+    "time": "2026-12-31T13:25:01Z",
+    "gold": 954546,
+    "elixir": 1336397,
+    "darkElixir": 13484,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
+   },
+   {
+    "time": "2026-12-31T13:26:27Z",
+    "gold": 223524,
+    "elixir": 361716,
+    "darkElixir": 9737,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
