@@ -91242,7 +91242,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "Of the North",
+  "clan": "ELITE SPEC OPS",
   "th": 19,
   "entries": [
    {
@@ -114699,6 +114699,94 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 54
+   },
+   {
+    "time": "2026-12-31T00:06:42Z",
+    "gold": 1265030,
+    "elixir": 511381,
+    "darkElixir": 1087,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2026-12-31T00:07:10Z",
+    "gold": 693391,
+    "elixir": 1155900,
+    "darkElixir": 12300,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-31T00:08:08Z",
+    "gold": 1285304,
+    "elixir": 1056557,
+    "darkElixir": 8966,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-31T00:08:32Z",
+    "gold": 581002,
+    "elixir": 441773,
+    "darkElixir": 7067,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-31T00:09:00Z",
+    "gold": 372970,
+    "elixir": 369438,
+    "darkElixir": 4368,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-31T00:09:36Z",
+    "gold": 531113,
+    "elixir": 561054,
+    "darkElixir": 5669,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-31T00:10:34Z",
+    "gold": 155295,
+    "elixir": 774307,
+    "darkElixir": 8841,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 49
+   },
+   {
+    "time": "2026-12-31T00:11:00Z",
+    "gold": 1432984,
+    "elixir": 1612977,
+    "darkElixir": 2021,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
    }
   ]
  },
@@ -125582,6 +125670,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2026-12-31T00:05:49Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T00:09:13Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 166,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -145362,6 +145472,17 @@
     "league": "",
     "battleType": "ranked",
     "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-31T00:08:29Z",
+    "gold": 736534,
+    "elixir": 688335,
+    "darkElixir": 8280,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
     "destruction": 71
    }
   ]
@@ -213110,6 +213231,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2026-12-31T00:06:35Z",
+    "gold": 1755200,
+    "elixir": 1246534,
+    "darkElixir": 5832,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T00:07:19Z",
+    "gold": 945876,
+    "elixir": 536988,
+    "darkElixir": 5133,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T00:08:52Z",
+    "gold": 1052082,
+    "elixir": 1282279,
+    "darkElixir": 9993,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-31T00:10:21Z",
+    "gold": 1369680,
+    "elixir": 1292355,
+    "darkElixir": 10266,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-31T00:11:36Z",
+    "gold": 837752,
+    "elixir": 285366,
+    "darkElixir": 7446,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
    }
   ]
  },
@@ -214083,7 +214259,7 @@
  {
   "tag": "#9J8V2UL2Y",
   "name": "Gasai-yuno",
-  "clan": "",
+  "clan": "back to back",
   "th": 16,
   "entries": [
    {
