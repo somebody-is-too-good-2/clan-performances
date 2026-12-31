@@ -118043,7 +118043,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "Oblivion Bound",
+  "clan": "DARK SOULS",
   "th": 19,
   "entries": [
    {
@@ -124899,6 +124899,17 @@
     "elixir": 1043529,
     "darkElixir": 11558,
     "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T07:55:43Z",
+    "gold": 2087912,
+    "elixir": 2141654,
+    "darkElixir": 15583,
+    "battleTime": 119,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -173570,17 +173581,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-29T07:54:20Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 176,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-29T07:57:23Z",
     "gold": 614261,
     "elixir": 777453,
@@ -218753,6 +218753,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 66
+   },
+   {
+    "time": "2026-12-31T07:52:20Z",
+    "gold": 1061156,
+    "elixir": 968495,
+    "darkElixir": 7284,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2026-12-31T07:53:39Z",
+    "gold": 987048,
+    "elixir": 987007,
+    "darkElixir": 6599,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-31T07:54:12Z",
+    "gold": 1286795,
+    "elixir": 1281295,
+    "darkElixir": 7360,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 49
+   },
+   {
+    "time": "2026-12-31T07:56:10Z",
+    "gold": 833138,
+    "elixir": 822954,
+    "darkElixir": 6692,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
    }
   ]
  },
@@ -227451,7 +227495,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "",
+  "clan": "BROKEN DREAM",
   "th": 16,
   "entries": [
    {
@@ -241859,7 +241903,7 @@
  {
   "tag": "#GVPLCJGQV",
   "name": "XøXø",
-  "clan": "سيوف الكلان",
+  "clan": "سوريا بلاد لعز",
   "th": 16,
   "entries": [
    {
@@ -268237,7 +268281,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Payitaht",
+  "clan": "",
   "th": 15,
   "entries": [
    {
