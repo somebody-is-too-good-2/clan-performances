@@ -151422,7 +151422,7 @@
  {
   "tag": "#LVYLQJVRJ",
   "name": "Brisc",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 18,
   "entries": []
  },
@@ -225515,6 +225515,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 65
+   },
+   {
+    "time": "2026-12-31T23:18:07Z",
+    "gold": 764958,
+    "elixir": 893359,
+    "darkElixir": 11625,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 48
+   },
+   {
+    "time": "2026-12-31T23:19:12Z",
+    "gold": 1572604,
+    "elixir": 582600,
+    "darkElixir": 13901,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2026-12-31T23:20:37Z",
+    "gold": 1076426,
+    "elixir": 1139507,
+    "darkElixir": 7198,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-31T23:21:48Z",
+    "gold": 1544922,
+    "elixir": 1545244,
+    "darkElixir": 4052,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
