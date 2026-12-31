@@ -36554,7 +36554,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "NIGHT❄️WALKERS",
+  "clan": "Day☀️ Walkers",
   "th": 19,
   "entries": [
    {
@@ -167333,6 +167333,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T17:33:08Z",
+    "gold": 594162,
+    "elixir": 555825,
+    "darkElixir": 5808,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -252058,7 +252069,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "",
+  "clan": "مالك لواء",
   "th": 16,
   "entries": [
    {
@@ -271132,17 +271143,6 @@
   "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-11-29T17:35:55Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 178,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-29T17:58:23Z",
     "gold": 74870,
