@@ -1489,7 +1489,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "",
+  "clan": "best clan",
   "th": 19,
   "entries": [
    {
@@ -164666,6 +164666,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 13
+   },
+   {
+    "time": "2026-12-31T19:55:07Z",
+    "gold": 750819,
+    "elixir": 769058,
+    "darkElixir": 7188,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -232731,7 +232742,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "........",
+  "clan": "Night Falcons",
   "th": 16,
   "entries": [
    {
