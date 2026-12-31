@@ -23137,6 +23137,94 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T03:32:50Z",
+    "gold": 180226,
+    "elixir": 292988,
+    "darkElixir": 931,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2026-12-31T03:33:11Z",
+    "gold": 200354,
+    "elixir": 198006,
+    "darkElixir": 4816,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 52
+   },
+   {
+    "time": "2026-12-31T03:33:33Z",
+    "gold": 311241,
+    "elixir": 315320,
+    "darkElixir": 2520,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-31T03:33:53Z",
+    "gold": 610307,
+    "elixir": 467980,
+    "darkElixir": 3092,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-31T03:34:13Z",
+    "gold": 422604,
+    "elixir": 256682,
+    "darkElixir": 6709,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-31T03:34:34Z",
+    "gold": 412418,
+    "elixir": 412079,
+    "darkElixir": 6690,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-31T03:34:54Z",
+    "gold": 1050512,
+    "elixir": 565990,
+    "darkElixir": 8658,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-31T03:35:44Z",
+    "gold": 214801,
+    "elixir": 358401,
+    "darkElixir": 3501,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -101704,7 +101792,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "⚡ SOUL SOCIETY⚡",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -216047,6 +216135,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 59
+   },
+   {
+    "time": "2026-12-31T03:32:24Z",
+    "gold": 1570826,
+    "elixir": 1030106,
+    "darkElixir": 10053,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-31T03:33:30Z",
+    "gold": 960127,
+    "elixir": 1151044,
+    "darkElixir": 8150,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-31T03:34:46Z",
+    "gold": 1374542,
+    "elixir": 1817307,
+    "darkElixir": 9249,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-31T03:35:48Z",
+    "gold": 465054,
+    "elixir": 584286,
+    "darkElixir": 5461,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
    }
   ]
  },
