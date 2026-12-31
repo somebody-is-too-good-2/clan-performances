@@ -164544,7 +164544,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Indian claSherS",
+  "clan": "Die Hard Allies",
   "th": 18,
   "entries": [
    {
@@ -264958,6 +264958,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T18:59:09Z",
+    "gold": 772000,
+    "elixir": 663128,
+    "darkElixir": 7976,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T19:02:14Z",
+    "gold": 1347754,
+    "elixir": 1349190,
+    "darkElixir": 9875,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
