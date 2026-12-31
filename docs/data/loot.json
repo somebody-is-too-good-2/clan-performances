@@ -216245,6 +216245,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-31T03:41:21Z",
+    "gold": 516783,
+    "elixir": 412787,
+    "darkElixir": 8546,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T03:42:15Z",
+    "gold": 1477413,
+    "elixir": 1488243,
+    "darkElixir": 8002,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
+   },
+   {
+    "time": "2026-12-31T03:43:21Z",
+    "gold": 1531017,
+    "elixir": 1823218,
+    "darkElixir": 6485,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T03:44:23Z",
+    "gold": 660957,
+    "elixir": 752166,
+    "darkElixir": 10623,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -224943,7 +224987,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "",
+  "clan": "BROKEN DREAM",
   "th": 16,
   "entries": [
    {
@@ -264215,6 +264259,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T03:46:13Z",
+    "gold": 2086025,
+    "elixir": 771259,
+    "darkElixir": 5936,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
