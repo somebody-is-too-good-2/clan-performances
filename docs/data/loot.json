@@ -19255,7 +19255,7 @@
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "Ottoman Empire",
+  "clan": "Clan War Khmer",
   "th": 19,
   "entries": [
    {
@@ -160225,6 +160225,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2026-12-31T03:27:44Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 143,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -174444,7 +174455,7 @@
  {
   "tag": "#YJQR29VYJ",
   "name": "GetMoreREKT",
-  "clan": "The Lounge",
+  "clan": "MASTER FORCE",
   "th": 17,
   "entries": []
  },
@@ -215992,6 +216003,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-31T03:27:12Z",
+    "gold": 755042,
+    "elixir": 900150,
+    "darkElixir": 7701,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2026-12-31T03:28:00Z",
+    "gold": 974696,
+    "elixir": 293459,
+    "darkElixir": 6881,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T03:29:20Z",
+    "gold": 818968,
+    "elixir": 883708,
+    "darkElixir": 7652,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2026-12-31T03:31:06Z",
+    "gold": 1373954,
+    "elixir": 1280596,
+    "darkElixir": 11210,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
    }
   ]
  },
