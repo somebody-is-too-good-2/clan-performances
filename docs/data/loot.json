@@ -23555,6 +23555,72 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T13:03:33Z",
+    "gold": 1548446,
+    "elixir": 1502751,
+    "darkElixir": 9571,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-31T13:03:59Z",
+    "gold": 1565951,
+    "elixir": 411235,
+    "darkElixir": 10142,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-31T13:04:20Z",
+    "gold": 569698,
+    "elixir": 304570,
+    "darkElixir": 3235,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2026-12-31T13:04:41Z",
+    "gold": 704187,
+    "elixir": 574371,
+    "darkElixir": 5347,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2026-12-31T13:05:02Z",
+    "gold": 158305,
+    "elixir": 322838,
+    "darkElixir": 9081,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2026-12-31T13:05:27Z",
+    "gold": 1206281,
+    "elixir": 1043852,
+    "darkElixir": 8888,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
@@ -145482,7 +145548,7 @@
  {
   "tag": "#LVYGJQGRP",
   "name": "AGENT~FuRiOuS",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 18,
   "entries": [
    {
@@ -151952,17 +152018,6 @@
   "clan": "THE WARRIOR",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-11-29T13:06:27Z",
-    "gold": 828000,
-    "elixir": 878060,
-    "darkElixir": 2070,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 81
-   },
    {
     "time": "2026-11-29T13:14:11Z",
     "gold": 1035000,
@@ -177588,7 +177643,7 @@
  {
   "tag": "#R9LU8VU89",
   "name": "KR DRAGON",
-  "clan": "NTB",
+  "clan": "R_R",
   "th": 17,
   "entries": [
    {
@@ -220876,6 +220931,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 77
+   },
+   {
+    "time": "2026-12-31T13:03:44Z",
+    "gold": 894032,
+    "elixir": 1089130,
+    "darkElixir": 6755,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T13:05:27Z",
+    "gold": 620520,
+    "elixir": 918430,
+    "darkElixir": 13164,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -270176,7 +270253,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "الكهف المظلم",
+  "clan": "",
   "th": 15,
   "entries": [
    {
