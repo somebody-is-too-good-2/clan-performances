@@ -190473,7 +190473,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "SULAWESI PRIDE",
+  "clan": "Danger Line",
   "th": 17,
   "entries": [
    {
@@ -216905,6 +216905,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 73
+   },
+   {
+    "time": "2026-12-31T04:44:50Z",
+    "gold": 942273,
+    "elixir": 842610,
+    "darkElixir": 6337,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T04:45:54Z",
+    "gold": 602735,
+    "elixir": 655948,
+    "darkElixir": 7002,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 48
    }
   ]
  },
