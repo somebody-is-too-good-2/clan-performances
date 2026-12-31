@@ -57801,7 +57801,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "",
+  "clan": "Gang of Gujrat",
   "th": 19,
   "entries": [
    {
@@ -86950,7 +86950,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "NeverSettle",
+  "clan": "Friends Forever",
   "th": 19,
   "entries": [
    {
@@ -217642,6 +217642,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-31T05:52:08Z",
+    "gold": 930979,
+    "elixir": 641343,
+    "darkElixir": 5230,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-31T05:53:17Z",
+    "gold": 808672,
+    "elixir": 919136,
+    "darkElixir": 9245,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-31T05:54:37Z",
+    "gold": 657168,
+    "elixir": 1485258,
+    "darkElixir": 4170,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2026-12-31T05:55:39Z",
+    "gold": 490389,
+    "elixir": 1951550,
+    "darkElixir": 14043,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 55
    }
   ]
  },
