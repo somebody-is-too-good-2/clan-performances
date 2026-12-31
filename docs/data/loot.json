@@ -139750,6 +139750,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T12:35:48Z",
+    "gold": 488766,
+    "elixir": 1931553,
+    "darkElixir": 12184,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -220601,6 +220612,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2026-12-31T12:35:47Z",
+    "gold": 1730983,
+    "elixir": 1166432,
+    "darkElixir": 10408,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-31T12:36:46Z",
+    "gold": 1077483,
+    "elixir": 1136272,
+    "darkElixir": 7004,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -249880,7 +249913,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "~بنت حمص~",
+  "clan": "",
   "th": 16,
   "entries": [
    {
