@@ -63119,7 +63119,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "INDIAN VISION",
+  "clan": "HamzyGaming",
   "th": 19,
   "entries": [
    {
@@ -91847,7 +91847,7 @@
  {
   "tag": "#JPY2UQUY",
   "name": "MisterPepper",
-  "clan": "ELITE SPEC OPS",
+  "clan": "FC Dojo",
   "th": 19,
   "entries": [
    {
@@ -209573,6 +209573,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 88
+   },
+   {
+    "time": "2026-12-31T11:11:33Z",
+    "gold": 773196,
+    "elixir": 573873,
+    "darkElixir": 14031,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -220392,6 +220403,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 75
+   },
+   {
+    "time": "2026-12-31T11:06:30Z",
+    "gold": 1073892,
+    "elixir": 1249038,
+    "darkElixir": 9571,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2026-12-31T11:07:19Z",
+    "gold": 808331,
+    "elixir": 808328,
+    "darkElixir": 6300,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-31T11:08:31Z",
+    "gold": 798038,
+    "elixir": 586801,
+    "darkElixir": 10656,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2026-12-31T11:10:00Z",
+    "gold": 1563177,
+    "elixir": 1278342,
+    "darkElixir": 8848,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2026-12-31T11:11:01Z",
+    "gold": 1598081,
+    "elixir": 1346844,
+    "darkElixir": 5111,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
