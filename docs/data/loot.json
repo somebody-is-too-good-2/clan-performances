@@ -30163,6 +30163,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T14:14:37Z",
+    "gold": 2168207,
+    "elixir": 2168196,
+    "darkElixir": 12495,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -116295,7 +116306,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BURNING FLAMES",
+  "clan": "BEST WAR CLAN 2",
   "th": 19,
   "entries": [
    {
@@ -221866,6 +221877,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 64
+   },
+   {
+    "time": "2026-12-31T14:13:05Z",
+    "gold": 773805,
+    "elixir": 1087600,
+    "darkElixir": 10849,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 42
+   },
+   {
+    "time": "2026-12-31T14:14:07Z",
+    "gold": 961613,
+    "elixir": 1100069,
+    "darkElixir": 4556,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
+   },
+   {
+    "time": "2026-12-31T14:15:45Z",
+    "gold": 1017773,
+    "elixir": 1824584,
+    "darkElixir": 11094,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 69
    }
   ]
  },
