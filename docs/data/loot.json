@@ -17283,6 +17283,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T11:35:56Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -54590,17 +54601,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-29T11:36:01Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 144,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-29T11:48:24Z",
     "gold": 1035000,
@@ -279104,7 +279104,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "Phenomenal Crew",
+  "clan": "test",
   "th": 12,
   "entries": [
    {
@@ -284907,7 +284907,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "Phenomenal Crew",
+  "clan": "test",
   "th": 11,
   "entries": []
  },
