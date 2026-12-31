@@ -37197,6 +37197,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2026-12-31T20:36:58Z",
+    "gold": 428097,
+    "elixir": 451718,
+    "darkElixir": 3647,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-31T20:37:36Z",
+    "gold": 733091,
+    "elixir": 623075,
+    "darkElixir": 3686,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 65
+   },
+   {
+    "time": "2026-12-31T20:38:02Z",
+    "gold": 438879,
+    "elixir": 444882,
+    "darkElixir": 8579,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
@@ -171416,28 +171449,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-29T20:39:20Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 140,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-29T20:41:19Z",
-    "gold": 739492,
-    "elixir": 433254,
-    "darkElixir": 2070,
-    "battleTime": 102,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 64
-   },
-   {
     "time": "2026-11-29T20:43:09Z",
     "gold": 621000,
     "elixir": 310500,
@@ -171590,17 +171601,6 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
-   },
-   {
-    "time": "2026-11-29T20:36:46Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 135,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
    },
    {
     "time": "2026-12-06T19:43:43Z",
@@ -233061,7 +233061,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "welcome",
+  "clan": "REQ AND GO",
   "th": 16,
   "entries": [
    {
