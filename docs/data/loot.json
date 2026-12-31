@@ -17272,6 +17272,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 69
+   },
+   {
+    "time": "2026-12-31T11:32:08Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 144,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -201951,7 +201962,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "کوروش بزرگ",
+  "clan": "دورهمی کلش",
   "th": 16,
   "entries": [
    {
@@ -220601,6 +220612,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 57
+   },
+   {
+    "time": "2026-12-31T11:27:20Z",
+    "gold": 508648,
+    "elixir": 194420,
+    "darkElixir": 92,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2026-12-31T11:28:49Z",
+    "gold": 1065989,
+    "elixir": 1064278,
+    "darkElixir": 8153,
+    "battleTime": 114,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
