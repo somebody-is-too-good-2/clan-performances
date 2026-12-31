@@ -117416,6 +117416,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T18:32:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T18:37:09Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -168775,28 +168797,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-11-29T18:33:20Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 89
-   },
-   {
-    "time": "2026-11-29T18:36:23Z",
-    "gold": 994011,
-    "elixir": 764172,
-    "darkElixir": 10320,
-    "battleTime": 170,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 84
-   },
-   {
     "time": "2026-11-29T18:39:12Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -178118,6 +178118,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 168,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T18:34:32Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 162,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -203810,7 +203821,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "صیادان آبشیرین",
+  "clan": "saqqez lion",
   "th": 16,
   "entries": [
    {
@@ -227031,7 +227042,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "CORONA",
+  "clan": "shhshzhz",
   "th": 16,
   "entries": [
    {
