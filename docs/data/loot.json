@@ -106356,6 +106356,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T06:56:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T06:59:30Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -218412,6 +218434,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 79
+   },
+   {
+    "time": "2026-12-31T06:57:27Z",
+    "gold": 1283660,
+    "elixir": 983274,
+    "darkElixir": 12100,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
+   },
+   {
+    "time": "2026-12-31T06:58:47Z",
+    "gold": 415808,
+    "elixir": 755047,
+    "darkElixir": 9660,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-31T06:59:36Z",
+    "gold": 730485,
+    "elixir": 784765,
+    "darkElixir": 7725,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-31T07:01:14Z",
+    "gold": 1086347,
+    "elixir": 1141024,
+    "darkElixir": 10192,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
    }
   ]
  },
@@ -247691,7 +247757,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "الحروب",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -267657,7 +267723,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "الاحواز",
+  "clan": "",
   "th": 15,
   "entries": [
    {
