@@ -102045,7 +102045,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "TH19 KOTH",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -123090,17 +123090,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-29T08:02:42Z",
-    "gold": 420457,
-    "elixir": 311853,
-    "darkElixir": 15,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 55
-   },
-   {
     "time": "2026-12-01T04:46:05Z",
     "gold": 1641489,
     "elixir": 506743,
@@ -124910,6 +124899,17 @@
     "elixir": 2141654,
     "darkElixir": 15583,
     "battleTime": 119,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T08:04:48Z",
+    "gold": 1534108,
+    "elixir": 1770115,
+    "darkElixir": 4153,
+    "battleTime": 138,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -173581,17 +173581,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-11-29T08:04:40Z",
-    "gold": 828000,
-    "elixir": 634857,
-    "darkElixir": 8280,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 93
-   },
-   {
     "time": "2026-11-29T08:07:24Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -178187,28 +178176,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-29T08:02:03Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 173,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-29T08:05:51Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 150,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-29T08:09:10Z",
     "gold": 1023000,
@@ -227484,7 +227451,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "BROKEN DREAM",
+  "clan": "Clanless",
   "th": 16,
   "entries": [
    {
@@ -268270,7 +268237,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "☬✞Kings✞☬",
+  "clan": "alhdad",
   "th": 15,
   "entries": [
    {
@@ -282785,6 +282752,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2026-12-31T08:06:03Z",
+    "gold": 275624,
+    "elixir": 215219,
+    "darkElixir": 6047,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
