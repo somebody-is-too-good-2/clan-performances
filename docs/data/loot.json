@@ -29575,7 +29575,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "OCEAN 99",
+  "clan": "OCEAN 99 [2]",
   "th": 19,
   "entries": [
    {
@@ -35718,7 +35718,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "",
+  "clan": "Revengers",
   "th": 19,
   "entries": [
    {
@@ -214463,6 +214463,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2026-12-31T01:12:51Z",
+    "gold": 1168513,
+    "elixir": 808188,
+    "darkElixir": 10641,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T01:13:52Z",
+    "gold": 980002,
+    "elixir": 560002,
+    "darkElixir": 6480,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2026-12-31T01:14:59Z",
+    "gold": 881373,
+    "elixir": 1190721,
+    "darkElixir": 11747,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T01:16:07Z",
+    "gold": 1063872,
+    "elixir": 1466463,
+    "darkElixir": 4576,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 48
    }
   ]
  },
