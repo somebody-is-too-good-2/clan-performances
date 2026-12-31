@@ -172875,7 +172875,7 @@
  {
   "tag": "#R02P2QG2Y",
   "name": "Amir",
-  "clan": "",
+  "clan": "Persian Gold",
   "th": 17,
   "entries": [
    {
@@ -217290,6 +217290,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 68
+   },
+   {
+    "time": "2026-12-31T05:22:54Z",
+    "gold": 834872,
+    "elixir": 807942,
+    "darkElixir": 8022,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2026-12-31T05:23:58Z",
+    "gold": 960247,
+    "elixir": 1498992,
+    "darkElixir": 10196,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2026-12-31T05:25:28Z",
+    "gold": 789966,
+    "elixir": 597676,
+    "darkElixir": 869,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-31T05:26:36Z",
+    "gold": 981125,
+    "elixir": 781796,
+    "darkElixir": 14221,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
    }
   ]
  },
@@ -266620,7 +266664,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Silver Horde",
+  "clan": "",
   "th": 15,
   "entries": [
    {
