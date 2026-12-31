@@ -54624,17 +54624,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-29T11:53:14Z",
-    "gold": 969714,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 78
-   },
-   {
     "time": "2026-11-29T12:15:19Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -162861,7 +162850,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "ping101",
+  "clan": "Nashik Warriors",
   "th": 18,
   "entries": [
    {
@@ -199650,6 +199639,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 48
+   },
+   {
+    "time": "2026-12-31T11:53:10Z",
+    "gold": 129996,
+    "elixir": 393744,
+    "darkElixir": 4810,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 20
    }
   ]
  },
