@@ -174450,7 +174450,7 @@
  {
   "tag": "#YPJP8Q290",
   "name": "EnterNameHere",
-  "clan": "P.E.K.K.A",
+  "clan": "Grillin Dory",
   "th": 17,
   "entries": [
    {
@@ -217334,6 +217334,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 78
+   },
+   {
+    "time": "2026-12-31T05:28:24Z",
+    "gold": 646147,
+    "elixir": 918244,
+    "darkElixir": 8311,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T05:30:12Z",
+    "gold": 608884,
+    "elixir": 477266,
+    "darkElixir": 5701,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T05:31:52Z",
+    "gold": 891623,
+    "elixir": 999673,
+    "darkElixir": 9087,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 74
    }
   ]
  },
