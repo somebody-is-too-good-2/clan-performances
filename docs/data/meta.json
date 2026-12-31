@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:22:27Z",
+ "updatedAt": "2026-12-31T21:36:21Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -38,6 +38,15 @@
    "isWarLogPublic": true
   },
   {
+   "tag": "#22VU0GV8L",
+   "name": "Syndicate",
+   "members": 15,
+   "level": 19,
+   "warLeague": "Master League I",
+   "warWins": 218,
+   "isWarLogPublic": true
+  },
+  {
    "tag": "#2J900Y9V0",
    "name": "Freaker Crew",
    "members": 3,
@@ -49,27 +58,13 @@
  ],
  "errors": [
   "500 unknownException on /leaguegroup/%232JJRY8V/1777870800",
+  "500 unknownException on /leaguegroup/%23800UR9P/1797829200",
   "500 unknownException on /leaguegroup/%23880JGR2/1797829200",
   "500 unknownException on /leaguegroup/%2388QGQQG/1782709200",
   "500 unknownException on /leaguegroup/%2388UGC28/1797829200",
   "500 unknownException on /leaguegroup/%238CVCJV2/1797829200",
   "500 unknownException on /leaguegroup/%238GQPC2C/1797829200",
   "500 unknownException on /leaguegroup/%238UG00UC/1797829200",
-  "500 unknownException on /leaguegroup/%238VUUY2R/1797829200",
-  "522  on /clans/%2322VU0GV8L",
-  "522  on /leaguegroup/%230/1795410000",
-  "522  on /leaguegroup/%230/1797829200",
-  "522  on /leaguegroup/%23800UR9P/1797829200",
-  "522  on /leaguegroup/%239L8YYRL/1798434000",
-  "522  on /leaguegroup/%239LPLQPQ/1798434000",
-  "522  on /players/%23G22P2VVCR",
-  "522  on /players/%23G2J98QQ99",
-  "522  on /players/%23G8UQ0YLVV",
-  "522  on /players/%23GL229RVYP/battlelog",
-  "522  on /players/%23LG9P28G9U",
-  "525  on /leaguegroup/%230/1797224400",
-  "525  on /players/%239YULCURQ8",
-  "525  on /players/%23QC29JL8Q8",
-  "525  on /players/%23Y088GGPJ0"
+  "500 unknownException on /leaguegroup/%238VUUY2R/1797829200"
  ]
 }
