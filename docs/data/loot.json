@@ -17096,6 +17096,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2026-12-31T04:07:22Z",
+    "gold": 575518,
+    "elixir": 1092640,
+    "darkElixir": 4191,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-31T04:08:11Z",
+    "gold": 1638552,
+    "elixir": 1571730,
+    "darkElixir": 4786,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
    }
   ]
  },
@@ -87024,7 +87046,7 @@
  {
   "tag": "#GGGYYYQ2",
   "name": "Mir The Meerkat",
-  "clan": "noah clan",
+  "clan": "Cynic",
   "th": 19,
   "entries": [
    {
@@ -216432,6 +216454,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2026-12-31T04:07:16Z",
+    "gold": 1274147,
+    "elixir": 1338453,
+    "darkElixir": 4312,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T04:08:39Z",
+    "gold": 563798,
+    "elixir": 548407,
+    "darkElixir": 10719,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2026-12-31T04:09:54Z",
+    "gold": 1799162,
+    "elixir": 1882199,
+    "darkElixir": 13496,
+    "battleTime": 63,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2026-12-31T04:10:58Z",
+    "gold": 790285,
+    "elixir": 935486,
+    "darkElixir": 6577,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
@@ -264523,6 +264589,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2026-12-31T04:08:18Z",
+    "gold": 1212625,
+    "elixir": 1382484,
+    "darkElixir": 10220,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
