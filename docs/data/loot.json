@@ -10142,6 +10142,61 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T22:20:27Z",
+    "gold": 1189985,
+    "elixir": 353046,
+    "darkElixir": 2181,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2026-12-31T22:21:00Z",
+    "gold": 486965,
+    "elixir": 488157,
+    "darkElixir": 6370,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-31T22:21:29Z",
+    "gold": 991325,
+    "elixir": 536913,
+    "darkElixir": 8937,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2026-12-31T22:23:00Z",
+    "gold": 291639,
+    "elixir": 504218,
+    "darkElixir": 7418,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 61
+   },
+   {
+    "time": "2026-12-31T22:23:27Z",
+    "gold": 717408,
+    "elixir": 508218,
+    "darkElixir": 12277,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
    }
   ]
  },
@@ -64604,7 +64659,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "king of clan",
+  "clan": "Narendra modi",
   "th": 19,
   "entries": [
    {
@@ -97313,7 +97368,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "LA CENA",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -250680,7 +250735,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "شباب العراق &",
+  "clan": "اسود العراق ♥",
   "th": 16,
   "entries": [
    {
@@ -262283,6 +262338,28 @@
     "elixir": 987000,
     "darkElixir": 10090,
     "battleTime": 81,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T22:20:42Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 96,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T22:23:09Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 109,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
