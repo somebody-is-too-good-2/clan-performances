@@ -152608,6 +152608,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T20:12:26Z",
+    "gold": 710843,
+    "elixir": 681479,
+    "darkElixir": 8236,
+    "battleTime": 108,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -204354,6 +204365,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2026-12-31T20:15:23Z",
+    "gold": 1420264,
+    "elixir": 1414312,
+    "darkElixir": 4299,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -232841,7 +232863,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "Night Falcons",
+  "clan": "welcome",
   "th": 16,
   "entries": [
    {
