@@ -19340,7 +19340,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Brazilian Storm",
   "th": 19,
   "entries": [
    {
@@ -201778,28 +201778,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-29T01:33:31Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 131,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-29T01:36:15Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 158,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-29T01:38:55Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -214661,6 +214639,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 71
+   },
+   {
+    "time": "2026-12-31T01:33:10Z",
+    "gold": 1107266,
+    "elixir": 1168441,
+    "darkElixir": 11343,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
+   },
+   {
+    "time": "2026-12-31T01:34:03Z",
+    "gold": 774167,
+    "elixir": 979111,
+    "darkElixir": 5011,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2026-12-31T01:35:09Z",
+    "gold": 1785363,
+    "elixir": 1146439,
+    "darkElixir": 6896,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 78
+   },
+   {
+    "time": "2026-12-31T01:36:14Z",
+    "gold": 1050000,
+    "elixir": 808813,
+    "darkElixir": 6300,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 84
    }
   ]
  },
@@ -270119,7 +270141,7 @@
  {
   "tag": "#LYL090LG9",
   "name": "Miracle-",
-  "clan": "",
+  "clan": "TROPAS 0800",
   "th": 13,
   "entries": [
    {
