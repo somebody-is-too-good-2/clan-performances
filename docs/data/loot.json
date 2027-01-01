@@ -99336,7 +99336,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "G.T Rider BOY$.",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
@@ -220580,6 +220580,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 62
+   },
+   {
+    "time": "2027-01-01T13:33:17Z",
+    "gold": 1192121,
+    "elixir": 832274,
+    "darkElixir": 6566,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2027-01-01T13:34:30Z",
+    "gold": 1248594,
+    "elixir": 1848775,
+    "darkElixir": 14020,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 90
+   },
+   {
+    "time": "2027-01-01T13:35:43Z",
+    "gold": 609764,
+    "elixir": 552841,
+    "darkElixir": 5844,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
    }
   ]
  },
@@ -264282,7 +264315,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "BALOOCH",
+  "clan": "iranking",
   "th": 16,
   "entries": [
    {
@@ -270624,6 +270657,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T13:33:08Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
+   },
+   {
+    "time": "2027-01-01T13:36:26Z",
+    "gold": 950295,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
