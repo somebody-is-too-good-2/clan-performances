@@ -6917,7 +6917,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "2027",
   "th": 19,
   "entries": [
    {
@@ -31126,7 +31126,7 @@
  {
   "tag": "#QQ8P9LQU9",
   "name": "Brick Top",
-  "clan": "",
+  "clan": "OCEAN 99",
   "th": 19,
   "entries": [
    {
@@ -226946,6 +226946,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2027-01-01T01:00:56Z",
+    "gold": 712492,
+    "elixir": 550722,
+    "darkElixir": 1974,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-01T01:02:01Z",
+    "gold": 1079112,
+    "elixir": 792097,
+    "darkElixir": 7843,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
    }
   ]
  },
