@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "Rembang City",
+  "clan": "CLASHER SOLID",
   "th": 19,
   "entries": [
    {
@@ -17587,6 +17587,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T02:36:14Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 111,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -228497,6 +228508,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2027-01-01T02:34:53Z",
+    "gold": 898503,
+    "elixir": 1123135,
+    "darkElixir": 11478,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T02:35:45Z",
+    "gold": 643338,
+    "elixir": 831580,
+    "darkElixir": 4451,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 85
+   },
+   {
+    "time": "2027-01-01T02:36:36Z",
+    "gold": 464610,
+    "elixir": 982446,
+    "darkElixir": 3215,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2027-01-01T02:37:51Z",
+    "gold": 1219193,
+    "elixir": 420760,
+    "darkElixir": 5051,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 55
    }
   ]
  },
