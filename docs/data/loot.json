@@ -98985,7 +98985,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "DANGEROUS",
+  "clan": "TEAM ⭐️⭐️⭐️",
   "th": 19,
   "entries": [
    {
@@ -121124,7 +121124,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BURNING FLAMES",
+  "clan": "F O T M",
   "th": 19,
   "entries": [
    {
@@ -192127,6 +192127,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2027-01-01T07:23:03Z",
+    "gold": 0,
+    "elixir": 605130,
+    "darkElixir": 0,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
    }
   ]
  },
@@ -231830,6 +231841,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 85
+   },
+   {
+    "time": "2027-01-01T07:23:19Z",
+    "gold": 548331,
+    "elixir": 921501,
+    "darkElixir": 4658,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 37
+   },
+   {
+    "time": "2027-01-01T07:25:00Z",
+    "gold": 1066328,
+    "elixir": 1267292,
+    "darkElixir": 2107,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2027-01-01T07:25:55Z",
+    "gold": 1113078,
+    "elixir": 735552,
+    "darkElixir": 9499,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T07:27:11Z",
+    "gold": 1263786,
+    "elixir": 341709,
+    "darkElixir": 3422,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 74
    }
   ]
  },
@@ -279582,6 +279637,39 @@
     "elixir": 1012000,
     "darkElixir": 10240,
     "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T07:22:05Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2027-01-01T07:24:27Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T07:27:07Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 126,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
