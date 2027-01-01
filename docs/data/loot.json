@@ -14700,6 +14700,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T23:05:53Z",
+    "gold": 2152485,
+    "elixir": 2157936,
+    "darkElixir": 18746,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -122701,7 +122712,7 @@
  {
   "tag": "#CLG88L0C",
   "name": "RohanVirus",
-  "clan": "Reaper Crew",
+  "clan": "Clash Legends",
   "th": 19,
   "entries": [
    {
