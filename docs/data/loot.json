@@ -98809,7 +98809,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "DANGEROUS",
   "th": 19,
   "entries": [
    {
@@ -122916,7 +122916,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "writtn IN BLOOD",
+  "clan": "Oblivion Bound",
   "th": 19,
   "entries": [
    {
@@ -188586,7 +188586,7 @@
  {
   "tag": "#YRG2PYY8G",
   "name": "ranjeet king 2",
-  "clan": "DARK LEGEND S",
+  "clan": "UNDERRATED",
   "th": 17,
   "entries": [
    {
@@ -231401,6 +231401,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 67
+   },
+   {
+    "time": "2027-01-01T06:51:20Z",
+    "gold": 496395,
+    "elixir": 568699,
+    "darkElixir": 2856,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2027-01-01T06:52:43Z",
+    "gold": 1078740,
+    "elixir": 1000976,
+    "darkElixir": 390,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T06:53:49Z",
+    "gold": 700331,
+    "elixir": 753717,
+    "darkElixir": 7958,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2027-01-01T06:55:09Z",
+    "gold": 1813565,
+    "elixir": 1813565,
+    "darkElixir": 9767,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
    }
   ]
  },
