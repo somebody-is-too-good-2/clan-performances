@@ -95273,6 +95273,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2027-01-01T07:02:43Z",
+    "gold": 352864,
+    "elixir": 857066,
+    "darkElixir": 8096,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2027-01-01T07:03:33Z",
+    "gold": 28095,
+    "elixir": 356457,
+    "darkElixir": 1114,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
+   },
+   {
+    "time": "2027-01-01T07:04:12Z",
+    "gold": 1628913,
+    "elixir": 865753,
+    "darkElixir": 13115,
+    "battleTime": 27,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2027-01-01T07:05:13Z",
+    "gold": 120951,
+    "elixir": 1496840,
+    "darkElixir": 9981,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-01T07:06:09Z",
+    "gold": 1258197,
+    "elixir": 1190448,
+    "darkElixir": 3997,
+    "battleTime": 25,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
    }
   ]
  },
@@ -231533,6 +231588,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2027-01-01T07:03:49Z",
+    "gold": 1474640,
+    "elixir": 1652788,
+    "darkElixir": 10300,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T07:05:15Z",
+    "gold": 615257,
+    "elixir": 935264,
+    "darkElixir": 4648,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2027-01-01T07:06:15Z",
+    "gold": 1256004,
+    "elixir": 1090900,
+    "darkElixir": 12438,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -263062,7 +263150,7 @@
  {
   "tag": "#QPLJP202R",
   "name": "Ｍ⭐ Ｋ⭐ Ｎ Ｙｕｓｕｆｉ⭐",
-  "clan": "M⭐e⭐K⭐a⭐N-3",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -279208,6 +279296,28 @@
     "elixir": 1012000,
     "darkElixir": 10240,
     "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T07:03:26Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T07:06:38Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 156,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
