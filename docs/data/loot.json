@@ -149159,7 +149159,7 @@
  {
   "tag": "#LVP8RPUYG",
   "name": "$AcE DeViL¥",
-  "clan": "Reaper Crew",
+  "clan": "iLarp",
   "th": 18,
   "entries": [
    {
@@ -230301,6 +230301,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2027-01-01T05:33:51Z",
+    "gold": 792855,
+    "elixir": 481075,
+    "darkElixir": 9467,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2027-01-01T05:35:32Z",
+    "gold": 795162,
+    "elixir": 902543,
+    "darkElixir": 7820,
+    "battleTime": 65,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2027-01-01T05:36:19Z",
+    "gold": 1857317,
+    "elixir": 1675331,
+    "darkElixir": 12318,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -267641,6 +267674,17 @@
     "elixir": 987000,
     "darkElixir": 10090,
     "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T05:35:51Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 111,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
