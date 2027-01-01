@@ -227012,6 +227012,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 66
+   },
+   {
+    "time": "2027-01-01T01:07:36Z",
+    "gold": 1122459,
+    "elixir": 356379,
+    "darkElixir": 7823,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
+   },
+   {
+    "time": "2027-01-01T01:08:23Z",
+    "gold": 1465642,
+    "elixir": 1337742,
+    "darkElixir": 9986,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T01:09:38Z",
+    "gold": 851327,
+    "elixir": 787994,
+    "darkElixir": 10833,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2027-01-01T01:10:57Z",
+    "gold": 650282,
+    "elixir": 516983,
+    "darkElixir": 3762,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
    }
   ]
  },
@@ -242533,7 +242577,7 @@
  {
   "tag": "#GQCGG8RP9",
   "name": "Nasser Abo jood",
-  "clan": "القراصنه",
+  "clan": "..",
   "th": 16,
   "entries": [
    {
