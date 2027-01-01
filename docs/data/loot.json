@@ -123321,17 +123321,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-30T04:49:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-30T04:55:30Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -189404,7 +189393,7 @@
  {
   "tag": "#PVGGP8JYP",
   "name": "shailash",
-  "clan": "Rican Crew",
+  "clan": "war master",
   "th": 17,
   "entries": [
    {
@@ -229894,6 +229883,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 63
+   },
+   {
+    "time": "2027-01-01T04:49:17Z",
+    "gold": 750320,
+    "elixir": 1001748,
+    "darkElixir": 10860,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T04:49:56Z",
+    "gold": 945239,
+    "elixir": 1016779,
+    "darkElixir": 5177,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2027-01-01T04:51:11Z",
+    "gold": 669359,
+    "elixir": 852992,
+    "darkElixir": 2925,
+    "battleTime": 58,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
    }
   ]
  },
