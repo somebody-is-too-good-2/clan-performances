@@ -99336,7 +99336,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "G.T Rider BOY$.",
   "th": 19,
   "entries": [
    {
@@ -200772,7 +200772,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "الشواهين",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -270609,6 +270609,17 @@
     "elixir": 1023000,
     "darkElixir": 10300,
     "battleTime": 174,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T13:29:49Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 111,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
