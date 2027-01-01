@@ -181082,6 +181082,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T23:42:49Z",
+    "gold": 828000,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 138,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 73
+   },
+   {
+    "time": "2027-01-01T23:46:00Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -210571,7 +210593,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "乃发",
-  "clan": "518james",
+  "clan": "❤️❤️❤️",
   "th": 17,
   "entries": [
    {
@@ -222530,6 +222552,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2027-01-01T23:44:05Z",
+    "gold": 1128968,
+    "elixir": 1283778,
+    "darkElixir": 5718,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T23:45:19Z",
+    "gold": 867188,
+    "elixir": 819289,
+    "darkElixir": 8775,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
