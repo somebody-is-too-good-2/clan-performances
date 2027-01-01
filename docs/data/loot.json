@@ -120607,7 +120607,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "Crowned Elites",
+  "clan": "3 Star in SUN",
   "th": 19,
   "entries": [
    {
@@ -195317,7 +195317,7 @@
  {
   "tag": "#QUVJYLPCL",
   "name": "ɪᴛᴀᴄʜɪ ᴜᴄʜɪʜᴀ",
-  "clan": "AVENGERS 007",
+  "clan": "THUNDER STRIKER",
   "th": 17,
   "entries": [
    {
@@ -230191,6 +230191,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2027-01-01T05:22:01Z",
+    "gold": 2274524,
+    "elixir": 2107025,
+    "darkElixir": 13669,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 66
+   },
+   {
+    "time": "2027-01-01T05:23:15Z",
+    "gold": 886494,
+    "elixir": 1116458,
+    "darkElixir": 5978,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-01T05:24:39Z",
+    "gold": 799121,
+    "elixir": 1400937,
+    "darkElixir": 3918,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
+   },
+   {
+    "time": "2027-01-01T05:25:50Z",
+    "gold": 1503445,
+    "elixir": 1883026,
+    "darkElixir": 14057,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
    }
   ]
  },
@@ -279337,7 +279381,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "",
+  "clan": "حرب السجيل",
   "th": 15,
   "entries": [
    {
@@ -281100,6 +281144,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T05:25:25Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
