@@ -66056,17 +66056,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-30T14:15:11Z",
-    "gold": 279901,
-    "elixir": 374106,
-    "darkElixir": 14087,
-    "battleTime": 101,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T19:21:19Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -123737,7 +123726,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "Silent army",
+  "clan": "TS X SIZAN",
   "th": 19,
   "entries": [
    {
@@ -209029,6 +209018,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T14:17:38Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 2062,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -252146,6 +252146,28 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 74
+   },
+   {
+    "time": "2027-01-01T14:16:20Z",
+    "gold": 1990445,
+    "elixir": 2963668,
+    "darkElixir": 55234,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T14:18:41Z",
+    "gold": 1347559,
+    "elixir": 1355964,
+    "darkElixir": 11181,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -286513,7 +286535,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "أولاد رافدين",
+  "clan": "",
   "th": 15,
   "entries": [
    {
