@@ -54310,7 +54310,7 @@
  {
   "tag": "#GQQ92C0QC",
   "name": "Erwin znk ⚔️",
-  "clan": "GodOFWaR ÉLITE",
+  "clan": "9325先锋队",
   "th": 19,
   "entries": [
    {
@@ -107002,7 +107002,7 @@
  {
   "tag": "#G99JUCYRJ",
   "name": "Nurbek",
-  "clan": "THE WARRIOR",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -191140,6 +191140,17 @@
     "battleTime": 131,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T20:15:14Z",
+    "gold": 853660,
+    "elixir": 810854,
+    "darkElixir": 13867,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
