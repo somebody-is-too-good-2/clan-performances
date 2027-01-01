@@ -90148,6 +90148,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2027-01-01T08:03:32Z",
+    "gold": 202343,
+    "elixir": 1331141,
+    "darkElixir": 13289,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2027-01-01T08:04:43Z",
+    "gold": 1907590,
+    "elixir": 1849569,
+    "darkElixir": 8692,
+    "battleTime": 51,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2027-01-01T08:06:11Z",
+    "gold": 1489472,
+    "elixir": 631312,
+    "darkElixir": 13480,
+    "battleTime": 71,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 86
    }
   ]
  },
@@ -130029,6 +130062,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T08:06:06Z",
+    "gold": 688307,
+    "elixir": 500780,
+    "darkElixir": 10532,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -149525,7 +149569,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "\"BLACK WORLD\"",
+  "clan": "TÜRK GÜCÜ",
   "th": 18,
   "entries": [
    {
