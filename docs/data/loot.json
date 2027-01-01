@@ -169723,6 +169723,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 60
+   },
+   {
+    "time": "2027-01-01T21:44:01Z",
+    "gold": 836856,
+    "elixir": 828000,
+    "darkElixir": 9395,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 89
    }
   ]
  },
@@ -214355,7 +214366,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "Reaper Crew",
+  "clan": "THE WARRIOR",
   "th": 16,
   "entries": [
    {
