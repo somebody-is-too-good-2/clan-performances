@@ -90173,7 +90173,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "TEAM FBI",
+  "clan": "NeverSettle",
   "th": 19,
   "entries": [
    {
@@ -120607,7 +120607,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "AEMienNam",
+  "clan": "Crowned Elites",
   "th": 19,
   "entries": [
    {
@@ -230158,6 +230158,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 85
+   },
+   {
+    "time": "2027-01-01T05:17:47Z",
+    "gold": 762563,
+    "elixir": 851305,
+    "darkElixir": 15603,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
+   },
+   {
+    "time": "2027-01-01T05:19:10Z",
+    "gold": 986085,
+    "elixir": 929564,
+    "darkElixir": 8436,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 89
+   },
+   {
+    "time": "2027-01-01T05:20:34Z",
+    "gold": 809048,
+    "elixir": 827763,
+    "darkElixir": 14016,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 73
    }
   ]
  },
