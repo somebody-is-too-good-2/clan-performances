@@ -216851,6 +216851,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T22:30:53Z",
+    "gold": 295249,
+    "elixir": 1090899,
+    "darkElixir": 8579,
+    "battleTime": 117,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -264408,7 +264419,7 @@
  {
   "tag": "#JVQPGUVV",
   "name": "اللاعب",
-  "clan": "",
+  "clan": "القاهرون X",
   "th": 16,
   "entries": [
    {
