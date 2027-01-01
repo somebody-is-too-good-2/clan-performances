@@ -793,6 +793,19 @@
   "avgLoot": 5846.2
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Levi Hero!",
+  "tag": "#Y2RL98L20",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 34919,
+  "avgLoot": 5819.8
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -1716,19 +1729,6 @@
   "avgLoot": 4856.5
  },
  {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Levi Hero!",
-  "tag": "#Y2RL98L20",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 29069,
-  "avgLoot": 5813.8
- },
- {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -1948,6 +1948,19 @@
   "missed": 0,
   "loot": 28155,
   "avgLoot": 4692.5
+ },
+ {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Osmir",
+  "tag": "#JYR9UQUU",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28110,
+  "avgLoot": 4685.0
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",
@@ -4275,19 +4288,6 @@
   "missed": 2,
   "loot": 16656,
   "avgLoot": 4164.0
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Osmir",
-  "tag": "#JYR9UQUU",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 16491,
-  "avgLoot": 5497.0
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
