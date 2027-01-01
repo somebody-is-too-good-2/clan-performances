@@ -140696,7 +140696,7 @@
  {
   "tag": "#22YGUQUL2",
   "name": "Xebec",
-  "clan": "FC Dojo",
+  "clan": "ELITE SPEC OPS",
   "th": 19,
   "entries": [
    {
@@ -193475,6 +193475,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 84
+   },
+   {
+    "time": "2027-01-01T00:09:52Z",
+    "gold": 819200,
+    "elixir": 1024000,
+    "darkElixir": 7457,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
    }
   ]
  },
@@ -226297,6 +226308,94 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 80
+   },
+   {
+    "time": "2027-01-01T00:09:56Z",
+    "gold": 1015075,
+    "elixir": 1093046,
+    "darkElixir": 8822,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 55
+   },
+   {
+    "time": "2027-01-01T00:10:58Z",
+    "gold": 1684160,
+    "elixir": 790493,
+    "darkElixir": 8198,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
+   },
+   {
+    "time": "2027-01-01T00:12:19Z",
+    "gold": 861442,
+    "elixir": 664732,
+    "darkElixir": 3795,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-01T00:13:32Z",
+    "gold": 988657,
+    "elixir": 931617,
+    "darkElixir": 5779,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-01T00:14:23Z",
+    "gold": 913065,
+    "elixir": 962341,
+    "darkElixir": 7573,
+    "battleTime": 40,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2027-01-01T00:15:33Z",
+    "gold": 659714,
+    "elixir": 879422,
+    "darkElixir": 10370,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-01T00:16:36Z",
+    "gold": 1259413,
+    "elixir": 672085,
+    "darkElixir": 11843,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T00:18:01Z",
+    "gold": 2064664,
+    "elixir": 1190558,
+    "darkElixir": 9409,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
    }
   ]
  },
