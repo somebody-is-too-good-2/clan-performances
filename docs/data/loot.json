@@ -59274,6 +59274,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2027-01-01T19:44:25Z",
+    "gold": 828000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 177,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2027-01-01T19:47:25Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 169,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -164113,6 +164135,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T19:46:27Z",
+    "gold": 2178779,
+    "elixir": 2149358,
+    "darkElixir": 12059,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -171333,6 +171366,28 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T19:45:06Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T19:48:13Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 165,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -283202,7 +283257,7 @@
  {
   "tag": "#R2G9CCGY2",
   "name": "Mahdi",
-  "clan": "毛囊的世界 SJL",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -292402,7 +292457,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "الاصدقاء",
+  "clan": "friends",
   "th": 15,
   "entries": [
    {
