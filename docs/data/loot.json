@@ -72145,6 +72145,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T12:31:59Z",
+    "gold": 855495,
+    "elixir": 866411,
+    "darkElixir": 11128,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -121101,7 +121112,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "Narendra Modi",
+  "clan": "BURNING FLAMES",
   "th": 19,
   "entries": [
    {
@@ -131590,6 +131601,61 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 11
+   },
+   {
+    "time": "2027-01-01T12:28:56Z",
+    "gold": 141113,
+    "elixir": 9596,
+    "darkElixir": 0,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
+   },
+   {
+    "time": "2027-01-01T12:29:56Z",
+    "gold": 121921,
+    "elixir": 58556,
+    "darkElixir": 2462,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2027-01-01T12:30:56Z",
+    "gold": 0,
+    "elixir": 35568,
+    "darkElixir": 0,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
+   },
+   {
+    "time": "2027-01-01T12:31:55Z",
+    "gold": 51394,
+    "elixir": 112942,
+    "darkElixir": 3948,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2027-01-01T12:32:55Z",
+    "gold": 265789,
+    "elixir": 405035,
+    "darkElixir": 0,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
    }
   ]
  },
@@ -219329,6 +219395,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2027-01-01T12:29:36Z",
+    "gold": 498418,
+    "elixir": 116592,
+    "darkElixir": 1656,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2027-01-01T12:30:30Z",
+    "gold": 638737,
+    "elixir": 804207,
+    "darkElixir": 7631,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 93
+   },
+   {
+    "time": "2027-01-01T12:31:24Z",
+    "gold": 550345,
+    "elixir": 568097,
+    "darkElixir": 5255,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T12:32:49Z",
+    "gold": 854999,
+    "elixir": 236743,
+    "darkElixir": 11681,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
    }
   ]
  },
@@ -282435,7 +282545,7 @@
  {
   "tag": "#P8P90YG0P",
   "name": "Tehseen",
-  "clan": "Rise Of Kings",
+  "clan": "",
   "th": 15,
   "entries": [
    {
