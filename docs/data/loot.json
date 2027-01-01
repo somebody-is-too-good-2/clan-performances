@@ -192083,6 +192083,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2027-01-01T07:19:02Z",
+    "gold": 766710,
+    "elixir": 566951,
+    "darkElixir": 3739,
+    "battleTime": 50,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 46
+   },
+   {
+    "time": "2027-01-01T07:19:41Z",
+    "gold": 488748,
+    "elixir": 642807,
+    "darkElixir": 8969,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 24
+   },
+   {
+    "time": "2027-01-01T07:20:31Z",
+    "gold": 90625,
+    "elixir": 838685,
+    "darkElixir": 3297,
+    "battleTime": 34,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 23
+   },
+   {
+    "time": "2027-01-01T07:21:59Z",
+    "gold": 636646,
+    "elixir": 647382,
+    "darkElixir": 838,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
@@ -241648,28 +241692,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-11-30T07:19:40Z",
-    "gold": 1001937,
-    "elixir": 812756,
-    "darkElixir": 6100,
-    "battleTime": 82,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-30T07:21:30Z",
-    "gold": 255061,
-    "elixir": 98631,
-    "darkElixir": 5373,
-    "battleTime": 87,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T09:05:19Z",
     "gold": 1836331,
     "elixir": 1838577,
@@ -279549,6 +279571,17 @@
     "elixir": 1012000,
     "darkElixir": 10240,
     "battleTime": 127,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T07:18:54Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 120,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
