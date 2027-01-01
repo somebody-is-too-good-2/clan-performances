@@ -60075,6 +60075,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 95
+   },
+   {
+    "time": "2027-01-01T06:05:54Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -109964,6 +109975,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T06:02:27Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 175,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T06:06:03Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 6214,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
@@ -149159,7 +149192,7 @@
  {
   "tag": "#LVP8RPUYG",
   "name": "$AcE DeViL¥",
-  "clan": "invite me",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -230554,6 +230587,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 61
+   },
+   {
+    "time": "2027-01-01T06:03:01Z",
+    "gold": 619364,
+    "elixir": 760796,
+    "darkElixir": 677,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T06:04:08Z",
+    "gold": 946100,
+    "elixir": 553907,
+    "darkElixir": 4118,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2027-01-01T06:05:21Z",
+    "gold": 1097102,
+    "elixir": 856337,
+    "darkElixir": 6597,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-01T06:07:07Z",
+    "gold": 876929,
+    "elixir": 1378566,
+    "darkElixir": 8882,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
