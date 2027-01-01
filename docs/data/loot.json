@@ -47428,6 +47428,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2027-01-01T11:08:16Z",
+    "gold": 391408,
+    "elixir": 125924,
+    "darkElixir": 902,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2027-01-01T11:09:25Z",
+    "gold": 649442,
+    "elixir": 442805,
+    "darkElixir": 6238,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
    }
   ]
  },
@@ -130446,6 +130468,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 16
+   },
+   {
+    "time": "2027-01-01T11:07:43Z",
+    "gold": 316666,
+    "elixir": 0,
+    "darkElixir": 1707,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2027-01-01T11:08:49Z",
+    "gold": 75335,
+    "elixir": 116754,
+    "darkElixir": 2683,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2027-01-01T11:09:48Z",
+    "gold": 107075,
+    "elixir": 174739,
+    "darkElixir": 4879,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
    }
   ]
  },
@@ -217778,6 +217833,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2027-01-01T11:07:32Z",
+    "gold": 514459,
+    "elixir": 670509,
+    "darkElixir": 2933,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2027-01-01T11:08:13Z",
+    "gold": 516953,
+    "elixir": 495637,
+    "darkElixir": 5285,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2027-01-01T11:09:20Z",
+    "gold": 536817,
+    "elixir": 537129,
+    "darkElixir": 5514,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
    }
   ]
  },
@@ -248025,7 +248113,7 @@
  {
   "tag": "#R2J2QGRY0",
   "name": "MohammaD",
-  "clan": "Amo0ol",
+  "clan": "",
   "th": 16,
   "entries": [
    {
