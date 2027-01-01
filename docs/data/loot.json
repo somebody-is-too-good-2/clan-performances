@@ -203740,6 +203740,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T21:07:10Z",
+    "gold": 409887,
+    "elixir": 281873,
+    "darkElixir": 15020,
+    "battleTime": 146,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -211937,7 +211948,7 @@
  {
   "tag": "#QPLJP202R",
   "name": "Ｍ⭐ Ｋ⭐ Ｎ Ｙｕｓｕｆｉ⭐",
-  "clan": "",
+  "clan": "Kayı Alpleri",
   "th": 17,
   "entries": [
    {
@@ -282807,6 +282818,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T21:03:52Z",
+    "gold": 1183283,
+    "elixir": 807662,
+    "darkElixir": 10439,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
