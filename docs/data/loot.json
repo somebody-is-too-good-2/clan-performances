@@ -176621,7 +176621,7 @@
  {
   "tag": "#GGGRG0PJJ",
   "name": "Zephirax × 永龍",
-  "clan": "TEST1",
+  "clan": "EverWarLeague™",
   "th": 18,
   "entries": [
    {
@@ -231368,6 +231368,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2027-01-01T06:47:15Z",
+    "gold": 1158811,
+    "elixir": 2107571,
+    "darkElixir": 12931,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2027-01-01T06:48:34Z",
+    "gold": 1015995,
+    "elixir": 990417,
+    "darkElixir": 9040,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T06:49:33Z",
+    "gold": 589430,
+    "elixir": 875479,
+    "darkElixir": 9750,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
