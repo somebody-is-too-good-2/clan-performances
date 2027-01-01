@@ -58967,6 +58967,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T10:15:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 165,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -130414,6 +130425,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 16
+   },
+   {
+    "time": "2027-01-01T10:14:40Z",
+    "gold": 187158,
+    "elixir": 0,
+    "darkElixir": 1841,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
    }
   ]
  },
@@ -158871,7 +158893,7 @@
  {
   "tag": "#PUQ2JQCGQ",
   "name": "HIMANSHU",
-  "clan": "The shield",
+  "clan": "Vish n Delish",
   "th": 18,
   "entries": [
    {
@@ -217001,6 +217023,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2027-01-01T10:15:16Z",
+    "gold": 1474217,
+    "elixir": 1117175,
+    "darkElixir": 12656,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2027-01-01T10:16:06Z",
+    "gold": 836223,
+    "elixir": 1261804,
+    "darkElixir": 8495,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2027-01-01T10:16:46Z",
+    "gold": 918066,
+    "elixir": 521334,
+    "darkElixir": 756,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
    }
   ]
  },
