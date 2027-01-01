@@ -98,7 +98,7 @@
  {
   "tag": "#8CUCYG9",
   "name": "/Sam\\",
-  "clan": "angry birds",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -99369,7 +99369,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "Kings of WAR",
   "th": 19,
   "entries": [
    {
@@ -200882,7 +200882,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "سيوف الله",
+  "clan": "حرب",
   "th": 17,
   "entries": [
    {
@@ -209194,6 +209194,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2027-01-01T15:27:11Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -255880,7 +255891,7 @@
  {
   "tag": "#Q2YLV2ULJ",
   "name": "RED DEAD",
-  "clan": "REQ",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -263788,7 +263799,7 @@
  {
   "tag": "#2VPUR28LU",
   "name": "۞سجاد۩۩مغاوير۞",
-  "clan": "عالم الانمي",
+  "clan": "انا عراقي",
   "th": 16,
   "entries": [
    {
@@ -267143,7 +267154,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "",
+  "clan": "Reaper crew",
   "th": 16,
   "entries": [
    {
@@ -287681,28 +287692,6 @@
   "th": 15,
   "entries": [
    {
-    "time": "2026-11-30T15:23:54Z",
-    "gold": 304143,
-    "elixir": 483379,
-    "darkElixir": 1752,
-    "battleTime": 69,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-11-30T15:27:10Z",
-    "gold": 779763,
-    "elixir": 1551569,
-    "darkElixir": 11652,
-    "battleTime": 100,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-30T15:28:52Z",
     "gold": 310628,
     "elixir": 772509,
@@ -290433,6 +290422,28 @@
     "elixir": 829731,
     "darkElixir": 7147,
     "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T15:23:03Z",
+    "gold": 1220211,
+    "elixir": 1354792,
+    "darkElixir": 9432,
+    "battleTime": 86,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T15:25:25Z",
+    "gold": 897847,
+    "elixir": 887730,
+    "darkElixir": 9176,
+    "battleTime": 102,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
