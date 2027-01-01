@@ -2,7 +2,7 @@
  {
   "tag": "#L90VRUR90",
   "name": "$@$tia",
-  "clan": "ramah sentosa",
+  "clan": "Rembang City",
   "th": 19,
   "entries": [
    {
@@ -119528,6 +119528,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 72
+   },
+   {
+    "time": "2027-01-01T01:41:46Z",
+    "gold": 498492,
+    "elixir": 469956,
+    "darkElixir": 6860,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-01T01:42:22Z",
+    "gold": 413914,
+    "elixir": 408847,
+    "darkElixir": 11364,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 62
    }
   ]
  },
@@ -227430,6 +227452,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2027-01-01T01:37:59Z",
+    "gold": 1159982,
+    "elixir": 680485,
+    "darkElixir": 8691,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 56
+   },
+   {
+    "time": "2027-01-01T01:39:17Z",
+    "gold": 570546,
+    "elixir": 413794,
+    "darkElixir": 2064,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-01T01:40:41Z",
+    "gold": 1433107,
+    "elixir": 987534,
+    "darkElixir": 5535,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-01T01:42:08Z",
+    "gold": 1140027,
+    "elixir": 816724,
+    "darkElixir": 3214,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -247668,7 +247734,7 @@
  {
   "tag": "#P2JP9JGLQ",
   "name": "Sonu the Great",
-  "clan": "CORONA",
+  "clan": "LEGENDS",
   "th": 16,
   "entries": [
    {
