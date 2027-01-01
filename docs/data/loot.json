@@ -99468,7 +99468,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "CoC Fighters",
+  "clan": "THE SHADOW",
   "th": 19,
   "entries": [
    {
@@ -121342,6 +121342,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 63
+   },
+   {
+    "time": "2027-01-01T16:03:55Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 151,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -121989,7 +122000,7 @@
  {
   "tag": "#88Y9PY0RG",
   "name": "Reigns",
-  "clan": "FRIENDS",
+  "clan": "BENCH GANG COC",
   "th": 19,
   "entries": [
    {
@@ -211660,7 +211671,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "D R A G O N",
+  "clan": "Brosmaverick",
   "th": 16,
   "entries": [
    {
@@ -221317,6 +221328,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 99
+   },
+   {
+    "time": "2027-01-01T16:02:37Z",
+    "gold": 1189026,
+    "elixir": 960012,
+    "darkElixir": 6218,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2027-01-01T16:03:15Z",
+    "gold": 676894,
+    "elixir": 674146,
+    "darkElixir": 5920,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2027-01-01T16:03:49Z",
+    "gold": 308019,
+    "elixir": 367815,
+    "darkElixir": 2602,
+    "battleTime": 21,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
+   },
+   {
+    "time": "2027-01-01T16:04:53Z",
+    "gold": 717916,
+    "elixir": 720981,
+    "darkElixir": 4521,
+    "battleTime": 26,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 79
    }
   ]
  },
