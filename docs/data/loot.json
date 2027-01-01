@@ -17624,6 +17624,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T02:57:33Z",
+    "gold": 1035000,
+    "elixir": 940935,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2027-01-01T03:00:57Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 136,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -167141,7 +167163,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Die Hard Allies",
+  "clan": "CWL",
   "th": 18,
   "entries": [
    {
@@ -182783,17 +182805,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-30T03:01:32Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 145,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-11-30T03:08:13Z",
     "gold": 1023000,
