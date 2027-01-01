@@ -60473,7 +60473,7 @@
  {
   "tag": "#9GYP8VLPV",
   "name": "GF^KEVAL...™",
-  "clan": "Gang of Gujrat",
+  "clan": "GUARDIANS",
   "th": 19,
   "entries": [
    {
@@ -65736,7 +65736,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "Narendra Modi",
+  "clan": "",
   "th": 19,
   "entries": [
    {
@@ -67633,7 +67633,7 @@
  {
   "tag": "#2LQP9082P",
   "name": "HWD",
-  "clan": "best clan",
+  "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
    {
@@ -72119,6 +72119,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 135,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T12:18:32Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T12:21:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 146,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -121079,7 +121101,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BURNING FLAMES",
+  "clan": "Narendra Modi",
   "th": 19,
   "entries": [
    {
@@ -131513,6 +131535,61 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 14
+   },
+   {
+    "time": "2027-01-01T12:23:58Z",
+    "gold": 213336,
+    "elixir": 324101,
+    "darkElixir": 431,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
+   },
+   {
+    "time": "2027-01-01T12:24:58Z",
+    "gold": 132272,
+    "elixir": 113168,
+    "darkElixir": 2500,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 10
+   },
+   {
+    "time": "2027-01-01T12:25:57Z",
+    "gold": 149843,
+    "elixir": 1027,
+    "darkElixir": 1974,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 9
+   },
+   {
+    "time": "2027-01-01T12:26:56Z",
+    "gold": 78424,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 3
+   },
+   {
+    "time": "2027-01-01T12:27:56Z",
+    "gold": 29540,
+    "elixir": 29540,
+    "darkElixir": 1585,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
    }
   ]
  },
@@ -193485,17 +193562,6 @@
   "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-11-30T12:28:08Z",
-    "gold": 587149,
-    "elixir": 552188,
-    "darkElixir": 6583,
-    "battleTime": 93,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-10T09:00:31Z",
     "gold": 928785,
@@ -299974,7 +300040,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "Phenomenal Crew",
+  "clan": "111",
   "th": 11,
   "entries": []
  },
