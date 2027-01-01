@@ -121733,7 +121733,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "SL Kingdom ×͜×™",
+  "clan": "Kingdom 【×͜×】 2",
   "th": 19,
   "entries": [
    {
@@ -183351,7 +183351,7 @@
  {
   "tag": "#GCY8JPU8L",
   "name": "Dark God 2",
-  "clan": "Band of Reapers",
+  "clan": "THE WARRIOR",
   "th": 17,
   "entries": [
    {
@@ -201192,7 +201192,7 @@
  {
   "tag": "#2R9JLPL9Y",
   "name": "TEGH THE GREAT",
-  "clan": "THE WARRIOR",
+  "clan": "Band of Reapers",
   "th": 17,
   "entries": [
    {
@@ -215719,6 +215719,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T18:34:52Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
    }
   ]
  },
@@ -218042,7 +218053,7 @@
  {
   "tag": "#Q0LV0LCVP",
   "name": "benyamin",
-  "clan": "دوستان موندگار",
+  "clan": "GODS OF OLYMPUS",
   "th": 16,
   "entries": [
    {
@@ -277812,6 +277823,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2027-01-01T18:36:36Z",
+    "gold": 306023,
+    "elixir": 413939,
+    "darkElixir": 323,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2027-01-01T18:37:02Z",
+    "gold": 527318,
+    "elixir": 496687,
+    "darkElixir": 3699,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -280448,7 +280481,7 @@
  {
   "tag": "#R2JJ0JP9G",
   "name": "Iskimaka Dorara",
-  "clan": "",
+  "clan": "THE WARRIOR",
   "th": 15,
   "entries": [
    {
@@ -281396,6 +281429,28 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 5
+   },
+   {
+    "time": "2027-01-01T17:58:40Z",
+    "gold": 10650,
+    "elixir": 129003,
+    "darkElixir": 96,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 40
+   },
+   {
+    "time": "2027-01-01T18:00:45Z",
+    "gold": 379575,
+    "elixir": 731147,
+    "darkElixir": 3125,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -286119,7 +286174,7 @@
  {
   "tag": "#P8P90YG0P",
   "name": "Tehseen",
-  "clan": "",
+  "clan": "FRIENDS BOND",
   "th": 15,
   "entries": [
    {
