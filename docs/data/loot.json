@@ -113046,7 +113046,7 @@
  {
   "tag": "#2Q0QYYGGL",
   "name": "Praz",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -174458,6 +174458,39 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 5
+   },
+   {
+    "time": "2027-01-01T16:12:08Z",
+    "gold": 344,
+    "elixir": 20358,
+    "darkElixir": 429,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
+   },
+   {
+    "time": "2027-01-01T16:12:29Z",
+    "gold": 121571,
+    "elixir": 0,
+    "darkElixir": 557,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 6
+   },
+   {
+    "time": "2027-01-01T16:12:42Z",
+    "gold": 66991,
+    "elixir": 72476,
+    "darkElixir": 1437,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 5
    }
   ]
  },
@@ -221548,6 +221581,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 91
+   },
+   {
+    "time": "2027-01-01T16:12:15Z",
+    "gold": 403880,
+    "elixir": 687150,
+    "darkElixir": 4896,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2027-01-01T16:12:53Z",
+    "gold": 722933,
+    "elixir": 742055,
+    "darkElixir": 6321,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2027-01-01T16:13:48Z",
+    "gold": 1060728,
+    "elixir": 745826,
+    "darkElixir": 13941,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2027-01-01T16:14:25Z",
+    "gold": 1052830,
+    "elixir": 862147,
+    "darkElixir": 8374,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2027-01-01T16:15:29Z",
+    "gold": 1340995,
+    "elixir": 1049978,
+    "darkElixir": 926,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
@@ -281245,7 +281333,7 @@
  {
   "tag": "#R9YLCUV08",
   "name": "Mini Chris.",
-  "clan": "LEGION DIVINA!!",
+  "clan": "",
   "th": 15,
   "entries": [
    {
