@@ -2289,7 +2289,7 @@
  {
   "tag": "#29LGJLPPP",
   "name": "Adønis",
-  "clan": "SuperNova's",
+  "clan": "Lightborn",
   "th": 19,
   "entries": [
    {
@@ -169685,7 +169685,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Reaper Crew",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -171326,6 +171326,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2027-01-01T20:10:29Z",
+    "gold": 1025000,
+    "elixir": 1002123,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 98
    }
   ]
  },
@@ -189930,7 +189941,7 @@
  {
   "tag": "#Y9LG9GLVL",
   "name": "Ishtiaq Bro",
-  "clan": "THE WARRIOR",
+  "clan": "Band of Reapers",
   "th": 17,
   "entries": [
    {
