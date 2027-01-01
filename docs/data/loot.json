@@ -123321,17 +123321,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-30T04:47:01Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-11-30T04:49:52Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -129475,6 +129464,17 @@
     "elixir": 94177,
     "darkElixir": 10151,
     "battleTime": 113,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T04:46:37Z",
+    "gold": 2198763,
+    "elixir": 2222210,
+    "darkElixir": 5675,
+    "battleTime": 84,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -166950,7 +166950,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "TripinTriple",
+  "clan": "Iran War",
   "th": 18,
   "entries": [
    {
@@ -229872,6 +229872,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 59
+   },
+   {
+    "time": "2027-01-01T04:47:02Z",
+    "gold": 1439915,
+    "elixir": 883240,
+    "darkElixir": 4879,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T04:48:18Z",
+    "gold": 1022809,
+    "elixir": 1188853,
+    "darkElixir": 11244,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 63
    }
   ]
  },
