@@ -130292,6 +130292,72 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 25
+   },
+   {
+    "time": "2027-01-01T10:56:59Z",
+    "gold": 0,
+    "elixir": 14218,
+    "darkElixir": 0,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
+   },
+   {
+    "time": "2027-01-01T10:57:57Z",
+    "gold": 116285,
+    "elixir": 226528,
+    "darkElixir": 340,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
+   },
+   {
+    "time": "2027-01-01T10:58:56Z",
+    "gold": 572901,
+    "elixir": 36992,
+    "darkElixir": 1277,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
+   },
+   {
+    "time": "2027-01-01T10:59:55Z",
+    "gold": 305310,
+    "elixir": 258732,
+    "darkElixir": 2730,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 23
+   },
+   {
+    "time": "2027-01-01T11:00:53Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 2659,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
+   },
+   {
+    "time": "2027-01-01T11:01:52Z",
+    "gold": 197592,
+    "elixir": 112483,
+    "darkElixir": 0,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 18
    }
   ]
  },
@@ -202536,7 +202602,7 @@
  {
   "tag": "#QYVQYG2YR",
   "name": "Abdul malik",
-  "clan": "مملكة الاصدقاء",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -217503,6 +217569,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2027-01-01T10:56:41Z",
+    "gold": 345252,
+    "elixir": 152346,
+    "darkElixir": 1039,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2027-01-01T10:57:05Z",
+    "gold": 876282,
+    "elixir": 912280,
+    "darkElixir": 7395,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2027-01-01T10:57:25Z",
+    "gold": 156338,
+    "elixir": 241158,
+    "darkElixir": 2510,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2027-01-01T11:02:26Z",
+    "gold": 119778,
+    "elixir": 105379,
+    "darkElixir": 1396,
+    "battleTime": 7,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2027-01-01T11:02:46Z",
+    "gold": 541327,
+    "elixir": 510121,
+    "darkElixir": 3369,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -283238,7 +283359,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "Family’s",
+  "clan": "الكهف المظلم",
   "th": 15,
   "entries": [
    {
