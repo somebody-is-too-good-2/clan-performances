@@ -6055,6 +6055,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T09:59:38Z",
+    "gold": 1462135,
+    "elixir": 1366812,
+    "darkElixir": 6791,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 87
    }
   ]
  },
@@ -15315,17 +15326,6 @@
   "clan": "Reaper Crew",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-30T09:59:36Z",
-    "gold": 2108516,
-    "elixir": 823553,
-    "darkElixir": 12155,
-    "battleTime": 47,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 76
-   },
    {
     "time": "2026-12-02T14:28:28Z",
     "gold": 828569,
@@ -66034,7 +66034,7 @@
  {
   "tag": "#LPG2JCGJR",
   "name": "HIND⚡RAVI⚡",
-  "clan": "BLOOD RIDERS",
+  "clan": "Narendra modi",
   "th": 19,
   "entries": [
    {
@@ -196851,7 +196851,7 @@
  {
   "tag": "#QUVJYLPCL",
   "name": "ɪᴛᴀᴄʜɪ ᴜᴄʜɪʜᴀ",
-  "clan": "Req & go",
+  "clan": "REQ",
   "th": 17,
   "entries": [
    {
@@ -216770,6 +216770,94 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 57
+   },
+   {
+    "time": "2027-01-01T09:56:28Z",
+    "gold": 597739,
+    "elixir": 554344,
+    "darkElixir": 5671,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2027-01-01T09:57:11Z",
+    "gold": 158889,
+    "elixir": 14717,
+    "darkElixir": 467,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2027-01-01T09:58:33Z",
+    "gold": 238255,
+    "elixir": 449846,
+    "darkElixir": 3783,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 76
+   },
+   {
+    "time": "2027-01-01T09:59:01Z",
+    "gold": 606002,
+    "elixir": 772273,
+    "darkElixir": 1209,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2027-01-01T09:59:29Z",
+    "gold": 437662,
+    "elixir": 417606,
+    "darkElixir": 6392,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2027-01-01T10:00:01Z",
+    "gold": 667022,
+    "elixir": 298106,
+    "darkElixir": 13269,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2027-01-01T10:00:31Z",
+    "gold": 411960,
+    "elixir": 837072,
+    "darkElixir": 6695,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2027-01-01T10:02:09Z",
+    "gold": 461021,
+    "elixir": 530592,
+    "darkElixir": 5365,
+    "battleTime": 10,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
