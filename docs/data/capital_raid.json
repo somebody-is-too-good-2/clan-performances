@@ -4462,6 +4462,19 @@
   "seasonId": "2027-01-01T07:00:00Z",
   "seasonStart": "2027-01-01T07:00:00Z",
   "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "EK THA PRO",
+  "tag": "#LC9LLVCRJ",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 10363,
+  "avgLoot": 5181.5
+ },
+ {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
   "clanTag": "#2G9J22R0P",
   "name": "Praz",
   "tag": "#2Q0QYYGGL",
@@ -4535,19 +4548,6 @@
   "missed": null,
   "loot": 6449,
   "avgLoot": 1074.8
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "EK THA PRO",
-  "tag": "#LC9LLVCRJ",
-  "attacks": 1,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 6323,
-  "avgLoot": 6323.0
  },
  {
   "seasonId": "2026-11-27T07:00:00Z",
