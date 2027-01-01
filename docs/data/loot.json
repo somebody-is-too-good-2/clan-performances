@@ -6022,6 +6022,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T09:49:21Z",
+    "gold": 2103173,
+    "elixir": 2069260,
+    "darkElixir": 15541,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -130293,6 +130304,17 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 15
+   },
+   {
+    "time": "2027-01-01T09:48:19Z",
+    "gold": 81904,
+    "elixir": 242676,
+    "darkElixir": 1874,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 17
    }
   ]
  },
@@ -196807,7 +196829,7 @@
  {
   "tag": "#QUVJYLPCL",
   "name": "ɪᴛᴀᴄʜɪ ᴜᴄʜɪʜᴀ",
-  "clan": "THUNDER STRIKER",
+  "clan": "REQ",
   "th": 17,
   "entries": [
    {
@@ -216682,6 +216704,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2027-01-01T09:47:32Z",
+    "gold": 484762,
+    "elixir": 412492,
+    "darkElixir": 4518,
+    "battleTime": 9,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
+   },
+   {
+    "time": "2027-01-01T09:48:05Z",
+    "gold": 422164,
+    "elixir": 354312,
+    "darkElixir": 3869,
+    "battleTime": 14,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 60
+   },
+   {
+    "time": "2027-01-01T09:48:43Z",
+    "gold": 1173533,
+    "elixir": 363240,
+    "darkElixir": 4177,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
