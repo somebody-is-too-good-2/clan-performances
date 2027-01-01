@@ -17613,6 +17613,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 93
+   },
+   {
+    "time": "2027-01-01T02:50:42Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 158,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -228706,6 +228717,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2027-01-01T02:49:26Z",
+    "gold": 740914,
+    "elixir": 552970,
+    "darkElixir": 4515,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
+   },
+   {
+    "time": "2027-01-01T02:50:20Z",
+    "gold": 654089,
+    "elixir": 570022,
+    "darkElixir": 11219,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-01T02:51:29Z",
+    "gold": 651542,
+    "elixir": 775887,
+    "darkElixir": 1089,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 62
+   },
+   {
+    "time": "2027-01-01T02:52:32Z",
+    "gold": 1119413,
+    "elixir": 949267,
+    "darkElixir": 12706,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -237209,7 +237264,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "Abki bar modiji",
+  "clan": "",
   "th": 16,
   "entries": [
    {
