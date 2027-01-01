@@ -106082,7 +106082,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "CG TITANS",
   "th": 19,
   "entries": [
    {
@@ -155740,6 +155740,17 @@
     "elixir": 1025000,
     "darkElixir": 10320,
     "battleTime": 140,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T08:56:06Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 157,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
