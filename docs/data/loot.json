@@ -60141,6 +60141,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T06:23:57Z",
+    "gold": 828000,
+    "elixir": 655575,
+    "darkElixir": 8280,
+    "battleTime": 167,
+    "league": "",
+    "battleType": "legend",
+    "stars": 1,
+    "destruction": 86
+   },
+   {
+    "time": "2027-01-01T06:26:43Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 141,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -110092,6 +110114,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 177,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T06:24:30Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 171,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -230928,6 +230961,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 69
+   },
+   {
+    "time": "2027-01-01T06:22:53Z",
+    "gold": 1048505,
+    "elixir": 608149,
+    "darkElixir": 6910,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 75
+   },
+   {
+    "time": "2027-01-01T06:24:17Z",
+    "gold": 1111377,
+    "elixir": 728355,
+    "darkElixir": 10429,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
+   },
+   {
+    "time": "2027-01-01T06:25:36Z",
+    "gold": 1736020,
+    "elixir": 1719172,
+    "darkElixir": 10988,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
    }
   ]
  },
@@ -262361,7 +262427,7 @@
  {
   "tag": "#LV2GYQJG0",
   "name": "꧁༒☬ᶜᴿᴬᶻᵞ®☬༒꧂",
-  "clan": "YouveBeenMaimed",
+  "clan": "ТЧК",
   "th": 16,
   "entries": [
    {
