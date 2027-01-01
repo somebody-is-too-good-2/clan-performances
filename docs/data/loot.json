@@ -72255,6 +72255,39 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T12:42:39Z",
+    "gold": 1190115,
+    "elixir": 533253,
+    "darkElixir": 8526,
+    "battleTime": 64,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2027-01-01T12:43:41Z",
+    "gold": 465814,
+    "elixir": 758341,
+    "darkElixir": 5399,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T12:45:38Z",
+    "gold": 2087290,
+    "elixir": 2074204,
+    "darkElixir": 13407,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
@@ -131854,6 +131887,61 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 3
+   },
+   {
+    "time": "2027-01-01T12:41:55Z",
+    "gold": 152022,
+    "elixir": 59858,
+    "darkElixir": 0,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
+   },
+   {
+    "time": "2027-01-01T12:42:56Z",
+    "gold": 96763,
+    "elixir": 99665,
+    "darkElixir": 1292,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 13
+   },
+   {
+    "time": "2027-01-01T12:43:56Z",
+    "gold": 8203,
+    "elixir": 78034,
+    "darkElixir": 428,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
+   },
+   {
+    "time": "2027-01-01T12:44:55Z",
+    "gold": 7698,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 1,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 8
+   },
+   {
+    "time": "2027-01-01T12:45:55Z",
+    "gold": 90694,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 0,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 9
    }
   ]
  },
@@ -282765,7 +282853,7 @@
  {
   "tag": "#P8P90YG0P",
   "name": "Tehseen",
-  "clan": "JAMAICA EMPIRE",
+  "clan": "Wickite",
   "th": 15,
   "entries": [
    {
