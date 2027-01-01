@@ -2262,6 +2262,19 @@
   "avgLoot": 4577.0
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "I N F E R N O",
+  "tag": "#2UY0YR2YG",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 27423,
+  "avgLoot": 4570.5
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -4262,19 +4275,6 @@
   "missed": 0,
   "loot": 18516,
   "avgLoot": 3086.0
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "I N F E R N O",
-  "tag": "#2UY0YR2YG",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18443,
-  "avgLoot": 4610.8
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
