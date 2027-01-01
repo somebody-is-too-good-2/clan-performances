@@ -171387,7 +171387,7 @@
  {
   "tag": "#G9CGVY2JU",
   "name": "Necross",
-  "clan": "Iran War",
+  "clan": "TripinTriple",
   "th": 18,
   "entries": [
    {
@@ -212176,7 +212176,7 @@
  {
   "tag": "#LV2VLG020",
   "name": "999spark",
-  "clan": "Band of Reapers",
+  "clan": "ON A BREAK",
   "th": 16,
   "entries": [
    {
@@ -248819,7 +248819,7 @@
  {
   "tag": "#82PL82QQ0",
   "name": "khamees864",
-  "clan": "ملوك الحروب ☠️",
+  "clan": "上升 ♥️芝麻",
   "th": 16,
   "entries": [
    {
@@ -284007,6 +284007,17 @@
     "battleTime": 136,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T21:25:04Z",
+    "gold": 966661,
+    "elixir": 264759,
+    "darkElixir": 4576,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
