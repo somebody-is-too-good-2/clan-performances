@@ -95328,6 +95328,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2027-01-01T07:07:03Z",
+    "gold": 867127,
+    "elixir": 1560946,
+    "darkElixir": 9895,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-01T07:07:33Z",
+    "gold": 650181,
+    "elixir": 615838,
+    "darkElixir": 9184,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
+   },
+   {
+    "time": "2027-01-01T07:08:18Z",
+    "gold": 1570504,
+    "elixir": 644798,
+    "darkElixir": 9750,
+    "battleTime": 32,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
+   },
+   {
+    "time": "2027-01-01T07:09:56Z",
+    "gold": 156196,
+    "elixir": 280837,
+    "darkElixir": 2534,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2027-01-01T07:10:54Z",
+    "gold": 512003,
+    "elixir": 504174,
+    "darkElixir": 5057,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 95
+   },
+   {
+    "time": "2027-01-01T07:11:51Z",
+    "gold": 1888667,
+    "elixir": 784415,
+    "darkElixir": 10968,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 97
    }
   ]
  },
@@ -231621,6 +231687,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 82
+   },
+   {
+    "time": "2027-01-01T07:07:45Z",
+    "gold": 843370,
+    "elixir": 861352,
+    "darkElixir": 9888,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
+   },
+   {
+    "time": "2027-01-01T07:08:43Z",
+    "gold": 1818641,
+    "elixir": 1418410,
+    "darkElixir": 2431,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-01T07:09:42Z",
+    "gold": 819436,
+    "elixir": 822824,
+    "darkElixir": 5872,
+    "battleTime": 35,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 85
    }
   ]
  },
@@ -259042,7 +259141,7 @@
  {
   "tag": "#GGCU2RYVR",
   "name": "Ⓙⓞⓚⓔⓡ",
-  "clan": "BALOOCH",
+  "clan": "آریاییهای متمدن",
   "th": 16,
   "entries": [
    {
@@ -279318,6 +279417,28 @@
     "elixir": 1012000,
     "darkElixir": 10240,
     "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T07:08:51Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T07:11:38Z",
+    "gold": 1012000,
+    "elixir": 1012000,
+    "darkElixir": 10240,
+    "battleTime": 159,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
