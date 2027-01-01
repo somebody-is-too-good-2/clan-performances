@@ -24446,6 +24446,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2027-01-01T00:52:16Z",
+    "gold": 615259,
+    "elixir": 578868,
+    "darkElixir": 2550,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2027-01-01T00:52:36Z",
+    "gold": 319245,
+    "elixir": 1247689,
+    "darkElixir": 12257,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
+   },
+   {
+    "time": "2027-01-01T00:53:03Z",
+    "gold": 1671230,
+    "elixir": 1638838,
+    "darkElixir": 11209,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
    }
   ]
  },
@@ -121890,7 +121923,7 @@
  {
   "tag": "#QGR0RC828",
   "name": "SkW So",
-  "clan": "",
+  "clan": "Silent army",
   "th": 19,
   "entries": [
    {
@@ -226880,6 +226913,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2027-01-01T00:52:42Z",
+    "gold": 1187395,
+    "elixir": 916354,
+    "darkElixir": 6483,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-01T00:53:55Z",
+    "gold": 993668,
+    "elixir": 1807612,
+    "darkElixir": 6048,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T00:54:59Z",
+    "gold": 1450684,
+    "elixir": 1426015,
+    "darkElixir": 6439,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
