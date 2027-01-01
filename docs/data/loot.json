@@ -53765,6 +53765,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 50
+   },
+   {
+    "time": "2027-01-01T13:17:02Z",
+    "gold": 116106,
+    "elixir": 242804,
+    "darkElixir": 3008,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
    }
   ]
  },
@@ -152933,6 +152944,61 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2027-01-01T13:12:22Z",
+    "gold": 948533,
+    "elixir": 972508,
+    "darkElixir": 7780,
+    "battleTime": 37,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
+   },
+   {
+    "time": "2027-01-01T13:13:23Z",
+    "gold": 189502,
+    "elixir": 1160167,
+    "darkElixir": 7353,
+    "battleTime": 31,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 59
+   },
+   {
+    "time": "2027-01-01T13:14:28Z",
+    "gold": 164129,
+    "elixir": 115356,
+    "darkElixir": 7290,
+    "battleTime": 24,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2027-01-01T13:16:11Z",
+    "gold": 849549,
+    "elixir": 716131,
+    "darkElixir": 5048,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T13:16:57Z",
+    "gold": 1285727,
+    "elixir": 1285679,
+    "darkElixir": 10583,
+    "battleTime": 28,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -240373,7 +240439,7 @@
  {
   "tag": "#UL8CPVLY",
   "name": "Indrathereal",
-  "clan": "ffffffcgh",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -282225,7 +282291,7 @@
  {
   "tag": "#YRGPU220J",
   "name": "SARSILMAZ",
-  "clan": "BeNiM MeKaNıM!",
+  "clan": "STAR WARS",
   "th": 15,
   "entries": [
    {
