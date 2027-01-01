@@ -229674,6 +229674,50 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 83
+   },
+   {
+    "time": "2027-01-01T04:22:23Z",
+    "gold": 1568375,
+    "elixir": 601921,
+    "darkElixir": 9899,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-01T04:23:29Z",
+    "gold": 410658,
+    "elixir": 683948,
+    "darkElixir": 5745,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2027-01-01T04:24:26Z",
+    "gold": 777480,
+    "elixir": 1117089,
+    "darkElixir": 5663,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T04:25:47Z",
+    "gold": 1185175,
+    "elixir": 1222117,
+    "darkElixir": 9378,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -240577,6 +240621,17 @@
     "battleTime": 76,
     "league": "",
     "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T04:25:56Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "ranked",
     "stars": 3,
     "destruction": 100
    }
@@ -278798,7 +278853,7 @@
  {
   "tag": "#GPQVQPQJ9",
   "name": "ســبـ۶ــٰاوي",
-  "clan": "Vanguard",
+  "clan": "Silver Horde",
   "th": 15,
   "entries": [
    {
