@@ -169696,7 +169696,7 @@
  {
   "tag": "#LVU2UGCVR",
   "name": "Muhfli Pakoda",
-  "clan": "Syndicate",
+  "clan": "Reaper Crew",
   "th": 18,
   "entries": [
    {
@@ -171348,6 +171348,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 98
+   },
+   {
+    "time": "2027-01-01T20:49:07Z",
+    "gold": 1025000,
+    "elixir": 917840,
+    "darkElixir": 10320,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -264202,7 +264213,7 @@
  {
   "tag": "#JVQPGUVV",
   "name": "اللاعب",
-  "clan": "القاهرون X",
+  "clan": "",
   "th": 16,
   "entries": [
    {
