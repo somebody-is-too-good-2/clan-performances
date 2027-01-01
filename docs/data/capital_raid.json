@@ -4303,6 +4303,19 @@
   "avgLoot": 2421.8
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "HWD",
+  "tag": "#2LQP9082P",
+  "attacks": 3,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 13992,
+  "avgLoot": 4664.0
+ },
+ {
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ended",
@@ -4314,19 +4327,6 @@
   "missed": 3,
   "loot": 13634,
   "avgLoot": 4544.7
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "HWD",
-  "tag": "#2LQP9082P",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 11717,
-  "avgLoot": 5858.5
  },
  {
   "seasonId": "2026-12-18T07:00:00Z",

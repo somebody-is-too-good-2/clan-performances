@@ -157899,6 +157899,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2027-01-01T14:06:05Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 160,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -212165,7 +212176,7 @@
  {
   "tag": "#GY9UYUUYQ",
   "name": "Blinne 3.0",
-  "clan": "Reaper Crew",
+  "clan": "Band of Reapers",
   "th": 16,
   "entries": [
    {
