@@ -211959,7 +211959,7 @@
  {
   "tag": "#QPLJP202R",
   "name": "Ｍ⭐ Ｋ⭐ Ｎ Ｙｕｓｕｆｉ⭐",
-  "clan": "",
+  "clan": "M⭐e⭐K⭐a⭐N-6",
   "th": 17,
   "entries": [
    {
@@ -246166,6 +246166,17 @@
     "elixir": 1821339,
     "darkElixir": 8628,
     "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T21:34:22Z",
+    "gold": 312719,
+    "elixir": 1635676,
+    "darkElixir": 10142,
+    "battleTime": 83,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -306336,17 +306347,6 @@
   "clan": "Reaper Two",
   "th": 10,
   "entries": [
-   {
-    "time": "2026-11-30T21:36:40Z",
-    "gold": 318741,
-    "elixir": 243144,
-    "darkElixir": 3487,
-    "battleTime": 115,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-02T00:02:37Z",
     "gold": 811000,
