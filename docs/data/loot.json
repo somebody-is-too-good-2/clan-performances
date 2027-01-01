@@ -127586,6 +127586,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T21:56:33Z",
+    "gold": 1982570,
+    "elixir": 1771438,
+    "darkElixir": 12930,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -214377,7 +214388,7 @@
  {
   "tag": "#LQ0C29JLY",
   "name": "AMIT",
-  "clan": "THE WARRIOR",
+  "clan": "AzN Crew",
   "th": 16,
   "entries": [
    {
