@@ -113458,6 +113458,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T20:40:35Z",
+    "gold": 1501022,
+    "elixir": 1346601,
+    "darkElixir": 12302,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
    }
   ]
  },
@@ -292424,7 +292435,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "...",
+  "clan": "الاصدقاء",
   "th": 15,
   "entries": [
    {
