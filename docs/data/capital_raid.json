@@ -4069,6 +4069,19 @@
   "avgLoot": 3592.5
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Nico²",
+  "tag": "#R8GPQVCG2",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21377,
+  "avgLoot": 3562.8
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
@@ -4418,19 +4431,6 @@
   "missed": 4,
   "loot": 9162,
   "avgLoot": 4581.0
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Nico²",
-  "tag": "#R8GPQVCG2",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 8297,
-  "avgLoot": 2765.7
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",
