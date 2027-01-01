@@ -216840,6 +216840,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2027-01-01T22:28:11Z",
+    "gold": 756406,
+    "elixir": 383450,
+    "darkElixir": 5436,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -277034,7 +277045,7 @@
  {
   "tag": "#GVU2JCP2Q",
   "name": "carbonfin th2",
-  "clan": "THE WARRIOR",
+  "clan": "Freaker Crew",
   "th": 15,
   "entries": [
    {
