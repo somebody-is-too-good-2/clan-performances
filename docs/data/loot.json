@@ -150639,7 +150639,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "The Shire",
+  "clan": "LIGHTNING WAR",
   "th": 19,
   "entries": [
    {
@@ -160806,7 +160806,7 @@
  {
   "tag": "#PUQ2JQCGQ",
   "name": "HIMANSHU",
-  "clan": "Vish n Delish",
+  "clan": "⚔️Don Quixote⚔️",
   "th": 18,
   "entries": [
    {
@@ -208985,6 +208985,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T14:00:48Z",
+    "gold": 1024000,
+    "elixir": 1024000,
+    "darkElixir": 10310,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -286469,7 +286480,7 @@
  {
   "tag": "#YRVPCVUJ2",
   "name": "امـيرالـاحزان",
-  "clan": "DRAGON EMPIRE",
+  "clan": "",
   "th": 15,
   "entries": [
    {
@@ -288691,6 +288702,28 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-01T14:01:08Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 94
+   },
+   {
+    "time": "2027-01-01T14:03:53Z",
+    "gold": 526422,
+    "elixir": 818400,
+    "darkElixir": 8240,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 80
    }
   ]
  },
