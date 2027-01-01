@@ -98903,7 +98903,7 @@
  {
   "tag": "#2RJCQJPC",
   "name": "Monte",
-  "clan": "JAI SHREE RAM",
+  "clan": "trojan warriors",
   "th": 19,
   "entries": [
    {
@@ -215874,6 +215874,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 53
+   },
+   {
+    "time": "2027-01-01T09:05:44Z",
+    "gold": 805664,
+    "elixir": 645617,
+    "darkElixir": 9008,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 57
+   },
+   {
+    "time": "2027-01-01T09:06:15Z",
+    "gold": 590394,
+    "elixir": 672125,
+    "darkElixir": 6381,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2027-01-01T09:06:45Z",
+    "gold": 612568,
+    "elixir": 561662,
+    "darkElixir": 5549,
+    "battleTime": 12,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -264667,7 +264700,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "Payitaht",
+  "clan": "INDIA",
   "th": 15,
   "entries": [
    {
@@ -269896,6 +269929,17 @@
     "elixir": 987000,
     "darkElixir": 10090,
     "battleTime": 111,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T09:05:27Z",
+    "gold": 987000,
+    "elixir": 987000,
+    "darkElixir": 10090,
+    "battleTime": 92,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
