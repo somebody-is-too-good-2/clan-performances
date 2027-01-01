@@ -4355,6 +4355,19 @@
   "avgLoot": 1074.8
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Levi Hero!",
+  "tag": "#Y2RL98L20",
+  "attacks": 1,
+  "attacksAvailable": 5,
+  "missed": null,
+  "loot": 5425,
+  "avgLoot": 5425.0
+ },
+ {
   "seasonId": "2026-11-27T07:00:00Z",
   "seasonStart": "2026-11-27T07:00:00Z",
   "state": "ended",
@@ -5000,19 +5013,6 @@
   "tag": "",
   "attacks": 0,
   "attacksAvailable": null,
-  "missed": null,
-  "loot": 0,
-  "avgLoot": null
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Levi Hero!",
-  "tag": "#Y2RL98L20",
-  "attacks": 0,
-  "attacksAvailable": 5,
   "missed": null,
   "loot": 0,
   "avgLoot": null

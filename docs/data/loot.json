@@ -73052,17 +73052,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-11-30T07:36:45Z",
-    "gold": 1912291,
-    "elixir": 2066575,
-    "darkElixir": 15731,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 86
-   },
-   {
     "time": "2026-12-01T03:12:29Z",
     "gold": 622770,
     "elixir": 871644,
@@ -90110,7 +90099,7 @@
  {
   "tag": "#GPRRPYG08",
   "name": "m@¥@ñk 2.0",
-  "clan": "TEAM ⭐️⭐️⭐️",
+  "clan": "INDIAN ARMY",
   "th": 19,
   "entries": [
    {
@@ -105972,7 +105961,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "TOP.SECRET",
   "th": 19,
   "entries": [
    {
@@ -196279,7 +196268,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "SULAWESI PRIDE",
+  "clan": "Aceh Rameune",
   "th": 17,
   "entries": [
    {
@@ -231951,6 +231940,39 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 85
+   },
+   {
+    "time": "2027-01-01T07:33:54Z",
+    "gold": 280024,
+    "elixir": 827961,
+    "darkElixir": 4387,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 59
+   },
+   {
+    "time": "2027-01-01T07:35:07Z",
+    "gold": 1018409,
+    "elixir": 1107148,
+    "darkElixir": 4752,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T07:36:44Z",
+    "gold": 807316,
+    "elixir": 748442,
+    "darkElixir": 11001,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 73
    }
   ]
  },
@@ -234007,7 +234029,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "LaureTole OGs",
+  "clan": "LEVEL LAND™",
   "th": 16,
   "entries": [
    {
@@ -240454,7 +240476,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "THE REVENGERS",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -279762,6 +279784,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 73
+   },
+   {
+    "time": "2027-01-01T07:35:27Z",
+    "gold": 960222,
+    "elixir": 446360,
+    "darkElixir": 10240,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
