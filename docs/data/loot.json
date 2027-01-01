@@ -6917,7 +6917,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "2027",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -10325,6 +10325,17 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 165,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-01T02:16:35Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 164,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -119814,6 +119825,83 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 68
+   },
+   {
+    "time": "2027-01-01T02:13:16Z",
+    "gold": 804764,
+    "elixir": 768453,
+    "darkElixir": 5445,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-01T02:14:01Z",
+    "gold": 1557465,
+    "elixir": 1166689,
+    "darkElixir": 14071,
+    "battleTime": 18,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 64
+   },
+   {
+    "time": "2027-01-01T02:14:31Z",
+    "gold": 439483,
+    "elixir": 411581,
+    "darkElixir": 6477,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2027-01-01T02:15:01Z",
+    "gold": 183677,
+    "elixir": 61455,
+    "darkElixir": 690,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2027-01-01T02:15:29Z",
+    "gold": 517142,
+    "elixir": 986679,
+    "darkElixir": 8245,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 68
+   },
+   {
+    "time": "2027-01-01T02:16:59Z",
+    "gold": 770186,
+    "elixir": 692224,
+    "darkElixir": 2924,
+    "battleTime": 19,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-01T02:17:52Z",
+    "gold": 1154595,
+    "elixir": 476500,
+    "darkElixir": 3180,
+    "battleTime": 22,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 72
    }
   ]
  },
@@ -122814,17 +122902,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-11-30T02:17:27Z",
-    "gold": 930190,
-    "elixir": 847255,
-    "darkElixir": 10350,
-    "battleTime": 151,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 89
-   },
    {
     "time": "2026-11-30T04:28:42Z",
     "gold": 828000,
@@ -228046,6 +228123,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 75
+   },
+   {
+    "time": "2027-01-01T02:14:24Z",
+    "gold": 849695,
+    "elixir": 1084352,
+    "darkElixir": 5060,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-01T02:15:35Z",
+    "gold": 1231605,
+    "elixir": 1031797,
+    "darkElixir": 5080,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 58
+   },
+   {
+    "time": "2027-01-01T02:17:19Z",
+    "gold": 797918,
+    "elixir": 2228247,
+    "darkElixir": 16043,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-01T02:18:27Z",
+    "gold": 1019355,
+    "elixir": 755525,
+    "darkElixir": 5173,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 54
+   },
+   {
+    "time": "2027-01-01T02:19:15Z",
+    "gold": 682714,
+    "elixir": 625846,
+    "darkElixir": 6211,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 81
    }
   ]
  },
@@ -257031,7 +257163,7 @@
  {
   "tag": "#GJLGP9RY2",
   "name": "✌️Mazen✌️",
-  "clan": "المافيا السودا",
+  "clan": "❤️ ياسمين الورد",
   "th": 16,
   "entries": [
    {
