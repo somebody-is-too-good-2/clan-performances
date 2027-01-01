@@ -122476,7 +122476,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "Oblivion Bound",
   "th": 19,
   "entries": [
    {
@@ -229201,6 +229201,39 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 52
+   },
+   {
+    "time": "2027-01-01T03:43:13Z",
+    "gold": 1284060,
+    "elixir": 847449,
+    "darkElixir": 5225,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-01T03:44:52Z",
+    "gold": 724514,
+    "elixir": 274804,
+    "darkElixir": 7166,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-01T03:46:11Z",
+    "gold": 686840,
+    "elixir": 676306,
+    "darkElixir": 2385,
+    "battleTime": 55,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 79
    }
   ]
  },
