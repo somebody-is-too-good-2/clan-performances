@@ -4589,6 +4589,19 @@
   "avgLoot": 4544.7
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "MiNuTka",
+  "tag": "#8CRU8Q0V0",
+  "attacks": 2,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 11411,
+  "avgLoot": 5705.5
+ },
+ {
   "seasonId": "2026-12-18T07:00:00Z",
   "seasonStart": "2026-12-18T07:00:00Z",
   "state": "ended",
