@@ -9965,6 +9965,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:42:48Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 171,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:46:11Z",
+    "gold": 621000,
+    "elixir": 900209,
+    "darkElixir": 10350,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 82
    }
   ]
  },
@@ -14894,6 +14916,17 @@
     "elixir": 2068307,
     "darkElixir": 4382,
     "battleTime": 92,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:44:58Z",
+    "gold": 2387538,
+    "elixir": 1993664,
+    "darkElixir": 11929,
+    "battleTime": 123,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -48718,7 +48751,7 @@
  {
   "tag": "#G9CC8CRYJ",
   "name": "Dark God",
-  "clan": "G3’s Clan",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -123081,7 +123114,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BURNING FLAMES",
+  "clan": "REQ AND LEAVE",
   "th": 19,
   "entries": [
    {
@@ -130018,17 +130051,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-12-01T04:46:05Z",
-    "gold": 1641489,
-    "elixir": 506743,
-    "darkElixir": 11582,
-    "battleTime": 116,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-01T04:49:04Z",
     "gold": 1928627,
@@ -200793,7 +200815,7 @@
  {
   "tag": "#YRG2PYY8G",
   "name": "ranjeet king 2",
-  "clan": "DARK LEGEND S",
+  "clan": "grand empire",
   "th": 17,
   "entries": [
    {
@@ -303627,17 +303649,6 @@
   "clan": "Band of Reapers",
   "th": 11,
   "entries": [
-   {
-    "time": "2026-12-01T04:43:35Z",
-    "gold": 541000,
-    "elixir": 541000,
-    "darkElixir": 4830,
-    "battleTime": 122,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-01T04:47:15Z",
     "gold": 546000,
