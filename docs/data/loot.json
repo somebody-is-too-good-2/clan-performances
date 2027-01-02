@@ -9998,6 +9998,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:52:33Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 153,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -48512,7 +48523,7 @@
  {
   "tag": "#Q9JVRPLCJ",
   "name": "CYCLONE",
-  "clan": "Phantom Raiders",
+  "clan": "friends forever",
   "th": 19,
   "entries": [
    {
@@ -279550,17 +279561,6 @@
   "clan": "Freaker Crew",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-12-01T04:56:33Z",
-    "gold": 1919654,
-    "elixir": 1871727,
-    "darkElixir": 15266,
-    "battleTime": 96,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-01T04:58:34Z",
     "gold": 839878,
