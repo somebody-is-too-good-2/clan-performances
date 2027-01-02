@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:56:54Z",
+ "updatedAt": "2027-01-02T14:59:56Z",
  "clans": [
   {
    "tag": "#2G9J22R0P",
@@ -49,7 +49,7 @@
   {
    "tag": "#2J900Y9V0",
    "name": "Freaker Crew",
-   "members": 16,
+   "members": 15,
    "level": 6,
    "warLeague": "Crystal League III",
    "warWins": 0,
@@ -65,11 +65,6 @@
   "500 unknownException on /leaguegroup/%238CVCJV2/1797829200",
   "500 unknownException on /leaguegroup/%238GQPC2C/1797829200",
   "500 unknownException on /leaguegroup/%238UG00UC/1797829200",
-  "500 unknownException on /leaguegroup/%238VUUY2R/1797829200",
-  "520  on /players/%2398UU0GUY/battlelog",
-  "525  on /players/%238LC0Y2U9L/battlelog",
-  "525  on /players/%238LJ00RRLP/battlelog",
-  "525  on /players/%238Q22RY0G/battlelog",
-  "525  on /players/%23992CCVJPY/battlelog"
+  "500 unknownException on /leaguegroup/%238VUUY2R/1797829200"
  ]
 }
