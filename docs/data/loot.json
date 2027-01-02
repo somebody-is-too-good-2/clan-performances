@@ -12085,6 +12085,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:36:49Z",
+    "gold": 2380308,
+    "elixir": 2377975,
+    "darkElixir": 15301,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -19501,6 +19512,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:41:18Z",
+    "gold": 2276514,
+    "elixir": 1991353,
+    "darkElixir": 14297,
+    "battleTime": 161,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -24507,6 +24529,39 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 155,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:36:06Z",
+    "gold": 753383,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-02T02:39:17Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 148,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:41:55Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 139,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -38313,7 +38368,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "Day☀️ Walkers",
+  "clan": "NIGHT❄️WALKERS",
   "th": 19,
   "entries": [
    {
@@ -107500,7 +107555,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "BAHUBALI'$",
   "th": 19,
   "entries": [
    {
@@ -122806,7 +122861,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BURNING FLAMES",
+  "clan": ":-{champions}-:",
   "th": 19,
   "entries": [
    {
