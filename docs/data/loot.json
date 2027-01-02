@@ -52439,17 +52439,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T18:34:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T18:37:50Z",
     "gold": 900209,
     "elixir": 1035000,
@@ -92900,7 +92889,7 @@
  {
   "tag": "#QQVG99QVR",
   "name": "MASTER MIND",
-  "clan": "TEAM FBI",
+  "clan": "NeverSettle",
   "th": 19,
   "entries": [
    {
@@ -147663,7 +147652,7 @@
  {
   "tag": "#Q2Y9VQ2PQ",
   "name": "ZËUS ⚡",
-  "clan": "Narendra modi",
+  "clan": "Elite★Warriors",
   "th": 19,
   "entries": [
    {
@@ -153713,7 +153702,7 @@
  {
   "tag": "#9RC828J2U",
   "name": "⚡AS⚡Championツ",
-  "clan": "",
+  "clan": "Knüppelköppe",
   "th": 19,
   "entries": [
    {
@@ -174644,7 +174633,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "EMPERORS OF COC",
+  "clan": "Dragon Taco",
   "th": 18,
   "entries": [
    {
@@ -209830,7 +209819,7 @@
  {
   "tag": "#GL2JQP000",
   "name": "×͜× ᴅ ʀ ᴀ ᴄ ᴏ 亗",
-  "clan": "Aurum furtum",
+  "clan": "Cebu Rockstar",
   "th": 17,
   "entries": [
    {
@@ -274775,7 +274764,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "Freaker Crew",
+  "clan": "Band of Reapers",
   "th": 16,
   "entries": [
    {
@@ -289778,6 +289767,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 85
+   },
+   {
+    "time": "2027-01-02T18:34:53Z",
+    "gold": 975630,
+    "elixir": 749247,
+    "darkElixir": 8741,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
