@@ -12216,28 +12216,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T10:24:46Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 171,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T10:27:27Z",
-    "gold": 621000,
-    "elixir": 828000,
-    "darkElixir": 8280,
-    "battleTime": 137,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 1,
-    "destruction": 87
-   },
-   {
     "time": "2026-12-02T09:26:41Z",
     "gold": 1352031,
     "elixir": 1801085,
@@ -123378,7 +123356,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "BURNING FLAMES",
+  "clan": "3 Star in SUN",
   "th": 19,
   "entries": [
    {
@@ -125434,7 +125412,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "writtn IN BLOOD",
   "th": 19,
   "entries": [
    {
@@ -152803,7 +152781,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "India",
+  "clan": "BAHUBALI'$",
   "th": 19,
   "entries": [
    {
@@ -163520,17 +163498,6 @@
   "clan": "Band of Reapers",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-12-01T10:26:08Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-01T10:29:15Z",
     "gold": 1025000,
@@ -243821,6 +243788,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2027-01-02T10:26:20Z",
+    "gold": 640000,
+    "elixir": 1584880,
+    "darkElixir": 1000,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 42
+   },
+   {
+    "time": "2027-01-02T10:27:30Z",
+    "gold": 745363,
+    "elixir": 833181,
+    "darkElixir": 4595,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
