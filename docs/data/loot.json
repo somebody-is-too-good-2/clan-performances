@@ -14882,7 +14882,7 @@
  {
   "tag": "#28R82CJQ9",
   "name": "ASL",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -156010,6 +156010,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2027-01-02T14:56:10Z",
+    "gold": 1444882,
+    "elixir": 972328,
+    "darkElixir": 8740,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 67
    }
   ]
  },
@@ -192825,28 +192836,6 @@
   "clan": "Band of Reapers",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-12-01T14:53:10Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 121,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T14:55:54Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 166,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-01T19:38:41Z",
     "gold": 1023000,
@@ -247887,7 +247876,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "Laban pH clan",
+  "clan": "LaureTole OGs",
   "th": 16,
   "entries": [
    {
@@ -284185,7 +284174,7 @@
  {
   "tag": "#GV0UCLP2R",
   "name": "CHERRY",
-  "clan": "Syndicate",
+  "clan": "never give up",
   "th": 15,
   "entries": [
    {
