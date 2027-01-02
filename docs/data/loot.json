@@ -38511,7 +38511,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "NIGHT❄️WALKERS",
+  "clan": "Day☀️ Walkers",
   "th": 19,
   "entries": [
    {
@@ -100436,6 +100436,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 53
+   },
+   {
+    "time": "2027-01-02T04:24:05Z",
+    "gold": 1686971,
+    "elixir": 1840897,
+    "darkElixir": 10725,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
+   },
+   {
+    "time": "2027-01-02T04:26:01Z",
+    "gold": 1021311,
+    "elixir": 1048513,
+    "darkElixir": 12283,
+    "battleTime": 36,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
    }
   ]
  },
@@ -154965,6 +154987,94 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 13
+   },
+   {
+    "time": "2027-01-02T04:23:46Z",
+    "gold": 0,
+    "elixir": 3615,
+    "darkElixir": 2857,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 15
+   },
+   {
+    "time": "2027-01-02T04:24:08Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 3162,
+    "battleTime": 11,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
+   },
+   {
+    "time": "2027-01-02T04:24:28Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 7
+   },
+   {
+    "time": "2027-01-02T04:24:59Z",
+    "gold": 143256,
+    "elixir": 954630,
+    "darkElixir": 1744,
+    "battleTime": 15,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 25
+   },
+   {
+    "time": "2027-01-02T04:25:31Z",
+    "gold": 147826,
+    "elixir": 0,
+    "darkElixir": 800,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 14
+   },
+   {
+    "time": "2027-01-02T04:25:49Z",
+    "gold": 276853,
+    "elixir": 163453,
+    "darkElixir": 3550,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 19
+   },
+   {
+    "time": "2027-01-02T04:26:15Z",
+    "gold": 107344,
+    "elixir": 107367,
+    "darkElixir": 0,
+    "battleTime": 8,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 23
+   },
+   {
+    "time": "2027-01-02T04:26:36Z",
+    "gold": 261599,
+    "elixir": 0,
+    "darkElixir": 0,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 11
    }
   ]
  },
@@ -205406,6 +205516,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:23:35Z",
+    "gold": 631562,
+    "elixir": 471768,
+    "darkElixir": 11879,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:26:43Z",
+    "gold": 986843,
+    "elixir": 1666975,
+    "darkElixir": 5302,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -224405,7 +224537,7 @@
  {
   "tag": "#8RJVQUURP",
   "name": "BRUXA BRANCA ❄️",
-  "clan": "Dragon Ball Z",
+  "clan": "",
   "th": 16,
   "entries": [
    {
