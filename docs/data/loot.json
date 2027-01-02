@@ -17645,6 +17645,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2027-01-02T17:56:56Z",
+    "gold": 2197520,
+    "elixir": 1386024,
+    "darkElixir": 10240,
+    "battleTime": 29,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 86
    }
   ]
  },
@@ -52427,17 +52438,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-12-01T17:59:09Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 98
-   },
    {
     "time": "2026-12-01T18:03:16Z",
     "gold": 1035000,
@@ -123834,7 +123834,7 @@
  {
   "tag": "#PJUCR8ULP",
   "name": "Queen Helena ♡",
-  "clan": "MITHRUDAMA",
+  "clan": "CeylonAssasinz2",
   "th": 19,
   "entries": [
    {
@@ -147168,6 +147168,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T17:59:52Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -154864,7 +154875,7 @@
  {
   "tag": "#LVP8RPUYG",
   "name": "$AcE DeViL¥",
-  "clan": "Reaper Crew",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -228403,7 +228414,7 @@
  {
   "tag": "#QR82U2CG0",
   "name": "eee405",
-  "clan": "AZƏRBAYCAN",
+  "clan": "Zayıf Gelsin",
   "th": 16,
   "entries": [
    {
@@ -269187,7 +269198,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "Titan Star",
+  "clan": "Ayam Tampan",
   "th": 16,
   "entries": [
    {
