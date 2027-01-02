@@ -4303,6 +4303,19 @@
   "avgLoot": 3420.3
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "™️⚓VëÑøM⚓™️",
+  "tag": "#YVPYGG8UQ",
+  "attacks": 4,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 20497,
+  "avgLoot": 5124.2
+ },
+ {
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ended",
@@ -4574,19 +4587,6 @@
   "missed": 4,
   "loot": 10579,
   "avgLoot": 5289.5
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "™️⚓VëÑøM⚓™️",
-  "tag": "#YVPYGG8UQ",
-  "attacks": 2,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 9802,
-  "avgLoot": 4901.0
  },
  {
   "seasonId": "2027-01-01T07:00:00Z",
