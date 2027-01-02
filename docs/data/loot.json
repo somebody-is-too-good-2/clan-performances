@@ -6377,7 +6377,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "Reaper Crew",
+  "clan": "July",
   "th": 19,
   "entries": [
    {
@@ -48523,7 +48523,7 @@
  {
   "tag": "#Q9JVRPLCJ",
   "name": "CYCLONE",
-  "clan": "friends forever",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -269792,6 +269792,102 @@
   ]
  },
  {
+  "tag": "#QG9CY088L",
+  "name": "आदित्य शर्मा 2",
+  "clan": "THE WARRIOR",
+  "th": 16,
+  "entries": [
+   {
+    "time": "2026-12-31T08:34:56Z",
+    "gold": 1110143,
+    "elixir": 1080942,
+    "darkElixir": 9152,
+    "battleTime": 85,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T08:38:09Z",
+    "gold": 784930,
+    "elixir": 917746,
+    "darkElixir": 9778,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T08:41:28Z",
+    "gold": 1604844,
+    "elixir": 1228029,
+    "darkElixir": 1828,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T08:44:04Z",
+    "gold": 1811482,
+    "elixir": 1464962,
+    "darkElixir": 8428,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T08:46:45Z",
+    "gold": 1696442,
+    "elixir": 1616597,
+    "darkElixir": 9773,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T08:50:06Z",
+    "gold": 1648644,
+    "elixir": 1245631,
+    "darkElixir": 7246,
+    "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 93
+   },
+   {
+    "time": "2026-12-31T08:52:42Z",
+    "gold": 1838017,
+    "elixir": 1709275,
+    "darkElixir": 4385,
+    "battleTime": 74,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2026-12-31T08:55:11Z",
+    "gold": 1009496,
+    "elixir": 1755417,
+    "darkElixir": 6407,
+    "battleTime": 66,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   }
+  ]
+ },
+ {
   "tag": "#GYJJ920GC",
   "name": "ᴀ ꜱ ᴏ ᴍ",
   "clan": "الوحووش",
@@ -279561,17 +279657,6 @@
   "clan": "Freaker Crew",
   "th": 15,
   "entries": [
-   {
-    "time": "2026-12-01T04:58:34Z",
-    "gold": 839878,
-    "elixir": 755899,
-    "darkElixir": 11297,
-    "battleTime": 67,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-02T00:06:26Z",
     "gold": 977000,
