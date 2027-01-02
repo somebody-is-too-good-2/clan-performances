@@ -3702,7 +3702,7 @@
  {
   "tag": "#C229PU8P",
   "name": "Allen",
-  "clan": "Random clashers",
+  "clan": "Legacy 1.0",
   "th": 19,
   "entries": [
    {
@@ -154482,7 +154482,7 @@
  {
   "tag": "#8L28V9",
   "name": "\"BLACK ⚡ cOc\"",
-  "clan": "\"BLACK WORLD\"",
+  "clan": "TÜRK GÜCÜ",
   "th": 18,
   "entries": [
    {
@@ -173873,7 +173873,7 @@
  {
   "tag": "#PCGPYQY9Q",
   "name": "MUZAMMIL",
-  "clan": "NOVA Squad",
+  "clan": "Disaster",
   "th": 18,
   "entries": [
    {
@@ -223022,7 +223022,7 @@
  {
   "tag": "#9RY2RCY90",
   "name": "Black Killer",
-  "clan": "KOTH 16",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -247073,7 +247073,7 @@
  {
   "tag": "#92V28VQVP",
   "name": "GGWP:SAYONO",
-  "clan": "Random clashers",
+  "clan": "Legacy 1.0",
   "th": 16,
   "entries": [
    {
@@ -249637,7 +249637,7 @@
  {
   "tag": "#GG2RQ9UPY",
   "name": "Ishtiaq Bai",
-  "clan": "",
+  "clan": "Syndicate",
   "th": 16,
   "entries": [
    {
@@ -251604,6 +251604,39 @@
     "elixir": 479257,
     "darkElixir": 5324,
     "battleTime": 82,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T15:36:17Z",
+    "gold": 581946,
+    "elixir": 515727,
+    "darkElixir": 12099,
+    "battleTime": 75,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T15:45:20Z",
+    "gold": 471317,
+    "elixir": 1708594,
+    "darkElixir": 10842,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T15:55:50Z",
+    "gold": 626285,
+    "elixir": 296537,
+    "darkElixir": 9034,
+    "battleTime": 71,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -277865,7 +277898,7 @@
  {
   "tag": "#LQYG802UU",
   "name": "AFAS",
-  "clan": "Freaky Gооns",
+  "clan": "KOTH 15",
   "th": 15,
   "entries": [
    {
@@ -286025,7 +286058,7 @@
  {
   "tag": "#QGJP2L0CQ",
   "name": "Ishtiaq Bhai",
-  "clan": "Syndicate",
+  "clan": "KOTH 15",
   "th": 15,
   "entries": [
    {
@@ -302333,7 +302366,7 @@
  {
   "tag": "#GLCU9YVL2",
   "name": "『MOHAMMED』",
-  "clan": "عراقيين",
+  "clan": "هجوم العمالقه",
   "th": 15,
   "entries": [
    {
