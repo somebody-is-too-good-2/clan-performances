@@ -96797,17 +96797,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T01:37:15Z",
-    "gold": 558911,
-    "elixir": 1255980,
-    "darkElixir": 3546,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 61
-   },
-   {
     "time": "2026-12-03T03:12:17Z",
     "gold": 2325644,
     "elixir": 859765,
@@ -113689,6 +113678,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 81
+   },
+   {
+    "time": "2027-01-02T01:36:30Z",
+    "gold": 1938736,
+    "elixir": 1263122,
+    "darkElixir": 6759,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 77
+   },
+   {
+    "time": "2027-01-02T01:37:09Z",
+    "gold": 862897,
+    "elixir": 741910,
+    "darkElixir": 2165,
+    "battleTime": 23,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 68
    }
   ]
  },
@@ -289222,7 +289233,7 @@
  {
   "tag": "#URQ08YC",
   "name": "Trawal",
-  "clan": "THE WARRIOR",
+  "clan": "Freaker Crew",
   "th": 15,
   "entries": [
    {
