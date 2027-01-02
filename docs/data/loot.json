@@ -38412,7 +38412,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "NIGHT❄️WALKERS",
+  "clan": "Day☀️ Walkers",
   "th": 19,
   "entries": [
    {
@@ -107599,7 +107599,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "Phantom Raiders",
+  "clan": "the resistence",
   "th": 19,
   "entries": [
    {
@@ -170548,6 +170548,17 @@
     "battleType": "ranked",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2027-01-02T03:04:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 159,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
