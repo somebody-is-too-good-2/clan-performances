@@ -9861,7 +9861,7 @@
  {
   "tag": "#G808UVU92",
   "name": "Arc'Zen",
-  "clan": "",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -107599,7 +107599,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "Phantom Raiders",
   "th": 19,
   "entries": [
    {
@@ -170537,6 +170537,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 89
+   },
+   {
+    "time": "2027-01-02T03:01:36Z",
+    "gold": 794290,
+    "elixir": 621000,
+    "darkElixir": 8280,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 81
    }
   ]
  },
