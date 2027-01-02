@@ -39381,17 +39381,6 @@
     "destruction": 64
    },
    {
-    "time": "2026-12-01T07:07:40Z",
-    "gold": 1364514,
-    "elixir": 1166765,
-    "darkElixir": 7597,
-    "battleTime": 58,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 82
-   },
-   {
     "time": "2026-12-05T17:36:36Z",
     "gold": 1792393,
     "elixir": 1444748,
@@ -165488,6 +165477,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T07:06:38Z",
+    "gold": 1256400,
+    "elixir": 1937403,
+    "darkElixir": 8381,
+    "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -174299,28 +174299,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-12-01T07:04:52Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 111,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T07:06:46Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 88,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-01T07:09:16Z",
     "gold": 1035000,
@@ -200672,7 +200650,7 @@
  {
   "tag": "#YRG2PYY8G",
   "name": "ranjeet king 2",
-  "clan": "SHADOW STRIKER",
+  "clan": "best pinoy clan",
   "th": 17,
   "entries": [
    {
