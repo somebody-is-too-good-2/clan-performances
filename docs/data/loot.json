@@ -17612,6 +17612,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 86
+   },
+   {
+    "time": "2027-01-02T08:03:38Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
+   },
+   {
+    "time": "2027-01-02T08:06:13Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 118,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -112438,6 +112460,17 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 72
+   },
+   {
+    "time": "2027-01-02T08:05:05Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 152,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -125192,7 +125225,7 @@
  {
   "tag": "#QYP82YJUR",
   "name": "sjgz",
-  "clan": "DARK SOULS",
+  "clan": "writtn IN BLOOD",
   "th": 19,
   "entries": [
    {
@@ -245272,7 +245305,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "PIDE Y VETE",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -281292,6 +281325,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 55
+   },
+   {
+    "time": "2027-01-02T08:06:42Z",
+    "gold": 958331,
+    "elixir": 557365,
+    "darkElixir": 1691,
+    "battleTime": 69,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 64
    }
   ]
  },
