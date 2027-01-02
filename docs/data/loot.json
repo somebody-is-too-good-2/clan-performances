@@ -3485,7 +3485,7 @@
  {
   "tag": "#LY9R0PCJU",
   "name": "Afas",
-  "clan": "Payitaht",
+  "clan": "1v1",
   "th": 19,
   "entries": [
    {
@@ -14755,6 +14755,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T10:53:47Z",
+    "gold": 595726,
+    "elixir": 885645,
+    "darkElixir": 10894,
+    "battleTime": 123,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 91
    }
   ]
  },
@@ -152792,7 +152803,7 @@
  {
   "tag": "#YJQ0U0L9U",
   "name": "♡☆ SOURAV ☆♡",
-  "clan": "DARK WARRIOR",
+  "clan": "BLOoDY $WEeT",
   "th": 19,
   "entries": [
    {
@@ -244137,6 +244148,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2027-01-02T10:52:58Z",
+    "gold": 551975,
+    "elixir": 523408,
+    "darkElixir": 8696,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 82
+   },
+   {
+    "time": "2027-01-02T10:54:25Z",
+    "gold": 1870636,
+    "elixir": 1994189,
+    "darkElixir": 10604,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-02T10:55:36Z",
+    "gold": 705423,
+    "elixir": 917977,
+    "darkElixir": 4713,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 69
+   },
+   {
+    "time": "2027-01-02T10:56:28Z",
+    "gold": 638156,
+    "elixir": 350436,
+    "darkElixir": 408,
+    "battleTime": 38,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 55
    }
   ]
  },
