@@ -277,12 +277,12 @@
   "tag": "#2R0GQ99CV",
   "th": 19,
   "pos": 20,
-  "attacksUsed": 0,
+  "attacksUsed": 2,
   "attacksAvailable": 2,
   "missed": null,
-  "stars": 0,
-  "avgDestruction": null,
-  "attackDetail": ""
+  "stars": 3,
+  "avgDestruction": 64.0,
+  "attackDetail": "1★ 63%, 2★ 65%"
  },
  {
   "date": "2027-01-01T23:32:38Z",
