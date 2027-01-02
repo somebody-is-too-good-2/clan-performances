@@ -74147,6 +74147,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:53:12Z",
+    "gold": 471346,
+    "elixir": 1884361,
+    "darkElixir": 4832,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:54:44Z",
+    "gold": 300526,
+    "elixir": 360381,
+    "darkElixir": 4678,
+    "battleTime": 33,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -108369,7 +108391,7 @@
  {
   "tag": "#LPRGV89PG",
   "name": "Nishant™",
-  "clan": "the resistence",
+  "clan": "INDIAN ARMY",
   "th": 19,
   "entries": [
    {
@@ -149840,28 +149862,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T13:53:56Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 160,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T13:56:45Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 129,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T13:59:23Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -179870,6 +179870,17 @@
     "elixir": 2414378,
     "darkElixir": 15164,
     "battleTime": 134,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:55:37Z",
+    "gold": 1808102,
+    "elixir": 1847758,
+    "darkElixir": 10250,
+    "battleTime": 126,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -265047,7 +265058,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "espada",
+  "clan": "Arcane Warriors",
   "th": 16,
   "entries": [
    {
@@ -314010,7 +314021,7 @@
  {
   "tag": "#QCLQV9V8Y",
   "name": "Mars",
-  "clan": "Reaper crew",
+  "clan": "Phenomenal Crew",
   "th": 11,
   "entries": []
  },
