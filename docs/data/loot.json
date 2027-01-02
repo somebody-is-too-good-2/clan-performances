@@ -55228,6 +55228,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 54
+   },
+   {
+    "time": "2027-01-02T13:05:52Z",
+    "gold": 115260,
+    "elixir": 135616,
+    "darkElixir": 195,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 50
    }
   ]
  },
@@ -160800,6 +160811,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:06:00Z",
+    "gold": 1025000,
+    "elixir": 1025000,
+    "darkElixir": 10320,
+    "battleTime": 155,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -194381,7 +194403,7 @@
  {
   "tag": "#R29GUUUQL",
   "name": "khanhdeptraii",
-  "clan": "",
+  "clan": "war thường",
   "th": 17,
   "entries": [
    {
@@ -245325,6 +245347,50 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 82
+   },
+   {
+    "time": "2027-01-02T13:04:42Z",
+    "gold": 774489,
+    "elixir": 988146,
+    "darkElixir": 14593,
+    "battleTime": 41,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-02T13:05:47Z",
+    "gold": 1183525,
+    "elixir": 1105722,
+    "darkElixir": 7251,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-02T13:07:07Z",
+    "gold": 838847,
+    "elixir": 813075,
+    "darkElixir": 5496,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
+   },
+   {
+    "time": "2027-01-02T13:08:21Z",
+    "gold": 938093,
+    "elixir": 1491508,
+    "darkElixir": 7337,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
