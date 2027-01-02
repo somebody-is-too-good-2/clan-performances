@@ -146871,6 +146871,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T14:29:06Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -177830,6 +177841,102 @@
   ]
  },
  {
+  "tag": "#YRCJJJVG0",
+  "name": "TERMINATOR",
+  "clan": "BLACKLEAGUE",
+  "th": 18,
+  "entries": [
+   {
+    "time": "2027-01-02T08:06:19Z",
+    "gold": 699320,
+    "elixir": 1557066,
+    "darkElixir": 7922,
+    "battleTime": 91,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 54
+   },
+   {
+    "time": "2027-01-02T08:08:56Z",
+    "gold": 1017415,
+    "elixir": 1016961,
+    "darkElixir": 7803,
+    "battleTime": 95,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 29
+   },
+   {
+    "time": "2027-01-02T08:14:14Z",
+    "gold": 833115,
+    "elixir": 806019,
+    "darkElixir": 15183,
+    "battleTime": 130,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 27
+   },
+   {
+    "time": "2027-01-02T08:18:59Z",
+    "gold": 913771,
+    "elixir": 1787101,
+    "darkElixir": 8584,
+    "battleTime": 164,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 26
+   },
+   {
+    "time": "2027-01-02T08:21:13Z",
+    "gold": 1318494,
+    "elixir": 2172804,
+    "darkElixir": 9329,
+    "battleTime": 94,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 29
+   },
+   {
+    "time": "2027-01-02T09:53:55Z",
+    "gold": 1403541,
+    "elixir": 1351828,
+    "darkElixir": 5148,
+    "battleTime": 97,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 28
+   },
+   {
+    "time": "2027-01-02T09:56:36Z",
+    "gold": 1489754,
+    "elixir": 1312449,
+    "darkElixir": 11577,
+    "battleTime": 128,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 30
+   },
+   {
+    "time": "2027-01-02T09:58:33Z",
+    "gold": 1551447,
+    "elixir": 1392602,
+    "darkElixir": 6369,
+    "battleTime": 103,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 29
+   }
+  ]
+ },
+ {
   "tag": "#LYQY2CC8L",
   "name": "Tumbling Turtle",
   "clan": "@ te@m",
@@ -201115,7 +201222,7 @@
  {
   "tag": "#QLR9VUY2G",
   "name": "PM♦️ JOD",
-  "clan": "ملوك العالم",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -204974,102 +205081,6 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
-   }
-  ]
- },
- {
-  "tag": "#YRCJJJVG0",
-  "name": "TERMINATOR",
-  "clan": "BLACKLEAGUE",
-  "th": 17,
-  "entries": [
-   {
-    "time": "2027-01-02T08:06:19Z",
-    "gold": 699320,
-    "elixir": 1557066,
-    "darkElixir": 7922,
-    "battleTime": 91,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 54
-   },
-   {
-    "time": "2027-01-02T08:08:56Z",
-    "gold": 1017415,
-    "elixir": 1016961,
-    "darkElixir": 7803,
-    "battleTime": 95,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
-   },
-   {
-    "time": "2027-01-02T08:14:14Z",
-    "gold": 833115,
-    "elixir": 806019,
-    "darkElixir": 15183,
-    "battleTime": 130,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 27
-   },
-   {
-    "time": "2027-01-02T08:18:59Z",
-    "gold": 913771,
-    "elixir": 1787101,
-    "darkElixir": 8584,
-    "battleTime": 164,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 26
-   },
-   {
-    "time": "2027-01-02T08:21:13Z",
-    "gold": 1318494,
-    "elixir": 2172804,
-    "darkElixir": 9329,
-    "battleTime": 94,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
-   },
-   {
-    "time": "2027-01-02T09:53:55Z",
-    "gold": 1403541,
-    "elixir": 1351828,
-    "darkElixir": 5148,
-    "battleTime": 97,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 28
-   },
-   {
-    "time": "2027-01-02T09:56:36Z",
-    "gold": 1489754,
-    "elixir": 1312449,
-    "darkElixir": 11577,
-    "battleTime": 128,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 30
-   },
-   {
-    "time": "2027-01-02T09:58:33Z",
-    "gold": 1551447,
-    "elixir": 1392602,
-    "darkElixir": 6369,
-    "battleTime": 103,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 29
    }
   ]
  },
@@ -225645,7 +225656,7 @@
  {
   "tag": "#L2LRPYPGJ",
   "name": "BOROMİR",
-  "clan": "",
+  "clan": "DONUK⚡GÜL",
   "th": 16,
   "entries": [
    {
@@ -247799,7 +247810,7 @@
  {
   "tag": "#QPGLRQJJG",
   "name": "GOLDEN",
-  "clan": "",
+  "clan": "Laban pH clan",
   "th": 16,
   "entries": [
    {
@@ -269560,7 +269571,7 @@
  {
   "tag": "#GRQRYLUYV",
   "name": "حيدر البديري",
-  "clan": "ابن دير الزور",
+  "clan": "خياليون العراق",
   "th": 16,
   "entries": [
    {
@@ -301446,7 +301457,7 @@
  {
   "tag": "#LUJJLVJJG",
   "name": "ㄥayanami reiㄟ",
-  "clan": "AK-ORDA",
+  "clan": "SG❤️Карол",
   "th": 15,
   "entries": [
    {
