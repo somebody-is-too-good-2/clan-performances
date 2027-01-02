@@ -154811,6 +154811,61 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:15:26Z",
+    "gold": 100501,
+    "elixir": 230893,
+    "darkElixir": 447,
+    "battleTime": 6,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 17
+   },
+   {
+    "time": "2027-01-02T04:15:43Z",
+    "gold": 85657,
+    "elixir": 102668,
+    "darkElixir": 0,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 16
+   },
+   {
+    "time": "2027-01-02T04:16:02Z",
+    "gold": 102037,
+    "elixir": 101999,
+    "darkElixir": 5766,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 12
+   },
+   {
+    "time": "2027-01-02T04:16:24Z",
+    "gold": 0,
+    "elixir": 0,
+    "darkElixir": 419,
+    "battleTime": 4,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 10
+   },
+   {
+    "time": "2027-01-02T04:16:43Z",
+    "gold": 79624,
+    "elixir": 320836,
+    "darkElixir": 2963,
+    "battleTime": 5,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 22
    }
   ]
  },
@@ -166475,6 +166530,17 @@
     "elixir": 2121724,
     "darkElixir": 14906,
     "battleTime": 111,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:15:06Z",
+    "gold": 1846521,
+    "elixir": 1381561,
+    "darkElixir": 13071,
+    "battleTime": 68,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -278838,7 +278904,7 @@
  {
   "tag": "#QUPR9YQ2Y",
   "name": "BOSS",
-  "clan": "",
+  "clan": "CLASH_OF_QUEEN4",
   "th": 15,
   "entries": [
    {
