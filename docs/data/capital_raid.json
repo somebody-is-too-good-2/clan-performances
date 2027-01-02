@@ -4134,6 +4134,19 @@
   "avgLoot": 3670.8
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "आदित्य शर्मा 2",
+  "tag": "#QG9CY088L",
+  "attacks": 5,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 21933,
+  "avgLoot": 4386.6
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -4509,19 +4522,6 @@
   "missed": 0,
   "loot": 14531,
   "avgLoot": 2421.8
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "आदित्य शर्मा 2",
-  "tag": "#QG9CY088L",
-  "attacks": 3,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14443,
-  "avgLoot": 4814.3
  },
  {
   "seasonId": "2026-12-25T07:00:00Z",

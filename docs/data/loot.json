@@ -319,17 +319,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T05:09:11Z",
-    "gold": 860273,
-    "elixir": 741811,
-    "darkElixir": 10350,
-    "battleTime": 114,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 73
-   },
-   {
     "time": "2026-12-01T22:08:44Z",
     "gold": 828000,
     "elixir": 660277,
@@ -6377,7 +6366,7 @@
  {
   "tag": "#Y8RLVRJR",
   "name": "Amoo",
-  "clan": "July",
+  "clan": "Reaper Crew",
   "th": 19,
   "entries": [
    {
@@ -10009,6 +9998,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T04:58:30Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 99
    }
   ]
  },
@@ -287899,7 +287899,7 @@
  {
   "tag": "#QRLYRUPQY",
   "name": "RAFI ISLAM",
-  "clan": "Brave kokosai",
+  "clan": "Clash ALLIANCE",
   "th": 15,
   "entries": [
    {
