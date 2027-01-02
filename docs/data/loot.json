@@ -287035,7 +287035,7 @@
  {
   "tag": "#GJ8JY8PY9",
   "name": "LORD EMPEROR",
-  "clan": "slproboys",
+  "clan": "Syndicate",
   "th": 15,
   "entries": [
    {
@@ -287257,13 +287257,57 @@
     "battleType": "homeVillage",
     "stars": 0,
     "destruction": 2
+   },
+   {
+    "time": "2027-01-02T07:28:17Z",
+    "gold": 1267954,
+    "elixir": 1005222,
+    "darkElixir": 10926,
+    "battleTime": 120,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T07:31:20Z",
+    "gold": 1970655,
+    "elixir": 2152477,
+    "darkElixir": 11744,
+    "battleTime": 105,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T08:27:23Z",
+    "gold": 219308,
+    "elixir": 17009,
+    "darkElixir": 0,
+    "battleTime": 2,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 5
+   },
+   {
+    "time": "2027-01-02T08:27:58Z",
+    "gold": 106710,
+    "elixir": 68540,
+    "darkElixir": 0,
+    "battleTime": 13,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 4
    }
   ]
  },
  {
   "tag": "#G890V8RQP",
   "name": "LovyLevi!",
-  "clan": "Syndicate",
+  "clan": "Freaker Crew",
   "th": 15,
   "entries": []
  },
