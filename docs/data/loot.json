@@ -91852,13 +91852,24 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 78
+   },
+   {
+    "time": "2027-01-02T06:05:54Z",
+    "gold": 165390,
+    "elixir": 155435,
+    "darkElixir": 1537,
+    "battleTime": 47,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 77
    }
   ]
  },
  {
   "tag": "#GPRRPYG08",
   "name": "m@¥@ñk 2.0",
-  "clan": "CoC Fighters",
+  "clan": "BLOOD RIDERS",
   "th": 19,
   "entries": [
    {
@@ -185093,28 +185104,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-12-01T06:04:35Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 117,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T06:07:22Z",
-    "gold": 1024000,
-    "elixir": 1024000,
-    "darkElixir": 10310,
-    "battleTime": 133,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T06:10:10Z",
     "gold": 1024000,
     "elixir": 1024000,
@@ -198074,6 +198063,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 70
+   },
+   {
+    "time": "2027-01-02T06:06:14Z",
+    "gold": 818400,
+    "elixir": 818400,
+    "darkElixir": 10300,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 80
    }
   ]
  },
