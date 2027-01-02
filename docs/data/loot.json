@@ -3485,7 +3485,7 @@
  {
   "tag": "#LY9R0PCJU",
   "name": "Afas",
-  "clan": "",
+  "clan": "1v1",
   "th": 19,
   "entries": [
    {
@@ -17557,6 +17557,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 87
+   },
+   {
+    "time": "2027-01-02T07:30:23Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -165455,6 +165466,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T07:32:32Z",
+    "gold": 1402760,
+    "elixir": 1388988,
+    "darkElixir": 14681,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -216264,17 +216286,6 @@
   "th": 16,
   "entries": [
    {
-    "time": "2026-12-01T07:30:39Z",
-    "gold": 2085121,
-    "elixir": 2194217,
-    "darkElixir": 13120,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 2,
-    "destruction": 93
-   },
-   {
     "time": "2026-12-01T07:34:45Z",
     "gold": 237209,
     "elixir": 1894341,
@@ -224993,7 +225004,7 @@
  {
   "tag": "#GYCJJG0UR",
   "name": "charvik",
-  "clan": "*_*WORRIOR'S*_1",
+  "clan": "*CLAN*_*WARRIOR",
   "th": 16,
   "entries": [
    {
