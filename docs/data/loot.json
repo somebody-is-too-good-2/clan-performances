@@ -1478,7 +1478,7 @@
  {
   "tag": "#8LUPJG8VG",
   "name": "Abo7med",
-  "clan": "",
+  "clan": "JusticeLeague",
   "th": 19,
   "entries": [
    {
@@ -14975,6 +14975,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 96
+   },
+   {
+    "time": "2027-01-02T06:30:55Z",
+    "gold": 1994881,
+    "elixir": 2034874,
+    "darkElixir": 12931,
+    "battleTime": 147,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -100876,7 +100887,7 @@
  {
   "tag": "#2PVPRR80L",
   "name": "Mr.Pew",
-  "clan": "BLOOD RIDERS",
+  "clan": "CoC Fighters",
   "th": 19,
   "entries": [
    {
