@@ -163158,17 +163158,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-12-01T07:19:23Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 113,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T07:51:35Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -165440,6 +165429,17 @@
     "elixir": 1937403,
     "darkElixir": 8381,
     "battleTime": 137,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T07:20:25Z",
+    "gold": 2211568,
+    "elixir": 2211525,
+    "darkElixir": 15741,
+    "battleTime": 112,
     "league": "",
     "battleType": "homeVillage",
     "stars": 3,
@@ -174233,28 +174233,6 @@
   "clan": "Reaper Crew",
   "th": 18,
   "entries": [
-   {
-    "time": "2026-12-01T07:18:11Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 83,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T07:20:23Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 110,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-02T18:37:10Z",
     "gold": 947579,
@@ -212083,7 +212061,7 @@
  {
   "tag": "#QRG8V2U9V",
   "name": "乃发",
-  "clan": "QUALITY",
+  "clan": "یزدان",
   "th": 17,
   "entries": [
    {
@@ -251491,7 +251469,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "REQ AND GO",
+  "clan": "badora king's",
   "th": 16,
   "entries": [
    {
