@@ -98,7 +98,7 @@
  {
   "tag": "#8CUCYG9",
   "name": "/Sam\\",
-  "clan": "",
+  "clan": "Kingsbane",
   "th": 19,
   "entries": [
    {
@@ -48495,6 +48495,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 56
+   },
+   {
+    "time": "2027-01-02T10:47:50Z",
+    "gold": 1850018,
+    "elixir": 1826868,
+    "darkElixir": 4362,
+    "battleTime": 30,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 78
    }
   ]
  },
@@ -244071,6 +244082,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 81
+   },
+   {
+    "time": "2027-01-02T10:46:59Z",
+    "gold": 639779,
+    "elixir": 743509,
+    "darkElixir": 9029,
+    "battleTime": 39,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-02T10:47:56Z",
+    "gold": 2040831,
+    "elixir": 2163120,
+    "darkElixir": 11873,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 80
+   },
+   {
+    "time": "2027-01-02T10:49:31Z",
+    "gold": 743661,
+    "elixir": 811622,
+    "darkElixir": 1022,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 67
+   },
+   {
+    "time": "2027-01-02T10:50:59Z",
+    "gold": 649703,
+    "elixir": 515407,
+    "darkElixir": 6099,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2027-01-02T10:52:00Z",
+    "gold": 979599,
+    "elixir": 885129,
+    "darkElixir": 5883,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 84
    }
   ]
  },
