@@ -122828,7 +122828,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": ":-{champions}-:",
+  "clan": "BURNING FLAMES",
   "th": 19,
   "entries": [
    {
@@ -159475,7 +159475,7 @@
  {
   "tag": "#YU9JGVJ0R",
   "name": "Deo",
-  "clan": "Reaper Crew",
+  "clan": "3 Headed Canon",
   "th": 18,
   "entries": [
    {
@@ -170522,6 +170522,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 143,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T03:19:16Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 145,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T03:22:16Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 166,
     "league": "",
     "battleType": "ranked",
     "stars": 3,
@@ -194119,17 +194141,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-12-01T03:22:07Z",
-    "gold": 512586,
-    "elixir": 77221,
-    "darkElixir": 2687,
-    "battleTime": 29,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 87
-   },
    {
     "time": "2026-12-01T03:23:11Z",
     "gold": 318427,
