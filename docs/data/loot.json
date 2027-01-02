@@ -12096,6 +12096,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:46:38Z",
+    "gold": 2208432,
+    "elixir": 2019399,
+    "darkElixir": 14051,
+    "battleTime": 83,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -19523,13 +19534,24 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:43:43Z",
+    "gold": 2140654,
+    "elixir": 2142148,
+    "darkElixir": 8329,
+    "battleTime": 104,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
  {
   "tag": "#PJJJ0PRY8",
   "name": "BALA 1818",
-  "clan": "My Home 2",
+  "clan": "CA AUTO CLAN",
   "th": 19,
   "entries": [
    {
@@ -24562,6 +24584,28 @@
     "elixir": 1035000,
     "darkElixir": 10350,
     "battleTime": 139,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:44:43Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 135,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T02:47:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 168,
     "league": "",
     "battleType": "legend",
     "stars": 3,
@@ -194097,50 +194141,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-12-01T02:44:42Z",
-    "gold": 697193,
-    "elixir": 704855,
-    "darkElixir": 7109,
-    "battleTime": 13,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 58
-   },
-   {
-    "time": "2026-12-01T02:45:25Z",
-    "gold": 1176670,
-    "elixir": 1368011,
-    "darkElixir": 8721,
-    "battleTime": 36,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 88
-   },
-   {
-    "time": "2026-12-01T02:46:16Z",
-    "gold": 879915,
-    "elixir": 1609025,
-    "darkElixir": 15450,
-    "battleTime": 31,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T02:47:14Z",
-    "gold": 349545,
-    "elixir": 1309145,
-    "darkElixir": 11984,
-    "battleTime": 38,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 82
-   },
    {
     "time": "2026-12-01T02:48:28Z",
     "gold": 1719786,
