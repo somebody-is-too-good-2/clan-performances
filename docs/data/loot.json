@@ -12216,28 +12216,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T09:57:41Z",
-    "gold": 928074,
-    "elixir": 828000,
-    "darkElixir": 10350,
-    "battleTime": 152,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 86
-   },
-   {
-    "time": "2026-12-01T10:00:47Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 155,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T10:03:57Z",
     "gold": 828000,
     "elixir": 828000,
@@ -48572,6 +48550,17 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 76
+   },
+   {
+    "time": "2027-01-02T09:57:36Z",
+    "gold": 1995283,
+    "elixir": 2075289,
+    "darkElixir": 14009,
+    "battleTime": 20,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
    }
   ]
  },
@@ -191376,7 +191365,7 @@
  {
   "tag": "#GCQQL2CY9",
   "name": "HASSAN",
-  "clan": "ميدان الرجال",
+  "clan": "وديه صباحيه",
   "th": 17,
   "entries": [
    {
@@ -208986,7 +208975,7 @@
  {
   "tag": "#LUUURVPRC",
   "name": "الجنة الجميلة",
-  "clan": "Silent Howl",
+  "clan": "SLANKER'S",
   "th": 17,
   "entries": [
    {
@@ -266644,7 +266633,7 @@
  {
   "tag": "#LQPU9Q00R",
   "name": "ZIFAKAN",
-  "clan": "The Avengers BR",
+  "clan": "Ayam Tampan",
   "th": 16,
   "entries": [
    {
