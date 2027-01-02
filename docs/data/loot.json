@@ -146563,6 +146563,28 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 99
+   },
+   {
+    "time": "2027-01-02T12:37:50Z",
+    "gold": 906848,
+    "elixir": 844905,
+    "darkElixir": 10350,
+    "battleTime": 90,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 88
+   },
+   {
+    "time": "2027-01-02T12:40:50Z",
+    "gold": 783463,
+    "elixir": 828000,
+    "darkElixir": 8280,
+    "battleTime": 133,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 94
    }
   ]
  },
@@ -244896,6 +244918,72 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 61
+   },
+   {
+    "time": "2027-01-02T12:36:57Z",
+    "gold": 862078,
+    "elixir": 737532,
+    "darkElixir": 7749,
+    "battleTime": 57,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 70
+   },
+   {
+    "time": "2027-01-02T12:37:54Z",
+    "gold": 917200,
+    "elixir": 919111,
+    "darkElixir": 1279,
+    "battleTime": 44,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 66
+   },
+   {
+    "time": "2027-01-02T12:39:05Z",
+    "gold": 973154,
+    "elixir": 1375966,
+    "darkElixir": 14640,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 61
+   },
+   {
+    "time": "2027-01-02T12:40:12Z",
+    "gold": 1114055,
+    "elixir": 431231,
+    "darkElixir": 2579,
+    "battleTime": 48,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 60
+   },
+   {
+    "time": "2027-01-02T12:41:36Z",
+    "gold": 1533352,
+    "elixir": 1091537,
+    "darkElixir": 12371,
+    "battleTime": 56,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 72
+   },
+   {
+    "time": "2027-01-02T12:42:55Z",
+    "gold": 41798,
+    "elixir": 0,
+    "darkElixir": 29,
+    "battleTime": 61,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 0,
+    "destruction": 5
    }
   ]
  },
@@ -253270,7 +253358,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "",
+  "clan": "THE REVENGERS",
   "th": 16,
   "entries": [
    {
@@ -274315,7 +274403,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "...",
+  "clan": "",
   "th": 16,
   "entries": [
    {
