@@ -154842,7 +154842,7 @@
  {
   "tag": "#LVP8RPUYG",
   "name": "$AcE DeViL¥",
-  "clan": "pipo",
+  "clan": "Syndicate",
   "th": 18,
   "entries": [
    {
@@ -161375,7 +161375,7 @@
  {
   "tag": "#9VCPQJ9JC",
   "name": "DÀRK | PHØENÍX",
-  "clan": "छञपती",
+  "clan": "LEGEND BOY",
   "th": 18,
   "entries": [
    {
@@ -185567,7 +185567,7 @@
  {
   "tag": "#YCVC9Y8U9",
   "name": "Ansh&Steveyo",
-  "clan": "REQ",
+  "clan": "THE BLACK ORDER",
   "th": 17,
   "entries": [
    {
@@ -228304,7 +228304,7 @@
  {
   "tag": "#QR82U2CG0",
   "name": "eee405",
-  "clan": "",
+  "clan": "EFSANEVİ TABOR",
   "th": 16,
   "entries": [
    {
@@ -254650,7 +254650,7 @@
  {
   "tag": "#9L0J2VLQ0",
   "name": "Killer Dhiraj",
-  "clan": "Jai shree Ram",
+  "clan": "REQ AND GO",
   "th": 16,
   "entries": [
    {
@@ -256027,7 +256027,7 @@
  {
   "tag": "#82CGYU22R",
   "name": "krkic",
-  "clan": "Band of Reapers",
+  "clan": "ELITE SPEC OPS2",
   "th": 16,
   "entries": [
    {
@@ -271700,7 +271700,7 @@
  {
   "tag": "#2RL8RV0RR",
   "name": "وࢪيـث الـعࢪش",
-  "clan": "sk clan",
+  "clan": "KINGS OF NORTH",
   "th": 16,
   "entries": [
    {
@@ -279847,6 +279847,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T18:54:14Z",
+    "gold": 1023000,
+    "elixir": 1023000,
+    "darkElixir": 10300,
+    "battleTime": 178,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 96
    }
   ]
  },
