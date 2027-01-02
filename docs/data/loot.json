@@ -31295,6 +31295,17 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T00:58:15Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 131,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -49545,7 +49556,7 @@
  {
   "tag": "#L0LJP9C8C",
   "name": "demon empire",
-  "clan": "THE WARRIOR",
+  "clan": "Band of Reapers",
   "th": 19,
   "entries": [
    {
@@ -217835,7 +217846,7 @@
  {
   "tag": "#Q0Q0VL0LV",
   "name": "BEAST HUNTER",
-  "clan": "THE WARRIOR",
+  "clan": "Freaker Crew",
   "th": 16,
   "entries": [
    {
@@ -241461,6 +241472,61 @@
     "league": "",
     "battleType": "homeVillage",
     "stars": 2,
+    "destruction": 83
+   },
+   {
+    "time": "2027-01-02T00:57:01Z",
+    "gold": 796059,
+    "elixir": 1292503,
+    "darkElixir": 6300,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 65
+   },
+   {
+    "time": "2027-01-02T00:58:10Z",
+    "gold": 1373672,
+    "elixir": 1648285,
+    "darkElixir": 14264,
+    "battleTime": 52,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 71
+   },
+   {
+    "time": "2027-01-02T00:59:24Z",
+    "gold": 705622,
+    "elixir": 1216488,
+    "darkElixir": 1920,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 75
+   },
+   {
+    "time": "2027-01-02T01:00:21Z",
+    "gold": 1049934,
+    "elixir": 1266014,
+    "darkElixir": 7991,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 82
+   },
+   {
+    "time": "2027-01-02T01:01:25Z",
+    "gold": 889825,
+    "elixir": 984537,
+    "darkElixir": 5307,
+    "battleTime": 53,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
     "destruction": 83
    }
   ]
@@ -308500,7 +308566,7 @@
  {
   "tag": "#GVU82PJR0",
   "name": "Mini Beast",
-  "clan": "BRAVE SOLDIERS",
+  "clan": "THE WARRIOR",
   "th": 3,
   "entries": []
  },
