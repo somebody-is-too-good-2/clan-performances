@@ -31724,6 +31724,28 @@
     "battleType": "legend",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:21:30Z",
+    "gold": 769593,
+    "elixir": 892984,
+    "darkElixir": 15338,
+    "battleTime": 109,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:25:04Z",
+    "gold": 2047587,
+    "elixir": 1947457,
+    "darkElixir": 10972,
+    "battleTime": 70,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -149774,28 +149796,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T13:22:55Z",
-    "gold": 656533,
-    "elixir": 655949,
-    "darkElixir": 10350,
-    "battleTime": 178,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 88
-   },
-   {
-    "time": "2026-12-01T13:26:25Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 172,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T13:28:59Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -192263,17 +192263,6 @@
   "th": 17,
   "entries": [
    {
-    "time": "2026-12-01T13:24:02Z",
-    "gold": 1023000,
-    "elixir": 1023000,
-    "darkElixir": 10300,
-    "battleTime": 156,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T14:47:44Z",
     "gold": 1023000,
     "elixir": 1023000,
@@ -195565,7 +195554,7 @@
  {
   "tag": "#Y2L00Y9G",
   "name": "liam",
-  "clan": "Reaper Crew",
+  "clan": "Freaker Crew",
   "th": 17,
   "entries": [
    {
@@ -245534,6 +245523,61 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 71
+   },
+   {
+    "time": "2027-01-02T13:20:21Z",
+    "gold": 620546,
+    "elixir": 505346,
+    "darkElixir": 5982,
+    "battleTime": 46,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 70
+   },
+   {
+    "time": "2027-01-02T13:21:45Z",
+    "gold": 819787,
+    "elixir": 1052190,
+    "darkElixir": 6391,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 76
+   },
+   {
+    "time": "2027-01-02T13:22:59Z",
+    "gold": 1791576,
+    "elixir": 1767538,
+    "darkElixir": 14249,
+    "battleTime": 59,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 81
+   },
+   {
+    "time": "2027-01-02T13:24:21Z",
+    "gold": 90888,
+    "elixir": 1521615,
+    "darkElixir": 12148,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 53
+   },
+   {
+    "time": "2027-01-02T13:25:43Z",
+    "gold": 1521571,
+    "elixir": 1513710,
+    "darkElixir": 7407,
+    "battleTime": 42,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 83
    }
   ]
  },
@@ -256695,7 +256739,7 @@
  {
   "tag": "#GGY0R0YC0",
   "name": "Lemon",
-  "clan": "",
+  "clan": "Lemon Choy ссср",
   "th": 16,
   "entries": [
    {
@@ -264860,7 +264904,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "EGO",
+  "clan": "Mugen無限",
   "th": 16,
   "entries": [
    {
@@ -297046,7 +297090,7 @@
  {
   "tag": "#2U2G2G2YR",
   "name": "Кронос",
-  "clan": "Silver Horde",
+  "clan": "",
   "th": 15,
   "entries": [
    {
