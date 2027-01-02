@@ -1911,6 +1911,19 @@
   "avgLoot": 4739.0
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#QQR8892U",
+  "name": "Obito Uchiha",
+  "tag": "#GYYP2GLC8",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 28351,
+  "avgLoot": 4725.2
+ },
+ {
   "seasonId": "2026-12-04T07:00:00Z",
   "seasonStart": "2026-12-04T07:00:00Z",
   "state": "ended",
@@ -4392,19 +4405,6 @@
   "missed": 0,
   "loot": 18516,
   "avgLoot": 3086.0
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#QQR8892U",
-  "name": "Obito Uchiha",
-  "tag": "#GYYP2GLC8",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18392,
-  "avgLoot": 4598.0
  },
  {
   "seasonId": "2026-12-04T07:00:00Z",
