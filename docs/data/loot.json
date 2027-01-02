@@ -154646,6 +154646,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 86
+   },
+   {
+    "time": "2027-01-02T03:29:30Z",
+    "gold": 478996,
+    "elixir": 1024332,
+    "darkElixir": 9020,
+    "battleTime": 49,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T03:31:09Z",
+    "gold": 1009480,
+    "elixir": 1008939,
+    "darkElixir": 8376,
+    "battleTime": 60,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -159475,7 +159497,7 @@
  {
   "tag": "#YU9JGVJ0R",
   "name": "Deo",
-  "clan": "3 Headed Canon",
+  "clan": "",
   "th": 18,
   "entries": [
    {
