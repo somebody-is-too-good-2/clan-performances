@@ -12216,28 +12216,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T09:48:56Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 128,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T09:51:51Z",
-    "gold": 1035000,
-    "elixir": 868766,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 92
-   },
-   {
     "time": "2026-12-01T09:54:24Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -48506,6 +48484,28 @@
     "battleType": "homeVillage",
     "stars": 1,
     "destruction": 58
+   },
+   {
+    "time": "2027-01-02T09:52:22Z",
+    "gold": 398694,
+    "elixir": 382204,
+    "darkElixir": 8592,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 51
+   },
+   {
+    "time": "2027-01-02T09:52:51Z",
+    "gold": 595558,
+    "elixir": 585580,
+    "darkElixir": 3313,
+    "battleTime": 16,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 1,
+    "destruction": 52
    }
   ]
  },
@@ -91995,6 +91995,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T09:48:17Z",
+    "gold": 436183,
+    "elixir": 1189437,
+    "darkElixir": 2969,
+    "battleTime": 73,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 88
    }
   ]
  },
@@ -123345,7 +123356,7 @@
  {
   "tag": "#G8PP2RP2U",
   "name": "Ranbir",
-  "clan": "THE WARRIOR",
+  "clan": "BURNING FLAMES",
   "th": 19,
   "entries": [
    {
@@ -268157,7 +268168,7 @@
  {
   "tag": "#GCG2LQGL9",
   "name": "فارس الاعصار",
-  "clan": "Syndicate",
+  "clan": "Grind & Rise",
   "th": 16,
   "entries": [
    {
