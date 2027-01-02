@@ -52439,17 +52439,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T18:42:59Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 149,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-02T17:00:05Z",
     "gold": 362058,
     "elixir": 228736,
@@ -69530,6 +69519,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 87
+   },
+   {
+    "time": "2027-01-02T18:44:55Z",
+    "gold": 414000,
+    "elixir": 828000,
+    "darkElixir": 0,
+    "battleTime": 157,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 71
    }
   ]
  },
@@ -147135,6 +147135,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2027-01-02T18:43:02Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 132,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 95
    }
   ]
  },
@@ -185556,7 +185567,7 @@
  {
   "tag": "#YCVC9Y8U9",
   "name": "Ansh&Steveyo",
-  "clan": "85 ESPORTS",
+  "clan": "# Req n Leave",
   "th": 17,
   "entries": [
    {
@@ -228293,7 +228304,7 @@
  {
   "tag": "#QR82U2CG0",
   "name": "eee405",
-  "clan": "AZERBAYCAN",
+  "clan": "",
   "th": 16,
   "entries": [
    {
@@ -274687,7 +274698,7 @@
  {
   "tag": "#G8GCU2RPV",
   "name": "⚡THE KING⚡",
-  "clan": "⚡ UNBEATABLE ⚡",
+  "clan": "req",
   "th": 16,
   "entries": [
    {
@@ -279680,7 +279691,7 @@
  {
   "tag": "#LUVUVQL8L",
   "name": "Aryan",
-  "clan": "Freaker Crew",
+  "clan": "Reaper Crew",
   "th": 15,
   "entries": [
    {
@@ -279814,6 +279825,17 @@
     "battleType": "ranked",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2027-01-02T18:45:17Z",
+    "gold": 409200,
+    "elixir": 409200,
+    "darkElixir": 8240,
+    "battleTime": 156,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 1,
+    "destruction": 63
    }
   ]
  },
