@@ -19889,7 +19889,7 @@
  {
   "tag": "#GLCR9LCU2",
   "name": "Blinne",
-  "clan": "Reaper Crew",
+  "clan": "Reaper crew",
   "th": 19,
   "entries": [
    {
@@ -129522,6 +129522,28 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 83
+   },
+   {
+    "time": "2027-01-02T16:42:23Z",
+    "gold": 1708320,
+    "elixir": 901757,
+    "darkElixir": 6032,
+    "battleTime": 45,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 92
+   },
+   {
+    "time": "2027-01-02T16:42:54Z",
+    "gold": 547988,
+    "elixir": 608959,
+    "darkElixir": 5767,
+    "battleTime": 17,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 56
    }
   ]
  },
@@ -134790,28 +134812,6 @@
   "th": 19,
   "entries": [
    {
-    "time": "2026-12-01T16:42:31Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 168,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
-    "time": "2026-12-01T16:45:21Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 156,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T16:48:07Z",
     "gold": 1035000,
     "elixir": 1035000,
@@ -136793,7 +136793,7 @@
  {
   "tag": "#Q0LPV0VLC",
   "name": "THE HUNTER",
-  "clan": "3 Star in SUN",
+  "clan": "INDIAN GANG",
   "th": 19,
   "entries": [
    {
@@ -147080,6 +147080,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T16:45:33Z",
+    "gold": 963029,
+    "elixir": 851190,
+    "darkElixir": 10350,
+    "battleTime": 149,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 2,
+    "destruction": 85
    }
   ]
  },
@@ -154776,7 +154787,7 @@
  {
   "tag": "#LVP8RPUYG",
   "name": "$AcE DeViL¥",
-  "clan": "Reaper Crew",
+  "clan": "iLarp",
   "th": 18,
   "entries": [
    {
@@ -175591,7 +175602,7 @@
  {
   "tag": "#Q8CCQUQL9",
   "name": "SS GOURAV ⚔️",
-  "clan": "Reaper Crew",
+  "clan": "Clash Legends",
   "th": 18,
   "entries": [
    {
@@ -211846,7 +211857,7 @@
  {
   "tag": "#GJ8GVYRYV",
   "name": "نسہر الہجہارح",
-  "clan": "الشواهين",
+  "clan": "أبطال العراق",
   "th": 17,
   "entries": [
    {
@@ -268511,7 +268522,7 @@
  {
   "tag": "#GRP8GVG02",
   "name": "YT AmirOP",
-  "clan": "KING WITH BD",
+  "clan": "NT Gaming",
   "th": 16,
   "entries": [
    {
@@ -280960,7 +280971,7 @@
  {
   "tag": "#GJPG0P08C",
   "name": "Bondokk",
-  "clan": "Reaper Crew",
+  "clan": "Freaker Crew",
   "th": 15,
   "entries": [
    {
@@ -282500,6 +282511,17 @@
     "battleTime": 122,
     "league": "",
     "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T16:45:49Z",
+    "gold": 1392400,
+    "elixir": 868445,
+    "darkElixir": 7849,
+    "battleTime": 125,
+    "league": "",
+    "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
    }
@@ -304285,7 +304307,7 @@
  {
   "tag": "#LQU9Q8P0U",
   "name": "Sacred",
-  "clan": "Blitz! Krieg!",
+  "clan": "Blitz Kings",
   "th": 14,
   "entries": [
    {
