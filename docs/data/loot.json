@@ -91918,6 +91918,17 @@
     "battleType": "homeVillage",
     "stars": 2,
     "destruction": 84
+   },
+   {
+    "time": "2027-01-02T07:58:29Z",
+    "gold": 2123852,
+    "elixir": 1517644,
+    "darkElixir": 13956,
+    "battleTime": 54,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 2,
+    "destruction": 90
    }
   ]
  },
@@ -112405,6 +112416,28 @@
     "battleType": "legend",
     "stars": 2,
     "destruction": 92
+   },
+   {
+    "time": "2027-01-02T07:58:04Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 162,
+    "league": "",
+    "battleType": "legend",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T08:01:49Z",
+    "gold": 724500,
+    "elixir": 1035000,
+    "darkElixir": 2144,
+    "battleTime": 180,
+    "league": "",
+    "battleType": "legend",
+    "stars": 2,
+    "destruction": 72
    }
   ]
  },
@@ -163246,17 +163279,6 @@
   "th": 18,
   "entries": [
    {
-    "time": "2026-12-01T08:01:05Z",
-    "gold": 1025000,
-    "elixir": 1025000,
-    "darkElixir": 10320,
-    "battleTime": 167,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
-   {
     "time": "2026-12-01T09:25:58Z",
     "gold": 1025000,
     "elixir": 1025000,
@@ -200628,7 +200650,7 @@
  {
   "tag": "#YRG2PYY8G",
   "name": "ranjeet king 2",
-  "clan": "DARK LEGEND S",
+  "clan": "crazy boyz",
   "th": 17,
   "entries": [
    {
@@ -281532,7 +281554,7 @@
  {
   "tag": "#QYVJ9JJC0",
   "name": "HULK 2",
-  "clan": "MALAYALI",
+  "clan": "",
   "th": 15,
   "entries": [
    {
