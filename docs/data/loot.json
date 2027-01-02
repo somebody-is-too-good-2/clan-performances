@@ -74125,6 +74125,28 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:48:17Z",
+    "gold": 2250285,
+    "elixir": 2330957,
+    "darkElixir": 16412,
+    "battleTime": 43,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:49:47Z",
+    "gold": 2346013,
+    "elixir": 1940677,
+    "darkElixir": 10595,
+    "battleTime": 62,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -146794,6 +146816,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T13:48:42Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 106,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -149806,28 +149839,6 @@
   "clan": "THE WARRIOR",
   "th": 19,
   "entries": [
-   {
-    "time": "2026-12-01T13:47:14Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 180,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 2,
-    "destruction": 97
-   },
-   {
-    "time": "2026-12-01T13:50:41Z",
-    "gold": 1035000,
-    "elixir": 1035000,
-    "darkElixir": 10350,
-    "battleTime": 138,
-    "league": "",
-    "battleType": "ranked",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-01T13:53:56Z",
     "gold": 1035000,
@@ -174009,7 +174020,7 @@
  {
   "tag": "#P900QQVYP",
   "name": "pardhu",
-  "clan": "Dragon Taco",
+  "clan": "Bengol knight",
   "th": 18,
   "entries": [
    {
@@ -265036,7 +265047,7 @@
  {
   "tag": "#GUR9VYV2Y",
   "name": "Slayrix",
-  "clan": "Незнающие Побед",
+  "clan": "espada",
   "th": 16,
   "entries": [
    {
@@ -275129,7 +275140,7 @@
  {
   "tag": "#PJ202YRPG",
   "name": "乙モUち",
-  "clan": "",
+  "clan": "Reaper crew",
   "th": 16,
   "entries": [
    {
@@ -277987,7 +277998,7 @@
  {
   "tag": "#8JCLJLVLQ",
   "name": "Amoo 2.0",
-  "clan": "Syndicate",
+  "clan": "Reaper crew",
   "th": 15,
   "entries": [
    {
@@ -308207,7 +308218,7 @@
  {
   "tag": "#QGJJ9QCGR",
   "name": "SS",
-  "clan": "Reaper crew",
+  "clan": "Phenomenal Crew",
   "th": 12,
   "entries": [
    {
