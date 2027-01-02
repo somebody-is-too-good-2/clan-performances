@@ -17579,6 +17579,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T07:38:29Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 172,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -213597,6 +213608,17 @@
     "battleType": "homeVillage",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T07:37:53Z",
+    "gold": 1561628,
+    "elixir": 1592701,
+    "darkElixir": 11566,
+    "battleTime": 80,
+    "league": "",
+    "battleType": "homeVillage",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -216307,28 +216329,6 @@
   "clan": "Freaker Crew",
   "th": 16,
   "entries": [
-   {
-    "time": "2026-12-01T07:37:50Z",
-    "gold": 217061,
-    "elixir": 103241,
-    "darkElixir": 3860,
-    "battleTime": 45,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 0,
-    "destruction": 17
-   },
-   {
-    "time": "2026-12-01T07:41:39Z",
-    "gold": 1423053,
-    "elixir": 654850,
-    "darkElixir": 10509,
-    "battleTime": 163,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 3,
-    "destruction": 100
-   },
    {
     "time": "2026-12-02T12:48:57Z",
     "gold": 926440,
@@ -281488,7 +281488,7 @@
  {
   "tag": "#QYVJ9JJC0",
   "name": "HULK 2",
-  "clan": "Syndicate",
+  "clan": "รักกันฉันเพื่อน",
   "th": 15,
   "entries": [
    {
