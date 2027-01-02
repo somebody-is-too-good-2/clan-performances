@@ -3692,6 +3692,19 @@
   "avgLoot": 5827.2
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "fahad village",
+  "tag": "#22U2R0JQJ",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 23291,
+  "avgLoot": 3881.8
+ },
+ {
   "seasonId": "2026-12-25T07:00:00Z",
   "seasonStart": "2026-12-25T07:00:00Z",
   "state": "ended",
@@ -4082,6 +4095,19 @@
   "avgLoot": 3687.8
  },
  {
+  "seasonId": "2027-01-01T07:00:00Z",
+  "seasonStart": "2027-01-01T07:00:00Z",
+  "state": "ongoing",
+  "clanTag": "#2G9J22R0P",
+  "name": "Levantine",
+  "tag": "#2R0GQ99CV",
+  "attacks": 6,
+  "attacksAvailable": 6,
+  "missed": null,
+  "loot": 22076,
+  "avgLoot": 3679.3
+ },
+ {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -4381,19 +4407,6 @@
   "avgLoot": 3036.7
  },
  {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "fahad village",
-  "tag": "#22U2R0JQJ",
-  "attacks": 5,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 18203,
-  "avgLoot": 3640.6
- },
- {
   "seasonId": "2026-12-11T07:00:00Z",
   "seasonStart": "2026-12-11T07:00:00Z",
   "state": "ended",
@@ -4470,19 +4483,6 @@
   "missed": 2,
   "loot": 16656,
   "avgLoot": 4164.0
- },
- {
-  "seasonId": "2027-01-01T07:00:00Z",
-  "seasonStart": "2027-01-01T07:00:00Z",
-  "state": "ongoing",
-  "clanTag": "#2G9J22R0P",
-  "name": "Levantine",
-  "tag": "#2R0GQ99CV",
-  "attacks": 4,
-  "attacksAvailable": 6,
-  "missed": null,
-  "loot": 14861,
-  "avgLoot": 3715.2
  },
  {
   "seasonId": "2026-12-11T07:00:00Z",
