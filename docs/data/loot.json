@@ -38412,7 +38412,7 @@
  {
   "tag": "#2980RCLYY",
   "name": "CHAOS",
-  "clan": "Day☀️ Walkers",
+  "clan": "NIGHT❄️WALKERS",
   "th": 19,
   "entries": [
    {
@@ -170548,6 +170548,17 @@
     "battleType": "ranked",
     "stars": 3,
     "destruction": 100
+   },
+   {
+    "time": "2027-01-02T03:24:47Z",
+    "gold": 1035000,
+    "elixir": 1035000,
+    "darkElixir": 10350,
+    "battleTime": 129,
+    "league": "",
+    "battleType": "ranked",
+    "stars": 3,
+    "destruction": 100
    }
   ]
  },
@@ -193020,7 +193031,7 @@
  {
   "tag": "#R29GUUUQL",
   "name": "khanhdeptraii",
-  "clan": "war thường",
+  "clan": "",
   "th": 17,
   "entries": [
    {
@@ -194141,17 +194152,6 @@
   "clan": "Reaper Crew",
   "th": 17,
   "entries": [
-   {
-    "time": "2026-12-01T03:23:11Z",
-    "gold": 318427,
-    "elixir": 367256,
-    "darkElixir": 2055,
-    "battleTime": 20,
-    "league": "",
-    "battleType": "homeVillage",
-    "stars": 1,
-    "destruction": 78
-   },
    {
     "time": "2026-12-06T05:06:50Z",
     "gold": 667369,
